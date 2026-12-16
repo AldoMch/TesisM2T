@@ -1,0 +1,234 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Interfaz de aplicación del backend" as CMP03
+}
+package "business" as CAPA_2 {
+component "Servicio de identidad y acceso" as CMP04
+component "Servicio de administración de cuentas" as CMP05
+component "Servicio de reconocimiento de alimentos" as CMP07
+component "Motor de inferencia de alimentos" as CMP08
+component "Servicio de búsqueda de recetas" as CMP09
+component "Servicio de análisis nutricional" as CMP11
+component "Servicio de planificación y seguimiento dietético" as CMP13
+component "Servicio de envíos y moderación" as CMP15
+component "Servicio de comunidad" as CMP16
+component "Servicio de recomendaciones" as CMP18
+component "Servicio de administración de contenido" as CMP20
+}
+package "data" as CAPA_3 {
+component "Repositorio de identidad" as CMP06
+component "Repositorio de recetas" as CMP10
+component "Repositorio de nutrición y restricciones" as CMP12
+component "Repositorio de salud y seguimiento" as CMP14
+component "Repositorio de comunidad" as CMP17
+component "Repositorio de actividad y recomendaciones" as CMP19
+component "Repositorio de comercios" as CMP21
+component "Caché del backend" as CMP22
+component "Adaptador de persistencia" as CMP23
+component "Repositorio de operaciones administrativas" as CMP25
+}
+package "operations" as CAPA_4 {
+component "Arranque y recuperación del backend" as CMP24
+}
+package "presentation" as CAPA_5 {
+component "Cliente móvil" as CMP01
+component "Procesador local de imágenes" as CMP02
+}
+CMP01 --> CMP02 : local_image_preprocessing
+CMP01 --> CMP03 : backend_service_request
+CMP03 --> CMP04 : identity_and_permission_validation
+CMP03 --> CMP05 : batch_account_management
+CMP03 --> CMP07 : photo_recognition_request
+CMP03 --> CMP09 : keyword_search_request
+CMP03 --> CMP11 : recipe_analysis_request
+CMP03 --> CMP13 : diet_planning_and_check_in
+CMP03 --> CMP15 : submission_and_review
+CMP03 --> CMP16 : community_browsing_and_interaction
+CMP03 --> CMP18 : recommendation_request
+CMP03 --> CMP20 : content_administration
+CMP03 --> CMP21 : merchant_location_lookup
+CMP04 --> CMP06 : repository
+CMP05 --> CMP04 : administrator_authorization
+CMP05 --> CMP06 : batch_account_update
+CMP06 --> CMP23 : durable_storage
+CMP07 --> CMP08 : model_inference
+CMP07 --> CMP10 : recognized_recipe_lookup
+CMP07 --> CMP19 : query_history_recording
+CMP09 --> CMP10 : keyword_recipe_lookup
+CMP09 --> CMP19 : search_history_recording
+CMP10 --> CMP22 : catalog_cache_lookup_and_invalidation
+CMP10 --> CMP23 : durable_storage
+CMP11 --> CMP10 : recipe_ingredient_lookup
+CMP11 --> CMP12 : nutrition_and_restriction_lookup
+CMP11 --> CMP19 : analysis_history_recording
+CMP12 --> CMP23 : durable_storage
+CMP13 --> CMP10 : diet_recipe_lookup
+CMP13 --> CMP12 : ingredient_nutrition_lookup
+CMP13 --> CMP14 : repository
+CMP14 --> CMP23 : durable_storage
+CMP15 --> CMP04 : submission_and_review_authorization
+CMP15 --> CMP16 : approved_content_distribution
+CMP15 --> CMP17 : atomic_submission_and_review_persistence
+CMP15 --> CMP19 : sharing_history_recording
+CMP16 --> CMP17 : approved_content_lookup_and_interaction_persistence
+CMP16 --> CMP21 : community_merchant_location_lookup
+CMP17 --> CMP23 : atomic_durable_storage
+CMP18 --> CMP19 : recommendation_inputs_and_results
+CMP19 --> CMP23 : durable_storage
+CMP20 --> CMP04 : administrator_authorization
+CMP20 --> CMP10 : recipe_creation
+CMP20 --> CMP25 : dataset_and_feedback_persistence
+CMP21 --> CMP23 : durable_storage
+CMP24 --> CMP03 : backend_interface_startup
+CMP24 --> CMP22 : cache_initialization
+CMP24 --> CMP23 : persistent_state_reopening
+CMP25 --> CMP23 : durable_storage
+note right of CMP01
+Responsabilidad declarada: Ofrecer una interfaz para Android e iOS con un flujo claro de selección y envío de fotos, consulta de recetas y presentación de ingredientes, pasos y mensajes de rechazo. Mostrar las ubicaciones de comercios en un mapa al consultar contenido comunitario o comercial y mantener la disposición visual desacoplada de las interfaces del backend.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015
+Traza declarada: SmartRecipe-R011; fuentes del requisito: C-002, C-003, NFR-012
+Traza declarada: SmartRecipe-R012-A; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014
+end note
+note right of CMP02
+Responsabilidad declarada: Preprocesar y validar en el dispositivo las fotos destinadas al reconocimiento antes de enviarlas al backend, y comunicar al cliente las causas de rechazo local.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R012-A; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP03
+Responsabilidad declarada: Exponer contratos extensibles para el cliente móvil, asociar las solicitudes protegidas con la identidad validada, comprobar la estructura de las entradas y limitar las respuestas a datos autorizados.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R011; fuentes del requisito: C-002, C-003, NFR-012
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+Traza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014
+end note
+note right of CMP04
+Responsabilidad declarada: Registrar usuarios, verificar cuenta, contraseña y código en el inicio de sesión, y validar la identidad seleccionada, el estado de sesión y los permisos requeridos para cada operación protegida.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMP05
+Responsabilidad declarada: Exigir identidad administrativa autenticada antes de ejecutar operaciones por lotes sobre cuentas de usuario y rechazar solicitudes sin los permisos requeridos.
+Traza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007
+end note
+note right of CMP06
+Responsabilidad declarada: Persistir perfiles, roles y estados de sesión, restringir el acceso a datos de cuenta y aplicar las modificaciones autorizadas de cuentas.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMP07
+Responsabilidad declarada: Atender solicitudes de usuarios autenticados, validar la imagen recibida, ejecutar la inferencia, devolver un motivo de rechazo cuando la imagen no contiene comida y combinar el resultado válido con recetas que incluyan ingredientes y pasos.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMP08
+Responsabilidad declarada: Ejecutar el modelo en el backend y devolver una clasificación de alimento o un resultado que permita rechazar la imagen como ajena al dominio alimentario.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+end note
+note right of CMP09
+Responsabilidad declarada: Buscar recetas por palabras clave para usuarios autenticados, ordenar las coincidencias por relevancia, informar cuando no existan resultados y registrar la actividad de búsqueda.
+Traza declarada: SmartRecipe-R003; fuentes del requisito: AD-001, FR-004
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+end note
+note right of CMP10
+Responsabilidad declarada: Persistir el catálogo de recetas con sus ingredientes y pasos, proporcionar consultas de candidatos por palabras clave o por resultado de reconocimiento y aceptar altas administrativas validadas.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R003; fuentes del requisito: AD-001, FR-004
+Traza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005
+Traza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004
+end note
+note right of CMP11
+Responsabilidad declarada: Calcular el aporte nutricional y calórico de las recetas reconocidas, evaluar sus pares de ingredientes según las reglas almacenadas y devolver las advertencias aplicables.
+Traza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005
+Traza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+end note
+note right of CMP12
+Responsabilidad declarada: Conservar y consultar los datos nutricionales y calóricos por ingrediente y las reglas de restricción por pares de ingredientes.
+Traza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005
+Traza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+end note
+note right of CMP13
+Responsabilidad declarada: Combinar datos de recetas, nutrición y salud personal para generar consejos y planes con metas calóricas por comida según las necesidades y condiciones del usuario. Registrar el seguimiento diario y, al cerrar el ciclo, usarlo para evaluar la dieta, analizar las calorías y generar consejos posteriores.
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+Traza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMP14
+Responsabilidad declarada: Conservar perfiles de salud, registros de análisis, planes y seguimientos diarios vinculados al usuario, con acceso limitado a las operaciones autorizadas.
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+Traza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMP15
+Responsabilidad declarada: Validar los envíos de texto e imágenes de usuarios autenticados, gestionar la aprobación o el rechazo por administradores autorizados, comunicar el resultado al autor y habilitar la distribución comunitaria del contenido aprobado.
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMP16
+Responsabilidad declarada: Distribuir y listar recetas compartidas aprobadas, aceptar y registrar reacciones y comentarios sobre ellas y asociar la información comercial pertinente al contenido comunitario.
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010
+Traza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015
+end note
+note right of CMP17
+Responsabilidad declarada: Guardar de forma atómica el texto, las imágenes y el estado inicial de revisión de cada envío validado. Persistir las decisiones, permitir el acceso privado al expediente del envío y exponer a la comunidad el contenido aprobado con sus reacciones y comentarios.
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMP18
+Responsabilidad declarada: Generar recomendaciones de recetas o usuarios a partir de características de recomendación, el historial de consultas, búsquedas, análisis y comparticiones, y las relaciones de seguimiento. Guardar las recomendaciones generadas.
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+end note
+note right of CMP19
+Responsabilidad declarada: Conservar las características de recomendación, los historiales requeridos, las relaciones de seguimiento y las recomendaciones generadas, con acceso restringido a los datos asociados a usuarios.
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMP20
+Responsabilidad declarada: Verificar los permisos administrativos y gestionar el alta de recetas en el catálogo, la carga de conjuntos de datos y la atención de comentarios de usuarios.
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMP21
+Responsabilidad declarada: Conservar la información de los comercios y sus coordenadas geográficas y devolverlas para las vistas comunitarias o comerciales que muestran ubicaciones.
+Traza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015
+end note
+note right of CMP22
+Responsabilidad declarada: Reutilizar datos de lectura frecuente del catálogo para acelerar su procesamiento e invalidar las entradas afectadas por cambios confirmados.
+Traza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004
+end note
+note right of CMP23
+Responsabilidad declarada: Proporcionar almacenamiento duradero, validar escrituras y confirmar de forma atómica las actualizaciones compuestas. Aislar las representaciones persistentes de los contratos de aplicación y limitar el acceso a datos personales y fotografías a operaciones autorizadas.
+Traza declarada: SmartRecipe-R012-B; fuentes del requisito: NFR-005, NFR-009
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+Traza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014
+end note
+note right of CMP24
+Responsabilidad declarada: Iniciar el backend en sistemas operativos de uso común mediante una configuración portable y permitir su reinicio inmediato tras fallos no físicos, reabriendo el estado persistente confirmado y reconstruyendo la caché según se consulte el catálogo.
+Traza declarada: SmartRecipe-R012-B; fuentes del requisito: NFR-005, NFR-009
+Traza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004
+Traza declarada: SmartRecipe-R014-B; fuentes del requisito: NFR-011
+end note
+note right of CMP25
+Responsabilidad declarada: Guardar los conjuntos de datos cargados y conservar los comentarios de usuarios junto con el estado de su atención administrativa.
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+end note
+@enduml

@@ -1,0 +1,195 @@
+@startuml
+title Vista inicial de componentes para el análisis de consistencia
+
+package "Capa de acceso" {
+  component "Interfaz de usuario" as UI
+  component "API abierta" as API
+}
+
+package "Capa de aplicación y dominio" {
+  component "Identidad y autorización" as Identidad
+  component "Gestión de archivos" as Archivos
+  component "Análisis y normalización de diseños" as Analisis
+  component "Correspondencias de diseño" as Correspondencias
+  component "Reglas y exclusiones" as Reglas
+  component "Detección de inconsistencias" as Deteccion
+  component "Sugerencias de reparación" as Sugerencias
+  component "Ejecución de reparaciones" as Reparacion
+  component "Historial e informes" as Historial
+  component "Ayuda y ejemplos" as Ayuda
+}
+
+package "Capa de infraestructura" {
+  component "Ejecución asíncrona" as Asincrona
+  component "Persistencia" as Persistencia
+  component "Registro de operaciones" as Auditoria
+}
+
+UI --> Identidad
+UI --> Archivos
+UI --> Analisis
+UI --> Reglas
+UI --> Asincrona : inicia y consulta detecciones
+UI --> Sugerencias
+UI --> Reparacion : remite la selección o solicitud explícita
+UI --> Historial
+UI --> Ayuda
+
+API --> Identidad : controla el acceso a recursos protegidos
+API --> Analisis
+API --> Asincrona
+API --> Historial
+
+Analisis --> Archivos : obtiene los archivos gestionados
+Asincrona --> Deteccion : ejecuta la detección en segundo plano
+Deteccion --> Correspondencias : obtiene las correspondencias
+Deteccion --> Reglas : obtiene las reglas y exclusiones
+Deteccion --> Historial : registra resultados
+Sugerencias --> Historial : recupera resultados de detección
+Reparacion --> Sugerencias : consulta las sugerencias seleccionadas
+Reparacion --> Archivos : accede a los diseños que se reparan
+Reparacion --> Historial : registra operaciones y resultados
+
+Identidad --> Persistencia
+Archivos --> Persistencia
+Analisis --> Persistencia : guarda los diseños normalizados
+Correspondencias --> Persistencia : lee los diseños y guarda las correspondencias
+Reglas --> Persistencia
+Historial --> Persistencia
+Ayuda --> Persistencia
+Auditoria --> Persistencia
+
+UI --> Auditoria : registra operaciones de usuario
+API --> Auditoria : registra operaciones de integración
+Asincrona --> Auditoria : registra ejecuciones de detección
+Reparacion --> Auditoria : registra ejecuciones y excepciones
+
+note left of UI
+  Presenta las funciones de registro, inicio de sesión,
+  gestión de archivos, configuración, historial, reparación y ayuda.
+  Actualiza la lista de archivos tras los cambios y permite seguir
+  trabajando mientras se ejecuta la detección.
+  Protege los datos sensibles en tránsito.
+  POCD-R001, POCD-R002, POCD-R006, POCD-R007,
+  POCD-R008-A, POCD-R008-B, POCD-R009, POCD-R012, POCD-R013
+end note
+
+note right of API
+  Expone operaciones para la integración y extensión por terceros.
+  Aplica la autorización de los recursos protegidos y protege
+  los datos sensibles en tránsito.
+  POCD-R001, POCD-R011, POCD-R012
+end note
+
+note right of Identidad
+  Registra y autentica cuentas, conserva sus datos
+  y autoriza el acceso a recursos protegidos según el rol.
+  POCD-R001
+end note
+
+note right of Archivos
+  Permite a usuarios autenticados cargar, descargar y eliminar
+  archivos de diagramas de clases y bases de datos.
+  Modifica metadatos, conserva los cambios y devuelve la lista actualizada.
+  POCD-R002
+end note
+
+note right of Analisis
+  Interpreta diagramas MDJ de StarUML y archivos de diseño,
+  scripts o datos de conexión de MySQL. Extrae y normaliza
+  entidades, atributos, claves, disparadores y relaciones
+  según corresponda, y almacena el resultado.
+  POCD-R003
+end note
+
+note right of Correspondencias
+  Establece y conserva las correspondencias de entidades,
+  atributos y relaciones entre diagramas y bases de datos.
+  POCD-R004
+end note
+
+note right of Reglas
+  Permite a usuarios autenticados seleccionar o personalizar
+  reglas de detección y exclusiones de clases y tablas.
+  Conserva la configuración.
+  POCD-R006
+end note
+
+note right of Deteccion
+  Detecta y reporta diferencias en nombres y tipos de datos,
+  correspondencias atributo-columna y clase-tabla, tipos y
+  multiplicidades de relaciones, y relaciones faltantes o sobrantes.
+  Debe completar la detección en un máximo de 30 minutos
+  para una base de datos con miles de entidades.
+  POCD-R005, POCD-R013
+end note
+
+note right of Sugerencias
+  Genera sugerencias de reparación para diagramas y bases de datos
+  a partir de los hallazgos y los objetivos seleccionados por el usuario.
+  Entrega las sugerencias para su presentación.
+  POCD-R008-A
+end note
+
+note right of Reparacion
+  Ejecuta reparaciones de diagramas o bases de datos tras
+  la selección del usuario o una solicitud explícita.
+  Ordena las operaciones dependientes, conserva lo ejecutado
+  y su resultado, e informa las excepciones.
+  POCD-R008-B
+end note
+
+note right of Historial
+  Conserva los registros de detección y modificación.
+  Permite a usuarios autenticados consultar sus detalles
+  y exportar informes de detección.
+  POCD-R005, POCD-R007, POCD-R008-B
+end note
+
+note right of Ayuda
+  Permite navegar y buscar en manuales y ejemplos de detección,
+  y descargar archivos de ejemplo de diagramas y bases de datos.
+  POCD-R009
+end note
+
+note right of Asincrona
+  Ejecuta la detección en segundo plano y ofrece el estado
+  de la ejecución para que el usuario pueda continuar otras tareas.
+  POCD-R013
+end note
+
+note right of Persistencia
+  Conserva cuentas, archivos y metadatos, diseños normalizados,
+  correspondencias, configuraciones, resultados, historiales,
+  recursos de ayuda y registros de operaciones.
+  Admite la incorporación de nuevos tipos y estructuras de datos.
+  POCD-R001, POCD-R002, POCD-R003, POCD-R004, POCD-R005,
+  POCD-R006, POCD-R007, POCD-R008-B, POCD-R009, POCD-R010, POCD-R012
+end note
+
+note right of Auditoria
+  Registra operaciones para auditorías de seguridad,
+  revisión retrospectiva y monitoreo.
+  POCD-R012
+end note
+
+legend bottom
+  Los módulos funcionales tienen límites explícitos para permitir su desarrollo y despliegue independientes (POCD-R010).
+
+  |= Requisito |= Archivo de origen |= Identificadores de origen |= Líneas de origen |
+  | POCD-R001 | checked_srs.md | AD-002, DR-001, FR-001, FR-002, NFR-008 | 59, 99, 100, 138, 156 |
+  | POCD-R002 | checked_srs.md | AD-002, DR-002, FR-003, FR-004, FR-005, FR-006 | 59, 101, 102, 103, 104, 157 |
+  | POCD-R003 | checked_srs.md | C-003, C-004, C-006, DR-003, DR-004, DR-005, FR-013, FR-014, FR-015 | 111, 112, 113, 158, 159, 160, 176, 177, 179 |
+  | POCD-R004 | checked_srs.md | AD-003, DR-008, FR-016 | 60, 114, 163 |
+  | POCD-R005 | checked_srs.md | AD-003, DR-009, FR-017, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023 | 60, 115, 116, 117, 118, 119, 120, 121, 164 |
+  | POCD-R006 | checked_srs.md | AD-002, DR-006, DR-007, FR-007, FR-008 | 59, 105, 106, 161, 162 |
+  | POCD-R007 | checked_srs.md | DR-011, FR-009, FR-010 | 107, 108, 166 |
+  | POCD-R008-A | checked_srs.md | DR-010, FR-024, FR-026 | 122, 124, 165 |
+  | POCD-R008-B | checked_srs.md | AD-004, DR-010, FR-025, FR-027 | 61, 123, 125, 165 |
+  | POCD-R009 | checked_srs.md | DR-012, FR-011, FR-012 | 109, 110, 167 |
+  | POCD-R010 | checked_srs.md | NFR-011, NFR-013 | 141, 143 |
+  | POCD-R011 | checked_srs.md | NFR-012 | 85, 142 |
+  | POCD-R012 | checked_srs.md | DR-013, NFR-007, NFR-009, NFR-010 | 137, 139, 140, 168 |
+  | POCD-R013 | checked_srs.md | NFR-001, NFR-004 | 131, 134 |
+endlegend
+@enduml

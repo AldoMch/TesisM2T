@@ -1,0 +1,46 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title labhire
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Descubrimiento de\nProyectos" as CMP01
+  component "Gestión de Proyectos y\nPostulaciones" as CMP02
+  component "Verificación y\nCertificación" as CMP04
+  component "Perfiles y Currículos" as CMP05
+  component "Comunidad y Moderación" as CMP06
+  component "Chat de Mentores y\nPostulantes" as CMP07
+  component "Notificaciones" as CMP08
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Identidad y Autenticación" as CMP03
+  component "Control de Acceso" as CMP09
+  component "Control de Riesgos y\nAuditoría" as CMP10
+}
+CMP01 --> CMP02
+CMP01 --> CMP09
+CMP02 --> CMP07
+CMP02 --> CMP08
+CMP02 --> CMP09
+CMP03 --> CMP10
+CMP04 --> CMP09
+CMP05 --> CMP02
+CMP05 --> CMP09
+CMP06 --> CMP08
+CMP06 --> CMP09
+CMP07 --> CMP08
+CMP07 --> CMP09
+CMP08 --> CMP09
+CMP09 --> CMP03
+CMP09 --> CMP04
+CMP09 --> CMP10
+@enduml

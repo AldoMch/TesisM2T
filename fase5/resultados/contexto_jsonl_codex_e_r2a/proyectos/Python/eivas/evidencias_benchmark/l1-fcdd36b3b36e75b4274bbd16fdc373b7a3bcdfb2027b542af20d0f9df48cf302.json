@@ -1,0 +1,430 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Case Management::Case Inquiry",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de gestión de casos",
+        "presentation::Interfaz web de investigación epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Case Management::Filtering & Sorting",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de gestión de casos",
+        "presentation::Interfaz web de investigación epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Natural Characteristics",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de estadísticas epidemiológicas",
+        "data::Acceso a datos climáticos",
+        "presentation::Interfaz web de investigación epidemiológica",
+        "presentation::Visualizador geográfico"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Population Characteristics",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de estadísticas epidemiológicas",
+        "presentation::Interfaz web de investigación epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Information Trigger",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Travel Visualization",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de investigación de itinerarios",
+        "presentation::Visualizador geográfico"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Associated Location Inquiry",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de asociaciones",
+        "presentation::Interfaz web de investigación epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Person Relationship Map",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Overall Analysis::Aggregate Transmission Viz",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer (React, Antd, AMap)::Overall Analysis::Regional Flow Viz",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "analysis::Módulo de algoritmos",
+        "business::Servicio de análisis de brotes",
+        "presentation::Visualizador geográfico"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Data Collection & Entry::Auto-Brief Generation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer (Django)::Data Collection & Entry::Fast Query Matching",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de informes",
+        "business::Servicio de investigación de itinerarios"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Data Collection & Entry::Map Data Interaction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer (Django)::Data Collection & Entry::Metadata Standardization",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Aggregate Block Generation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "analysis::Módulo de algoritmos",
+        "business::Servicio de análisis de brotes"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Graph Matching & Generation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de asociaciones"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Location Co-presence Query",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de asociaciones"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Similarity Calculation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Transmission Relation Calculation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de asociaciones"
+      ]
+    },
+    {
+      "gt_node": "Service Layer (Django)::Epidemic Tracing & Analysis::Travel Risk Calculation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "analysis::Módulo de algoritmos",
+        "business::Servicio de análisis de brotes"
+      ]
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Basic Info",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Diagnosis Info",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Travel Info",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::External Data",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::Graph Database::Close Contact Relations",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ]
+    },
+    {
+      "gt_node": "Storage Layer (Neo4j, MongoDB)::Graph Database::Location Relations",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "analysis::Módulo de algoritmos",
+      "grounded": true,
+      "reference_nodes": [
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Aggregate Block Generation",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Travel Risk Calculation"
+      ]
+    },
+    {
+      "predicted_node": "application::Control de solicitudes",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "business::Servicio de análisis de asociaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Associated Location Inquiry",
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Person Relationship Map",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Graph Matching & Generation",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Location Co-presence Query",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Transmission Relation Calculation"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de análisis de brotes",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Aggregate Transmission Viz",
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Regional Flow Viz",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Aggregate Block Generation",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Travel Risk Calculation"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de estadísticas epidemiológicas",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Natural Characteristics",
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Population Characteristics"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de gestión de casos",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Case Management::Case Inquiry",
+        "Frontend Layer (React, Antd, AMap)::Case Management::Filtering & Sorting"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de informes",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Information Trigger",
+        "Service Layer (Django)::Data Collection & Entry::Metadata Standardization"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de investigación de itinerarios",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Travel Visualization",
+        "Service Layer (Django)::Data Collection & Entry::Fast Query Matching",
+        "Service Layer (Django)::Data Collection & Entry::Map Data Interaction"
+      ]
+    },
+    {
+      "predicted_node": "data::Acceso a datos climáticos",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage Layer (Neo4j, MongoDB)::External Data"
+      ]
+    },
+    {
+      "predicted_node": "data::Base de datos epidemiológica",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Basic Info",
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Diagnosis Info",
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Travel Info",
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Close Contact Relations",
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Location Relations"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Interfaz web de investigación epidemiológica",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Case Management::Case Inquiry",
+        "Frontend Layer (React, Antd, AMap)::Case Management::Filtering & Sorting",
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Natural Characteristics",
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Population Characteristics",
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Information Trigger",
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Associated Location Inquiry"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Visualizador geográfico",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Travel Visualization",
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Regional Flow Viz"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Case Management::Case Inquiry",
+        "Frontend Layer (React, Antd, AMap)::Case Management::Filtering & Sorting"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "business::Servicio de gestión de casos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Natural Characteristics",
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Population Characteristics"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "business::Servicio de estadísticas epidemiológicas"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Travel Visualization",
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Regional Flow Viz"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "presentation::Visualizador geográfico"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de análisis de brotes"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Aggregate Transmission Viz"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de investigación de itinerarios"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service Layer (Django)::Data Collection & Entry::Fast Query Matching"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de informes"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service Layer (Django)::Data Collection & Entry::Metadata Standardization"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Aggregate Block Generation",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Travel Risk Calculation"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "analysis::Módulo de algoritmos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Graph Matching & Generation",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Location Co-presence Query",
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Transmission Relation Calculation"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Servicio de análisis de asociaciones"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Basic Info",
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Diagnosis Info",
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Travel Info",
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Close Contact Relations",
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Location Relations"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "data::Base de datos epidemiológica"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Acceso a datos climáticos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage Layer (Neo4j, MongoDB)::External Data"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Information Trigger",
+    "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Associated Location Inquiry",
+    "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Person Relationship Map",
+    "Service Layer (Django)::Data Collection & Entry::Auto-Brief Generation",
+    "Service Layer (Django)::Data Collection & Entry::Map Data Interaction",
+    "Service Layer (Django)::Epidemic Tracing & Analysis::Similarity Calculation"
+  ],
+  "unmatched_predicted_nodes": [
+    "application::Control de solicitudes",
+    "presentation::Interfaz web de investigación epidemiológica"
+  ],
+  "_provenance": {
+    "fingerprint": "f810de44383bc20b1d7ed58ecdc313a4db402701b3ec813cdc08f5bd6345fb0a",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="645px" preserveAspectRatio="none" style="width:994px;height:645px;" version="1.1" viewBox="0 0 994 645" width="994px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="137" x="434.5" y="16.0351">Indoor_Fitness_App</text><!--MD5=[f7e45c6f59d9282b24592c01ee045a5b]
+cluster capa_1--><polygon fill="#EEF4FA" points="452,258.4301,557,258.4301,564,284.8603,600,284.8603,600,353.4301,452,353.4301,452,258.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="452" x2="564" y1="284.8603" y2="284.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="99" x="456" y="276.4653">Presentación</text><!--MD5=[588959388c1aa4ef3569a18b57951a5d]
+cluster capa_3--><polygon fill="#EEF4FA" points="297,44.4301,387,44.4301,394,70.8603,509,70.8603,509,139.4301,297,139.4301,297,44.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="297" x2="394" y1="70.8603" y2="70.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="301" y="62.4653">Dispositivo</text><!--MD5=[686e640633b1c73172a7b790df97ead8]
+cluster capa_5--><polygon fill="#FFF6E7" points="62,163.4301,130,163.4301,137,189.8603,428,189.8603,428,493.4301,62,493.4301,62,163.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="62" x2="137" y1="189.8603" y2="189.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="62" x="66" y="181.4653">Negocio</text><!--MD5=[394568438e71adc0e2f40eaf0cad4111]
+cluster capa_11--><polygon fill="#F9F0EC" points="452,377.4301,522,377.4301,529,403.8603,680,403.8603,680,493.4301,452,493.4301,452,377.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="452" x2="529" y1="403.8603" y2="403.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="64" x="456" y="395.4653">Servidor</text><!--MD5=[9e532f35fb5f6ecd6d7028e423ecb574]
+cluster capa_12--><polygon fill="#EDF4F6" points="22,517.4301,71,517.4301,78,543.8603,443,543.8603,443,633.4301,22,633.4301,22,517.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="22" x2="78" y1="543.8603" y2="543.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="26" y="535.4653">Datos</text><!--MD5=[e1058a40adfa4f015ce1975fed97ab99]
+cluster capa_13--><polygon fill="#EDF4F6" points="738,377.4301,834,377.4301,841,403.8603,972,403.8603,972,493.4301,738,493.4301,738,377.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="738" x2="841" y1="403.8603" y2="403.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="90" x="742" y="395.4653">Integración</text><!--MD5=[8c490361f05ef1e2d726047471a2a355]
+cluster capa_16--><polygon fill="#F4EEFA" points="467,527.9301,551,527.9301,558,554.3603,685,554.3603,685,622.9301,467,622.9301,467,527.9301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="467" x2="558" y1="554.3603" y2="554.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="78" x="471" y="545.9653">Seguridad</text><!--MD5=[b7d85dfff09bdb80e3005ce20ca637f6]
+entity CMP01--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="116" x="468" y="297.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="302.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="327.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="96" x="478" y="323.4653">Interfaz móvil</text><!--MD5=[1892b60d19feb0453a9766eb50def7bc]
+entity CMP04--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="180" x="313" y="83.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="308" y="88.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="308" y="113.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="160" x="323" y="109.4653">Captura de video móvil</text><!--MD5=[b8a2519189f85c0fb9f451d7b220aacc]
+entity CMP02--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="164" x="78" y="416.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="73" y="421.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="73" y="467.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="144" x="88" y="442.4653">Gestión de planes de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="57" x="88" y="462.8954">ejercicio</text><!--MD5=[0df6b769b2fb1fba3fbc01c790f80c86]
+entity CMP05--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="172" x="230" y="202.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="225" y="207.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="225" y="232.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="152" x="240" y="228.4653">Evaluación de postura</text><!--MD5=[ef4ba0ac7644294e29aff557b9decdce]
+entity CMP06--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="192" x="220" y="297.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="215" y="302.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="215" y="327.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="172" x="230" y="323.4653">Seguimiento de la sesión</text><!--MD5=[b548f6e55725c098bdfe48d03a17830f]
+entity CMP08--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="145" x="266.5" y="416.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="261.5" y="421.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="261.5" y="467.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="125" x="276.5" y="442.4653">Historial y gestión</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="60" x="276.5" y="462.8954">personal</text><!--MD5=[95e5967608ab79ee19f69df92cbcdbda]
+entity CMP07--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="196" x="468" y="416.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="421.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="467.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="176" x="478" y="442.4653">Generación de resultados</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="123" x="478" y="462.8954">de entrenamiento</text><!--MD5=[2d0d649f6f75ea76f5a2d2ac7156bc11]
+entity CMP03--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="170" x="38" y="556.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33" y="561.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33" y="607.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="150" x="48" y="582.4653">Catálogo de ejercicios</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="60" x="48" y="602.8954">estándar</text><!--MD5=[85721843da2aa301d83ba9a99d353e25]
+entity CMP10--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="195" x="232.5" y="556.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="227.5" y="561.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="227.5" y="607.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="175" x="242.5" y="582.4653">Acceso seguro a datos de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="52" x="242.5" y="602.8954">usuario</text><!--MD5=[edcf4305c74776e78f3833150d6b8deb]
+entity CMP11--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="203" x="753.5" y="416.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="748.5" y="421.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="748.5" y="467.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="183" x="763.5" y="442.4653">Transmisión a dispositivos</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="56" x="763.5" y="462.8954">Android</text><!--MD5=[290ae5b75bc13f53250741c72bd78f77]
+entity CMP09--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="187" x="482.5" y="566.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="477.5" y="571.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="477.5" y="597.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="167" x="492.5" y="592.9653">Identidad y autorización</text><!--MD5=[bd25effecb389879dbb60d0eb852d870]
+link CMP01 to CMP02--><path d="M490.03,337.6301 C471.45,346.5701 448.1,356.3401 426,361.4301 C388.93,369.9701 290.57,355.9501 255,369.4301 C230.88,378.5701 208.21,396.3301 191.07,412.4401 " fill="none" id="CMP01-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="187.28,416.0601,196.5555,412.7489,190.9003,412.6115,191.0377,406.9563,187.28,416.0601" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[1a831a1865fa60c0ada18cbbdf23a427]
+link CMP01 to CMP04--><path d="M514.8,297.1301 C492.21,258.2001 441.24,170.3501 416.71,128.0501 " fill="none" id="CMP01-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="414.13,123.6201,415.1916,133.4116,416.6414,127.9437,422.1093,129.3934,414.13,123.6201" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[fcc7555a6461fe5741e1a49d979f4588]
+link CMP01 to CMP07--><path d="M531.99,337.5201 C538.09,356.9701 547.7,387.5901 555.14,411.3301 " fill="none" id="CMP01-&gt;CMP07" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="556.7,416.2801,557.8435,406.4979,555.2135,411.5062,550.2052,408.8763,556.7,416.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[1508d125274679bf74c2026521db41b6]
+link CMP01 to CMP08--><path d="M498,337.5201 C468.63,357.5401 421.93,389.3901 386.72,413.3901 " fill="none" id="CMP01-&gt;CMP08" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="382.49,416.2801,392.1796,414.5161,386.6214,413.4639,387.6736,407.9058,382.49,416.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[5efafdf2df51da2888f3e806ab573455]
+link CMP01 to CMP09--><path d="M584.1,321.8601 C617.41,327.1701 656.71,339.8301 678,369.4301 C712.26,417.0601 702.96,448.3401 678,501.4301 C665.34,528.3501 639.43,549.6501 616.89,564.1201 " fill="none" id="CMP01-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="612.43,566.9301,622.1807,565.5433,616.6676,564.2763,617.9346,558.7632,612.43,566.9301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[0f578e477cad89d16e3245d68a421af6]
+link CMP01 to CMP11--><path d="M584.05,328.3601 C625.23,336.5301 681.26,349.9601 728,369.4301 C756.07,381.1201 785.28,398.3201 808.6,413.4501 " fill="none" id="CMP01-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="812.89,416.2401,807.5546,407.9616,808.7079,413.4997,803.1699,414.653,812.89,416.2401" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[9d42e0effaf833ec1c2b49c92052f9fa]
+link CMP02 to CMP03--><path d="M152.06,477.5301 C146.26,499.1801 138.37,528.6101 132.27,551.3401 " fill="none" id="CMP02-&gt;CMP03" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="130.92,556.3701,137.1222,548.7195,132.2199,551.5421,129.3973,546.6397,130.92,556.3701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[87cd2133fe35bbd335014d4647b7ab82]
+link CMP04 to CMP05--><path d="M388.83,123.4901 C373.66,143.8901 349.59,176.2601 333.31,198.1501 " fill="none" id="CMP04-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="330.17,202.3801,338.7507,197.5458,333.154,198.3682,332.3316,192.7714,330.17,202.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[cb1ca283ebee2f51f23ba0b3880471f8]
+link CMP05 to CMP03--><path d="M229.8,241.1601 C222.26,243.8501 214.89,246.9201 208,250.4301 C134.63,287.8101 100.82,294.8101 66,369.4301 C41.19,422.5901 48.85,445.3301 66,501.4301 C71.58,519.6801 82.58,537.5501 93.44,552.1301 " fill="none" id="CMP05-&gt;CMP03" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="96.49,556.1501,94.2516,546.559,93.474,552.1622,87.8709,551.3846,96.49,556.1501" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[b0b81d40ecde0010718d01199c4a2ae0]
+link CMP05 to CMP06--><path d="M316,242.7001 C316,257.0401 316,276.7101 316,292.1301 " fill="none" id="CMP05-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="316,297.1901,320.0257,288.2016,316.0143,292.1902,312.0257,288.1788,316,297.1901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[315d345c488ca995371389b08d9fa358]
+link CMP06 to CMP01--><path d="M412.39,317.4301 C429.14,317.4301 445.9,317.4301 462.66,317.4301 " fill="none" id="CMP06-&gt;CMP01" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="467.86,317.4301,458.86,313.4301,462.86,317.4301,458.86,321.4301,467.86,317.4301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[8389dbbdf0d82acd70cbeb4409577ca9]
+link CMP06 to CMP02--><path d="M292.65,337.5201 C268.24,357.4601 229.5,389.1301 200.17,413.1001 " fill="none" id="CMP06-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="196.28,416.2801,205.777,413.6711,200.1479,413.1116,200.7074,407.4825,196.28,416.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[a12680807b4a9712612ecd096cfab42d]
+link CMP06 to CMP07--><path d="M358.89,337.5201 C379.36,346.8301 404.1,358.3901 426,369.4301 C453.7,383.4001 483.97,399.8001 509.25,413.8201 " fill="none" id="CMP06-&gt;CMP07" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="513.91,416.4001,507.9852,408.5327,509.5392,413.9719,504.1,415.526,513.91,416.4001" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[3380eb9e39e4f1199fb4081ba2435edf]
+link CMP06 to CMP08--><path d="M319.44,337.5201 C322.95,356.9701 328.48,387.5901 332.76,411.3301 " fill="none" id="CMP06-&gt;CMP08" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="333.65,416.2801,335.995,406.7145,332.7656,411.359,328.1212,408.1296,333.65,416.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[4b6cf75a71b7d8dc91527a130deb6719]
+link CMP07 to CMP09--><path d="M568.15,477.5301 C569.96,502.5701 572.53,538.0101 574.23,561.4601 " fill="none" id="CMP07-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="574.6,566.5701,577.9203,557.2978,574.2285,561.584,569.9424,557.8922,574.6,566.5701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[fa9f14618d6b1ef7245aad77ccd16a41]
+link CMP08 to CMP09--><path d="M389.84,477.5301 C434.41,503.4901 498.18,540.6201 538.32,563.9901 " fill="none" id="CMP08-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="543.1,566.7701,537.3464,558.7766,538.7827,564.2481,533.3112,565.6844,543.1,566.7701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[18eb74ef4d5b7a9dc81d3f24e7989c16]
+link CMP08 to CMP10--><path d="M337.07,477.5301 C335.66,499.1801 333.74,528.6101 332.26,551.3401 " fill="none" id="CMP08-&gt;CMP10" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="331.93,556.3701,336.5132,547.6527,332.2588,551.381,328.5305,547.1266,331.93,556.3701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[b52f6e6e489f481a34d4fa2e8ab33b7c]
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title Indoor_Fitness_App
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz móvil" as CMP01
+}
+package "Dispositivo" as capa_3 #EEF4FA {
+  component "Captura de video móvil" as CMP04
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Gestión de planes de\nejercicio" as CMP02
+  component "Evaluación de postura" as CMP05
+  component "Seguimiento de la sesión" as CMP06
+  component "Historial y gestión\npersonal" as CMP08
+}
+package "Servidor" as capa_11 #F9F0EC {
+  component "Generación de resultados\nde entrenamiento" as CMP07
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Catálogo de ejercicios\nestándar" as CMP03
+  component "Acceso seguro a datos de\nusuario" as CMP10
+}
+package "Integración" as capa_13 #EDF4F6 {
+  component "Transmisión a dispositivos\nAndroid" as CMP11
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Identidad y autorización" as CMP09
+}
+CMP01 - -> CMP02
+CMP01 - -> CMP04
+CMP01 - -> CMP07
+CMP01 - -> CMP08
+CMP01 - -> CMP09
+CMP01 - -> CMP11
+CMP02 - -> CMP03
+CMP04 - -> CMP05
+CMP05 - -> CMP03
+CMP05 - -> CMP06
+CMP06 - -> CMP01
+CMP06 - -> CMP02
+CMP06 - -> CMP07
+CMP06 - -> CMP08
+CMP07 - -> CMP09
+CMP08 - -> CMP09
+CMP08 - -> CMP10
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 05:22:07 PET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.12.1+1-1-24.04.4-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

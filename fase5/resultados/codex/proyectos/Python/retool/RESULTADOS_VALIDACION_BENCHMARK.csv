@@ -1,0 +1,2 @@
+language,project,requirements_conservation,l1_status,l1_metric_version,l2_status,l2_judge_model,l2_requirement_coverage_status,l1_edge_precision,l1_edge_recall,l1_edge_f1,l2_completeness_score,l2_faithfulness_score,l2_architectural_rationality_score,l2_traceability_score,l2_readability_score,l2_requirement_coverage_percent
+Python,retool,passed,passed,l1-hierarchy-offline-v1,passed,gpt-6.2-sol,completed,0.7,0.4,0.509091,2,2,2,1,3,70.0

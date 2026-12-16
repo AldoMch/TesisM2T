@@ -1,0 +1,250 @@
+{
+  "requirements": [
+    {
+      "id": "eivas-R001",
+      "description": "Provide a web application supported by a back-end database for case, itinerary, and association data, an algorithm module for regional flow and clustering analysis, and geographic visualization for locations and paths."
+    },
+    {
+      "id": "eivas-R002",
+      "description": "The system shall provide a reporting pipeline that captures, formats, submits, stores, and makes available for analysis epidemiological investigation records including basic case information, disease-related information, itinerary trajectory information, and optional imported-case information."
+    },
+    {
+      "id": "eivas-R003",
+      "description": "The system shall support case management by displaying case records, searching, sorting, and filtering them, and by allowing existing case information to be completed or corrected, including the completion-status view."
+    },
+    {
+      "id": "eivas-R004",
+      "description": "The system shall support itinerary investigation assistance by querying historical itinerary data, prompting detailed activity locations when a case cannot recall them, displaying ambiguous addresses on a map for confirmation, and visualizing case itineraries."
+    },
+    {
+      "id": "eivas-R005",
+      "description": "The system shall support individual case association analysis by filtering associated cases using spatial and temporal thresholds and by presenting a confirmed-case-centered relationship graph."
+    },
+    {
+      "id": "eivas-R006",
+      "description": "The system shall support outbreak-level analysis by checking whether case data is sufficient, returning errors and management prompts when data is problematic, and generating regional flow maps and case clustering graphs through the algorithm module."
+    },
+    {
+      "id": "eivas-R007",
+      "description": "Display outbreak heat maps, temperature and humidity trends, age and occupation distributions, and transportation statistics using the relevant case, stopover, and climate data."
+    },
+    {
+      "id": "eivas-R008",
+      "description": "The system shall protect personal-information queries through encrypted handling and throttle frequent query IPs to reduce resource abuse and protect normal reporting and analysis."
+    },
+    {
+      "id": "eivas-R009",
+      "description": "The system shall tolerate abnormal or out-of-spec input without crashing."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Interfaz web de investigación epidemiológica",
+      "layer": "presentation",
+      "responsibility": "Capturar los datos de los informes y presentar los registros, su estado de completitud, las sugerencias de investigación, los grafos de asociaciones y agrupamientos, las estadísticas y los mensajes de error o gestión.",
+      "tracesTo": [
+        "eivas-R001",
+        "eivas-R002",
+        "eivas-R003",
+        "eivas-R004",
+        "eivas-R005",
+        "eivas-R006",
+        "eivas-R007",
+        "eivas-R009"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Visualizador geográfico",
+      "layer": "presentation",
+      "responsibility": "Representar ubicaciones, recorridos de casos, flujos regionales y mapas de calor, y permitir confirmar en el mapa las ubicaciones correspondientes a direcciones ambiguas.",
+      "tracesTo": [
+        "eivas-R001",
+        "eivas-R004",
+        "eivas-R006",
+        "eivas-R007"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Control de solicitudes",
+      "layer": "application",
+      "responsibility": "Aplicar manejo cifrado a las consultas de información personal, limitar la frecuencia de consultas por IP y validar la estructura de las solicitudes antes de derivarlas. Responder de forma controlada ante entradas anómalas o fuera de especificación.",
+      "tracesTo": [
+        "eivas-R008",
+        "eivas-R009"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Servicio de informes",
+      "layer": "business",
+      "responsibility": "Formatear y procesar el envío de los informes de investigación con datos básicos del caso, información de la enfermedad, trayectorias y datos opcionales de casos importados. Guardar los registros y sus itinerarios para su consulta y análisis.",
+      "tracesTo": [
+        "eivas-R002"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio de gestión de casos",
+      "layer": "business",
+      "responsibility": "Consultar, buscar, ordenar y filtrar registros de casos, aplicar correcciones y adiciones a los registros existentes y devolver su estado de completitud.",
+      "tracesTo": [
+        "eivas-R003"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Servicio de investigación de itinerarios",
+      "layer": "business",
+      "responsibility": "Consultar el historial de itinerarios, sugerir ubicaciones detalladas de actividad cuando falten datos por dificultades de recuerdo, preparar las direcciones ambiguas para su confirmación y proporcionar los recorridos de los casos para su visualización.",
+      "tracesTo": [
+        "eivas-R004"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Servicio de análisis de asociaciones",
+      "layer": "business",
+      "responsibility": "Filtrar los casos asociados mediante umbrales espaciales y temporales y preparar el grafo de relaciones centrado en el caso confirmado.",
+      "tracesTo": [
+        "eivas-R005"
+      ]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Servicio de análisis de brotes",
+      "layer": "business",
+      "responsibility": "Comprobar la suficiencia y consistencia de los datos de casos para el análisis, devolver errores e indicaciones para gestionar los datos problemáticos y solicitar al módulo de algoritmos los resultados de flujo regional y agrupamiento cuando los datos sean suficientes.",
+      "tracesTo": [
+        "eivas-R006"
+      ]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Módulo de algoritmos",
+      "layer": "analysis",
+      "responsibility": "Calcular flujos regionales y agrupamientos a partir de los datos de casos e itinerarios recibidos y devolver los resultados necesarios para representar los mapas y grafos.",
+      "tracesTo": [
+        "eivas-R001",
+        "eivas-R006"
+      ]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Servicio de estadísticas epidemiológicas",
+      "layer": "business",
+      "responsibility": "Preparar los datos de mapas de calor, tendencias de temperatura y humedad, distribuciones por edad y ocupación y estadísticas de transporte a partir de los datos pertinentes de casos, paradas y clima.",
+      "tracesTo": [
+        "eivas-R007"
+      ]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Base de datos epidemiológica",
+      "layer": "data",
+      "responsibility": "Persistir los registros de investigación y los datos de casos, itinerarios, paradas y asociaciones. Proporcionar los datos almacenados para gestión, investigación y análisis.",
+      "tracesTo": [
+        "eivas-R001",
+        "eivas-R002",
+        "eivas-R003",
+        "eivas-R004",
+        "eivas-R005",
+        "eivas-R006",
+        "eivas-R007"
+      ]
+    },
+    {
+      "id": "CMP_12",
+      "name": "Acceso a datos climáticos",
+      "layer": "data",
+      "responsibility": "Proporcionar los datos pertinentes de temperatura y humedad para calcular y presentar sus tendencias.",
+      "tracesTo": [
+        "eivas-R007"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "composición de vistas geográficas"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_03",
+      "type": "envío de solicitudes web"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_04",
+      "type": "tramitación de informes"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_05",
+      "type": "consulta y actualización de casos"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_06",
+      "type": "consulta de itinerarios y ubicaciones"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_07",
+      "type": "solicitud de análisis de asociaciones"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_08",
+      "type": "solicitud de análisis de brotes"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_10",
+      "type": "consulta de estadísticas epidemiológicas"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_11",
+      "type": "persistencia de informes e itinerarios"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_11",
+      "type": "lectura y actualización de registros"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_11",
+      "type": "lectura de historial de itinerarios"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_11",
+      "type": "lectura de casos, itinerarios y asociaciones"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_11",
+      "type": "lectura de datos para análisis de brotes"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_09",
+      "type": "solicitud de cálculo de flujos y agrupamientos"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_11",
+      "type": "lectura de casos y paradas para estadísticas"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_12",
+      "type": "consulta de temperatura y humedad"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "algorithm" as CAPA_1 {
+component "Módulo de soporte algorítmico" as CMP06
+}
+package "business" as CAPA_2 {
+component "Servicio de cuentas y permisos" as CMP02
+component "Servicio de modelos" as CMP04
+component "Servicio de evolución de modelos" as CMP05
+}
+package "data" as CAPA_3 {
+component "Repositorio de cuentas y modelos en MySQL" as CMP07
+component "Repositorio de evolución en Neo4j" as CMP08
+}
+package "presentation" as CAPA_4 {
+component "Interfaz web" as CMP01
+}
+package "security" as CAPA_5 {
+component "Autenticación y control de acceso" as CMP03
+component "Protección de datos en tránsito" as CMP09
+}
+CMP01 --> CMP02 : gestión de cuentas y permisos
+CMP01 --> CMP03 : autenticación y cierre de sesión
+CMP01 --> CMP04 : consulta y contribución de modelos
+CMP01 --> CMP05 : consulta y edición de relaciones
+CMP01 --> CMP09 : protección de intercambios web sensibles
+CMP02 --> CMP03 : autorización administrativa
+CMP02 --> CMP07 : persistencia de cuentas y permisos
+CMP02 --> CMP09 : protección de datos de cuenta en tránsito
+CMP03 --> CMP07 : consulta de credenciales y roles vigentes
+CMP03 --> CMP09 : protección de datos de autenticación en tránsito
+CMP04 --> CMP03 : autorización de escritura de modelos
+CMP04 --> CMP07 : persistencia y consulta de modelos
+CMP04 --> CMP09 : protección de datos sensibles de modelos en tránsito
+CMP05 --> CMP03 : autorización de escritura y eliminación de relaciones
+CMP05 --> CMP06 : preparación de topología para visualización
+CMP05 --> CMP08 : persistencia y consulta del grafo
+CMP05 --> CMP09 : protección de datos sensibles de evolución en tránsito
+note right of CMP01
+Responsabilidad declarada: Ofrecer en el navegador las funciones de cuenta y administración, la búsqueda y consulta de modelos, la visualización de topologías y cambios estructurales, la carga de ONNX y PyTorch, y la edición en línea de código PyTorch, perfiles y relaciones.
+Traza declarada: modelevolution-R001; fuentes del requisito: AD-003, AD-004, C-001, C-006
+Traza declarada: modelevolution-R002; fuentes del requisito: DR-001, DR-002, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: modelevolution-R005; fuentes del requisito: DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010
+Traza declarada: modelevolution-R006; fuentes del requisito: DR-004, DR-005, FR-011, FR-012, FR-013, FR-014
+Traza declarada: modelevolution-R007; fuentes del requisito: DR-008, DR-009, DR-010, DR-011, FR-016, FR-017, FR-018, FR-019
+Traza declarada: modelevolution-R008; fuentes del requisito: FR-020, FR-021, FR-022
+Traza declarada: modelevolution-R013; fuentes del requisito: C-010, C-011, NFR-011, NFR-012
+end note
+note right of CMP02
+Responsabilidad declarada: Registrar cuentas, gestionar cambios de contraseña y conservar los roles de estudiante, colaborador y administrador. Recibir solicitudes de cambio de permisos y permitir que los administradores autorizados gestionen y eliminen usuarios, revisen solicitudes y ajusten permisos.
+Traza declarada: modelevolution-R002; fuentes del requisito: DR-001, DR-002, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: modelevolution-R008; fuentes del requisito: FR-020, FR-021, FR-022
+end note
+note right of CMP03
+Responsabilidad declarada: Gestionar el inicio y cierre de sesión con OAuth 2.0 y autenticación de dos factores en el inicio. Validar la autenticidad e integridad de los datos de sesión y el rol vigente antes de autorizar escrituras o eliminaciones de modelos y relaciones, y verificar el rol de administrador para las operaciones sobre usuarios y permisos.
+Traza declarada: modelevolution-R002; fuentes del requisito: DR-001, DR-002, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: modelevolution-R003; fuentes del requisito: C-009, FR-002, NFR-010
+Traza declarada: modelevolution-R004; fuentes del requisito: FR-015, FR-017, FR-018, NFR-013, NFR-014, NFR-015, NFR-016
+Traza declarada: modelevolution-R008; fuentes del requisito: FR-020, FR-021, FR-022
+end note
+note right of CMP04
+Responsabilidad declarada: Buscar modelos y recuperar sus artefactos, atributos básicos y métricas de rendimiento. Tras verificar los permisos del colaborador, aceptar cargas de ONNX y código fuente PyTorch, guardar las ediciones en línea del código y actualizar los perfiles.
+Traza declarada: modelevolution-R004; fuentes del requisito: FR-015, FR-017, FR-018, NFR-013, NFR-014, NFR-015, NFR-016
+Traza declarada: modelevolution-R005; fuentes del requisito: DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010
+Traza declarada: modelevolution-R006; fuentes del requisito: DR-004, DR-005, FR-011, FR-012, FR-013, FR-014
+Traza declarada: modelevolution-R009; fuentes del requisito: DR-003, DR-006, DR-007
+end note
+note right of CMP05
+Responsabilidad declarada: Crear, modificar y eliminar relaciones de evolución y de reutilización de capas internas previa validación de sesión, permisos e integridad de la solicitud. Registrar los conjuntos de datos asociados, la información de los modelos entrenados y los cambios estructurales, y obtener la topología y los detalles para su visualización.
+Traza declarada: modelevolution-R004; fuentes del requisito: FR-015, FR-017, FR-018, NFR-013, NFR-014, NFR-015, NFR-016
+Traza declarada: modelevolution-R005; fuentes del requisito: DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010
+Traza declarada: modelevolution-R007; fuentes del requisito: DR-008, DR-009, DR-010, DR-011, FR-016, FR-017, FR-018, FR-019
+end note
+note right of CMP06
+Responsabilidad declarada: Preparar la topología a partir de las relaciones de evolución y de reutilización de capas, incorporando los detalles de cambios estructurales registrados para su visualización en el navegador.
+Traza declarada: modelevolution-R001; fuentes del requisito: AD-003, AD-004, C-001, C-006
+Traza declarada: modelevolution-R005; fuentes del requisito: DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010
+Traza declarada: modelevolution-R007; fuentes del requisito: DR-008, DR-009, DR-010, DR-011, FR-016, FR-017, FR-018, FR-019
+end note
+note right of CMP07
+Responsabilidad declarada: Persistir y recuperar cuentas, roles, solicitudes de permisos, artefactos de modelos, atributos básicos y métricas de rendimiento. Cifrar los modelos almacenados y proteger los demás datos sensibles en reposo.
+Traza declarada: modelevolution-R001; fuentes del requisito: AD-003, AD-004, C-001, C-006
+Traza declarada: modelevolution-R002; fuentes del requisito: DR-001, DR-002, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: modelevolution-R006; fuentes del requisito: DR-004, DR-005, FR-011, FR-012, FR-013, FR-014
+Traza declarada: modelevolution-R008; fuentes del requisito: FR-020, FR-021, FR-022
+Traza declarada: modelevolution-R009; fuentes del requisito: DR-003, DR-006, DR-007
+Traza declarada: modelevolution-R013; fuentes del requisito: C-010, C-011, NFR-011, NFR-012
+end note
+note right of CMP08
+Responsabilidad declarada: Persistir y consultar el grafo de modelos, las relaciones de evolución y reutilización de capas y sus detalles asociados, incluidos conjuntos de datos, información de modelos entrenados y cambios estructurales. Proteger los datos sensibles del grafo en reposo.
+Traza declarada: modelevolution-R001; fuentes del requisito: AD-003, AD-004, C-001, C-006
+Traza declarada: modelevolution-R005; fuentes del requisito: DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010
+Traza declarada: modelevolution-R007; fuentes del requisito: DR-008, DR-009, DR-010, DR-011, FR-016, FR-017, FR-018, FR-019
+Traza declarada: modelevolution-R013; fuentes del requisito: C-010, C-011, NFR-011, NFR-012
+end note
+note right of CMP09
+Responsabilidad declarada: Proteger la confidencialidad e integridad de los datos sensibles durante los intercambios entre el navegador y el back end, entre los módulos y en las comunicaciones con los repositorios.
+Traza declarada: modelevolution-R004; fuentes del requisito: FR-015, FR-017, FR-018, NFR-013, NFR-014, NFR-015, NFR-016
+Traza declarada: modelevolution-R013; fuentes del requisito: C-010, C-011, NFR-011, NFR-012
+end note
+@enduml

@@ -1,0 +1,391 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Bipartite Matching",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Strict Matching",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::String Similarity",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Type Similarity",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Weighted Graph Construction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Build Topology",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Repair Execution & Orchestration Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Consistency Detection Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class Diagram Modification",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Repair Execution & Orchestration Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Consistency Detection Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::DB & Class Diagram Format Conversion",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::DB & Class Diagram Matching",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Model Alignment & Mapping Service"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Generate Modification Command",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Relationship Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Consistency Detection Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::User Input Acquisition",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Class Diagram Parser",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Multi-Format Parsing Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Database Connection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Database Parser",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Multi-Format Parsing Engine"
+      ]
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Comparable Entity Construction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Data Type Mapping",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Database Relationship Identification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Detection Settings",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Rule & Exclusion Configuration Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Display Modification Results",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::File Management",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Design Artifact Storage & File Manager"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Generate Modification Suggestions",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Repair Recommendation Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::New User Tutorial",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Help Center & Sample Data Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::User Login",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Identity & Access Management Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::User Registration",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Identity & Access Management Service"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::API Gateway & Security Proxy",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Asynchronous Message Broker & Task Dispatcher",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Audit Logging & Monitoring Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Consistency Detection Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+        "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+        "Backend::Business Logic Layer::Relationship Inconsistency Detection"
+      ]
+    },
+    {
+      "predicted_node": "Global::Design Artifact Storage & File Manager",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::File Management"
+      ]
+    },
+    {
+      "predicted_node": "Global::Help Center & Sample Data Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::New User Tutorial"
+      ]
+    },
+    {
+      "predicted_node": "Global::History & Report Management Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Identity & Access Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::User Login",
+        "Frontend (User Interface Layer)::User Registration"
+      ]
+    },
+    {
+      "predicted_node": "Global::Model Alignment & Mapping Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Matching"
+      ]
+    },
+    {
+      "predicted_node": "Global::Multi-Format Parsing Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Data Access Layer::Class Diagram Parser",
+        "Backend::Data Access Layer::Database Parser"
+      ]
+    },
+    {
+      "predicted_node": "Global::Repair Execution & Orchestration Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::Build Topology",
+        "Backend::Business Logic Layer::Class Diagram Modification"
+      ]
+    },
+    {
+      "predicted_node": "Global::Repair Recommendation Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::Generate Modification Suggestions"
+      ]
+    },
+    {
+      "predicted_node": "Global::Rule & Exclusion Configuration Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::Detection Settings"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+        "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+        "Backend::Business Logic Layer::Relationship Inconsistency Detection"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Consistency Detection Engine"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Design Artifact Storage & File Manager"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::File Management"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Help Center & Sample Data Service"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::New User Tutorial"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::User Login",
+        "Frontend (User Interface Layer)::User Registration"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "Global::Identity & Access Management Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Model Alignment & Mapping Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Matching"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Backend::Data Access Layer::Class Diagram Parser",
+        "Backend::Data Access Layer::Database Parser"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Multi-Format Parsing Engine"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Backend::Business Logic Layer::Build Topology",
+        "Backend::Business Logic Layer::Class Diagram Modification"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Repair Execution & Orchestration Engine"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Repair Recommendation Service"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::Generate Modification Suggestions"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Rule & Exclusion Configuration Service"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::Detection Settings"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend::Base Algorithm Layer::Bipartite Matching",
+    "Backend::Base Algorithm Layer::Strict Matching",
+    "Backend::Base Algorithm Layer::String Similarity",
+    "Backend::Base Algorithm Layer::Type Similarity",
+    "Backend::Base Algorithm Layer::Weighted Graph Construction",
+    "Backend::Business Logic Layer::DB & Class Diagram Format Conversion",
+    "Backend::Business Logic Layer::Generate Modification Command",
+    "Backend::Business Logic Layer::User Input Acquisition",
+    "Backend::Data Access Layer::Database Connection",
+    "Backend::Unified Abstraction Layer::Comparable Entity Construction",
+    "Backend::Unified Abstraction Layer::Data Type Mapping",
+    "Backend::Unified Abstraction Layer::Database Relationship Identification",
+    "Frontend (User Interface Layer)::Display Modification Results"
+  ],
+  "unmatched_predicted_nodes": [
+    "Global::API Gateway & Security Proxy",
+    "Global::Asynchronous Message Broker & Task Dispatcher",
+    "Global::Audit Logging & Monitoring Service",
+    "Global::History & Report Management Service"
+  ],
+  "_provenance": {
+    "fingerprint": "cd2b40b6c2652f449cb1b2f467127e4376f693abb2219498017bfd33c837dc32",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

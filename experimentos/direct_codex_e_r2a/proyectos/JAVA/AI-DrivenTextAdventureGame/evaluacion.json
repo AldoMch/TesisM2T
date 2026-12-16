@@ -1,0 +1,869 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_v3ea33o5/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.9830045120002069
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_v3ea33o5/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.2678432549996614,
+    "artifact_sha256": "9b92ad5a7115a7a51051f7551efa2528a2939ad6420299c20a1e1a39b3817805",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AI-DrivenTextAdventureGame/svg/JAVA_AI-DrivenTextAdventureGame_2026-12-16_01-58-04_219084.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 20,
+      "l1_predicted_node_count": 19,
+      "l1_reference_edge_count": 5,
+      "l1_predicted_edge_count": 50,
+      "l1_node_coverage": 0.45,
+      "l1_gen_precision": 0.842105,
+      "l1_edge_precision": 0.155556,
+      "l1_edge_recall": 0.2,
+      "l1_edge_f1": 0.175,
+      "l1_boundary_accuracy": 1.0,
+      "l1_matched_group_count": 9,
+      "l1_structural_similarity": 42.857143,
+      "l1_structural_discrepancy": 56,
+      "l1_structural_denominator": 98,
+      "l1_unmatched_reference_node_count": 11,
+      "l1_unmatched_predicted_node_count": 3,
+      "l1_matched_node_count": 16,
+      "l1_layer_disagreement_count": 0,
+      "l1_unmatched_reference_edge_count": 4,
+      "l1_unmatched_predicted_edge_count": 38,
+      "l1_comparable_reference_edge_count": 5,
+      "l1_comparable_predicted_edge_count": 45,
+      "l1_covered_reference_edge_count": 1,
+      "l1_supported_predicted_edge_count": 7,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 5,
+      "l1_reference_grouping_node_count": 5,
+      "l1_reference_container_edge_count": 5,
+      "l1_reference_undirected_edge_count": 5,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 5,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 25,
+      "l1_reference_unanchored_edge_count": 3,
+      "l1_reference_included_container_edge_count": 5,
+      "l1_predicted_graph_node_count": 24,
+      "l1_predicted_unanchored_edge_count": 19,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.052632
+    },
+    "edge_audit": {
+      "precision": 0.15555555555555556,
+      "recall": 0.2,
+      "f1": 0.17500000000000002,
+      "reference_edges": [
+        [
+          "Global::Business Layer",
+          "Global::Data Layer"
+        ],
+        [
+          "Global::Business Layer",
+          "Presentation Layer::Template Rendering"
+        ],
+        [
+          "Global::Data Layer",
+          "Database Layer::MySQL"
+        ],
+        [
+          "Global::Frontend UI Layer",
+          "Global::Presentation Layer"
+        ],
+        [
+          "Presentation Layer::Ajax Interaction",
+          "Global::Business Layer"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Infraestructura y operación::Control de ejecución y recuperación",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Persistencia::Almacén de datos de comunidad",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén de partidas en la nube",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén temporal en el dispositivo",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Motor de aventura"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Publicaciones"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Administración de usuarios"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Moderación de contenido"
+        ],
+        [
+          "Servicios de aplicación::Administración de usuarios",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Administración de usuarios",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Persistencia::Almacén de partidas en la nube"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Persistencia::Almacén temporal en el dispositivo"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Interacciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Interacciones",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Motor de aventura",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Notificaciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Perfiles e historial",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Publicaciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Publicaciones",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Administración de usuarios"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Generación narrativa con IA"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Moderación de contenido"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Motor de aventura"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Publicaciones"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Business Layer",
+          "Global::Data Layer"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Persistencia::Almacén de partidas en la nube"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Persistencia::Almacén temporal en el dispositivo"
+        ],
+        [
+          "Servicios de aplicación::Interacciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Notificaciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Perfiles e historial",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Publicaciones",
+          "Persistencia::Almacén de datos de comunidad"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Global::Business Layer",
+          "Presentation Layer::Template Rendering"
+        ],
+        [
+          "Global::Data Layer",
+          "Database Layer::MySQL"
+        ],
+        [
+          "Global::Frontend UI Layer",
+          "Global::Presentation Layer"
+        ],
+        [
+          "Presentation Layer::Ajax Interaction",
+          "Global::Business Layer"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Infraestructura y operación::Control de ejecución y recuperación",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Persistencia::Almacén de datos de comunidad",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén de partidas en la nube",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén temporal en el dispositivo",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Motor de aventura"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Servicios de aplicación::Publicaciones"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Administración de usuarios"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Servicios de aplicación::Moderación de contenido"
+        ],
+        [
+          "Servicios de aplicación::Administración de usuarios",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Administración de usuarios",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Persistencia::Almacén de datos de comunidad"
+        ],
+        [
+          "Servicios de aplicación::Interacciones",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Motor de aventura",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Publicaciones",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Administración de usuarios"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Generación narrativa con IA"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Moderación de contenido"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Motor de aventura"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Publicaciones"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [
+        [
+          "Servicios de aplicación::Interacciones",
+          "Servicios de aplicación::Publicaciones"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Servicios de aplicación::Moderación de contenido",
+          "Servicios de aplicación::Publicaciones"
+        ],
+        [
+          "Servicios de aplicación::Motor de aventura",
+          "Servicios de aplicación::Generación narrativa con IA"
+        ],
+        [
+          "Servicios de aplicación::Motor de aventura",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ]
+      ],
+      "reference_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 24,
+          "source_group": 0,
+          "target_group": 4
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 19,
+          "counterpart_index": 0,
+          "source_group": 1,
+          "target_group": 4
+        },
+        {
+          "edge_index": 20,
+          "counterpart_index": 0,
+          "source_group": 1,
+          "target_group": 5
+        },
+        {
+          "edge_index": 24,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 4
+        },
+        {
+          "edge_index": 27,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 4
+        },
+        {
+          "edge_index": 31,
+          "counterpart_index": 0,
+          "source_group": 2,
+          "target_group": 4
+        },
+        {
+          "edge_index": 32,
+          "counterpart_index": 0,
+          "source_group": 3,
+          "target_group": 4
+        },
+        {
+          "edge_index": 33,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 4
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Business Layer::Spring Boot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Business Layer::Spring Boot::Community Management": [
+          0
+        ],
+        "Business Layer::Spring Boot::Favorites Module": [],
+        "Business Layer::Spring Boot::Game System": [
+          1
+        ],
+        "Business Layer::Spring Boot::Notification Module": [
+          2
+        ],
+        "Business Layer::Spring Boot::User Management": [
+          3
+        ],
+        "Data Layer::Data Caching": [],
+        "Data Layer::Read/Write Database": [
+          4
+        ],
+        "Data Layer::Storage": [
+          5
+        ],
+        "Database Layer::MySQL": [],
+        "Frontend UI Layer::TypeScript": [],
+        "Frontend UI Layer::Vite2": [],
+        "Frontend UI Layer::Vue3": [],
+        "Frontend UI Layer::element-plus": [],
+        "Global::Business Layer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Global::Data Layer": [
+          4,
+          5
+        ],
+        "Global::Database Layer": [],
+        "Global::Frontend UI Layer": [],
+        "Global::Log Recording": [
+          6
+        ],
+        "Global::Permission Control": [
+          7
+        ],
+        "Global::Presentation Layer": [
+          8
+        ],
+        "Presentation Layer::Ajax Interaction": [],
+        "Presentation Layer::Ajax Interaction::GET Request": [],
+        "Presentation Layer::Ajax Interaction::POST Request": [],
+        "Presentation Layer::Template Rendering": [
+          8
+        ]
+      },
+      "predicted_endpoint_anchors": {
+        "Global::Infraestructura y operación": [
+          6
+        ],
+        "Global::Persistencia": [
+          4,
+          5
+        ],
+        "Global::Presentación": [
+          8
+        ],
+        "Global::Servicios de aplicación": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "Global::Verificación": [],
+        "Infraestructura y operación::Auditoría y vigilancia de seguridad": [
+          6
+        ],
+        "Infraestructura y operación::Control de ejecución y recuperación": [],
+        "Infraestructura y operación::Protección de datos": [],
+        "Persistencia::Almacén de datos de comunidad": [
+          4
+        ],
+        "Persistencia::Almacén de partidas en la nube": [
+          4
+        ],
+        "Persistencia::Almacén temporal en el dispositivo": [
+          5
+        ],
+        "Presentación::Cliente de comunidad y juego": [
+          8
+        ],
+        "Presentación::Consola de administración": [
+          8
+        ],
+        "Servicios de aplicación::Administración de usuarios": [
+          3
+        ],
+        "Servicios de aplicación::Generación narrativa con IA": [
+          1
+        ],
+        "Servicios de aplicación::Gestión de partidas guardadas": [
+          1
+        ],
+        "Servicios de aplicación::Identidad y acceso": [
+          7
+        ],
+        "Servicios de aplicación::Interacciones": [
+          0
+        ],
+        "Servicios de aplicación::Moderación de contenido": [
+          0
+        ],
+        "Servicios de aplicación::Motor de aventura": [
+          1
+        ],
+        "Servicios de aplicación::Notificaciones": [
+          2
+        ],
+        "Servicios de aplicación::Perfiles e historial": [
+          3
+        ],
+        "Servicios de aplicación::Publicaciones": [
+          0
+        ],
+        "Verificación::Pruebas automatizadas": []
+      },
+      "reference_unanchored_edges": [
+        [
+          "Global::Data Layer",
+          "Database Layer::MySQL"
+        ],
+        [
+          "Global::Frontend UI Layer",
+          "Global::Presentation Layer"
+        ],
+        [
+          "Presentation Layer::Ajax Interaction",
+          "Global::Business Layer"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Infraestructura y operación::Control de ejecución y recuperación",
+          "Infraestructura y operación::Auditoría y vigilancia de seguridad"
+        ],
+        [
+          "Persistencia::Almacén de datos de comunidad",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén de partidas en la nube",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Persistencia::Almacén temporal en el dispositivo",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Cliente de comunidad y juego",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Presentación::Consola de administración",
+          "Infraestructura y operación::Protección de datos"
+        ],
+        [
+          "Servicios de aplicación::Gestión de partidas guardadas",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Identidad y acceso",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Servicios de aplicación::Motor de aventura",
+          "Infraestructura y operación::Control de ejecución y recuperación"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Administración de usuarios"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Generación narrativa con IA"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Gestión de partidas guardadas"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Identidad y acceso"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Interacciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Moderación de contenido"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Motor de aventura"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Notificaciones"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Perfiles e historial"
+        ],
+        [
+          "Verificación::Pruebas automatizadas",
+          "Servicios de aplicación::Publicaciones"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AI-DrivenTextAdventureGame/evidencias/l1-6ed48c0975833b267b6ea2a340b672a4c9fc7d55c27eb52f83cc9f64d64e703f.json",
+    "alignment_provenance": {
+      "fingerprint": "29f7f8afab3ff436160561e7f8ef016fe70befea5c58aeace842a212b55695aa",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "15c51d285dd61e92af6720d4f2d1b97154871e931176855df3d6af580f99b633"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AI-DrivenTextAdventureGame/evidencias/l2-0b3e10e3dfffd47edb097df218ce47019755f7fb42b21744cf7694caf83023eb.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 2,
+      "l2_completeness_reasoning": "Faltan la entrega y validación del código de correo de FR-001 y FR-004, el flujo que convierte una partida compartida en una publicación de FR-038 y la revisión de contenido del juego de C-002. Motor y Generación omiten la combinación de guion humano y capítulos ampliados por el modelo de NFR-029, los eventos aleatorios de DR-012, la generación audiovisual de NFR-031, NFR-032 y DR-013, y las recompensas de NFR-035 y DR-014. La vista tampoco incorpora la pila tecnológica especificada en §3 ni el entorno de despliegue de C-008 y C-009. Cliente y Operación enuncian objetivos generales sin representar las metas de latencia, concurrencia y utilización de NFR-001 a NFR-005 y NFR-019. La cobertura ASR cuenta 9 de 28 escenarios con un mecanismo o flujo reconocible. El universo comprende NFR-001 a NFR-017, NFR-019, NFR-026, NFR-029, NFR-030, NFR-032, NFR-035, FR-031, FR-034, FR-038, C-002 y el despliegue Docker/Kubernetes de §3. Se contabilizaron NFR-007, NFR-010, NFR-011, NFR-014, NFR-017, NFR-026, NFR-030, FR-031 y FR-034. Representar un mecanismo no acredita su cumplimiento.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "Las dependencias de Identidad y Motor hacia Control de ejecución y recuperación atribuyen a ese componente la ejecución del inicio y cierre de sesión y de la entrada y salida del juego. NFR-002 fija tiempos para esas operaciones y NFR-008 exige detección y recuperación, sin justificar esa asignación. FR-034 y DR-010 sustentan el respaldo local, pero la conexión directa de Gestión de partidas al almacén del dispositivo carece de una frontera o un enlace cliente-servidor que sustente ese acceso. Se contabilizan estas tres relaciones entre 69 elementos evaluados, compuestos por 19 componentes y 50 relaciones. La mayoría de las demás responsabilidades tiene respaldo, como los disparadores de Notificaciones en FR-031 y el contexto narrativo en FR-039, FR-040 y NFR-030.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "La vista separa la progresión del juego, la generación narrativa y la persistencia. Sin embargo, Gestión de partidas declara que comparte guardados sin conectarse con Publicaciones para producir el registro exigido por FR-038 y DR-004. La relación con el almacén local deja sin resolver quién activa y ejecuta el respaldo en el dispositivo cuando falla el acceso a la nube. Control de ejecución y recuperación concentra concurrencia, recursos, detección y reparación sin mostrar cómo se aplican al servidor o al acceso a guardados. Auditoría recibe eventos de varios módulos, pero el almacén de datos carece de una relación de auditoría que permita seguir el registro en base de datos exigido por NFR-013.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores AI-DrivenTextAdventureGame-Rxxx funcionan como alias de la leyenda y sus IDs de origen existen en el SRS. Las referencias a líneas de checked_srs.md quedan sin verificar con el texto proporcionado. Algunas agrupaciones atribuyen más cobertura de la que la vista demuestra. R009 enlaza NFR-029 y DR-013 con Motor y Generación, aunque sus notas no muestran capítulos con guion humano ni generación de imágenes o sonido. R008 remite a NFR-005 sin identificar una medida para el acceso a cinco guardados en tres segundos. Las dos relaciones de ejecución hacia Operación y la conexión directa al almacén local tampoco tienen evidencia específica que justifique la dependencia dibujada.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Los paquetes y las etiquetas de flujos como los eventos de comentarios y revisión facilitan seguir las funciones principales. Las notas extensas, las cadenas de alias, los números de línea y las diez flechas de Pruebas compiten por espacio con los flujos del producto. La misma notación discontinua expresa cifrado, auditoría, operación y verificación sin distinguir su significado. Agrupar el almacén temporal con los almacenes de servidor y nube bajo Persistencia dificulta identificar la frontera del dispositivo y auditar el flujo de respaldo.",
+      "l2_asr_coverage": 0.3214,
+      "l2_unsupported_inference_rate": 0.0435,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"Faltan la entrega y validación del código de correo de FR-001 y FR-004, el flujo que convierte una partida compartida en una publicación de FR-038 y la revisión de contenido del juego de C-002. Motor y Generación omiten la combinación de guion humano y capítulos ampliados por el modelo de NFR-029, los eventos aleatorios de DR-012, la generación audiovisual de NFR-031, NFR-032 y DR-013, y las recompensas de NFR-035 y DR-014. La vista tampoco incorpora la pila tecnológica especificada en §3 ni el entorno de despliegue de C-008 y C-009. Cliente y Operación enuncian objetivos generales sin representar las metas de latencia, concurrencia y utilización de NFR-001 a NFR-005 y NFR-019. La cobertura ASR cuenta 9 de 28 escenarios con un mecanismo o flujo reconocible. El universo comprende NFR-001 a NFR-017, NFR-019, NFR-026, NFR-029, NFR-030, NFR-032, NFR-035, FR-031, FR-034, FR-038, C-002 y el despliegue Docker/Kubernetes de §3. Se contabilizaron NFR-007, NFR-010, NFR-011, NFR-014, NFR-017, NFR-026, NFR-030, FR-031 y FR-034. Representar un mecanismo no acredita su cumplimiento.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las dependencias de Identidad y Motor hacia Control de ejecución y recuperación atribuyen a ese componente la ejecución del inicio y cierre de sesión y de la entrada y salida del juego. NFR-002 fija tiempos para esas operaciones y NFR-008 exige detección y recuperación, sin justificar esa asignación. FR-034 y DR-010 sustentan el respaldo local, pero la conexión directa de Gestión de partidas al almacén del dispositivo carece de una frontera o un enlace cliente-servidor que sustente ese acceso. Se contabilizan estas tres relaciones entre 69 elementos evaluados, compuestos por 19 componentes y 50 relaciones. La mayoría de las demás responsabilidades tiene respaldo, como los disparadores de Notificaciones en FR-031 y el contexto narrativo en FR-039, FR-040 y NFR-030.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La vista separa la progresión del juego, la generación narrativa y la persistencia. Sin embargo, Gestión de partidas declara que comparte guardados sin conectarse con Publicaciones para producir el registro exigido por FR-038 y DR-004. La relación con el almacén local deja sin resolver quién activa y ejecuta el respaldo en el dispositivo cuando falla el acceso a la nube. Control de ejecución y recuperación concentra concurrencia, recursos, detección y reparación sin mostrar cómo se aplican al servidor o al acceso a guardados. Auditoría recibe eventos de varios módulos, pero el almacén de datos carece de una relación de auditoría que permita seguir el registro en base de datos exigido por NFR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores AI-DrivenTextAdventureGame-Rxxx funcionan como alias de la leyenda y sus IDs de origen existen en el SRS. Las referencias a líneas de checked_srs.md quedan sin verificar con el texto proporcionado. Algunas agrupaciones atribuyen más cobertura de la que la vista demuestra. R009 enlaza NFR-029 y DR-013 con Motor y Generación, aunque sus notas no muestran capítulos con guion humano ni generación de imágenes o sonido. R008 remite a NFR-005 sin identificar una medida para el acceso a cinco guardados en tres segundos. Las dos relaciones de ejecución hacia Operación y la conexión directa al almacén local tampoco tienen evidencia específica que justifique la dependencia dibujada.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Los paquetes y las etiquetas de flujos como los eventos de comentarios y revisión facilitan seguir las funciones principales. Las notas extensas, las cadenas de alias, los números de línea y las diez flechas de Pruebas compiten por espacio con los flujos del producto. La misma notación discontinua expresa cifrado, auditoría, operación y verificación sin distinguir su significado. Agrupar el almacén temporal con los almacenes de servidor y nube bajo Persistencia dificulta identificar la frontera del dispositivo y auditar el flujo de respaldo.\"}}, \"metrics\": {\"asr_coverage\": 0.3214, \"unsupported_inference_rate\": 0.0435}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 2,\n      \"reasoning\": \"Faltan la entrega y validación del código de correo de FR-001 y FR-004, el flujo que convierte una partida compartida en una publicación de FR-038 y la revisión de contenido del juego de C-002. Motor y Generación omiten la combinación de guion humano y capítulos ampliados por el modelo de NFR-029, los eventos aleatorios de DR-012, la generación audiovisual de NFR-031, NFR-032 y DR-013, y las recompensas de NFR-035 y DR-014. La vista tampoco incorpora la pila tecnológica especificada en §3 ni el entorno de despliegue de C-008 y C-009. Cliente y Operación enuncian objetivos generales sin representar las metas de latencia, concurrencia y utilización de NFR-001 a NFR-005 y NFR-019. La cobertura ASR cuenta 9 de 28 escenarios con un mecanismo o flujo reconocible. El universo comprende NFR-001 a NFR-017, NFR-019, NFR-026, NFR-029, NFR-030, NFR-032, NFR-035, FR-031, FR-034, FR-038, C-002 y el despliegue Docker/Kubernetes de §3. Se contabilizaron NFR-007, NFR-010, NFR-011, NFR-014, NFR-017, NFR-026, NFR-030, FR-031 y FR-034. Representar un mecanismo no acredita su cumplimiento.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"Las dependencias de Identidad y Motor hacia Control de ejecución y recuperación atribuyen a ese componente la ejecución del inicio y cierre de sesión y de la entrada y salida del juego. NFR-002 fija tiempos para esas operaciones y NFR-008 exige detección y recuperación, sin justificar esa asignación. FR-034 y DR-010 sustentan el respaldo local, pero la conexión directa de Gestión de partidas al almacén del dispositivo carece de una frontera o un enlace cliente-servidor que sustente ese acceso. Se contabilizan estas tres relaciones entre 69 elementos evaluados, compuestos por 19 componentes y 50 relaciones. La mayoría de las demás responsabilidades tiene respaldo, como los disparadores de Notificaciones en FR-031 y el contexto narrativo en FR-039, FR-040 y NFR-030.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"La vista separa la progresión del juego, la generación narrativa y la persistencia. Sin embargo, Gestión de partidas declara que comparte guardados sin conectarse con Publicaciones para producir el registro exigido por FR-038 y DR-004. La relación con el almacén local deja sin resolver quién activa y ejecuta el respaldo en el dispositivo cuando falla el acceso a la nube. Control de ejecución y recuperación concentra concurrencia, recursos, detección y reparación sin mostrar cómo se aplican al servidor o al acceso a guardados. Auditoría recibe eventos de varios módulos, pero el almacén de datos carece de una relación de auditoría que permita seguir el registro en base de datos exigido por NFR-013.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores AI-DrivenTextAdventureGame-Rxxx funcionan como alias de la leyenda y sus IDs de origen existen en el SRS. Las referencias a líneas de checked_srs.md quedan sin verificar con el texto proporcionado. Algunas agrupaciones atribuyen más cobertura de la que la vista demuestra. R009 enlaza NFR-029 y DR-013 con Motor y Generación, aunque sus notas no muestran capítulos con guion humano ni generación de imágenes o sonido. R008 remite a NFR-005 sin identificar una medida para el acceso a cinco guardados en tres segundos. Las dos relaciones de ejecución hacia Operación y la conexión directa al almacén local tampoco tienen evidencia específica que justifique la dependencia dibujada.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los paquetes y las etiquetas de flujos como los eventos de comentarios y revisión facilitan seguir las funciones principales. Las notas extensas, las cadenas de alias, los números de línea y las diez flechas de Pruebas compiten por espacio con los flujos del producto. La misma notación discontinua expresa cifrado, auditoría, operación y verificación sin distinguir su significado. Agrupar el almacén temporal con los almacenes de servidor y nube bajo Persistencia dificulta identificar la frontera del dispositivo y auditar el flujo de respaldo.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.3214,\n    \"unsupported_inference_rate\": 0.0435\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"Faltan la entrega y validación del código de correo de FR-001 y FR-004, el flujo que convierte una partida compartida en una publicación de FR-038 y la revisión de contenido del juego de C-002. Motor y Generación omiten la combinación de guion humano y capítulos ampliados por el modelo de NFR-029, los eventos aleatorios de DR-012, la generación audiovisual de NFR-031, NFR-032 y DR-013, y las recompensas de NFR-035 y DR-014. La vista tampoco incorpora la pila tecnológica especificada en §3 ni el entorno de despliegue de C-008 y C-009. Cliente y Operación enuncian objetivos generales sin representar las metas de latencia, concurrencia y utilización de NFR-001 a NFR-005 y NFR-019. La cobertura ASR cuenta 9 de 28 escenarios con un mecanismo o flujo reconocible. El universo comprende NFR-001 a NFR-017, NFR-019, NFR-026, NFR-029, NFR-030, NFR-032, NFR-035, FR-031, FR-034, FR-038, C-002 y el despliegue Docker/Kubernetes de §3. Se contabilizaron NFR-007, NFR-010, NFR-011, NFR-014, NFR-017, NFR-026, NFR-030, FR-031 y FR-034. Representar un mecanismo no acredita su cumplimiento.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las dependencias de Identidad y Motor hacia Control de ejecución y recuperación atribuyen a ese componente la ejecución del inicio y cierre de sesión y de la entrada y salida del juego. NFR-002 fija tiempos para esas operaciones y NFR-008 exige detección y recuperación, sin justificar esa asignación. FR-034 y DR-010 sustentan el respaldo local, pero la conexión directa de Gestión de partidas al almacén del dispositivo carece de una frontera o un enlace cliente-servidor que sustente ese acceso. Se contabilizan estas tres relaciones entre 69 elementos evaluados, compuestos por 19 componentes y 50 relaciones. La mayoría de las demás responsabilidades tiene respaldo, como los disparadores de Notificaciones en FR-031 y el contexto narrativo en FR-039, FR-040 y NFR-030.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La vista separa la progresión del juego, la generación narrativa y la persistencia. Sin embargo, Gestión de partidas declara que comparte guardados sin conectarse con Publicaciones para producir el registro exigido por FR-038 y DR-004. La relación con el almacén local deja sin resolver quién activa y ejecuta el respaldo en el dispositivo cuando falla el acceso a la nube. Control de ejecución y recuperación concentra concurrencia, recursos, detección y reparación sin mostrar cómo se aplican al servidor o al acceso a guardados. Auditoría recibe eventos de varios módulos, pero el almacén de datos carece de una relación de auditoría que permita seguir el registro en base de datos exigido por NFR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores AI-DrivenTextAdventureGame-Rxxx funcionan como alias de la leyenda y sus IDs de origen existen en el SRS. Las referencias a líneas de checked_srs.md quedan sin verificar con el texto proporcionado. Algunas agrupaciones atribuyen más cobertura de la que la vista demuestra. R009 enlaza NFR-029 y DR-013 con Motor y Generación, aunque sus notas no muestran capítulos con guion humano ni generación de imágenes o sonido. R008 remite a NFR-005 sin identificar una medida para el acceso a cinco guardados en tres segundos. Las dos relaciones de ejecución hacia Operación y la conexión directa al almacén local tampoco tienen evidencia específica que justifique la dependencia dibujada.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Los paquetes y las etiquetas de flujos como los eventos de comentarios y revisión facilitan seguir las funciones principales. Las notas extensas, las cadenas de alias, los números de línea y las diez flechas de Pruebas compiten por espacio con los flujos del producto. La misma notación discontinua expresa cifrado, auditoría, operación y verificación sin distinguir su significado. Agrupar el almacén temporal con los almacenes de servidor y nube bajo Persistencia dificulta identificar la frontera del dispositivo y auditar el flujo de respaldo.\"}}, \"metrics\": {\"asr_coverage\": 0.3214, \"unsupported_inference_rate\": 0.0435}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 16,
+      "l2_covered_requirement_count": 16,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"AI-DrivenTextAdventureGame-R001\", \"main_responsibility\": \"Account registration, password management, and session management for community users and administrators.\", \"covered\": 1, \"evidence\": [\"Registra usuarios, gestiona sesiones y contraseñas,\", \"Cliente --> Identidad : registro, acceso y sesión\", \"Consola --> Identidad : inicio y cierre de sesión administrativa\", \"Identidad --> Datos : cuentas y estado de sesión\"], \"reason\": \"The identity component manages accounts, passwords, and sessions, with an administrative login and logout path and persistent session state.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R002-A\", \"main_responsibility\": \"User profile storage, homepage viewing, and avatar and username updates.\", \"covered\": 1, \"evidence\": [\"Gestiona páginas de usuario, avatares y nombres de usuario.\", \"Cliente --> Perfiles : perfiles e historial propio\", \"Perfiles --> Datos : perfiles e historial\"], \"reason\": \"The profile component manages user pages, avatars, and usernames and connects the client to profile storage.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R002-B\", \"main_responsibility\": \"Recording and storing personal browsing history and letting users consult their own history.\", \"covered\": 1, \"evidence\": [\"Registra el historial de navegación y permite que cada\\n    usuario consulte el suyo.\", \"Publicaciones --> Perfiles : registro de vistas en el historial\", \"Perfiles --> Datos : perfiles e historial\"], \"reason\": \"The profile component records post views, persists browsing history, and lets users consult their own records.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R003\", \"main_responsibility\": \"Distinguishing community users from administrators and verifying administrator identity at login.\", \"covered\": 1, \"evidence\": [\"distingue roles, verifica la identidad de los administradores\\n    al iniciar sesión y autoriza operaciones privilegiadas.\", \"Consola --> Identidad : inicio y cierre de sesión administrativa\"], \"reason\": \"The administrative console routes login through the identity component, which distinguishes roles and verifies administrator identity.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R004-A\", \"main_responsibility\": \"Administrative user management, including listing users, banning accounts, and restoring them.\", \"covered\": 1, \"evidence\": [\"Lista usuarios, suspende cuentas por infracciones\\n    y restablece cuentas suspendidas.\", \"Consola --> AdminUsuarios : gestión de usuarios\", \"AdminUsuarios --> Identidad : autorización, suspensión y restitución\"], \"reason\": \"The administrative console exposes user management, and the user administration component lists, suspends, and restores accounts.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R004-B\", \"main_responsibility\": \"Administrative moderation of posts, comments, and replies, and handling of user reports and feedback.\", \"covered\": 1, \"evidence\": [\"Permite consultar y revisar publicaciones, gestionar\\n    comentarios y respuestas, y atender reportes y feedback.\", \"Consola --> Moderacion : gestión de contenido\", \"Moderacion --> Datos : reportes y feedback\"], \"reason\": \"The console connects to a moderation component that reviews posts, manages discussions, and handles reports and feedback.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R005\", \"main_responsibility\": \"Community post search, lifecycle management, detail and review-status retrieval, and homepage recommendations.\", \"covered\": 1, \"evidence\": [\"Busca por tema, usuario y contenido. Gestiona publicación,\\n    edición, eliminación, consulta del detalle y del estado de\\n    revisión, y recomendaciones para la página de inicio.\", \"Cliente --> Publicaciones : búsqueda y gestión de publicaciones\"], \"reason\": \"The Publications component explicitly handles search, post lifecycle operations, review-status queries, and homepage recommendations.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R006\", \"main_responsibility\": \"User interactions with posts through favorites, comments, and replies.\", \"covered\": 1, \"evidence\": [\"Permite marcar, consultar y quitar favoritos, comentar,\\n    responder y eliminar comentarios o respuestas propios.\", \"Interacciones --> Publicaciones : consulta de la publicación asociada\"], \"reason\": \"The Interactions component manages favorites, comments, and replies and links those interactions to the associated post.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R007\", \"main_responsibility\": \"Event-driven notification generation, read-state and deletion management, and storage of user notification preferences.\", \"covered\": 1, \"evidence\": [\"Genera avisos sin leer por comentarios, respuestas y\\n    revisiones de publicaciones. Gestiona lectura, eliminación\\n    y preferencias de notificación.\", \"Interacciones --> Notificaciones : eventos de comentario y respuesta\", \"Moderacion --> Notificaciones : eventos de revisión\", \"Notificaciones --> Datos : avisos y preferencias\"], \"reason\": \"The notification component consumes comment, reply, and review events, manages notice state and deletion, and persists notices and preferences.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R008\", \"main_responsibility\": \"Game-save lifecycle management with integrity checks, cloud priority, and temporary local fallback.\", \"covered\": 1, \"evidence\": [\"Crea, lista, elimina, recupera y comparte partidas guardadas.\", \"Verifica su integridad y prioriza el guardado en la nube,\\n    con respaldo temporal local cuando la nube no está disponible.\", \"Motor --> Partidas : guardar y restaurar el estado\", \"Partidas --> Nube : almacenamiento prioritario\", \"Partidas --> Local : respaldo temporal\"], \"reason\": \"The save manager handles the save lifecycle and integrity checks, with separate cloud and local stores for primary storage and fallback.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R009\", \"main_responsibility\": \"AI-driven adventure progression based on player choices, with narrative and game state consistent with the player's background.\", \"covered\": 1, \"evidence\": [\"Recibe el trasfondo del jugador y avanza la trama\\n    mediante sus elecciones. Mantiene el estado de juego\\n    y el contenido generado coherentes con el trasfondo.\", \"Genera texto narrativo a partir del trasfondo,\\n    el estado de la partida y la elección del jugador.\", \"Motor --> Generacion : contexto narrativo y elección\"], \"reason\": \"The adventure engine manages choice-driven progression and consistency, and the AI narrative generator uses the background, current state, and player choice.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R010\", \"main_responsibility\": \"Reliability through exception monitoring, fault detection and repair, and continuity during network or server failures.\", \"covered\": 1, \"evidence\": [\"Supervisa excepciones, detecta fallos y aplica reparaciones\\n    básicas. Da soporte a la tolerancia a fallos y a la continuidad\\n    ante fallos de red o servidor.\", \"Partidas ..> Operacion : detección de indisponibilidad\", \"Partidas --> Local : respaldo temporal\"], \"reason\": \"The operations component is assigned exception monitoring, fault detection, basic repair, and continuity. Game saves have a local fallback during cloud storage outages.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R011\", \"main_responsibility\": \"Protection of sensitive data and privileged operations through encryption, administrative authorization, vulnerability management, and auditing.\", \"covered\": 1, \"evidence\": [\"Proporciona cifrado de datos sensibles en tránsito y en reposo.\", \"Moderacion --> Identidad : autorización administrativa\", \"Registra y monitorea operaciones sensibles y eventos del\\n    sistema. Da soporte a la gestión periódica de vulnerabilidades.\", \"AdminUsuarios ..> Auditoria : operaciones sobre cuentas\"], \"reason\": \"Data protection handles encryption, identity controls administrative access, and the audit component monitors sensitive activity and supports periodic vulnerability management.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R012\", \"main_responsibility\": \"Responsive core interactions and timely client feedback under concurrent use and controlled resource consumption.\", \"covered\": 1, \"evidence\": [\"Gestiona concurrencia y uso de\\n    recursos para sostener los tiempos de respuesta.\", \"Identidad ..> Operacion : ejecución de inicio y cierre de sesión\", \"Motor ..> Operacion : ejecución de entrada y salida del juego\", \"pantalla, y ofrece respuesta oportuna al usuario.\"], \"reason\": \"The operations component manages concurrency and resource use and is linked to login, logout, and game entry and exit. The client is assigned timely feedback.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R013\", \"main_responsibility\": \"Client compatibility across device types and operating-system versions, with adaptation to different resolutions and screen sizes.\", \"covered\": 1, \"evidence\": [\"component \\\"Cliente de comunidad y juego\\\" as Cliente\", \"adapta la\\n    interfaz a dispositivos, versiones de SO y tamaños de\\n    pantalla\"], \"reason\": \"The presentation client is explicitly responsible for adapting the interface to different devices, operating-system versions, and screen sizes.\"}, {\"req_id\": \"AI-DrivenTextAdventureGame-R014\", \"main_responsibility\": \"Maintainable and extensible modular architecture with loose coupling and automated testing.\", \"covered\": 1, \"evidence\": [\"component \\\"Motor de aventura\\\" as Motor\", \"component \\\"Generación narrativa con IA\\\" as Generacion\", \"Motor --> Generacion : contexto narrativo y elección\", \"component \\\"Pruebas automatizadas\\\" as Pruebas\", \"Verifica módulos de forma aislada y prueba los contratos\\n    entre ellos para facilitar el mantenimiento y la extensión.\"], \"reason\": \"Distinct components separate responsibilities and define their interactions. The automated testing component verifies modules in isolation and checks contracts between them.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R001\",\n      \"main_responsibility\": \"Account registration, password management, and session management for community users and administrators.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Registra usuarios, gestiona sesiones y contraseñas,\",\n        \"Cliente --> Identidad : registro, acceso y sesión\",\n        \"Consola --> Identidad : inicio y cierre de sesión administrativa\",\n        \"Identidad --> Datos : cuentas y estado de sesión\"\n      ],\n      \"reason\": \"The identity component manages accounts, passwords, and sessions, with an administrative login and logout path and persistent session state.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R002-A\",\n      \"main_responsibility\": \"User profile storage, homepage viewing, and avatar and username updates.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Gestiona páginas de usuario, avatares y nombres de usuario.\",\n        \"Cliente --> Perfiles : perfiles e historial propio\",\n        \"Perfiles --> Datos : perfiles e historial\"\n      ],\n      \"reason\": \"The profile component manages user pages, avatars, and usernames and connects the client to profile storage.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R002-B\",\n      \"main_responsibility\": \"Recording and storing personal browsing history and letting users consult their own history.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Registra el historial de navegación y permite que cada\\n    usuario consulte el suyo.\",\n        \"Publicaciones --> Perfiles : registro de vistas en el historial\",\n        \"Perfiles --> Datos : perfiles e historial\"\n      ],\n      \"reason\": \"The profile component records post views, persists browsing history, and lets users consult their own records.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R003\",\n      \"main_responsibility\": \"Distinguishing community users from administrators and verifying administrator identity at login.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"distingue roles, verifica la identidad de los administradores\\n    al iniciar sesión y autoriza operaciones privilegiadas.\",\n        \"Consola --> Identidad : inicio y cierre de sesión administrativa\"\n      ],\n      \"reason\": \"The administrative console routes login through the identity component, which distinguishes roles and verifies administrator identity.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R004-A\",\n      \"main_responsibility\": \"Administrative user management, including listing users, banning accounts, and restoring them.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Lista usuarios, suspende cuentas por infracciones\\n    y restablece cuentas suspendidas.\",\n        \"Consola --> AdminUsuarios : gestión de usuarios\",\n        \"AdminUsuarios --> Identidad : autorización, suspensión y restitución\"\n      ],\n      \"reason\": \"The administrative console exposes user management, and the user administration component lists, suspends, and restores accounts.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R004-B\",\n      \"main_responsibility\": \"Administrative moderation of posts, comments, and replies, and handling of user reports and feedback.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite consultar y revisar publicaciones, gestionar\\n    comentarios y respuestas, y atender reportes y feedback.\",\n        \"Consola --> Moderacion : gestión de contenido\",\n        \"Moderacion --> Datos : reportes y feedback\"\n      ],\n      \"reason\": \"The console connects to a moderation component that reviews posts, manages discussions, and handles reports and feedback.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R005\",\n      \"main_responsibility\": \"Community post search, lifecycle management, detail and review-status retrieval, and homepage recommendations.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Busca por tema, usuario y contenido. Gestiona publicación,\\n    edición, eliminación, consulta del detalle y del estado de\\n    revisión, y recomendaciones para la página de inicio.\",\n        \"Cliente --> Publicaciones : búsqueda y gestión de publicaciones\"\n      ],\n      \"reason\": \"The Publications component explicitly handles search, post lifecycle operations, review-status queries, and homepage recommendations.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R006\",\n      \"main_responsibility\": \"User interactions with posts through favorites, comments, and replies.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite marcar, consultar y quitar favoritos, comentar,\\n    responder y eliminar comentarios o respuestas propios.\",\n        \"Interacciones --> Publicaciones : consulta de la publicación asociada\"\n      ],\n      \"reason\": \"The Interactions component manages favorites, comments, and replies and links those interactions to the associated post.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R007\",\n      \"main_responsibility\": \"Event-driven notification generation, read-state and deletion management, and storage of user notification preferences.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Genera avisos sin leer por comentarios, respuestas y\\n    revisiones de publicaciones. Gestiona lectura, eliminación\\n    y preferencias de notificación.\",\n        \"Interacciones --> Notificaciones : eventos de comentario y respuesta\",\n        \"Moderacion --> Notificaciones : eventos de revisión\",\n        \"Notificaciones --> Datos : avisos y preferencias\"\n      ],\n      \"reason\": \"The notification component consumes comment, reply, and review events, manages notice state and deletion, and persists notices and preferences.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R008\",\n      \"main_responsibility\": \"Game-save lifecycle management with integrity checks, cloud priority, and temporary local fallback.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, lista, elimina, recupera y comparte partidas guardadas.\",\n        \"Verifica su integridad y prioriza el guardado en la nube,\\n    con respaldo temporal local cuando la nube no está disponible.\",\n        \"Motor --> Partidas : guardar y restaurar el estado\",\n        \"Partidas --> Nube : almacenamiento prioritario\",\n        \"Partidas --> Local : respaldo temporal\"\n      ],\n      \"reason\": \"The save manager handles the save lifecycle and integrity checks, with separate cloud and local stores for primary storage and fallback.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R009\",\n      \"main_responsibility\": \"AI-driven adventure progression based on player choices, with narrative and game state consistent with the player's background.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recibe el trasfondo del jugador y avanza la trama\\n    mediante sus elecciones. Mantiene el estado de juego\\n    y el contenido generado coherentes con el trasfondo.\",\n        \"Genera texto narrativo a partir del trasfondo,\\n    el estado de la partida y la elección del jugador.\",\n        \"Motor --> Generacion : contexto narrativo y elección\"\n      ],\n      \"reason\": \"The adventure engine manages choice-driven progression and consistency, and the AI narrative generator uses the background, current state, and player choice.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R010\",\n      \"main_responsibility\": \"Reliability through exception monitoring, fault detection and repair, and continuity during network or server failures.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Supervisa excepciones, detecta fallos y aplica reparaciones\\n    básicas. Da soporte a la tolerancia a fallos y a la continuidad\\n    ante fallos de red o servidor.\",\n        \"Partidas ..> Operacion : detección de indisponibilidad\",\n        \"Partidas --> Local : respaldo temporal\"\n      ],\n      \"reason\": \"The operations component is assigned exception monitoring, fault detection, basic repair, and continuity. Game saves have a local fallback during cloud storage outages.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R011\",\n      \"main_responsibility\": \"Protection of sensitive data and privileged operations through encryption, administrative authorization, vulnerability management, and auditing.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Proporciona cifrado de datos sensibles en tránsito y en reposo.\",\n        \"Moderacion --> Identidad : autorización administrativa\",\n        \"Registra y monitorea operaciones sensibles y eventos del\\n    sistema. Da soporte a la gestión periódica de vulnerabilidades.\",\n        \"AdminUsuarios ..> Auditoria : operaciones sobre cuentas\"\n      ],\n      \"reason\": \"Data protection handles encryption, identity controls administrative access, and the audit component monitors sensitive activity and supports periodic vulnerability management.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R012\",\n      \"main_responsibility\": \"Responsive core interactions and timely client feedback under concurrent use and controlled resource consumption.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Gestiona concurrencia y uso de\\n    recursos para sostener los tiempos de respuesta.\",\n        \"Identidad ..> Operacion : ejecución de inicio y cierre de sesión\",\n        \"Motor ..> Operacion : ejecución de entrada y salida del juego\",\n        \"pantalla, y ofrece respuesta oportuna al usuario.\"\n      ],\n      \"reason\": \"The operations component manages concurrency and resource use and is linked to login, logout, and game entry and exit. The client is assigned timely feedback.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R013\",\n      \"main_responsibility\": \"Client compatibility across device types and operating-system versions, with adaptation to different resolutions and screen sizes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Cliente de comunidad y juego\\\" as Cliente\",\n        \"adapta la\\n    interfaz a dispositivos, versiones de SO y tamaños de\\n    pantalla\"\n      ],\n      \"reason\": \"The presentation client is explicitly responsible for adapting the interface to different devices, operating-system versions, and screen sizes.\"\n    },\n    {\n      \"req_id\": \"AI-DrivenTextAdventureGame-R014\",\n      \"main_responsibility\": \"Maintainable and extensible modular architecture with loose coupling and automated testing.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Motor de aventura\\\" as Motor\",\n        \"component \\\"Generación narrativa con IA\\\" as Generacion\",\n        \"Motor --> Generacion : contexto narrativo y elección\",\n        \"component \\\"Pruebas automatizadas\\\" as Pruebas\",\n        \"Verifica módulos de forma aislada y prueba los contratos\\n    entre ellos para facilitar el mantenimiento y la extensión.\"\n      ],\n      \"reason\": \"Distinct components separate responsibilities and define their interactions. The automated testing component verifies modules in isolation and checks contracts between them.\"\n    }\n  ]\n}",
+      "l2_input_signature": "953751ebecf496ff8cd48d96536908a24d1239e8c39a861efd786932d715b7d3",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

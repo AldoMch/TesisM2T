@@ -1,0 +1,89 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title ModelSharePlatform
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMP01
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Interfaz de aplicación" as CMP02
+  component "Servicio de administración" as CMP19
+  component "Servicio de sincronización" as CMP20
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de cuentas" as CMP03
+  component "Servicio de preguntas y\nrespuestas" as CMP05
+  component "Servicio de blogs" as CMP06
+  component "Servicio de catálogo de\nmodelos" as CMP08
+  component "Servicio de compra de\nmodelos" as CMP10
+  component "Servicio de ejecución de\nmodelos" as CMP12
+  component "Servicio de\nrecomendaciones" as CMP13
+  component "Servicio de conjuntos de\ndatos" as CMP15
+  component "Servicio de seguimiento" as CMP17
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio de cuentas" as CMP04
+  component "Repositorio de\npublicaciones" as CMP07
+  component "Repositorio de modelos" as CMP09
+  component "Repositorio de compras" as CMP11
+  component "Repositorio de historial\nde navegación" as CMP14
+  component "Repositorio de conjuntos\nde datos" as CMP16
+  component "Repositorio de seguimiento" as CMP18
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Supervisión operativa" as CMP21
+  component "Recuperación operativa" as CMP22
+}
+CMP01 --> CMP02
+CMP02 --> CMP03
+CMP02 --> CMP05
+CMP02 --> CMP06
+CMP02 --> CMP08
+CMP02 --> CMP10
+CMP02 --> CMP12
+CMP02 --> CMP13
+CMP02 --> CMP15
+CMP02 --> CMP17
+CMP02 --> CMP19
+CMP03 --> CMP04
+CMP03 --> CMP20
+CMP05 --> CMP07
+CMP05 --> CMP20
+CMP06 --> CMP07
+CMP06 --> CMP20
+CMP08 --> CMP09
+CMP08 --> CMP20
+CMP10 --> CMP08
+CMP10 --> CMP11
+CMP10 --> CMP20
+CMP12 --> CMP08
+CMP12 --> CMP10
+CMP12 --> CMP15
+CMP13 --> CMP03
+CMP13 --> CMP08
+CMP13 --> CMP14
+CMP15 --> CMP16
+CMP15 --> CMP20
+CMP17 --> CMP03
+CMP17 --> CMP18
+CMP17 --> CMP20
+CMP19 --> CMP03
+CMP19 --> CMP05
+CMP19 --> CMP06
+CMP19 --> CMP08
+CMP19 --> CMP15
+CMP20 --> CMP01
+CMP21 --> CMP02
+CMP21 --> CMP22
+CMP22 --> CMP02
+@enduml

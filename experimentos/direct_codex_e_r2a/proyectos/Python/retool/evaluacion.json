@@ -1,0 +1,457 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_gnc0tttl/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.8355362580005021
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_gnc0tttl/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.302063055999497,
+    "artifact_sha256": "a2faf45db913785a9b10f4dc6724d91d8e7d743ab8f93266e1edd76f159155d5",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/retool/svg/Python_retool_2026-12-16_02-29-04_656219.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 19,
+      "l1_predicted_node_count": 7,
+      "l1_reference_edge_count": 5,
+      "l1_predicted_edge_count": 10,
+      "l1_node_coverage": 0.842105,
+      "l1_gen_precision": 1.0,
+      "l1_edge_precision": 0.6,
+      "l1_edge_recall": 0.4,
+      "l1_edge_f1": 0.48,
+      "l1_boundary_accuracy": 0.857143,
+      "l1_matched_group_count": 7,
+      "l1_structural_similarity": 72.916667,
+      "l1_structural_discrepancy": 13,
+      "l1_structural_denominator": 48,
+      "l1_unmatched_reference_node_count": 5,
+      "l1_unmatched_predicted_node_count": 0,
+      "l1_matched_node_count": 7,
+      "l1_layer_disagreement_count": 1,
+      "l1_unmatched_reference_edge_count": 3,
+      "l1_unmatched_predicted_edge_count": 4,
+      "l1_comparable_reference_edge_count": 5,
+      "l1_comparable_predicted_edge_count": 10,
+      "l1_covered_reference_edge_count": 2,
+      "l1_supported_predicted_edge_count": 6,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 0,
+      "l1_reference_grouping_node_count": 0,
+      "l1_reference_container_edge_count": 0,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 4,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 19,
+      "l1_reference_unanchored_edge_count": 3,
+      "l1_reference_included_container_edge_count": 0,
+      "l1_predicted_graph_node_count": 11,
+      "l1_predicted_unanchored_edge_count": 0,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.0
+    },
+    "edge_audit": {
+      "precision": 0.6,
+      "recall": 0.4,
+      "f1": 0.48,
+      "reference_edges": [
+        [
+          "Backend (Flask Microservices)::Microservices",
+          "Backend (Flask Microservices)::Internal HTTP"
+        ],
+        [
+          "Frontend (Vue.js 2.0)::Browser / Client",
+          "Network & Gateway Layer::HTTP Protocol"
+        ],
+        [
+          "Global::Backend (Flask Microservices)",
+          "Global::Storage Layer (MongoDB)"
+        ],
+        [
+          "Network & Gateway Layer::API Gateway",
+          "Backend (Flask Microservices)::Microservices"
+        ],
+        [
+          "Network & Gateway Layer::HTTP Protocol",
+          "Network & Gateway Layer::API Gateway"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Capa de presentación web::Frontend web",
+          "Capa de servicios · despliegue local::Pasarela web"
+        ],
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de proyectos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de requisitos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de usuarios"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de proyectos",
+          "Capa de persistencia::MongoDB"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de proyectos",
+          "Capa de servicios · despliegue local::Servicio de usuarios"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de persistencia::MongoDB"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de procesamiento · despliegue separado::Servicio de algoritmos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de servicios · despliegue local::Servicio de proyectos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de usuarios",
+          "Capa de persistencia::MongoDB"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Backend (Flask Microservices)",
+          "Global::Storage Layer (MongoDB)"
+        ],
+        [
+          "Network & Gateway Layer::API Gateway",
+          "Backend (Flask Microservices)::Microservices"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de proyectos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de requisitos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Pasarela web",
+          "Capa de servicios · despliegue local::Servicio de usuarios"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de proyectos",
+          "Capa de persistencia::MongoDB"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de persistencia::MongoDB"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de usuarios",
+          "Capa de persistencia::MongoDB"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Backend (Flask Microservices)::Microservices",
+          "Backend (Flask Microservices)::Internal HTTP"
+        ],
+        [
+          "Frontend (Vue.js 2.0)::Browser / Client",
+          "Network & Gateway Layer::HTTP Protocol"
+        ],
+        [
+          "Network & Gateway Layer::HTTP Protocol",
+          "Network & Gateway Layer::API Gateway"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Capa de presentación web::Frontend web",
+          "Capa de servicios · despliegue local::Pasarela web"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de proyectos",
+          "Capa de servicios · despliegue local::Servicio de usuarios"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de procesamiento · despliegue separado::Servicio de algoritmos"
+        ],
+        [
+          "Capa de servicios · despliegue local::Servicio de requisitos",
+          "Capa de servicios · despliegue local::Servicio de proyectos"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [],
+      "reference_witnesses": [
+        {
+          "edge_index": 2,
+          "counterpart_index": 4,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 3,
+          "counterpart_index": 1,
+          "source_group": 3,
+          "target_group": 4
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 1,
+          "counterpart_index": 3,
+          "source_group": 3,
+          "target_group": 4
+        },
+        {
+          "edge_index": 2,
+          "counterpart_index": 3,
+          "source_group": 3,
+          "target_group": 5
+        },
+        {
+          "edge_index": 3,
+          "counterpart_index": 3,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 4,
+          "counterpart_index": 2,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 6,
+          "counterpart_index": 2,
+          "source_group": 5,
+          "target_group": 0
+        },
+        {
+          "edge_index": 9,
+          "counterpart_index": 2,
+          "source_group": 6,
+          "target_group": 0
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Backend (Flask Microservices)::Internal HTTP": [],
+        "Backend (Flask Microservices)::Microservices": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "Backend (Flask Microservices)::Microservices::Algorithm Service": [
+          2
+        ],
+        "Backend (Flask Microservices)::Microservices::Project Management Service": [
+          4
+        ],
+        "Backend (Flask Microservices)::Microservices::Requirement Management Service": [
+          5
+        ],
+        "Backend (Flask Microservices)::Microservices::User Management Service": [
+          6
+        ],
+        "Frontend (Vue.js 2.0)::Browser / Client": [
+          1
+        ],
+        "Global::Backend (Flask Microservices)": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "Global::Frontend (Vue.js 2.0)": [
+          1
+        ],
+        "Global::Network & Gateway Layer": [
+          3
+        ],
+        "Global::Storage Layer (MongoDB)": [
+          0
+        ],
+        "Network & Gateway Layer::API Gateway": [
+          3
+        ],
+        "Network & Gateway Layer::API Gateway::Identity Verification": [],
+        "Network & Gateway Layer::API Gateway::Request Forwarding": [
+          3
+        ],
+        "Network & Gateway Layer::API Gateway::Return Response": [
+          3
+        ],
+        "Network & Gateway Layer::HTTP Protocol": [],
+        "Storage Layer (MongoDB)::Project Collection": [
+          0
+        ],
+        "Storage Layer (MongoDB)::Requirement Collection": [
+          0
+        ],
+        "Storage Layer (MongoDB)::User Collection": [
+          0
+        ]
+      },
+      "predicted_endpoint_anchors": {
+        "Capa de persistencia::MongoDB": [
+          0
+        ],
+        "Capa de presentación web::Frontend web": [
+          1
+        ],
+        "Capa de procesamiento · despliegue separado::Servicio de algoritmos": [
+          2
+        ],
+        "Capa de servicios · despliegue local::Pasarela web": [
+          3
+        ],
+        "Capa de servicios · despliegue local::Servicio de proyectos": [
+          4
+        ],
+        "Capa de servicios · despliegue local::Servicio de requisitos": [
+          5
+        ],
+        "Capa de servicios · despliegue local::Servicio de usuarios": [
+          6
+        ],
+        "Global::Capa de persistencia": [
+          0
+        ],
+        "Global::Capa de presentación web": [
+          1
+        ],
+        "Global::Capa de procesamiento · despliegue separado": [
+          2
+        ],
+        "Global::Capa de servicios · despliegue local": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "reference_unanchored_edges": [
+        [
+          "Backend (Flask Microservices)::Microservices",
+          "Backend (Flask Microservices)::Internal HTTP"
+        ],
+        [
+          "Frontend (Vue.js 2.0)::Browser / Client",
+          "Network & Gateway Layer::HTTP Protocol"
+        ],
+        [
+          "Network & Gateway Layer::HTTP Protocol",
+          "Network & Gateway Layer::API Gateway"
+        ]
+      ],
+      "predicted_unanchored_edges": []
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/retool/evidencias/l1-9834c756fa31d201e6e01f5b4f021b5cb559db8a63ba2e531c3e4306f698e8fa.json",
+    "alignment_provenance": {
+      "fingerprint": "d92c0febfdf0b9ff1fe4248d8001bc7487e21fba4cbb44d1f8927eadc77eb8a4",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "b74a18632f0928c8f7208d1cfbbd2c97e5e6ef537a998809acff9a9a5d80f1c2"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/retool/evidencias/l2-13576310273d59825ce3778ea2dc9b0346c12185391bb81f49097ec6d5ced443.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "El cliente omite Vue.js (C-003) y el servicio de algoritmos omite NLP, reglas heurísticas, PyTorch y Word2vec (§3, FR-035–FR-038). Faltan el control de concurrencia con espera (C-005), la recuperación automática (NFR-005), el respaldo periódico con tres copias fuera del sitio (NFR-009), los registros persistentes (NFR-019, DR-015) y los objetivos de latencia, persistencia de cargas y consumo de recursos (NFR-001, NFR-006–NFR-008). La vista sí representa los servicios principales, MongoDB, las líneas base inmutables, la importación Word, los cinco análisis y la trazabilidad hacia adelante.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "Las flechas Proyectos → Usuarios y Requisitos → Proyectos fijan consultas directas que AD-005 y FR-019–FR-024 no establecen. NFR-012 y NFR-015 exigen detectar entradas ilegales y conductas maliciosas y proteger la red y las interfaces, pero la vista asigna esas funciones a la pasarela sin evidencia de esa ubicación. La asignación de permisos de desarrolladores y comandos sensibles al servicio de requisitos tampoco se desprende de NFR-016. FR-016, FR-017 y DR-006 sustentan las líneas base inmutables, aunque dejan abierto qué servicio las gestiona. La separación cliente-servidor, los servicios locales, el despliegue separado de algoritmos y MongoDB sí tienen respaldo explícito.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "La vista dirige las operaciones de líneas base al servicio de requisitos, pero no muestra cómo se vincula el archivado inmutable de FR-016 y DR-006 con su gestión como parte del proyecto. La consulta Requisitos → Proyectos introduce una dependencia de autorización en tiempo de ejecución sin aclarar qué ocurre si Proyectos no está disponible. Tampoco se ve dónde se aplica la espera al superar la carga (C-005) ni cómo el flujo de importación Word satisface la persistencia en menos de un segundo (NFR-006). Separar el procesamiento algorítmico en un servidor de mayor capacidad es coherente con AD-003 y C-007.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Las etiquetas retool-R001 a retool-R010 funcionan como agrupaciones internas y no figuran como IDs del SRS. La leyenda las relaciona con IDs reales, por ejemplo retool-R004 con FR-016, FR-017 y DR-006, pero las líneas citadas de checked_srs.md no son verificables con el texto suministrado. Las flechas carecen de referencias propias y retool-R010 agrupa varios requisitos de seguridad sin justificar dónde se implementa cada control. C-003, C-005, NFR-009 y NFR-019 quedan sin vínculos.",
+      "l2_readability_score": 4,
+      "l2_readability_reasoning": "La nota del servicio de requisitos mezcla gestión del árbol, líneas base, importación, análisis, trazabilidad y seguridad, lo que dificulta localizar cada responsabilidad. La leyenda con rangos y números de línea añade densidad, y «despliegue separado» deja implícito el servidor exigido por C-007. Los paquetes distinguen con claridad la presentación, los servicios locales, el procesamiento y la persistencia. Las etiquetas de las flechas ayudan a seguir los flujos principales.",
+      "l2_asr_coverage": 0.2564,
+      "l2_unsupported_inference_rate": 0.2857,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"El cliente omite Vue.js (C-003) y el servicio de algoritmos omite NLP, reglas heurísticas, PyTorch y Word2vec (§3, FR-035–FR-038). Faltan el control de concurrencia con espera (C-005), la recuperación automática (NFR-005), el respaldo periódico con tres copias fuera del sitio (NFR-009), los registros persistentes (NFR-019, DR-015) y los objetivos de latencia, persistencia de cargas y consumo de recursos (NFR-001, NFR-006–NFR-008). La vista sí representa los servicios principales, MongoDB, las líneas base inmutables, la importación Word, los cinco análisis y la trazabilidad hacia adelante.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las flechas Proyectos → Usuarios y Requisitos → Proyectos fijan consultas directas que AD-005 y FR-019–FR-024 no establecen. NFR-012 y NFR-015 exigen detectar entradas ilegales y conductas maliciosas y proteger la red y las interfaces, pero la vista asigna esas funciones a la pasarela sin evidencia de esa ubicación. La asignación de permisos de desarrolladores y comandos sensibles al servicio de requisitos tampoco se desprende de NFR-016. FR-016, FR-017 y DR-006 sustentan las líneas base inmutables, aunque dejan abierto qué servicio las gestiona. La separación cliente-servidor, los servicios locales, el despliegue separado de algoritmos y MongoDB sí tienen respaldo explícito.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La vista dirige las operaciones de líneas base al servicio de requisitos, pero no muestra cómo se vincula el archivado inmutable de FR-016 y DR-006 con su gestión como parte del proyecto. La consulta Requisitos → Proyectos introduce una dependencia de autorización en tiempo de ejecución sin aclarar qué ocurre si Proyectos no está disponible. Tampoco se ve dónde se aplica la espera al superar la carga (C-005) ni cómo el flujo de importación Word satisface la persistencia en menos de un segundo (NFR-006). Separar el procesamiento algorítmico en un servidor de mayor capacidad es coherente con AD-003 y C-007.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Las etiquetas retool-R001 a retool-R010 funcionan como agrupaciones internas y no figuran como IDs del SRS. La leyenda las relaciona con IDs reales, por ejemplo retool-R004 con FR-016, FR-017 y DR-006, pero las líneas citadas de checked_srs.md no son verificables con el texto suministrado. Las flechas carecen de referencias propias y retool-R010 agrupa varios requisitos de seguridad sin justificar dónde se implementa cada control. C-003, C-005, NFR-009 y NFR-019 quedan sin vínculos.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"La nota del servicio de requisitos mezcla gestión del árbol, líneas base, importación, análisis, trazabilidad y seguridad, lo que dificulta localizar cada responsabilidad. La leyenda con rangos y números de línea añade densidad, y «despliegue separado» deja implícito el servidor exigido por C-007. Los paquetes distinguen con claridad la presentación, los servicios locales, el procesamiento y la persistencia. Las etiquetas de las flechas ayudan a seguir los flujos principales.\"}}, \"metrics\": {\"asr_coverage\": 0.2564, \"unsupported_inference_rate\": 0.2857}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"El cliente omite Vue.js (C-003) y el servicio de algoritmos omite NLP, reglas heurísticas, PyTorch y Word2vec (§3, FR-035–FR-038). Faltan el control de concurrencia con espera (C-005), la recuperación automática (NFR-005), el respaldo periódico con tres copias fuera del sitio (NFR-009), los registros persistentes (NFR-019, DR-015) y los objetivos de latencia, persistencia de cargas y consumo de recursos (NFR-001, NFR-006–NFR-008). La vista sí representa los servicios principales, MongoDB, las líneas base inmutables, la importación Word, los cinco análisis y la trazabilidad hacia adelante.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"Las flechas Proyectos → Usuarios y Requisitos → Proyectos fijan consultas directas que AD-005 y FR-019–FR-024 no establecen. NFR-012 y NFR-015 exigen detectar entradas ilegales y conductas maliciosas y proteger la red y las interfaces, pero la vista asigna esas funciones a la pasarela sin evidencia de esa ubicación. La asignación de permisos de desarrolladores y comandos sensibles al servicio de requisitos tampoco se desprende de NFR-016. FR-016, FR-017 y DR-006 sustentan las líneas base inmutables, aunque dejan abierto qué servicio las gestiona. La separación cliente-servidor, los servicios locales, el despliegue separado de algoritmos y MongoDB sí tienen respaldo explícito.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"La vista dirige las operaciones de líneas base al servicio de requisitos, pero no muestra cómo se vincula el archivado inmutable de FR-016 y DR-006 con su gestión como parte del proyecto. La consulta Requisitos → Proyectos introduce una dependencia de autorización en tiempo de ejecución sin aclarar qué ocurre si Proyectos no está disponible. Tampoco se ve dónde se aplica la espera al superar la carga (C-005) ni cómo el flujo de importación Word satisface la persistencia en menos de un segundo (NFR-006). Separar el procesamiento algorítmico en un servidor de mayor capacidad es coherente con AD-003 y C-007.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las etiquetas retool-R001 a retool-R010 funcionan como agrupaciones internas y no figuran como IDs del SRS. La leyenda las relaciona con IDs reales, por ejemplo retool-R004 con FR-016, FR-017 y DR-006, pero las líneas citadas de checked_srs.md no son verificables con el texto suministrado. Las flechas carecen de referencias propias y retool-R010 agrupa varios requisitos de seguridad sin justificar dónde se implementa cada control. C-003, C-005, NFR-009 y NFR-019 quedan sin vínculos.\"\n    },\n    \"readability\": {\n      \"score\": 4,\n      \"reasoning\": \"La nota del servicio de requisitos mezcla gestión del árbol, líneas base, importación, análisis, trazabilidad y seguridad, lo que dificulta localizar cada responsabilidad. La leyenda con rangos y números de línea añade densidad, y «despliegue separado» deja implícito el servidor exigido por C-007. Los paquetes distinguen con claridad la presentación, los servicios locales, el procesamiento y la persistencia. Las etiquetas de las flechas ayudan a seguir los flujos principales.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.2564,\n    \"unsupported_inference_rate\": 0.2857\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"El cliente omite Vue.js (C-003) y el servicio de algoritmos omite NLP, reglas heurísticas, PyTorch y Word2vec (§3, FR-035–FR-038). Faltan el control de concurrencia con espera (C-005), la recuperación automática (NFR-005), el respaldo periódico con tres copias fuera del sitio (NFR-009), los registros persistentes (NFR-019, DR-015) y los objetivos de latencia, persistencia de cargas y consumo de recursos (NFR-001, NFR-006–NFR-008). La vista sí representa los servicios principales, MongoDB, las líneas base inmutables, la importación Word, los cinco análisis y la trazabilidad hacia adelante.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las flechas Proyectos → Usuarios y Requisitos → Proyectos fijan consultas directas que AD-005 y FR-019–FR-024 no establecen. NFR-012 y NFR-015 exigen detectar entradas ilegales y conductas maliciosas y proteger la red y las interfaces, pero la vista asigna esas funciones a la pasarela sin evidencia de esa ubicación. La asignación de permisos de desarrolladores y comandos sensibles al servicio de requisitos tampoco se desprende de NFR-016. FR-016, FR-017 y DR-006 sustentan las líneas base inmutables, aunque dejan abierto qué servicio las gestiona. La separación cliente-servidor, los servicios locales, el despliegue separado de algoritmos y MongoDB sí tienen respaldo explícito.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La vista dirige las operaciones de líneas base al servicio de requisitos, pero no muestra cómo se vincula el archivado inmutable de FR-016 y DR-006 con su gestión como parte del proyecto. La consulta Requisitos → Proyectos introduce una dependencia de autorización en tiempo de ejecución sin aclarar qué ocurre si Proyectos no está disponible. Tampoco se ve dónde se aplica la espera al superar la carga (C-005) ni cómo el flujo de importación Word satisface la persistencia en menos de un segundo (NFR-006). Separar el procesamiento algorítmico en un servidor de mayor capacidad es coherente con AD-003 y C-007.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Las etiquetas retool-R001 a retool-R010 funcionan como agrupaciones internas y no figuran como IDs del SRS. La leyenda las relaciona con IDs reales, por ejemplo retool-R004 con FR-016, FR-017 y DR-006, pero las líneas citadas de checked_srs.md no son verificables con el texto suministrado. Las flechas carecen de referencias propias y retool-R010 agrupa varios requisitos de seguridad sin justificar dónde se implementa cada control. C-003, C-005, NFR-009 y NFR-019 quedan sin vínculos.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"La nota del servicio de requisitos mezcla gestión del árbol, líneas base, importación, análisis, trazabilidad y seguridad, lo que dificulta localizar cada responsabilidad. La leyenda con rangos y números de línea añade densidad, y «despliegue separado» deja implícito el servidor exigido por C-007. Los paquetes distinguen con claridad la presentación, los servicios locales, el procesamiento y la persistencia. Las etiquetas de las flechas ayudan a seguir los flujos principales.\"}}, \"metrics\": {\"asr_coverage\": 0.2564, \"unsupported_inference_rate\": 0.2857}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 10,
+      "l2_covered_requirement_count": 10,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"retool-R001\", \"main_responsibility\": \"Ciclo de vida de las cuentas de usuario, con consulta del perfil y persistencia de los datos de cuenta.\", \"covered\": 1, \"evidence\": [\"Gestiona registro, inicio y cierre de sesión, cambio de\\n    contraseña y consulta del perfil. Persiste las cuentas.\", \"Users --> MongoDB : cuentas y permisos globales\"], \"reason\": \"El servicio de usuarios gestiona las operaciones de cuenta y perfil y está conectado a MongoDB para persistir las cuentas.\"}, {\"req_id\": \"retool-R002\", \"main_responsibility\": \"Administración de usuarios, restablecimiento de contraseñas y gestión de roles y permisos globales.\", \"covered\": 1, \"evidence\": [\"Permite listar, añadir y eliminar usuarios, restablecer\\n    contraseñas y modificar roles y permisos globales.\", \"Gateway --> Users : autenticación, cuentas y administración\"], \"reason\": \"El servicio de usuarios tiene asignadas las operaciones administrativas de cuentas y permisos globales.\"}, {\"req_id\": \"retool-R003\", \"main_responsibility\": \"Gestión de proyectos y membresías con roles y permisos específicos de cada proyecto.\", \"covered\": 1, \"evidence\": [\"Crea, modifica, elimina, consulta y lista proyectos.\\n    Gestiona las relaciones entre proyectos y miembros.\\n    Administra roles y permisos específicos de cada proyecto\", \"Projects --> MongoDB : proyectos, membresías y permisos por proyecto\"], \"reason\": \"El servicio de proyectos gestiona el ciclo de vida del proyecto y sus miembros, con permisos administrados y persistidos por proyecto.\"}, {\"req_id\": \"retool-R004\", \"main_responsibility\": \"Creación y consulta de líneas base versionadas que archivan y congelan los ítems de requisitos vigentes.\", \"covered\": 1, \"evidence\": [\"Crea y consulta líneas base versionadas, archiva los ítems\\n    vigentes y congela los ítems incluidos en cada línea base.\"], \"reason\": \"El servicio de requisitos tiene asignadas la creación y consulta de instantáneas versionadas y la preservación de sus ítems.\"}, {\"req_id\": \"retool-R005\", \"main_responsibility\": \"Ciclo de vida de los ítems de requisitos en un árbol, incluida la consulta de detalles y la protección del ítem raíz.\", \"covered\": 1, \"evidence\": [\"Crea, edita, mueve, elimina y consulta ítems del árbol,\\n    incluida la vista de detalle. Protege el ítem raíz.\"], \"reason\": \"El servicio de requisitos gestiona las operaciones sobre el árbol y sus ítems e identifica al ítem raíz como un elemento protegido.\"}, {\"req_id\": \"retool-R006\", \"main_responsibility\": \"Importación de ítems desde documentos Word mediante carga al servidor, descomposición y notificación de fallos.\", \"covered\": 1, \"evidence\": [\"Recibe documentos Word, solicita su descomposición en ítems\\n    y comunica los fallos de carga o análisis.\", \"Descompone documentos Word en ítems\", \"Requirements --> Algorithms : descomposición y análisis por red\"], \"reason\": \"El servicio de requisitos recibe los documentos y comunica los fallos, mientras que el servicio de algoritmos realiza la descomposición solicitada.\"}, {\"req_id\": \"retool-R007\", \"main_responsibility\": \"Estructuración de requisitos, identificación de requisitos comunes, detección de conflictos y análisis de asociaciones, con persistencia o exposición de resultados según corresponda.\", \"covered\": 1, \"evidence\": [\"estructura requisitos,\\n    identifica requisitos comunes, detecta conflictos y analiza\\n    asociaciones.\", \"Solicita análisis de requisitos, persiste los resultados\\n    estructurados y guarda o expone los demás según corresponda.\"], \"reason\": \"El servicio de algoritmos cubre los cuatro análisis y el servicio de requisitos administra el almacenamiento o la exposición de sus resultados.\"}, {\"req_id\": \"retool-R008\", \"main_responsibility\": \"Almacenamiento y consulta de trazabilidad hacia adelante para código, casos de prueba y personal.\", \"covered\": 1, \"evidence\": [\"Almacena y permite consultar código, casos de prueba\\n    y personal vinculados mediante trazabilidad hacia adelante.\", \"Requirements --> MongoDB : ítems, líneas base, análisis y trazas\"], \"reason\": \"El servicio de requisitos tiene asignados el almacenamiento y la consulta de los tres tipos de datos de trazabilidad.\"}, {\"req_id\": \"retool-R009\", \"main_responsibility\": \"Arquitectura web con frontend separado del backend de microservicios, pasarela y servicios de dominio locales, servicio de algoritmos en un despliegue separado y persistencia CRUD en MongoDB.\", \"covered\": 1, \"evidence\": [\"package \\\"Capa de presentación web\\\" {\", \"package \\\"Capa de servicios · despliegue local\\\" {\", \"Frontend --> Gateway : solicitudes web\", \"Gateway --> Users : autenticación, cuentas y administración\", \"Gateway --> Projects : proyectos y membresías\", \"Gateway --> Requirements : ítems, líneas base, importación,\\\\nanálisis y trazabilidad\", \"asociaciones. Se despliega por separado por rendimiento.\", \"Requirements --> Algorithms : descomposición y análisis por red\", \"database \\\"MongoDB\\\" as MongoDB\", \"Proporciona almacenamiento CRUD para cuentas, proyectos,\"], \"reason\": \"La vista separa la presentación de los servicios locales detrás de una pasarela, muestra el enlace de red al servicio de algoritmos desplegado por separado y asigna el almacenamiento CRUD a MongoDB.\"}, {\"req_id\": \"retool-R010\", \"main_responsibility\": \"Control de los límites de seguridad del sistema, incluidos el acceso web, la privacidad, la detección de abuso, la prevención de inyecciones, la protección de comunicaciones e interfaces y los permisos sensibles.\", \"covered\": 1, \"evidence\": [\"Controla el acceso web y dirige las solicitudes a los servicios.\\n    Protege las interfaces abiertas y las comunicaciones de red.\\n    Detecta entradas ilegales y comportamientos maliciosos.\", \"Protege los datos personales y verifica los permisos\\n    de las operaciones administrativas.\", \"Protege la carga de archivos y las entradas contra inyección.\\n    Verifica permisos de desarrolladores y de comandos sensibles.\"], \"reason\": \"La pasarela controla el acceso web y detecta abusos. Los servicios de usuarios y requisitos tienen responsabilidades de privacidad, protección de entradas y verificación de permisos.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"retool-R001\",\n      \"main_responsibility\": \"Ciclo de vida de las cuentas de usuario, con consulta del perfil y persistencia de los datos de cuenta.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Gestiona registro, inicio y cierre de sesión, cambio de\\n    contraseña y consulta del perfil. Persiste las cuentas.\",\n        \"Users --> MongoDB : cuentas y permisos globales\"\n      ],\n      \"reason\": \"El servicio de usuarios gestiona las operaciones de cuenta y perfil y está conectado a MongoDB para persistir las cuentas.\"\n    },\n    {\n      \"req_id\": \"retool-R002\",\n      \"main_responsibility\": \"Administración de usuarios, restablecimiento de contraseñas y gestión de roles y permisos globales.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite listar, añadir y eliminar usuarios, restablecer\\n    contraseñas y modificar roles y permisos globales.\",\n        \"Gateway --> Users : autenticación, cuentas y administración\"\n      ],\n      \"reason\": \"El servicio de usuarios tiene asignadas las operaciones administrativas de cuentas y permisos globales.\"\n    },\n    {\n      \"req_id\": \"retool-R003\",\n      \"main_responsibility\": \"Gestión de proyectos y membresías con roles y permisos específicos de cada proyecto.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, modifica, elimina, consulta y lista proyectos.\\n    Gestiona las relaciones entre proyectos y miembros.\\n    Administra roles y permisos específicos de cada proyecto\",\n        \"Projects --> MongoDB : proyectos, membresías y permisos por proyecto\"\n      ],\n      \"reason\": \"El servicio de proyectos gestiona el ciclo de vida del proyecto y sus miembros, con permisos administrados y persistidos por proyecto.\"\n    },\n    {\n      \"req_id\": \"retool-R004\",\n      \"main_responsibility\": \"Creación y consulta de líneas base versionadas que archivan y congelan los ítems de requisitos vigentes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea y consulta líneas base versionadas, archiva los ítems\\n    vigentes y congela los ítems incluidos en cada línea base.\"\n      ],\n      \"reason\": \"El servicio de requisitos tiene asignadas la creación y consulta de instantáneas versionadas y la preservación de sus ítems.\"\n    },\n    {\n      \"req_id\": \"retool-R005\",\n      \"main_responsibility\": \"Ciclo de vida de los ítems de requisitos en un árbol, incluida la consulta de detalles y la protección del ítem raíz.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, edita, mueve, elimina y consulta ítems del árbol,\\n    incluida la vista de detalle. Protege el ítem raíz.\"\n      ],\n      \"reason\": \"El servicio de requisitos gestiona las operaciones sobre el árbol y sus ítems e identifica al ítem raíz como un elemento protegido.\"\n    },\n    {\n      \"req_id\": \"retool-R006\",\n      \"main_responsibility\": \"Importación de ítems desde documentos Word mediante carga al servidor, descomposición y notificación de fallos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recibe documentos Word, solicita su descomposición en ítems\\n    y comunica los fallos de carga o análisis.\",\n        \"Descompone documentos Word en ítems\",\n        \"Requirements --> Algorithms : descomposición y análisis por red\"\n      ],\n      \"reason\": \"El servicio de requisitos recibe los documentos y comunica los fallos, mientras que el servicio de algoritmos realiza la descomposición solicitada.\"\n    },\n    {\n      \"req_id\": \"retool-R007\",\n      \"main_responsibility\": \"Estructuración de requisitos, identificación de requisitos comunes, detección de conflictos y análisis de asociaciones, con persistencia o exposición de resultados según corresponda.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"estructura requisitos,\\n    identifica requisitos comunes, detecta conflictos y analiza\\n    asociaciones.\",\n        \"Solicita análisis de requisitos, persiste los resultados\\n    estructurados y guarda o expone los demás según corresponda.\"\n      ],\n      \"reason\": \"El servicio de algoritmos cubre los cuatro análisis y el servicio de requisitos administra el almacenamiento o la exposición de sus resultados.\"\n    },\n    {\n      \"req_id\": \"retool-R008\",\n      \"main_responsibility\": \"Almacenamiento y consulta de trazabilidad hacia adelante para código, casos de prueba y personal.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Almacena y permite consultar código, casos de prueba\\n    y personal vinculados mediante trazabilidad hacia adelante.\",\n        \"Requirements --> MongoDB : ítems, líneas base, análisis y trazas\"\n      ],\n      \"reason\": \"El servicio de requisitos tiene asignados el almacenamiento y la consulta de los tres tipos de datos de trazabilidad.\"\n    },\n    {\n      \"req_id\": \"retool-R009\",\n      \"main_responsibility\": \"Arquitectura web con frontend separado del backend de microservicios, pasarela y servicios de dominio locales, servicio de algoritmos en un despliegue separado y persistencia CRUD en MongoDB.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"package \\\"Capa de presentación web\\\" {\",\n        \"package \\\"Capa de servicios · despliegue local\\\" {\",\n        \"Frontend --> Gateway : solicitudes web\",\n        \"Gateway --> Users : autenticación, cuentas y administración\",\n        \"Gateway --> Projects : proyectos y membresías\",\n        \"Gateway --> Requirements : ítems, líneas base, importación,\\\\nanálisis y trazabilidad\",\n        \"asociaciones. Se despliega por separado por rendimiento.\",\n        \"Requirements --> Algorithms : descomposición y análisis por red\",\n        \"database \\\"MongoDB\\\" as MongoDB\",\n        \"Proporciona almacenamiento CRUD para cuentas, proyectos,\"\n      ],\n      \"reason\": \"La vista separa la presentación de los servicios locales detrás de una pasarela, muestra el enlace de red al servicio de algoritmos desplegado por separado y asigna el almacenamiento CRUD a MongoDB.\"\n    },\n    {\n      \"req_id\": \"retool-R010\",\n      \"main_responsibility\": \"Control de los límites de seguridad del sistema, incluidos el acceso web, la privacidad, la detección de abuso, la prevención de inyecciones, la protección de comunicaciones e interfaces y los permisos sensibles.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Controla el acceso web y dirige las solicitudes a los servicios.\\n    Protege las interfaces abiertas y las comunicaciones de red.\\n    Detecta entradas ilegales y comportamientos maliciosos.\",\n        \"Protege los datos personales y verifica los permisos\\n    de las operaciones administrativas.\",\n        \"Protege la carga de archivos y las entradas contra inyección.\\n    Verifica permisos de desarrolladores y de comandos sensibles.\"\n      ],\n      \"reason\": \"La pasarela controla el acceso web y detecta abusos. Los servicios de usuarios y requisitos tienen responsabilidades de privacidad, protección de entradas y verificación de permisos.\"\n    }\n  ]\n}",
+      "l2_input_signature": "5527b9b0581890e14403c3c64df2ffaf5a5485d9aa4b3730a5fad3d5a43ebaf3",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

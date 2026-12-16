@@ -1,0 +1,183 @@
+@startuml
+title Plataforma académica — Vista inicial de componentes
+skinparam componentStyle rectangle
+
+package "Capa de aplicación" {
+  component "Cuentas y perfiles académicos" as Cuentas
+  note right of Cuentas
+    Registra cuentas con datos personales básicos e inicia sesión con credenciales.
+    Gestiona solicitudes de certificación y concede el rol de investigador
+    tras la aprobación administrativa. Permite editar alias, correo y afiliación.
+    Muestra información básica, logros y redes de colaboración.
+    Requisitos: asp-R001, asp-R008
+  end note
+
+  component "Búsqueda y descubrimiento" as Busqueda
+  note right of Busqueda
+    Ofrece búsqueda por palabras clave, disciplinas, instituciones y autores,
+    así como búsqueda conversacional en lenguaje natural y de varios turnos.
+    Filtra resultados y los ordena por relevancia, citas o fecha de publicación.
+    Presenta resultados multilingües y personaliza la presentación de literatura.
+    Requisitos: asp-R002, asp-R007, asp-R008
+  end note
+
+  component "Interacción académica" as Interaccion
+  note right of Interaccion
+    Gestiona comentarios en páginas de logros y los publica tras su aprobación.
+    Permite a usuarios e investigadores preguntar a autores en fichas de literatura,
+    seguir investigadores, colaborar en anotaciones y compartir informes de análisis.
+    Habilita mensajería privada punto a punto cuando ambas partes
+    superan la verificación de identidad y usa un canal cifrado.
+    Requisitos: asp-R003, asp-R008
+  end note
+
+  component "Gestión de logros académicos" as Logros
+  note right of Logros
+    Mantiene la clasificación dinámica y multinivel de campos académicos.
+    Verifica el vínculo entre la identidad del solicitante y el logro,
+    y vincula los logros confirmados al perfil del investigador.
+    Tramita apelaciones con revisión preliminar del sistema,
+    revisión experta y decisión final de la administración.
+    Requisitos: asp-R004, asp-R008
+  end note
+
+  component "Gestión de instituciones" as Instituciones
+  note right of Instituciones
+    Tramita solicitudes de ingreso y creación de instituciones,
+    con revisión por administradores institucionales o del sistema.
+    Gestiona el árbol dinámico de universidades, institutos y laboratorios.
+    Requisito: asp-R005
+  end note
+
+  component "Integridad académica" as Integridad
+  note right of Integridad
+    Ofrece comprobación de plagio en borradores y filtrado por listas negras.
+    Requisito: asp-R010
+  end note
+}
+
+package "Capa de soporte" {
+  component "Identidad y control de acceso" as Acceso
+  note right of Acceso
+    Autentica cuentas, aplica permisos según el rol y verifica identidades.
+    Exige autorización del administrador institucional para consultar logros
+    inéditos y aplaza tres meses la divulgación de información sensible,
+    como las clasificaciones de influencia.
+    Requisitos: asp-R001, asp-R003, asp-R004, asp-R005, asp-R008
+  end note
+
+  component "Recuperación semántica y traducción" as Recuperacion
+  note right of Recuperacion
+    Recupera literatura por las dimensiones de búsqueda y conserva
+    el contexto de la conversación. Corrige errores semánticos,
+    relaciona términos entre idiomas y admite traducción y resultados
+    en chino, inglés, japonés y alemán.
+    Requisito: asp-R002
+  end note
+
+  component "Personalización y diversidad" as Personalizacion
+  note right of Personalizacion
+    Recomienda contenido y adapta la presentación de literatura según
+    el perfil del usuario. Ante búsquedas repetidas en un mismo campo,
+    aplica reglas de diversidad y recomienda investigadores prometedores
+    de otras disciplinas.
+    Requisito: asp-R007
+  end note
+
+  component "Análisis académico" as Analisis
+  note right of Analisis
+    Genera periódicamente informes sobre temas de investigación emergentes
+    y perfiles de influencia a partir de los datos académicos recopilados.
+    Requisito: asp-R006
+  end note
+
+  component "Detección de mala conducta" as Deteccion
+  note right of Deteccion
+    Ejecuta la detección de plagio en borradores y consulta las listas negras.
+    Requisito: asp-R010
+  end note
+}
+
+package "Capa de infraestructura" {
+  component "Adquisición y sincronización" as Adquisicion
+  note right of Adquisicion
+    Recopila periódicamente perfiles de investigadores y literatura de bases
+    públicas mediante rastreadores web y API. Estandariza, deduplica
+    y estructura los datos. Sincroniza a diario los cambios en los logros.
+    Requisito: asp-R006
+  end note
+
+  component "Procesamiento subyacente" as Procesamiento
+  note right of Procesamiento
+    Proporciona capacidad de cómputo a los servicios académicos
+    y al procesamiento de los datos adquiridos.
+    Requisito: asp-R011
+  end note
+
+  component "Persistencia híbrida y respaldos" as Persistencia
+  note right of Persistencia
+    Almacena datos relacionales y no estructurados, incluidas las fichas
+    de literatura y los registros de comportamiento de usuarios.
+    Mantiene respaldos completos diarios e incrementales horarios
+    con una retención de 30 días.
+    Requisitos: asp-R008, asp-R009
+  end note
+
+  component "Protección criptográfica" as Criptografia
+  note right of Criptografia
+    Provee un canal cifrado para mensajería privada y cifra con AES-256
+    los datos sensibles de usuarios y logros académicos.
+    Requisito: asp-R008
+  end note
+}
+
+component "Bases de datos públicas" as Fuentes <<externo>>
+note right of Fuentes
+  Proporcionan perfiles de investigadores y literatura para la recopilación.
+  Requisito: asp-R006
+end note
+
+Cuentas --> Acceso : autentica y aplica permisos
+Cuentas --> Persistencia : consulta y actualiza perfiles
+Busqueda --> Acceso : controla la visibilidad de resultados
+Busqueda --> Recuperacion : solicita recuperación y traducción
+Busqueda --> Personalizacion : solicita recomendaciones
+Interaccion --> Acceso : verifica identidades y permisos de divulgación
+Interaccion --> Analisis : consulta informes para compartir
+Interaccion --> Persistencia : guarda interacciones
+Interaccion --> Criptografia : usa el canal cifrado
+Logros --> Acceso : verifica identidad y autorización sobre logros
+Logros --> Persistencia : guarda clasificaciones, reclamaciones y apelaciones
+Instituciones --> Acceso : comprueba permisos de revisión
+Instituciones --> Persistencia : guarda solicitudes y jerarquía institucional
+Integridad --> Deteccion : solicita comprobaciones
+
+Acceso --> Persistencia : consulta cuentas, roles y autorizaciones
+Recuperacion --> Persistencia : consulta literatura
+Recuperacion --> Procesamiento : ejecuta búsqueda semántica y traducción
+Personalizacion --> Persistencia : consulta perfiles y registros de comportamiento
+Analisis --> Persistencia : lee datos académicos y guarda informes y perfiles
+Analisis --> Procesamiento : ejecuta análisis periódicos
+Deteccion --> Procesamiento : procesa comprobaciones de plagio
+Deteccion --> Persistencia : consulta listas negras
+
+Adquisicion --> Fuentes : recopila mediante rastreadores y API
+Adquisicion --> Procesamiento : acondiciona los datos recopilados
+Adquisicion --> Persistencia : incorpora datos y actualizaciones
+Persistencia --> Criptografia : cifra datos sensibles con AES-256
+
+legend bottom
+  |= Requisito |= Referencias del catálogo (archivo y líneas) |
+  | asp-R001 | asp_E.md 12, 13, 17 / asp_C.md 23, 25 |
+  | asp-R002 | asp_E.md 6, 15, 16 / asp_C.md 29, 82, 87, 92 |
+  | asp-R003 | asp_E.md 8, 18 / asp_C.md 13, 37, 39 |
+  | asp-R004 | asp_E.md 6, 14, 48 / asp_C.md 72, 87 |
+  | asp-R005 | asp_C.md 45, 75 |
+  | asp-R006 | asp_C.md 9, 62, 96 |
+  | asp-R007 | asp_C.md 15, 33, 92 |
+  | asp-R008 | asp_C.md 67 / asp_E.md 19, 29 |
+  | asp-R009 | asp_C.md 70, 77, 99 |
+  | asp-R010 | asp_C.md 94 |
+  | asp-R011 (separación en capas) | asp_C.md 87, 90, 99 |
+endlegend
+@enduml

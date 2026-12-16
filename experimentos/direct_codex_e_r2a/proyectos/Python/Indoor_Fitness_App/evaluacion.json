@@ -1,0 +1,528 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_0d1gmik9/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.7588569720001033
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_0d1gmik9/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.2270024150002428,
+    "artifact_sha256": "c5b6f933b466c2bad0aaf14b9d73ab81a4cb6eb4a3d15fc91ba93f12215a7618",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/Indoor_Fitness_App/svg/Python_Indoor_Fitness_App_2026-12-16_02-14-26_226789.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 25,
+      "l1_predicted_node_count": 12,
+      "l1_reference_edge_count": 5,
+      "l1_predicted_edge_count": 19,
+      "l1_node_coverage": 0.16,
+      "l1_gen_precision": 0.583333,
+      "l1_edge_precision": 0.0,
+      "l1_edge_recall": 0.0,
+      "l1_edge_f1": 0.0,
+      "l1_boundary_accuracy": 0.75,
+      "l1_matched_group_count": 4,
+      "l1_structural_similarity": 20.3125,
+      "l1_structural_discrepancy": 51,
+      "l1_structural_denominator": 64,
+      "l1_unmatched_reference_node_count": 20,
+      "l1_unmatched_predicted_node_count": 7,
+      "l1_matched_node_count": 5,
+      "l1_layer_disagreement_count": 1,
+      "l1_unmatched_reference_edge_count": 5,
+      "l1_unmatched_predicted_edge_count": 18,
+      "l1_comparable_reference_edge_count": 5,
+      "l1_comparable_predicted_edge_count": 18,
+      "l1_covered_reference_edge_count": 0,
+      "l1_supported_predicted_edge_count": 0,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 1,
+      "l1_reference_grouping_node_count": 4,
+      "l1_reference_container_edge_count": 5,
+      "l1_reference_undirected_edge_count": 6,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 5,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 29,
+      "l1_reference_unanchored_edge_count": 4,
+      "l1_reference_included_container_edge_count": 5,
+      "l1_predicted_graph_node_count": 17,
+      "l1_predicted_unanchored_edge_count": 16,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.083333
+    },
+    "edge_audit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "reference_edges": [
+        [
+          "Global::Client / Platforms",
+          "Global::Native Modules"
+        ],
+        [
+          "Global::Native Modules",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "Global::Native Modules",
+          "React Native Framework::Native Module Bridge"
+        ],
+        [
+          "Global::React Native Framework",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "React Native Framework::Native Module Bridge",
+          "Global::Native Modules"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Entrenamiento e integraciones móviles::Captura de vídeo",
+          "Dispositivos::Cámara móvil"
+        ],
+        [
+          "Entrenamiento e integraciones móviles::Evaluación de postura",
+          "Entrenamiento e integraciones móviles::Captura de vídeo"
+        ],
+        [
+          "Entrenamiento e integraciones móviles::Transmisión en red local",
+          "Dispositivos::Receptor Android en la LAN"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Transmisión en red local"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Planificación de entrenamiento"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Resúmenes e informes (servidor)"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Servicios de aplicación::Identidad y autorización"
+        ]
+      ],
+      "covered_reference_edges": [],
+      "supported_predicted_edges": [],
+      "unmatched_reference_edges": [
+        [
+          "Global::Client / Platforms",
+          "Global::Native Modules"
+        ],
+        [
+          "Global::Native Modules",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "Global::Native Modules",
+          "React Native Framework::Native Module Bridge"
+        ],
+        [
+          "Global::React Native Framework",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "React Native Framework::Native Module Bridge",
+          "Global::Native Modules"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Entrenamiento e integraciones móviles::Captura de vídeo",
+          "Dispositivos::Cámara móvil"
+        ],
+        [
+          "Entrenamiento e integraciones móviles::Evaluación de postura",
+          "Entrenamiento e integraciones móviles::Captura de vídeo"
+        ],
+        [
+          "Entrenamiento e integraciones móviles::Transmisión en red local",
+          "Dispositivos::Receptor Android en la LAN"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Transmisión en red local"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Planificación de entrenamiento"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Resúmenes e informes (servidor)"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Servicios de aplicación::Identidad y autorización"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [
+        [
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ]
+      ],
+      "reference_witnesses": [],
+      "predicted_witnesses": [],
+      "reference_endpoint_anchors": {
+        "Client / Platforms::Android OS": [
+          0
+        ],
+        "Client / Platforms::Desktop PC": [],
+        "Client / Platforms::Mobile Device": [],
+        "Client / Platforms::Smart Watch / Wearables": [],
+        "Client / Platforms::Web Browser": [],
+        "Client / Platforms::iOS / Apple": [],
+        "Global::Client / Platforms": [
+          0
+        ],
+        "Global::Infrastructure & Support": [],
+        "Global::Native Modules": [
+          1,
+          2,
+          3
+        ],
+        "Global::React Native Framework": [],
+        "Infrastructure & Support::Data Exchange": [],
+        "Infrastructure & Support::Performance Optimization": [],
+        "Infrastructure & Support::Stability Construction": [],
+        "Native Modules::Camera Call": [
+          1
+        ],
+        "Native Modules::Data Processing": [
+          2
+        ],
+        "Native Modules::GPU Computing": [],
+        "Native Modules::Linear Algebra Library": [],
+        "Native Modules::Model Loading / TensorFlow": [],
+        "Native Modules::Permission Requests": [],
+        "Native Modules::Screen Recording": [
+          3
+        ],
+        "Native Modules::Socket Communication": [
+          3
+        ],
+        "Native Modules::Voice Library Call": [],
+        "React Native Framework::Data Caching": [],
+        "React Native Framework::Data Interception": [],
+        "React Native Framework::End-to-End Communication": [],
+        "React Native Framework::Interface Packaging": [],
+        "React Native Framework::Native Module Bridge": [],
+        "React Native Framework::Redux State Management": [],
+        "React Native Framework::Server Access": []
+      },
+      "predicted_endpoint_anchors": {
+        "Acceso a datos::Acceso protegido a datos de usuario": [],
+        "Dispositivos::Cámara móvil": [],
+        "Dispositivos::Receptor Android en la LAN": [
+          0
+        ],
+        "Entrenamiento e integraciones móviles::Captura de vídeo": [
+          1
+        ],
+        "Entrenamiento e integraciones móviles::Evaluación de postura": [
+          2
+        ],
+        "Entrenamiento e integraciones móviles::Seguimiento de sesión": [
+          2
+        ],
+        "Entrenamiento e integraciones móviles::Transmisión en red local": [
+          3
+        ],
+        "Global::Acceso a datos": [],
+        "Global::Dispositivos": [
+          0
+        ],
+        "Global::Entrenamiento e integraciones móviles": [
+          1,
+          2,
+          3
+        ],
+        "Global::Presentación móvil": [],
+        "Global::Servicios de aplicación": [],
+        "Presentación móvil::Interfaz de la app": [],
+        "Servicios de aplicación::Historial y gestión personal": [],
+        "Servicios de aplicación::Identidad y autorización": [],
+        "Servicios de aplicación::Planificación de entrenamiento": [],
+        "Servicios de aplicación::Resúmenes e informes (servidor)": []
+      },
+      "reference_unanchored_edges": [
+        [
+          "Global::Native Modules",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "Global::Native Modules",
+          "React Native Framework::Native Module Bridge"
+        ],
+        [
+          "Global::React Native Framework",
+          "Global::Infrastructure & Support"
+        ],
+        [
+          "React Native Framework::Native Module Bridge",
+          "Global::Native Modules"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Entrenamiento e integraciones móviles::Captura de vídeo",
+          "Dispositivos::Cámara móvil"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Entrenamiento e integraciones móviles::Transmisión en red local"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Planificación de entrenamiento"
+        ],
+        [
+          "Presentación móvil::Interfaz de la app",
+          "Servicios de aplicación::Resúmenes e informes (servidor)"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Historial y gestión personal",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Evaluación de postura"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Historial y gestión personal"
+        ],
+        [
+          "Servicios de aplicación::Planificación de entrenamiento",
+          "Servicios de aplicación::Identidad y autorización"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Acceso a datos::Acceso protegido a datos de usuario"
+        ],
+        [
+          "Servicios de aplicación::Resúmenes e informes (servidor)",
+          "Servicios de aplicación::Identidad y autorización"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/Indoor_Fitness_App/evidencias/l1-2bd927dc557d8dd8fca81d538d0e23b597ac6e42b5da4c83ee1d3603acff6fda.json",
+    "alignment_provenance": {
+      "fingerprint": "2526570a761c9c53b51d1b723c465bf4a85beafab7b55001debcdaf65312629c",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "841e0cbb2edff0941c90f6cf221862ae88fccae4b73781809c0227fdc4c75d40"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/Indoor_Fitness_App/evidencias/l2-1added8993eb0b3a9608bbf2fde6182e0edc4da51c615453a6eb28b5c4454d98.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "La vista omite la participación del servidor en la recomendación de planes (AD-003), el acceso desde Evaluación de postura a los movimientos estándar (DR-001) y los entornos de despliegue de C-003 a C-007, salvo el receptor Android. Tampoco muestra la captura a 30 fps (C-001), los umbrales de precisión y robustez de postura (NFR-002 a NFR-007), los límites de recomendación e informes (NFR-008 y NFR-009) ni los dos presupuestos de latencia de casting (NFR-010 y NFR-011). Faltan controles concretos de seguridad, interfaces de intercambio y una representación de la persistencia de planes y registros (NFR-012 a NFR-014, DR-005 y DR-007). Los componentes sí cubren las funciones principales de captura, evaluación, seguimiento, planificación, generación de pósteres e informes, gestión personal, identidad y casting. Para la cobertura ASR se evaluaron 22 elementos con crédito completo, medio o cero según lo representado. C-002 y FR-013 reciben crédito completo. NFR-004, NFR-010 a NFR-014, C-007 y AD-003 reciben medio crédito por mostrar, respectivamente, evaluación en tiempo real, flujo de casting, gestión de comandos, protección de datos, un límite de acceso SQL, modularidad, receptor Android y procesamiento de materiales en servidor, con detalles o partes del alcance ausentes. NFR-002, NFR-003, NFR-005 a NFR-009, NFR-011 recibe solo el medio crédito indicado, y C-001 y C-003 a C-006 carecen de representación suficiente.",
+      "l2_faithfulness_score": 4,
+      "l2_faithfulness_reasoning": "Planes consulta Historial para obtener datos personales y preferencias, aunque FR-007 y FR-008 describen objetivos, condición física, restricciones y resultados de entrenamiento sin establecer esa dependencia ni el uso de preferencias para recomendar. Acceso protegido a datos de usuario concentra la responsabilidad contra fugas, aunque NFR-012 también exige controles de portapapeles, arrastre, capturas de pantalla y memoria que alcanzan otros límites. Estas dos inferencias materiales se cuentan sobre 31 unidades arquitectónicas, compuestas por 12 componentes y 19 relaciones. La ubicación del procesamiento de materiales en el servidor, la cámara móvil y el receptor Android en la misma LAN tienen respaldo en AD-003, FR-003 y FR-014 a FR-015. La vista deja abiertos el producto de base de datos y el protocolo de comunicación.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "Planes depende directamente de Evaluación de postura y Seguimiento de sesión, ambos agrupados en el móvil, pero su propia ubicación de ejecución y el intercambio con el servidor de AD-003 quedan indeterminados. Informes accede a materiales a través de Datos sin mostrar cómo llegan allí las imágenes, el estado y la evaluación que requieren FR-009, FR-010 y DR-006. La única relación con el receptor agrupa descubrimiento, conexión y vídeo, y deja sin dirección explícita el intercambio de comandos cuyo tiempo de respuesta exige NFR-011. La separación entre captura, evaluación y seguimiento, junto con un componente de identidad y autorización, sí asigna responsabilidades coherentes con FR-003, FR-004, FR-006 y FR-013.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Las relaciones carecen de referencias propias, incluida Planes → Historial, cuyo uso de preferencias no se desprende de FR-007 ni FR-008. Las etiquetas Indoor_Fitness_App-R001 a R008 son agrupaciones internas que la leyenda vincula a IDs existentes del SRS, pero su granularidad dificulta comprobar afirmaciones concretas. R002 agrupa seis requisitos de calidad de postura cuyos criterios apenas se representan. R007 reúne protección contra fugas e inyección SQL bajo un único componente sin asociar cada control con su límite correspondiente. Las líneas atribuidas a checked_srs.md no se pueden verificar con el extracto proporcionado. Algunos vínculos son claros, como R006 con FR-013 y R008 con C-002, FR-014 y FR-015.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Las notas extensas y la leyenda con largas listas de líneas obligan a alternar entre componentes y referencias para auditar la vista. La agrupación Servicios de aplicación no aclara qué responsabilidades cruzan el límite móvil-servidor, aunque Informes sí lleva una etiqueta de servidor. La relación única con el receptor y la expresión «capacidad de respuesta requerida» dificultan distinguir el trayecto del vídeo de los comandos y sus latencias. Los nombres de los componentes y los paquetes permiten seguir las funciones principales.",
+      "l2_asr_coverage": 0.2727,
+      "l2_unsupported_inference_rate": 0.0645,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"La vista omite la participación del servidor en la recomendación de planes (AD-003), el acceso desde Evaluación de postura a los movimientos estándar (DR-001) y los entornos de despliegue de C-003 a C-007, salvo el receptor Android. Tampoco muestra la captura a 30 fps (C-001), los umbrales de precisión y robustez de postura (NFR-002 a NFR-007), los límites de recomendación e informes (NFR-008 y NFR-009) ni los dos presupuestos de latencia de casting (NFR-010 y NFR-011). Faltan controles concretos de seguridad, interfaces de intercambio y una representación de la persistencia de planes y registros (NFR-012 a NFR-014, DR-005 y DR-007). Los componentes sí cubren las funciones principales de captura, evaluación, seguimiento, planificación, generación de pósteres e informes, gestión personal, identidad y casting. Para la cobertura ASR se evaluaron 22 elementos con crédito completo, medio o cero según lo representado. C-002 y FR-013 reciben crédito completo. NFR-004, NFR-010 a NFR-014, C-007 y AD-003 reciben medio crédito por mostrar, respectivamente, evaluación en tiempo real, flujo de casting, gestión de comandos, protección de datos, un límite de acceso SQL, modularidad, receptor Android y procesamiento de materiales en servidor, con detalles o partes del alcance ausentes. NFR-002, NFR-003, NFR-005 a NFR-009, NFR-011 recibe solo el medio crédito indicado, y C-001 y C-003 a C-006 carecen de representación suficiente.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"Planes consulta Historial para obtener datos personales y preferencias, aunque FR-007 y FR-008 describen objetivos, condición física, restricciones y resultados de entrenamiento sin establecer esa dependencia ni el uso de preferencias para recomendar. Acceso protegido a datos de usuario concentra la responsabilidad contra fugas, aunque NFR-012 también exige controles de portapapeles, arrastre, capturas de pantalla y memoria que alcanzan otros límites. Estas dos inferencias materiales se cuentan sobre 31 unidades arquitectónicas, compuestas por 12 componentes y 19 relaciones. La ubicación del procesamiento de materiales en el servidor, la cámara móvil y el receptor Android en la misma LAN tienen respaldo en AD-003, FR-003 y FR-014 a FR-015. La vista deja abiertos el producto de base de datos y el protocolo de comunicación.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Planes depende directamente de Evaluación de postura y Seguimiento de sesión, ambos agrupados en el móvil, pero su propia ubicación de ejecución y el intercambio con el servidor de AD-003 quedan indeterminados. Informes accede a materiales a través de Datos sin mostrar cómo llegan allí las imágenes, el estado y la evaluación que requieren FR-009, FR-010 y DR-006. La única relación con el receptor agrupa descubrimiento, conexión y vídeo, y deja sin dirección explícita el intercambio de comandos cuyo tiempo de respuesta exige NFR-011. La separación entre captura, evaluación y seguimiento, junto con un componente de identidad y autorización, sí asigna responsabilidades coherentes con FR-003, FR-004, FR-006 y FR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Las relaciones carecen de referencias propias, incluida Planes → Historial, cuyo uso de preferencias no se desprende de FR-007 ni FR-008. Las etiquetas Indoor_Fitness_App-R001 a R008 son agrupaciones internas que la leyenda vincula a IDs existentes del SRS, pero su granularidad dificulta comprobar afirmaciones concretas. R002 agrupa seis requisitos de calidad de postura cuyos criterios apenas se representan. R007 reúne protección contra fugas e inyección SQL bajo un único componente sin asociar cada control con su límite correspondiente. Las líneas atribuidas a checked_srs.md no se pueden verificar con el extracto proporcionado. Algunos vínculos son claros, como R006 con FR-013 y R008 con C-002, FR-014 y FR-015.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas extensas y la leyenda con largas listas de líneas obligan a alternar entre componentes y referencias para auditar la vista. La agrupación Servicios de aplicación no aclara qué responsabilidades cruzan el límite móvil-servidor, aunque Informes sí lleva una etiqueta de servidor. La relación única con el receptor y la expresión «capacidad de respuesta requerida» dificultan distinguir el trayecto del vídeo de los comandos y sus latencias. Los nombres de los componentes y los paquetes permiten seguir las funciones principales.\"}}, \"metrics\": {\"asr_coverage\": 0.2727, \"unsupported_inference_rate\": 0.0645}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"La vista omite la participación del servidor en la recomendación de planes (AD-003), el acceso desde Evaluación de postura a los movimientos estándar (DR-001) y los entornos de despliegue de C-003 a C-007, salvo el receptor Android. Tampoco muestra la captura a 30 fps (C-001), los umbrales de precisión y robustez de postura (NFR-002 a NFR-007), los límites de recomendación e informes (NFR-008 y NFR-009) ni los dos presupuestos de latencia de casting (NFR-010 y NFR-011). Faltan controles concretos de seguridad, interfaces de intercambio y una representación de la persistencia de planes y registros (NFR-012 a NFR-014, DR-005 y DR-007). Los componentes sí cubren las funciones principales de captura, evaluación, seguimiento, planificación, generación de pósteres e informes, gestión personal, identidad y casting. Para la cobertura ASR se evaluaron 22 elementos con crédito completo, medio o cero según lo representado. C-002 y FR-013 reciben crédito completo. NFR-004, NFR-010 a NFR-014, C-007 y AD-003 reciben medio crédito por mostrar, respectivamente, evaluación en tiempo real, flujo de casting, gestión de comandos, protección de datos, un límite de acceso SQL, modularidad, receptor Android y procesamiento de materiales en servidor, con detalles o partes del alcance ausentes. NFR-002, NFR-003, NFR-005 a NFR-009, NFR-011 recibe solo el medio crédito indicado, y C-001 y C-003 a C-006 carecen de representación suficiente.\"\n    },\n    \"faithfulness\": {\n      \"score\": 4,\n      \"reasoning\": \"Planes consulta Historial para obtener datos personales y preferencias, aunque FR-007 y FR-008 describen objetivos, condición física, restricciones y resultados de entrenamiento sin establecer esa dependencia ni el uso de preferencias para recomendar. Acceso protegido a datos de usuario concentra la responsabilidad contra fugas, aunque NFR-012 también exige controles de portapapeles, arrastre, capturas de pantalla y memoria que alcanzan otros límites. Estas dos inferencias materiales se cuentan sobre 31 unidades arquitectónicas, compuestas por 12 componentes y 19 relaciones. La ubicación del procesamiento de materiales en el servidor, la cámara móvil y el receptor Android en la misma LAN tienen respaldo en AD-003, FR-003 y FR-014 a FR-015. La vista deja abiertos el producto de base de datos y el protocolo de comunicación.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"Planes depende directamente de Evaluación de postura y Seguimiento de sesión, ambos agrupados en el móvil, pero su propia ubicación de ejecución y el intercambio con el servidor de AD-003 quedan indeterminados. Informes accede a materiales a través de Datos sin mostrar cómo llegan allí las imágenes, el estado y la evaluación que requieren FR-009, FR-010 y DR-006. La única relación con el receptor agrupa descubrimiento, conexión y vídeo, y deja sin dirección explícita el intercambio de comandos cuyo tiempo de respuesta exige NFR-011. La separación entre captura, evaluación y seguimiento, junto con un componente de identidad y autorización, sí asigna responsabilidades coherentes con FR-003, FR-004, FR-006 y FR-013.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las relaciones carecen de referencias propias, incluida Planes → Historial, cuyo uso de preferencias no se desprende de FR-007 ni FR-008. Las etiquetas Indoor_Fitness_App-R001 a R008 son agrupaciones internas que la leyenda vincula a IDs existentes del SRS, pero su granularidad dificulta comprobar afirmaciones concretas. R002 agrupa seis requisitos de calidad de postura cuyos criterios apenas se representan. R007 reúne protección contra fugas e inyección SQL bajo un único componente sin asociar cada control con su límite correspondiente. Las líneas atribuidas a checked_srs.md no se pueden verificar con el extracto proporcionado. Algunos vínculos son claros, como R006 con FR-013 y R008 con C-002, FR-014 y FR-015.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las notas extensas y la leyenda con largas listas de líneas obligan a alternar entre componentes y referencias para auditar la vista. La agrupación Servicios de aplicación no aclara qué responsabilidades cruzan el límite móvil-servidor, aunque Informes sí lleva una etiqueta de servidor. La relación única con el receptor y la expresión «capacidad de respuesta requerida» dificultan distinguir el trayecto del vídeo de los comandos y sus latencias. Los nombres de los componentes y los paquetes permiten seguir las funciones principales.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.2727,\n    \"unsupported_inference_rate\": 0.0645\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"La vista omite la participación del servidor en la recomendación de planes (AD-003), el acceso desde Evaluación de postura a los movimientos estándar (DR-001) y los entornos de despliegue de C-003 a C-007, salvo el receptor Android. Tampoco muestra la captura a 30 fps (C-001), los umbrales de precisión y robustez de postura (NFR-002 a NFR-007), los límites de recomendación e informes (NFR-008 y NFR-009) ni los dos presupuestos de latencia de casting (NFR-010 y NFR-011). Faltan controles concretos de seguridad, interfaces de intercambio y una representación de la persistencia de planes y registros (NFR-012 a NFR-014, DR-005 y DR-007). Los componentes sí cubren las funciones principales de captura, evaluación, seguimiento, planificación, generación de pósteres e informes, gestión personal, identidad y casting. Para la cobertura ASR se evaluaron 22 elementos con crédito completo, medio o cero según lo representado. C-002 y FR-013 reciben crédito completo. NFR-004, NFR-010 a NFR-014, C-007 y AD-003 reciben medio crédito por mostrar, respectivamente, evaluación en tiempo real, flujo de casting, gestión de comandos, protección de datos, un límite de acceso SQL, modularidad, receptor Android y procesamiento de materiales en servidor, con detalles o partes del alcance ausentes. NFR-002, NFR-003, NFR-005 a NFR-009, NFR-011 recibe solo el medio crédito indicado, y C-001 y C-003 a C-006 carecen de representación suficiente.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"Planes consulta Historial para obtener datos personales y preferencias, aunque FR-007 y FR-008 describen objetivos, condición física, restricciones y resultados de entrenamiento sin establecer esa dependencia ni el uso de preferencias para recomendar. Acceso protegido a datos de usuario concentra la responsabilidad contra fugas, aunque NFR-012 también exige controles de portapapeles, arrastre, capturas de pantalla y memoria que alcanzan otros límites. Estas dos inferencias materiales se cuentan sobre 31 unidades arquitectónicas, compuestas por 12 componentes y 19 relaciones. La ubicación del procesamiento de materiales en el servidor, la cámara móvil y el receptor Android en la misma LAN tienen respaldo en AD-003, FR-003 y FR-014 a FR-015. La vista deja abiertos el producto de base de datos y el protocolo de comunicación.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Planes depende directamente de Evaluación de postura y Seguimiento de sesión, ambos agrupados en el móvil, pero su propia ubicación de ejecución y el intercambio con el servidor de AD-003 quedan indeterminados. Informes accede a materiales a través de Datos sin mostrar cómo llegan allí las imágenes, el estado y la evaluación que requieren FR-009, FR-010 y DR-006. La única relación con el receptor agrupa descubrimiento, conexión y vídeo, y deja sin dirección explícita el intercambio de comandos cuyo tiempo de respuesta exige NFR-011. La separación entre captura, evaluación y seguimiento, junto con un componente de identidad y autorización, sí asigna responsabilidades coherentes con FR-003, FR-004, FR-006 y FR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Las relaciones carecen de referencias propias, incluida Planes → Historial, cuyo uso de preferencias no se desprende de FR-007 ni FR-008. Las etiquetas Indoor_Fitness_App-R001 a R008 son agrupaciones internas que la leyenda vincula a IDs existentes del SRS, pero su granularidad dificulta comprobar afirmaciones concretas. R002 agrupa seis requisitos de calidad de postura cuyos criterios apenas se representan. R007 reúne protección contra fugas e inyección SQL bajo un único componente sin asociar cada control con su límite correspondiente. Las líneas atribuidas a checked_srs.md no se pueden verificar con el extracto proporcionado. Algunos vínculos son claros, como R006 con FR-013 y R008 con C-002, FR-014 y FR-015.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas extensas y la leyenda con largas listas de líneas obligan a alternar entre componentes y referencias para auditar la vista. La agrupación Servicios de aplicación no aclara qué responsabilidades cruzan el límite móvil-servidor, aunque Informes sí lleva una etiqueta de servidor. La relación única con el receptor y la expresión «capacidad de respuesta requerida» dificultan distinguir el trayecto del vídeo de los comandos y sus latencias. Los nombres de los componentes y los paquetes permiten seguir las funciones principales.\"}}, \"metrics\": {\"asr_coverage\": 0.2727, \"unsupported_inference_rate\": 0.0645}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 8,
+      "l2_covered_requirement_count": 8,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"Indoor_Fitness_App-R001\", \"main_responsibility\": \"Mostrar la vista previa del plan de hoy y el plan completo, y permitir crear un plan personalizado con vídeos estándar.\", \"covered\": 1, \"evidence\": [\"Muestra la vista previa del plan de hoy, el plan completo\", \"Proporciona los planes para su visualización y compone\\n    planes personalizados con vídeos estándar seleccionados.\", \"App --> Planes : consulta y personaliza planes\"], \"reason\": \"La interfaz móvil muestra ambos planes y se comunica con el componente que compone el plan personalizado con los vídeos seleccionados.\"}, {\"req_id\": \"Indoor_Fitness_App-R002\", \"main_responsibility\": \"Capturar vídeo de ejercicio, evaluar y mostrar la postura en tiempo real, y determinar el inicio, el fin y la finalización del entrenamiento.\", \"covered\": 1, \"evidence\": [\"Captura --> Camara : obtiene imágenes\", \"Evaluacion --> Captura : consume vídeo\", \"Extrae el esqueleto en tiempo real, compara los movimientos\\n    con movimientos estándar y calcula la puntuación de postura.\", \"App --> Evaluacion : obtiene la evaluación en tiempo real\", \"Monitoriza el estado del ejercicio y determina el inicio,\\n    el fin y la finalización del entrenamiento.\"], \"reason\": \"La vista conecta la cámara con la evaluación que recibe la app y asigna a un componente el seguimiento del estado y la finalización del entrenamiento.\"}, {\"req_id\": \"Indoor_Fitness_App-R003\", \"main_responsibility\": \"Generar planes según las metas, la condición física y las restricciones, y adaptar el plan, la siguiente serie y el descanso según la evaluación y el estado de la sesión.\", \"covered\": 1, \"evidence\": [\"Genera planes según metas, condición física y restricciones.\", \"Usa la evaluación y el estado de la sesión para recomendar\\n    o ajustar el plan, la siguiente serie y el descanso.\", \"Planes --> Evaluacion : consulta resultados\", \"Planes --> Sesion : consulta el estado en tiempo real\"], \"reason\": \"El componente de planificación genera el plan inicial y consulta los resultados y el estado en tiempo real para recomendar ajustes.\"}, {\"req_id\": \"Indoor_Fitness_App-R004\", \"main_responsibility\": \"Procesar materiales de entrenamiento en el servidor para generar un póster que se pueda guardar o compartir y un informe profesional con gráficos y explicaciones.\", \"covered\": 1, \"evidence\": [\"component \\\"Resúmenes e informes (servidor)\\\" as Informes\", \"Recopila y procesa materiales de entrenamiento en el servidor.\", \"Genera un póster que se puede guardar o compartir y un informe\\n    profesional con gráficos y explicaciones textuales.\"], \"reason\": \"El componente de servidor tiene asignados el procesamiento de los materiales y la generación de ambos productos.\"}, {\"req_id\": \"Indoor_Fitness_App-R005\", \"main_responsibility\": \"Consultar el historial de ejercicio, el resumen mensual y los registros de entrenamiento, y mantener los datos personales y las preferencias.\", \"covered\": 1, \"evidence\": [\"Proporciona el historial, el resumen mensual y los registros\\n    de entrenamiento. Gestiona los datos personales y las\\n    preferencias de ejercicio.\", \"App --> Historial : consulta registros y gestiona el perfil\"], \"reason\": \"El componente de historial y gestión personal reúne estas funciones y las ofrece a la app.\"}, {\"req_id\": \"Indoor_Fitness_App-R006\", \"main_responsibility\": \"Verificar la identidad y aplicar permisos diferenciados para administradores y usuarios ordinarios en funciones protegidas.\", \"covered\": 1, \"evidence\": [\"App --> Identidad : verifica la identidad\", \"Verifica la identidad y aplica permisos distintos para\\n    administradores y usuarios ordinarios en funciones protegidas.\", \"Historial --> Identidad : verifica permisos en funciones protegidas\"], \"reason\": \"El componente de identidad y autorización verifica la identidad y aplica permisos por tipo de usuario cuando los servicios consultan el acceso a funciones protegidas.\"}, {\"req_id\": \"Indoor_Fitness_App-R007\", \"main_responsibility\": \"Proteger los datos de usuario contra fugas y prevenir la inyección SQL en el límite de acceso a datos.\", \"covered\": 1, \"evidence\": [\"component \\\"Acceso protegido a datos de usuario\\\" as Datos\", \"Protege los datos de usuario contra fugas y previene\\n    la inyección SQL en el límite de acceso a datos.\", \"Historial --> Datos : consulta y actualiza datos de usuario\", \"Informes --> Datos : accede a materiales de entrenamiento\"], \"reason\": \"La vista asigna ambas protecciones a un componente específico del límite de acceso a datos y muestra qué servicios lo utilizan.\"}, {\"req_id\": \"Indoor_Fitness_App-R008\", \"main_responsibility\": \"Descubrir y conectar receptores Android en la misma LAN y transmitirles la interfaz de ejercicio en tiempo real, gestionando comandos y flujo de vídeo.\", \"covered\": 1, \"evidence\": [\"App --> Transmision : entrega la interfaz de ejercicio\", \"Descubre receptores Android en la misma LAN, establece\\n    la conexión y gestiona los comandos y el flujo de la\\n    interfaz de ejercicio en tiempo real, con la\\n    capacidad de respuesta requerida.\", \"Transmision --> Receptor : descubre, conecta y transmite\"], \"reason\": \"El componente de transmisión enlaza la app con el receptor Android y tiene asignados el descubrimiento, la conexión y el manejo de comandos y del flujo en tiempo real.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"Indoor_Fitness_App-R001\",\n      \"main_responsibility\": \"Mostrar la vista previa del plan de hoy y el plan completo, y permitir crear un plan personalizado con vídeos estándar.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Muestra la vista previa del plan de hoy, el plan completo\",\n        \"Proporciona los planes para su visualización y compone\\n    planes personalizados con vídeos estándar seleccionados.\",\n        \"App --> Planes : consulta y personaliza planes\"\n      ],\n      \"reason\": \"La interfaz móvil muestra ambos planes y se comunica con el componente que compone el plan personalizado con los vídeos seleccionados.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R002\",\n      \"main_responsibility\": \"Capturar vídeo de ejercicio, evaluar y mostrar la postura en tiempo real, y determinar el inicio, el fin y la finalización del entrenamiento.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Captura --> Camara : obtiene imágenes\",\n        \"Evaluacion --> Captura : consume vídeo\",\n        \"Extrae el esqueleto en tiempo real, compara los movimientos\\n    con movimientos estándar y calcula la puntuación de postura.\",\n        \"App --> Evaluacion : obtiene la evaluación en tiempo real\",\n        \"Monitoriza el estado del ejercicio y determina el inicio,\\n    el fin y la finalización del entrenamiento.\"\n      ],\n      \"reason\": \"La vista conecta la cámara con la evaluación que recibe la app y asigna a un componente el seguimiento del estado y la finalización del entrenamiento.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R003\",\n      \"main_responsibility\": \"Generar planes según las metas, la condición física y las restricciones, y adaptar el plan, la siguiente serie y el descanso según la evaluación y el estado de la sesión.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Genera planes según metas, condición física y restricciones.\",\n        \"Usa la evaluación y el estado de la sesión para recomendar\\n    o ajustar el plan, la siguiente serie y el descanso.\",\n        \"Planes --> Evaluacion : consulta resultados\",\n        \"Planes --> Sesion : consulta el estado en tiempo real\"\n      ],\n      \"reason\": \"El componente de planificación genera el plan inicial y consulta los resultados y el estado en tiempo real para recomendar ajustes.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R004\",\n      \"main_responsibility\": \"Procesar materiales de entrenamiento en el servidor para generar un póster que se pueda guardar o compartir y un informe profesional con gráficos y explicaciones.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Resúmenes e informes (servidor)\\\" as Informes\",\n        \"Recopila y procesa materiales de entrenamiento en el servidor.\",\n        \"Genera un póster que se puede guardar o compartir y un informe\\n    profesional con gráficos y explicaciones textuales.\"\n      ],\n      \"reason\": \"El componente de servidor tiene asignados el procesamiento de los materiales y la generación de ambos productos.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R005\",\n      \"main_responsibility\": \"Consultar el historial de ejercicio, el resumen mensual y los registros de entrenamiento, y mantener los datos personales y las preferencias.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Proporciona el historial, el resumen mensual y los registros\\n    de entrenamiento. Gestiona los datos personales y las\\n    preferencias de ejercicio.\",\n        \"App --> Historial : consulta registros y gestiona el perfil\"\n      ],\n      \"reason\": \"El componente de historial y gestión personal reúne estas funciones y las ofrece a la app.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R006\",\n      \"main_responsibility\": \"Verificar la identidad y aplicar permisos diferenciados para administradores y usuarios ordinarios en funciones protegidas.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"App --> Identidad : verifica la identidad\",\n        \"Verifica la identidad y aplica permisos distintos para\\n    administradores y usuarios ordinarios en funciones protegidas.\",\n        \"Historial --> Identidad : verifica permisos en funciones protegidas\"\n      ],\n      \"reason\": \"El componente de identidad y autorización verifica la identidad y aplica permisos por tipo de usuario cuando los servicios consultan el acceso a funciones protegidas.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R007\",\n      \"main_responsibility\": \"Proteger los datos de usuario contra fugas y prevenir la inyección SQL en el límite de acceso a datos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Acceso protegido a datos de usuario\\\" as Datos\",\n        \"Protege los datos de usuario contra fugas y previene\\n    la inyección SQL en el límite de acceso a datos.\",\n        \"Historial --> Datos : consulta y actualiza datos de usuario\",\n        \"Informes --> Datos : accede a materiales de entrenamiento\"\n      ],\n      \"reason\": \"La vista asigna ambas protecciones a un componente específico del límite de acceso a datos y muestra qué servicios lo utilizan.\"\n    },\n    {\n      \"req_id\": \"Indoor_Fitness_App-R008\",\n      \"main_responsibility\": \"Descubrir y conectar receptores Android en la misma LAN y transmitirles la interfaz de ejercicio en tiempo real, gestionando comandos y flujo de vídeo.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"App --> Transmision : entrega la interfaz de ejercicio\",\n        \"Descubre receptores Android en la misma LAN, establece\\n    la conexión y gestiona los comandos y el flujo de la\\n    interfaz de ejercicio en tiempo real, con la\\n    capacidad de respuesta requerida.\",\n        \"Transmision --> Receptor : descubre, conecta y transmite\"\n      ],\n      \"reason\": \"El componente de transmisión enlaza la app con el receptor Android y tiene asignados el descubrimiento, la conexión y el manejo de comandos y del flujo en tiempo real.\"\n    }\n  ]\n}",
+      "l2_input_signature": "053dd5bca6704cf941dc338077c67f1949181d62ac022da09d717f86f7837614",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

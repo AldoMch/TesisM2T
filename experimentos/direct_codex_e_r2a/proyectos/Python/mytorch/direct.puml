@@ -1,0 +1,154 @@
+@startuml
+title MyTorch — Vista inicial de componentes
+skinparam componentStyle uml2
+
+package "Presentación" {
+  component "Interfaz visual" as UI
+  note right of UI
+    Permite configurar la estructura y los parámetros del modelo.
+    Visualiza el entrenamiento y la inferencia, ofrece retroalimentación
+    en tiempo real y presenta ayuda y orientación ante fallos.
+    Requisitos: mytorch-R001, mytorch-R009, mytorch-R010.
+    Origen de mytorch-R009: checked_srs.md, líneas 124, 132, 136, 137, 138, 209, 212, 216, 217, 218.
+    IDs de origen: FR-022, NFR-003, NFR-007, NFR-008, NFR-009.
+  end note
+}
+
+package "Servicios de aplicación" {
+  component "API de servicios NNE" as NNE
+  note right of NNE
+    Extiende el código NNE existente y expone al sistema visual
+    servicios de inicialización, entrenamiento, inferencia y gestión de modelos.
+    Requisito: mytorch-R007.
+    Origen: checked_srs.md, líneas 54, 121, 170, 206, 240.
+    IDs de origen: AD-002, C-001, FR-019.
+  end note
+}
+
+package "Dominio" {
+  component "Configuración e inicialización de modelos" as Models
+  note right of Models
+    Gestiona y guarda la configuración de estructura y parámetros.
+    Aplica el método de inicialización de pesos seleccionado y suministra
+    definiciones de modelos clásicos para su creación, configuración,
+    entrenamiento e incorporación a la API NNE.
+    Requisitos: mytorch-R001, mytorch-R006.
+    Origen de mytorch-R001: checked_srs.md, líneas 103, 153, 188, 228.
+    IDs de origen: DR-001, FR-001.
+    Origen de mytorch-R006: checked_srs.md, líneas 118, 119, 159, 160, 203, 204, 234, 235.
+    IDs de origen: DR-007, DR-008, FR-016, FR-017.
+  end note
+
+  component "Carga y preparación de datos" as Data
+  note right of Data
+    Carga conjuntos de datos predefinidos e inicializa cargadores.
+    Aplica la configuración de preprocesamiento, aumento y división de datos.
+    Requisitos: mytorch-R002, mytorch-R004.
+    Origen de mytorch-R002: checked_srs.md, líneas 104, 105, 120, 154, 155, 172, 189, 190, 205, 229, 230, 242.
+    IDs de origen: C-003, DR-002, DR-003, FR-002, FR-003, FR-018.
+  end note
+
+  component "Entrenamiento y evaluación" as Train
+  note right of Train
+    Ejecuta el entrenamiento según la configuración del usuario y permite
+    detenerlo manualmente. Al completarse, evalúa el modelo y guarda
+    el modelo entrenado y los resultados de evaluación.
+    Requisito: mytorch-R003.
+    Origen: checked_srs.md, líneas 106, 107, 108, 133, 156, 191, 192, 193, 213, 231.
+    IDs de origen: DR-004, FR-004, FR-005, FR-006, NFR-004.
+  end note
+
+  component "Inferencia" as Infer
+  note right of Infer
+    Crea el flujo de inferencia e inicializa sus cargadores.
+    Carga el modelo por dirección, ejecuta la pasada hacia adelante
+    sobre el conjunto de datos objetivo y devuelve resultados o errores de carga.
+    Requisito: mytorch-R004.
+    Origen: checked_srs.md, líneas 109, 110, 111, 157, 194, 195, 196, 232.
+    IDs de origen: DR-005, FR-007, FR-008, FR-009.
+  end note
+}
+
+package "Infraestructura de ejecución" {
+  component "Framework MyTorch" as Framework
+  note right of Framework
+    Proporciona las operaciones de aprendizaje profundo que invoca
+    el back end para inicializar, entrenar y ejecutar modelos.
+    Requisito: mytorch-R007.
+  end note
+
+  component "Aceleración GPU" as GPU
+  note right of GPU
+    Detecta y configura recursos GPU automáticamente. Expone una API
+    GPU de uso sencillo y compatible con el framework existente.
+    Acelera las operaciones matriciales para mejorar la eficiencia
+    del entrenamiento cuando se utiliza la GPU.
+    Requisito: mytorch-R005.
+    Origen: checked_srs.md, líneas 112, 113, 114, 115, 116, 134, 158, 197, 198, 199, 200, 201, 214, 233.
+    IDs de origen: DR-006, FR-010, FR-011, FR-012, FR-013, FR-014, NFR-005.
+  end note
+}
+
+package "Infraestructura de datos" {
+  component "Persistencia local (SQLite)" as Store
+  note right of Store
+    Conserva configuraciones, modelos, conjuntos de datos, resultados
+    de evaluación, registros de entrenamiento e inferencia e historial.
+    Proporciona respaldo automático y recuperación automática o manual.
+    Requisitos: mytorch-R001, mytorch-R003, mytorch-R008.
+    Origen de mytorch-R008: checked_srs.md, líneas 122, 123, 143, 161, 162, 177, 178, 207, 208, 223, 236, 237, 247, 248.
+    IDs de origen: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014.
+  end note
+}
+
+package "Servicios transversales" {
+  component "Monitoreo y gestión de fallos" as Ops
+  note right of Ops
+    Supervisa excepciones de entrenamiento, inferencia y ejecución en GPU.
+    Registra errores y datos de rendimiento, aplica las estrategias
+    de manejo de fallos definidas y suministra orientación de diagnóstico.
+    Requisito: mytorch-R010.
+    Origen: checked_srs.md, líneas 117, 140, 141, 142, 144, 163, 202, 220, 221, 222, 224, 238.
+    IDs de origen: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015.
+  end note
+
+  component "Protección de datos" as Protection
+  note right of Protection
+    Aplica controles de confidencialidad e integridad a los datos
+    de usuarios y modelos conforme a la normativa y los estándares
+    de privacidad aplicables.
+    Requisito: mytorch-R011.
+    Origen: checked_srs.md, líneas 145, 146, 147, 164, 181, 225, 226, 227, 239, 251.
+    IDs de origen: C-012, DR-012, NFR-016, NFR-017, NFR-018.
+  end note
+}
+
+UI ..> NNE : configura modelos, solicita operaciones\ny recibe estados y resultados
+NNE ..> Models : configura e inicializa modelos
+NNE ..> Data : configura la preparación
+NNE ..> Train : inicia, consulta y detiene el entrenamiento
+NNE ..> Infer : ejecuta y consulta la inferencia
+NNE ..> Store : gestiona modelos
+NNE ..> Ops : consulta información de diagnóstico
+NNE ..> Protection : aplica controles de protección
+
+Models ..> Framework : inicializa modelos y pesos
+Models ..> Store : guarda configuraciones
+Data ..> Store : consulta y conserva conjuntos de datos
+
+Train ..> Models : obtiene la configuración y el modelo inicializado
+Train ..> Data : usa los datos preparados
+Train ..> Framework : entrena y evalúa
+Train ..> Store : guarda modelos, resultados y registros
+Train ..> Ops : informa excepciones y rendimiento
+
+Infer ..> Data : inicializa cargadores y obtiene datos objetivo
+Infer ..> Store : localiza el modelo por dirección y guarda registros
+Infer ..> Framework : ejecuta la pasada hacia adelante
+Infer ..> Ops : informa excepciones y rendimiento
+
+Framework ..> GPU : delega operaciones matriciales cuando se usa GPU
+GPU ..> Ops : informa excepciones y rendimiento
+Ops ..> Store : conserva información operativa
+Store ..> Protection : protege los datos persistidos
+@enduml

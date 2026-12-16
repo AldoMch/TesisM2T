@@ -1,0 +1,191 @@
+{
+  "requirements": [
+    {
+      "id": "retool-R001",
+      "description": "The system shall provide end-user account lifecycle support for registration, login, logout, password change, and viewing personal profile information, with persisted user account data."
+    },
+    {
+      "id": "retool-R002",
+      "description": "The system shall support administrative user management for listing, adding, and deleting users, resetting passwords, and changing system roles and permissions."
+    },
+    {
+      "id": "retool-R003",
+      "description": "The system shall manage projects and project membership, including project creation, deletion, modification, viewing, project lists, project-member relationships, and project-specific roles and permissions that may vary by project."
+    },
+    {
+      "id": "retool-R004",
+      "description": "The system shall support project baseline nodes as versioned snapshots that can be created and viewed, and baseline creation shall archive current requirement items and freeze the items contained in that baseline."
+    },
+    {
+      "id": "retool-R005",
+      "description": "The system shall manage requirement items as a tree-structured lifecycle, including creation, single-item editing, deletion with root-item protection, content modification, position movement, and viewing the requirement tree and item details."
+    },
+    {
+      "id": "retool-R006",
+      "description": "The system shall support importing requirement items from Word documents by uploading the document to the server, performing itemization/analysis, and reporting failure when upload or itemization does not succeed."
+    },
+    {
+      "id": "retool-R007",
+      "description": "The system shall provide requirement structuring, common-requirement identification, conflict detection, and association analysis, persist structured results, and store or display the other analysis results as specified."
+    },
+    {
+      "id": "retool-R008",
+      "description": "The system shall support forward tracing for requirements by storing and displaying trace code, trace test cases, and trace personnel information."
+    },
+    {
+      "id": "retool-R009",
+      "description": "The system shall use a front-end/back-end separated web architecture with a microservice-based server side, networked service communication, a gateway plus local user/project/requirements services, a separately deployed algorithm service for performance reasons, and MongoDB as the CRUD database."
+    },
+    {
+      "id": "retool-R010",
+      "description": "The system shall enforce security boundaries for login/web access, privacy protection, illegal-input and malicious-behavior detection, injection prevention for requirement inputs, secure network/file/open-interface handling, and permission checks for developers and sensitive commands."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Interfaz web",
+      "layer": "presentation",
+      "responsibility": "Presentar las operaciones de cuenta, administración de usuarios, proyectos y membresías. Mostrar líneas base, árboles y detalles de requisitos, resultados de análisis y trazas hacia adelante. Enviar documentos Word para importación y mostrar fallos de carga o de descomposición en ítems.",
+      "tracesTo": [
+        "retool-R001",
+        "retool-R002",
+        "retool-R003",
+        "retool-R004",
+        "retool-R005",
+        "retool-R006",
+        "retool-R007",
+        "retool-R008",
+        "retool-R009"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Pasarela web",
+      "layer": "gateway",
+      "responsibility": "Recibir las solicitudes del frontal y encaminarlas por red a los microservicios locales. Controlar el acceso web mediante la validación de sesiones, proteger las interfaces expuestas y las transferencias de archivos, y detectar entradas inválidas y comportamientos maliciosos.",
+      "tracesTo": [
+        "retool-R009",
+        "retool-R010"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Servicio local de usuarios",
+      "layer": "business",
+      "responsibility": "Gestionar el registro, el inicio y cierre de sesión, el cambio de contraseña y la consulta del perfil. Autorizar las operaciones administrativas de listado, alta y eliminación de usuarios, restablecimiento de contraseñas y cambio de roles y permisos del sistema. Persistir los datos de cuenta, proteger la información personal y validar las sesiones y los permisos del sistema consultados por otros componentes.",
+      "tracesTo": [
+        "retool-R001",
+        "retool-R002",
+        "retool-R009",
+        "retool-R010"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Servicio local de proyectos",
+      "layer": "business",
+      "responsibility": "Crear, consultar, listar, modificar y eliminar proyectos. Gestionar las relaciones de membresía y los roles y permisos de cada proyecto. Validar los permisos de proyecto para operaciones de desarrolladores y comandos sensibles, y verificar las cuentas asociadas a las membresías.",
+      "tracesTo": [
+        "retool-R003",
+        "retool-R009",
+        "retool-R010"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio local de requisitos",
+      "layer": "business",
+      "responsibility": "Crear, editar individualmente, mover, consultar y eliminar ítems del árbol de requisitos, con protección de la raíz y validación de entradas contra inyección. Crear y mostrar líneas base versionadas por proyecto, archivando los ítems vigentes y conservando copias inmutables. Gestionar la recepción segura de documentos Word, solicitar su descomposición en ítems, incorporar los ítems resultantes y comunicar fallos de carga o análisis. Solicitar los análisis de requisitos, persistir los resultados estructurados y almacenar o presentar los demás resultados según corresponda. Guardar y mostrar las trazas de código, casos de prueba y personal. Comprobar los permisos aplicables antes de ejecutar operaciones protegidas.",
+      "tracesTo": [
+        "retool-R004",
+        "retool-R005",
+        "retool-R006",
+        "retool-R007",
+        "retool-R008",
+        "retool-R009",
+        "retool-R010"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Servicio de algoritmos",
+      "layer": "processing",
+      "responsibility": "Ejecutar en un despliegue separado por motivos de rendimiento la descomposición y el análisis de documentos Word, la estructuración de requisitos, la identificación de requisitos comunes, la detección de conflictos y el análisis de asociaciones. Devolver los resultados o los fallos de procesamiento al servicio de requisitos mediante una interfaz de red protegida.",
+      "tracesTo": [
+        "retool-R006",
+        "retool-R007",
+        "retool-R009",
+        "retool-R010"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Base de datos MongoDB",
+      "layer": "data",
+      "responsibility": "Proporcionar persistencia CRUD para cuentas, roles y permisos del sistema, proyectos y membresías, permisos por proyecto, ítems del árbol, líneas base versionadas, resultados de análisis que deban almacenarse y trazas hacia adelante.",
+      "tracesTo": [
+        "retool-R001",
+        "retool-R002",
+        "retool-R003",
+        "retool-R004",
+        "retool-R005",
+        "retool-R007",
+        "retool-R008",
+        "retool-R009"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "solicitud web y carga de documentos"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_03",
+      "type": "invocación por red para operaciones de cuenta, administración y validación de sesión"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_04",
+      "type": "invocación por red para operaciones de proyectos y membresías"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_05",
+      "type": "invocación por red para operaciones de requisitos, líneas base, importaciones, análisis y trazas"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_03",
+      "type": "consulta por red de cuentas y permisos del sistema"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_04",
+      "type": "consulta por red de proyectos y autorización por proyecto"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_06",
+      "type": "invocación por red para descomposición de documentos y análisis de requisitos"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_07",
+      "type": "persistencia CRUD de cuentas, roles y permisos del sistema"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_07",
+      "type": "persistencia CRUD de proyectos, membresías y permisos por proyecto"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_07",
+      "type": "persistencia de ítems, líneas base, resultados de análisis y trazas"
+    }
+  ]
+}

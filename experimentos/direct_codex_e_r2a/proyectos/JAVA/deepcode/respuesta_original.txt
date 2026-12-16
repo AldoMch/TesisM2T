@@ -1,0 +1,256 @@
+@startuml
+top to bottom direction
+skinparam componentStyle rectangle
+
+package "Presentación" {
+  component "Cliente web" as Web
+}
+
+package "Entrada al backend" {
+  component "Interfaz del backend" as API
+}
+
+package "Aplicación" {
+  component "Cuentas y administración de usuarios" as Cuentas
+  component "Catálogo de problemas y soluciones" as Catalogo
+  component "Revisión y mantenimiento de problemas" as Revision
+  component "Envíos de código" as Envios
+  component "Foro" as Foro
+  component "Recomendaciones de problemas" as Recomendaciones
+  component "Análisis de problemas y código" as Analisis
+  component "Asistencia de revisión con LLM" as Asistencia
+  component "Respuestas de la cuenta IA" as RespuestasIA
+  component "Correo del backend" as Correo
+}
+
+package "Juzgamiento" {
+  component "Servicio de juzgamiento" as Juez
+  component "Entorno de ejecución aislado" as Ejecucion
+}
+
+package "Datos" {
+  component "Persistencia transaccional" as Persistencia
+  component "Almacenamiento de archivos" as Archivos
+  component "Caché" as Cache
+}
+
+package "Operación" {
+  component "Automatización de despliegue" as Despliegue
+  component "Monitoreo y alertas" as Monitoreo
+  component "Respaldo de base de datos" as Respaldo
+}
+
+package "Servicios externos" {
+  component "Servicio LLM" as LLM
+  component "Servicio SMTP" as SMTP
+}
+
+Web --> API
+API --> Cuentas
+API --> Catalogo
+API --> Revision
+API --> Envios
+API --> Foro
+API --> Recomendaciones
+API --> Analisis
+API --> Correo : entrega de correo
+
+Catalogo --> Cuentas : acceso a soluciones y registros
+Catalogo --> Envios : consulta de registros visibles
+Catalogo --> Persistencia
+
+Revision --> Cuentas : registro y permisos
+Revision --> Asistencia : sugerencias a petición del administrador
+Revision --> Persistencia : revisión, baja lógica y visibilidad asociada
+Revision --> Archivos : archivos de problemas y casos de prueba
+
+Envios --> Cuentas : autenticación
+Envios --> Persistencia : validación del problema y registro del resultado
+Envios --> Juez : solicitud y resultado de juzgamiento
+
+Foro --> Cuentas : autenticación y permisos
+Foro --> Persistencia
+Foro --> RespuestasIA : mención @AI y contexto del hilo
+
+Recomendaciones --> Envios : historial de resolución
+Recomendaciones --> Catalogo : dificultad, etiquetas y puntos de conocimiento
+Recomendaciones --> LLM
+
+Analisis --> Catalogo : problema
+Analisis --> Envios : código enviado
+Analisis --> Persistencia : resultados históricos
+Analisis --> LLM
+
+Asistencia --> LLM
+RespuestasIA --> LLM
+RespuestasIA --> Persistencia : control del intervalo y publicación como IA
+Correo --> SMTP
+
+Cuentas --> Persistencia
+Persistencia --> Cache : datos temporales o de acceso frecuente
+Juez --> Archivos : lectura de casos de prueba
+Juez --> Ejecucion : compilación y ejecución controladas
+
+Despliegue --> Web
+Despliegue --> API
+Despliegue --> Juez
+Monitoreo --> Despliegue : métricas de infraestructura
+Monitoreo --> API : métricas y errores de interfaz
+Monitoreo --> Juez : métricas de aplicación
+Monitoreo --> Persistencia : métricas y latencia de consultas
+Respaldo --> Persistencia : copia de la base de datos
+
+note right of Web
+  Proporciona la interfaz web en navegadores compatibles con HTML5:
+  Microsoft Edge, Chrome, Opera, Safari y Firefox.
+  Conserva borradores de comentarios durante interrupciones de red.
+  deepcode-R013 — checked_srs.md, líneas 51, 60, 181 (AD-001, C-006)
+  deepcode-R006 — checked_srs.md, líneas 61, 117, 118, 119, 120 (AD-002, FR-014, FR-015, FR-016, FR-017)
+end note
+
+note right of API
+  Recibe las peticiones del cliente y valida las entradas no confiables
+  para prevenir inyección y XSS.
+  deepcode-R012 — checked_srs.md, líneas 132, 135 (NFR-004, NFR-007)
+end note
+
+note right of Cuentas
+  Registra visitantes y autentica usuarios. Consulta datos personales
+  y estado de actividad, y permite editar el perfil.
+  Permite a administradores suspender cuentas, levantar suspensiones
+  y conceder permisos.
+  deepcode-R001 — checked_srs.md, líneas 61, 104, 105, 106, 107, 130, 131 (AD-002, FR-001, FR-002, FR-003, FR-004, NFR-002, NFR-003)
+  deepcode-R002 — checked_srs.md, líneas 61, 108, 131 (AD-002, FR-005, NFR-003)
+end note
+
+note right of Catalogo
+  Muestra detalles de problemas y entradas de soluciones.
+  Exige iniciar sesión para acceder a las soluciones
+  y muestra los registros de envío a usuarios autenticados.
+  deepcode-R003 — checked_srs.md, líneas 61, 109 (AD-002, FR-006)
+end note
+
+note right of Revision
+  Recibe problemas de usuarios registrados para revisión administrativa.
+  Publica los aprobados, registra el motivo del rechazo y notifica
+  al remitente, o cierra la revisión si se retira la propuesta.
+  Autoriza la edición de problemas y soluciones. Comprueba que las
+  actividades asociadas permiten la baja lógica del problema y oculta
+  sus soluciones y registros de envío al efectuarla.
+  deepcode-R004-A — checked_srs.md, líneas 113, 114 (FR-010, FR-011)
+  deepcode-R004-B — checked_srs.md, líneas 61, 115, 116 (AD-002, FR-012, FR-013)
+end note
+
+note right of Envios
+  Acepta código de usuarios autenticados, valida el problema de destino,
+  solicita el juzgamiento y conserva el envío y su resultado.
+  deepcode-R005-A — checked_srs.md, líneas 110, 111, 142, 161 (DR-006, FR-007, FR-008, NFR-014)
+end note
+
+note right of Foro
+  Permite lectura pública. Exige autenticación para publicar, comentar,
+  indicar «Me gusta», responder y denunciar. Permite a autores o
+  administradores autorizados dar de baja lógicamente el contenido
+  y sus comentarios, respuestas e interacciones, según corresponda.
+  deepcode-R006 — checked_srs.md, líneas 61, 117, 118, 119, 120 (AD-002, FR-014, FR-015, FR-016, FR-017)
+end note
+
+note right of Recomendaciones
+  Recomienda problemas para principiantes hasta que el usuario resuelva
+  cinco. Desde ese umbral, usa el LLM para recomendar por dificultad
+  y etiquetas a partir del historial y los puntos de conocimiento.
+  deepcode-R007-A — checked_srs.md, línea 121 (FR-018)
+end note
+
+note right of Analisis
+  Recupera el resultado histórico si existe. En caso contrario, solicita
+  al LLM el análisis del problema o la explicación del código enviado.
+  Guarda y muestra el resultado.
+  deepcode-R007-B — checked_srs.md, líneas 122, 169 (DR-014, FR-019)
+end note
+
+note right of Asistencia
+  Solicita al LLM sugerencias de revisión de problemas
+  a petición de administradores.
+  deepcode-R007-C — checked_srs.md, línea 123 (FR-020)
+end note
+
+note right of RespuestasIA
+  Envía al LLM el contexto de la publicación cuando un comentario
+  menciona @AI. Publica la respuesta mediante la cuenta IA y aplica
+  un intervalo de espera de al menos diez minutos.
+  deepcode-R007-D — checked_srs.md, línea 123 (FR-020)
+end note
+
+note right of Correo
+  Proporciona al backend la entrega de correo mediante SMTP.
+  deepcode-R021 — checked_srs.md, línea 88
+end note
+
+note right of Juez
+  Pone en espera las tareas cuando falta capacidad de ejecución y rechaza
+  nuevas tareas como «ocupado» si la cola está llena. Coordina la
+  compilación y ejecución por caso y compara la salida real con la esperada.
+  deepcode-R005-A — checked_srs.md, líneas 110, 111, 142, 161 (DR-006, FR-007, FR-008, NFR-014)
+end note
+
+note right of Ejecucion
+  Ejecuta el código enviado en un entorno aislado, limita tiempo,
+  memoria y salida, y restringe llamadas al sistema prohibidas.
+  deepcode-R005-B — checked_srs.md, líneas 112, 133, 134 (FR-009, NFR-005, NFR-006)
+end note
+
+note right of Persistencia
+  Guarda registros de negocio y relaciones de seguimiento con seguidor,
+  usuario seguido y fecha. Conserva contraseñas y otros datos sensibles
+  en forma no legible como texto plano. Mantiene la consistencia entre
+  registros relacionados y revierte transacciones si falla la base de datos.
+  deepcode-R009-A — checked_srs.md, líneas 89, 168 (DR-013)
+  deepcode-R009-B — checked_srs.md, línea 136 (NFR-008)
+  deepcode-R009-C — checked_srs.md, líneas 137, 147 (NFR-009, NFR-019)
+  deepcode-R016 — checked_srs.md, línea 157 (DR-002)
+end note
+
+note right of Archivos
+  Conserva archivos como imágenes y casos de prueba.
+  deepcode-R009-A — checked_srs.md, líneas 89, 168 (DR-013)
+end note
+
+note right of Cache
+  Mantiene en caché datos temporales o de acceso frecuente.
+  deepcode-R009-A — checked_srs.md, líneas 89, 168 (DR-013)
+end note
+
+note right of Despliegue
+  Automatiza la construcción y el despliegue en contenedores.
+  Permite el escalado automático y la reversión rápida de despliegues.
+  Reduce al mínimo los puertos de red expuestos.
+  deepcode-R011 — checked_srs.md, línea 150 (NFR-022)
+  deepcode-R012 — checked_srs.md, líneas 132, 135 (NFR-004, NFR-007)
+end note
+
+note right of Monitoreo
+  Recopila métricas de infraestructura, aplicación y base de datos.
+  Alerta si el uso de CPU o memoria supera el 80 %, la tasa de errores
+  de interfaz supera el 1 % o la latencia de consultas supera 15 segundos.
+  deepcode-R010-A — checked_srs.md, líneas 143, 144, 170 (DR-015, NFR-015, NFR-016)
+end note
+
+note right of Respaldo
+  Genera una copia diaria de la base de datos y la guarda fuera del sitio.
+  deepcode-R010-B — checked_srs.md, línea 139 (NFR-011)
+end note
+
+note right of LLM
+  Genera recomendaciones, análisis de problemas, explicaciones de código,
+  sugerencias de revisión y respuestas a menciones del foro.
+  deepcode-R007-A — checked_srs.md, línea 121 (FR-018)
+  deepcode-R007-B — checked_srs.md, líneas 122, 169 (DR-014, FR-019)
+  deepcode-R007-C y deepcode-R007-D — checked_srs.md, línea 123 (FR-020)
+end note
+
+note right of SMTP
+  Transporta el correo saliente del backend mediante SMTP.
+  deepcode-R021 — checked_srs.md, línea 88
+end note
+@enduml

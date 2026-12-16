@@ -1,0 +1,128 @@
+{
+  "requirements": [
+    {
+      "id": "modelevolution-R001",
+      "description": "Provide a browser-accessed web platform with collaborating front-end, back-end, and algorithm-support modules, using Neo4j and MySQL for model, evolution-relationship, and user data."
+    },
+    {
+      "id": "modelevolution-R002",
+      "description": "The system shall manage account lifecycle and role state for learners, contributors, and administrators, including registration, login, logout, password modification, and permission-change application submission."
+    },
+    {
+      "id": "modelevolution-R003",
+      "description": "User login shall use two-factor authentication and OAuth 2.0 or a similar security protocol."
+    },
+    {
+      "id": "modelevolution-R004",
+      "description": "The system shall enforce login-gated and role-based authorization for model and evolution-data modification, including rejection of unauthorized deletions, modification attempts, forged login data, and tampering."
+    },
+    {
+      "id": "modelevolution-R005",
+      "description": "The system shall support model search and viewing, including textual display of model basic attributes and performance metrics, and topology-based visualization of model evolution relationships and detailed structural changes."
+    },
+    {
+      "id": "modelevolution-R006",
+      "description": "Contributors shall be able to upload ONNX files, upload and edit PyTorch source code online, and modify model profiles."
+    },
+    {
+      "id": "modelevolution-R007",
+      "description": "The system shall support adding, deleting, and modifying model evolution relationships and internal layer-reuse relationships, while recording associated datasets, trained-model information, and structural-change details for later visualization."
+    },
+    {
+      "id": "modelevolution-R008",
+      "description": "Administrators shall be able to manage users, delete users, and review and adjust user permission changes."
+    },
+    {
+      "id": "modelevolution-R009",
+      "description": "The back end shall persist machine-learning model artifacts, model basic attributes, and model performance metrics as retrievable domain data."
+    },
+    {
+      "id": "modelevolution-R013",
+      "description": "The system shall protect sensitive data in transit and at rest and encrypt stored models."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Interfaz web",
+      "layer": "presentation",
+      "responsibility": "Ofrecer en el navegador las funciones de cuenta y administración, la búsqueda y consulta de modelos, la visualización de topologías y cambios estructurales, la carga de ONNX y PyTorch, y la edición en línea de código PyTorch, perfiles y relaciones.",
+      "tracesTo": ["modelevolution-R001", "modelevolution-R002", "modelevolution-R005", "modelevolution-R006", "modelevolution-R007", "modelevolution-R008", "modelevolution-R013"]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Servicio de cuentas y permisos",
+      "layer": "business",
+      "responsibility": "Registrar cuentas, gestionar cambios de contraseña y conservar los roles de estudiante, colaborador y administrador. Recibir solicitudes de cambio de permisos y permitir que los administradores autorizados gestionen y eliminen usuarios, revisen solicitudes y ajusten permisos.",
+      "tracesTo": ["modelevolution-R002", "modelevolution-R008"]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Autenticación y control de acceso",
+      "layer": "security",
+      "responsibility": "Gestionar el inicio y cierre de sesión con OAuth 2.0 y autenticación de dos factores en el inicio. Validar la autenticidad e integridad de los datos de sesión y el rol vigente antes de autorizar escrituras o eliminaciones de modelos y relaciones, y verificar el rol de administrador para las operaciones sobre usuarios y permisos.",
+      "tracesTo": ["modelevolution-R002", "modelevolution-R003", "modelevolution-R004", "modelevolution-R008"]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Servicio de modelos",
+      "layer": "business",
+      "responsibility": "Buscar modelos y recuperar sus artefactos, atributos básicos y métricas de rendimiento. Tras verificar los permisos del colaborador, aceptar cargas de ONNX y código fuente PyTorch, guardar las ediciones en línea del código y actualizar los perfiles.",
+      "tracesTo": ["modelevolution-R004", "modelevolution-R005", "modelevolution-R006", "modelevolution-R009"]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio de evolución de modelos",
+      "layer": "business",
+      "responsibility": "Crear, modificar y eliminar relaciones de evolución y de reutilización de capas internas previa validación de sesión, permisos e integridad de la solicitud. Registrar los conjuntos de datos asociados, la información de los modelos entrenados y los cambios estructurales, y obtener la topología y los detalles para su visualización.",
+      "tracesTo": ["modelevolution-R004", "modelevolution-R005", "modelevolution-R007"]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Módulo de soporte algorítmico",
+      "layer": "algorithm",
+      "responsibility": "Preparar la topología a partir de las relaciones de evolución y de reutilización de capas, incorporando los detalles de cambios estructurales registrados para su visualización en el navegador.",
+      "tracesTo": ["modelevolution-R001", "modelevolution-R005", "modelevolution-R007"]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Repositorio de cuentas y modelos en MySQL",
+      "layer": "data",
+      "responsibility": "Persistir y recuperar cuentas, roles, solicitudes de permisos, artefactos de modelos, atributos básicos y métricas de rendimiento. Cifrar los modelos almacenados y proteger los demás datos sensibles en reposo.",
+      "tracesTo": ["modelevolution-R001", "modelevolution-R002", "modelevolution-R006", "modelevolution-R008", "modelevolution-R009", "modelevolution-R013"]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Repositorio de evolución en Neo4j",
+      "layer": "data",
+      "responsibility": "Persistir y consultar el grafo de modelos, las relaciones de evolución y reutilización de capas y sus detalles asociados, incluidos conjuntos de datos, información de modelos entrenados y cambios estructurales. Proteger los datos sensibles del grafo en reposo.",
+      "tracesTo": ["modelevolution-R001", "modelevolution-R005", "modelevolution-R007", "modelevolution-R013"]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Protección de datos en tránsito",
+      "layer": "security",
+      "responsibility": "Proteger la confidencialidad e integridad de los datos sensibles durante los intercambios entre el navegador y el back end, entre los módulos y en las comunicaciones con los repositorios.",
+      "tracesTo": ["modelevolution-R004", "modelevolution-R013"]
+    }
+  ],
+  "connectors": [
+    {"source": "CMP_01", "target": "CMP_02", "type": "gestión de cuentas y permisos"},
+    {"source": "CMP_01", "target": "CMP_03", "type": "autenticación y cierre de sesión"},
+    {"source": "CMP_01", "target": "CMP_04", "type": "consulta y contribución de modelos"},
+    {"source": "CMP_01", "target": "CMP_05", "type": "consulta y edición de relaciones"},
+    {"source": "CMP_02", "target": "CMP_03", "type": "autorización administrativa"},
+    {"source": "CMP_02", "target": "CMP_07", "type": "persistencia de cuentas y permisos"},
+    {"source": "CMP_03", "target": "CMP_07", "type": "consulta de credenciales y roles vigentes"},
+    {"source": "CMP_04", "target": "CMP_03", "type": "autorización de escritura de modelos"},
+    {"source": "CMP_04", "target": "CMP_07", "type": "persistencia y consulta de modelos"},
+    {"source": "CMP_05", "target": "CMP_03", "type": "autorización de escritura y eliminación de relaciones"},
+    {"source": "CMP_05", "target": "CMP_08", "type": "persistencia y consulta del grafo"},
+    {"source": "CMP_05", "target": "CMP_06", "type": "preparación de topología para visualización"},
+    {"source": "CMP_01", "target": "CMP_09", "type": "protección de intercambios web sensibles"},
+    {"source": "CMP_02", "target": "CMP_09", "type": "protección de datos de cuenta en tránsito"},
+    {"source": "CMP_03", "target": "CMP_09", "type": "protección de datos de autenticación en tránsito"},
+    {"source": "CMP_04", "target": "CMP_09", "type": "protección de datos sensibles de modelos en tránsito"},
+    {"source": "CMP_05", "target": "CMP_09", "type": "protección de datos sensibles de evolución en tránsito"}
+  ]
+}

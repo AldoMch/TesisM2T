@@ -1,0 +1,554 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Frontend / Client Layer::Admin System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::Admin Login",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::Audit / Review Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::View User List",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::View Works List",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Add Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Collection Category",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Edit Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Query Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Comment on Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Delete Comment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Delete Reply",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Reply to Comment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Query Upload Progress",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Query Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Upload Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::View Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Audit Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Comment Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Private Message - TBD",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Reply Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Close Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Hot Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Personalized Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::Browse History",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::Follow Others",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::User Login",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::View Home Page",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Frontend / Client Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Infrastructure",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Service / Backend Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de obras",
+        "business::Comentarios y respuestas",
+        "business::Cuentas y sesiones",
+        "business::Favoritos y categorías",
+        "business::Notificaciones",
+        "business::Obras y revisión",
+        "business::Perfiles y actividad",
+        "business::Recomendaciones"
+      ]
+    },
+    {
+      "gt_node": "Infrastructure::Docker Deployment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Backend Framework: Django",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de obras",
+        "business::Comentarios y respuestas",
+        "business::Cuentas y sesiones",
+        "business::Favoritos y categorías",
+        "business::Notificaciones",
+        "business::Obras y revisión",
+        "business::Perfiles y actividad"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Account Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Cuentas y sesiones",
+        "business::Perfiles y actividad"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Audit Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Obras y revisión"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Authentication Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Cuentas y sesiones"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Notification Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Notificaciones"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Resource Service",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Works Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de obras",
+        "business::Obras y revisión"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Recomendaciones"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::Content Heat / Popularity Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::Social Relation Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::User Collection / History Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::SQLite Database",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "application::Administración",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Admin System",
+        "Frontend / Client Layer::Admin System::Admin Login",
+        "Frontend / Client Layer::Admin System::Audit / Review Works",
+        "Frontend / Client Layer::Admin System::View User List",
+        "Frontend / Client Layer::Admin System::View Works List"
+      ]
+    },
+    {
+      "predicted_node": "business::Catálogo de obras",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Display System::Query Works",
+        "Frontend / Client Layer::Display System::View Works",
+        "Service / Backend Layer::Business Services::Works Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Comentarios y respuestas",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Comment System",
+        "Frontend / Client Layer::Comment System::Comment on Works",
+        "Frontend / Client Layer::Comment System::Delete Comment",
+        "Frontend / Client Layer::Comment System::Delete Reply",
+        "Frontend / Client Layer::Comment System::Reply to Comment"
+      ]
+    },
+    {
+      "predicted_node": "business::Cuentas y sesiones",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Business Services::Account Service",
+        "Service / Backend Layer::Business Services::Authentication Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Favoritos y categorías",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Collection System",
+        "Frontend / Client Layer::Collection System::Add Collection",
+        "Frontend / Client Layer::Collection System::Collection Category",
+        "Frontend / Client Layer::Collection System::Edit Collection",
+        "Frontend / Client Layer::Collection System::Query Collection"
+      ]
+    },
+    {
+      "predicted_node": "business::Notificaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Notification System",
+        "Frontend / Client Layer::Notification System::Audit Notification",
+        "Frontend / Client Layer::Notification System::Comment Notification",
+        "Frontend / Client Layer::Notification System::Reply Notification",
+        "Service / Backend Layer::Business Services::Notification Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Obras y revisión",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Business Services::Audit Service",
+        "Service / Backend Layer::Business Services::Works Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Perfiles y actividad",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::User System",
+        "Frontend / Client Layer::User System::Browse History",
+        "Frontend / Client Layer::User System::Follow Others",
+        "Frontend / Client Layer::User System::View Home Page",
+        "Service / Backend Layer::Business Services::Account Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Recomendaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Recommendation System",
+        "Service / Backend Layer::Recommendation Algorithms"
+      ]
+    },
+    {
+      "predicted_node": "security::Control de acceso web",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Business Services::Authentication Service"
+      ]
+    },
+    {
+      "predicted_node": "security::Protección de datos sensibles",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "security::Verificación de dependencias",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "application::Administración"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend / Client Layer::Admin System"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend / Client Layer::Display System::Query Works",
+        "Frontend / Client Layer::Display System::View Works"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "business::Catálogo de obras"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Comentarios y respuestas"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend / Client Layer::Comment System"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Account Service",
+        "Service / Backend Layer::Business Services::Authentication Service"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Cuentas y sesiones"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Favoritos y categorías"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend / Client Layer::Collection System"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Notificaciones"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Notification Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Audit Service",
+        "Service / Backend Layer::Business Services::Works Service"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Obras y revisión"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend / Client Layer::User System::Browse History",
+        "Frontend / Client Layer::User System::Follow Others",
+        "Frontend / Client Layer::User System::View Home Page"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "business::Perfiles y actividad"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Recomendaciones"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Recommendation Algorithms"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Frontend / Client Layer::Admin System::Admin Login",
+    "Frontend / Client Layer::Admin System::Audit / Review Works",
+    "Frontend / Client Layer::Admin System::View User List",
+    "Frontend / Client Layer::Admin System::View Works List",
+    "Frontend / Client Layer::Collection System::Add Collection",
+    "Frontend / Client Layer::Collection System::Collection Category",
+    "Frontend / Client Layer::Collection System::Edit Collection",
+    "Frontend / Client Layer::Collection System::Query Collection",
+    "Frontend / Client Layer::Comment System::Comment on Works",
+    "Frontend / Client Layer::Comment System::Delete Comment",
+    "Frontend / Client Layer::Comment System::Delete Reply",
+    "Frontend / Client Layer::Comment System::Reply to Comment",
+    "Frontend / Client Layer::Display System",
+    "Frontend / Client Layer::Display System::Query Upload Progress",
+    "Frontend / Client Layer::Display System::Upload Works",
+    "Frontend / Client Layer::Notification System",
+    "Frontend / Client Layer::Notification System::Audit Notification",
+    "Frontend / Client Layer::Notification System::Comment Notification",
+    "Frontend / Client Layer::Notification System::Private Message - TBD",
+    "Frontend / Client Layer::Notification System::Reply Notification",
+    "Frontend / Client Layer::Recommendation System",
+    "Frontend / Client Layer::Recommendation System::Close Recommendations",
+    "Frontend / Client Layer::Recommendation System::Hot Recommendations",
+    "Frontend / Client Layer::Recommendation System::Personalized Recommendations",
+    "Frontend / Client Layer::User System",
+    "Frontend / Client Layer::User System::User Login",
+    "Global::Frontend / Client Layer",
+    "Global::Infrastructure",
+    "Global::Service / Backend Layer",
+    "Infrastructure::Docker Deployment",
+    "Service / Backend Layer::Backend Framework: Django",
+    "Service / Backend Layer::Business Services",
+    "Service / Backend Layer::Business Services::Resource Service",
+    "Service / Backend Layer::Recommendation Algorithms::Content Heat / Popularity Based",
+    "Service / Backend Layer::Recommendation Algorithms::Social Relation Based",
+    "Service / Backend Layer::Recommendation Algorithms::User Collection / History Based",
+    "Service / Backend Layer::SQLite Database"
+  ],
+  "unmatched_predicted_nodes": [
+    "security::Control de acceso web",
+    "security::Protección de datos sensibles",
+    "security::Verificación de dependencias"
+  ],
+  "_provenance": {
+    "fingerprint": "37dc77cf627a13af00a8a36d9377eb6d8aa0783aa81cbef12af8c9c9857cc676",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

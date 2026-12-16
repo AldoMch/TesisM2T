@@ -1,0 +1,214 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Interfaz de aplicación" as CMP02
+component "Cola acotada de evaluación" as CMP06
+}
+package "business" as CAPA_2 {
+component "Cuentas y permisos" as CMP03
+component "Catálogo y revisión de problemas" as CMP04
+component "Gestión de envíos" as CMP05
+component "Servicio de evaluación" as CMP07
+component "Servicio del foro" as CMP09
+component "Recomendación de problemas" as CMP10
+component "Análisis y explicación de código" as CMP11
+component "Asistencia para revisión administrativa" as CMP12
+component "Respuestas de IA en el foro" as CMP13
+}
+package "data" as CAPA_3 {
+component "Persistencia transaccional" as CMP15
+component "Almacenamiento de archivos" as CMP16
+component "Caché de aplicación" as CMP17
+}
+package "infrastructure" as CAPA_4 {
+component "Entorno aislado de ejecución" as CMP08
+}
+package "integration" as CAPA_5 {
+component "Integración con el servicio LLM" as CMP14
+component "Entrega de correo" as CMP18
+}
+package "operations" as CAPA_6 {
+component "Monitoreo y alertas" as CMP19
+component "Respaldo de base de datos" as CMP20
+component "Construcción y despliegue" as CMP21
+}
+package "presentation" as CAPA_7 {
+component "Cliente web" as CMP01
+}
+CMP01 --> CMP02 : solicitud de aplicación
+CMP02 --> CMP03 : operación de cuenta y verificación de identidad
+CMP02 --> CMP04 : operación de catálogo y revisión
+CMP02 --> CMP05 : creación y consulta de envíos
+CMP02 --> CMP09 : consulta e interacción en el foro
+CMP02 --> CMP10 : solicitud de recomendaciones
+CMP02 --> CMP11 : solicitud y consulta de análisis
+CMP02 --> CMP12 : solicitud de sugerencias de revisión
+CMP03 --> CMP15 : persistencia y consulta de cuentas y permisos
+CMP04 --> CMP03 : verificación de permisos
+CMP04 --> CMP15 : revisión y modificación transaccional del catálogo
+CMP04 --> CMP16 : almacenamiento de archivos de problemas
+CMP04 --> CMP17 : consulta e invalidación de caché
+CMP04 --> CMP18 : notificación de rechazo
+CMP05 --> CMP04 : validación del problema de destino
+CMP05 --> CMP06 : admisión de tarea
+CMP05 --> CMP15 : persistencia y consulta de envíos y resultados
+CMP06 --> CMP07 : despacho según capacidad
+CMP07 --> CMP05 : entrega del resultado de evaluación
+CMP07 --> CMP08 : compilación y ejecución aisladas
+CMP07 --> CMP16 : lectura de casos de prueba
+CMP09 --> CMP03 : verificación de permisos de administración
+CMP09 --> CMP13 : evento de mención con contexto de la publicación
+CMP09 --> CMP15 : persistencia transaccional de contenido e interacciones
+CMP10 --> CMP04 : consulta de problemas disponibles
+CMP10 --> CMP05 : consulta del historial de resolución
+CMP10 --> CMP14 : generación de recomendaciones
+CMP11 --> CMP04 : consulta de datos del problema
+CMP11 --> CMP05 : consulta del código enviado
+CMP11 --> CMP14 : generación de análisis y explicaciones
+CMP11 --> CMP15 : consulta y almacenamiento de resultados históricos
+CMP12 --> CMP03 : verificación de permisos de administración
+CMP12 --> CMP04 : consulta de la propuesta en revisión
+CMP12 --> CMP14 : generación de sugerencias de revisión
+CMP13 --> CMP09 : publicación mediante la cuenta de IA
+CMP13 --> CMP14 : generación de respuesta contextual
+CMP13 --> CMP15 : control atómico del intervalo entre respuestas
+CMP19 --> CMP02 : recolección de métricas de errores de interfaz
+CMP19 --> CMP15 : recolección de métricas de latencia de consultas
+CMP19 --> CMP21 : recolección de métricas de CPU y memoria
+CMP20 --> CMP15 : respaldo diario de base de datos
+CMP21 --> CMP01 : despliegue y reversión del cliente
+CMP21 --> CMP02 : despliegue, escalado y reversión del backend
+CMP21 --> CMP07 : despliegue, escalado y reversión del evaluador
+note right of CMP01
+Responsabilidad declarada: Proporcionar las vistas y acciones de cuenta, problemas, envíos, foro y asistencia LLM en Microsoft Edge, Chrome, Opera, Safari y Firefox compatibles con HTML5. Guardar localmente borradores de comentarios durante interrupciones de red y mostrar los resultados de análisis y explicaciones. Renderizar contenido no confiable como datos para prevenir XSS.
+Traza declarada: deepcode-R001; fuentes del requisito: AD-002, FR-001, FR-002, FR-003, FR-004, NFR-002, NFR-003
+Traza declarada: deepcode-R002; fuentes del requisito: AD-002, FR-005, NFR-003
+Traza declarada: deepcode-R003; fuentes del requisito: AD-002, FR-006
+Traza declarada: deepcode-R004-A; fuentes del requisito: FR-010, FR-011
+Traza declarada: deepcode-R004-B; fuentes del requisito: AD-002, FR-012, FR-013
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R006; fuentes del requisito: AD-002, FR-014, FR-015, FR-016, FR-017
+Traza declarada: deepcode-R007-A; fuentes del requisito: FR-018
+Traza declarada: deepcode-R007-B; fuentes del requisito: DR-014, FR-019
+Traza declarada: deepcode-R007-C; fuentes del requisito: FR-020
+Traza declarada: deepcode-R012; fuentes del requisito: NFR-004, NFR-007
+Traza declarada: deepcode-R013; fuentes del requisito: AD-001, C-006
+end note
+note right of CMP02
+Responsabilidad declarada: Recibir y validar entradas no confiables antes de delegar operaciones. Verificar la identidad para operaciones autenticadas y registrar métricas de errores de interfaz.
+Traza declarada: deepcode-R001; fuentes del requisito: AD-002, FR-001, FR-002, FR-003, FR-004, NFR-002, NFR-003
+Traza declarada: deepcode-R003; fuentes del requisito: AD-002, FR-006
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R006; fuentes del requisito: AD-002, FR-014, FR-015, FR-016, FR-017
+Traza declarada: deepcode-R010-A; fuentes del requisito: DR-015, NFR-015, NFR-016
+Traza declarada: deepcode-R012; fuentes del requisito: NFR-004, NFR-007
+end note
+note right of CMP03
+Responsabilidad declarada: Registrar visitantes, autenticar usuarios, consultar datos personales y estado de actividad, y editar perfiles. Permitir a administradores bloquear y desbloquear cuentas y conceder permisos. Verificar credenciales mediante hashes de contraseña y suministrar decisiones de autorización a los servicios de dominio.
+Traza declarada: deepcode-R001; fuentes del requisito: AD-002, FR-001, FR-002, FR-003, FR-004, NFR-002, NFR-003
+Traza declarada: deepcode-R002; fuentes del requisito: AD-002, FR-005, NFR-003
+Traza declarada: deepcode-R009-B; fuentes del requisito: NFR-008
+end note
+note right of CMP04
+Responsabilidad declarada: Permitir consultar detalles de problemas y entradas de soluciones, con acceso autenticado al contenido de las soluciones. Recibir problemas de usuarios registrados para revisión administrativa. Publicar los aprobados, registrar el motivo y notificar al remitente en los rechazos y finalizar la revisión al retirar el problema. Autorizar ediciones de problemas y soluciones y comprobar si las actividades asociadas impiden el borrado. Si procede, aplicar el borrado lógico y ocultar las soluciones y los registros de envíos relacionados en una misma transacción.
+Traza declarada: deepcode-R003; fuentes del requisito: AD-002, FR-006
+Traza declarada: deepcode-R004-A; fuentes del requisito: FR-010, FR-011
+Traza declarada: deepcode-R004-B; fuentes del requisito: AD-002, FR-012, FR-013
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R009-C; fuentes del requisito: NFR-009, NFR-019
+end note
+note right of CMP05
+Responsabilidad declarada: Aceptar código de usuarios autenticados, validar el problema de destino con el catálogo y coordinar la admisión a la cola con la persistencia del envío. Registrar los resultados de evaluación y mostrar registros visibles a usuarios autenticados. Proporcionar el código para explicaciones y el historial de resolución para recomendaciones.
+Traza declarada: deepcode-R003; fuentes del requisito: AD-002, FR-006
+Traza declarada: deepcode-R004-B; fuentes del requisito: AD-002, FR-012, FR-013
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R007-A; fuentes del requisito: FR-018
+Traza declarada: deepcode-R007-B; fuentes del requisito: DR-014, FR-019
+Traza declarada: deepcode-R009-C; fuentes del requisito: NFR-009, NFR-019
+end note
+note right of CMP06
+Responsabilidad declarada: Reservar capacidad de cola durante la admisión, mantener pendientes las tareas cuando falte capacidad de ejecución y despacharlas al evaluador cuando haya capacidad. Rechazar nuevas tareas como ocupado cuando la cola esté llena.
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+end note
+note right of CMP07
+Responsabilidad declarada: Obtener casos de prueba, coordinar la compilación y ejecución del código en el entorno aislado, comparar las salidas obtenidas con las esperadas y devolver el resultado al servicio de envíos.
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R005-B; fuentes del requisito: FR-009, NFR-005, NFR-006
+end note
+note right of CMP08
+Responsabilidad declarada: Compilar y ejecutar el código sometido a evaluación dentro del aislamiento del juez. Aplicar límites de tiempo de ejecución, memoria y salida, y restringir las llamadas al sistema prohibidas.
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R005-B; fuentes del requisito: FR-009, NFR-005, NFR-006
+end note
+note right of CMP09
+Responsabilidad declarada: Permitir la lectura pública y exigir autenticación para publicar, comentar, dar me gusta, responder o reportar. Aplicar el borrado lógico autorizado por autoría o administración al contenido y sus comentarios, respuestas e interacciones asociados cuando corresponda. Detectar menciones a @AI en comentarios y publicar las respuestas generadas mediante la cuenta de IA.
+Traza declarada: deepcode-R006; fuentes del requisito: AD-002, FR-014, FR-015, FR-016, FR-017
+Traza declarada: deepcode-R007-D; fuentes del requisito: FR-020
+Traza declarada: deepcode-R009-C; fuentes del requisito: NFR-009, NFR-019
+end note
+note right of CMP10
+Responsabilidad declarada: Consultar el historial del usuario y ofrecer recomendaciones para principiantes cuando haya completado menos de cinco problemas. A partir de cinco problemas completados, solicitar al servicio LLM recomendaciones por dificultad y etiquetas a partir del historial y los puntos de conocimiento.
+Traza declarada: deepcode-R007-A; fuentes del requisito: FR-018
+end note
+note right of CMP11
+Responsabilidad declarada: Buscar y recuperar resultados históricos de análisis de problemas y explicaciones de código. Cuando no exista un resultado, solicitarlo al LLM, almacenarlo y devolverlo al cliente para su visualización.
+Traza declarada: deepcode-R007-B; fuentes del requisito: DR-014, FR-019
+end note
+note right of CMP12
+Responsabilidad declarada: Verificar que el solicitante sea administrador y obtener del LLM sugerencias de revisión para el problema seleccionado.
+Traza declarada: deepcode-R007-C; fuentes del requisito: FR-020
+end note
+note right of CMP13
+Responsabilidad declarada: Procesar menciones a @AI y comprobar de forma atómica que se cumpla un intervalo mínimo de diez minutos. Enviar el contexto de la publicación al LLM cuando corresponda y entregar la respuesta al foro para su publicación mediante la cuenta de IA.
+Traza declarada: deepcode-R007-D; fuentes del requisito: FR-020
+end note
+note right of CMP14
+Responsabilidad declarada: Enviar al servicio LLM las solicitudes de recomendación, análisis, explicación, revisión y respuesta en el foro, y devolver el resultado al componente solicitante.
+Traza declarada: deepcode-R007-A; fuentes del requisito: FR-018
+Traza declarada: deepcode-R007-B; fuentes del requisito: DR-014, FR-019
+Traza declarada: deepcode-R007-C; fuentes del requisito: FR-020
+Traza declarada: deepcode-R007-D; fuentes del requisito: FR-020
+end note
+note right of CMP15
+Responsabilidad declarada: Persistir registros de cuentas, problemas, envíos, evaluaciones, foro y resultados históricos. Registrar las relaciones de seguimiento con usuario seguidor, usuario seguido y fecha. Almacenar contraseñas como hashes y proteger otra información sensible en reposo mediante cifrado. Mantener consistentes los registros relacionados y revertir las transacciones ante fallos de base de datos.
+Traza declarada: deepcode-R001; fuentes del requisito: AD-002, FR-001, FR-002, FR-003, FR-004, NFR-002, NFR-003
+Traza declarada: deepcode-R002; fuentes del requisito: AD-002, FR-005, NFR-003
+Traza declarada: deepcode-R004-A; fuentes del requisito: FR-010, FR-011
+Traza declarada: deepcode-R004-B; fuentes del requisito: AD-002, FR-012, FR-013
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R006; fuentes del requisito: AD-002, FR-014, FR-015, FR-016, FR-017
+Traza declarada: deepcode-R007-B; fuentes del requisito: DR-014, FR-019
+Traza declarada: deepcode-R009-A; fuentes del requisito: DR-013
+Traza declarada: deepcode-R009-B; fuentes del requisito: NFR-008
+Traza declarada: deepcode-R009-C; fuentes del requisito: NFR-009, NFR-019
+Traza declarada: deepcode-R016; fuentes del requisito: DR-002
+end note
+note right of CMP16
+Responsabilidad declarada: Persistir imágenes, casos de prueba y otros archivos de negocio, y recuperarlos a partir de sus referencias.
+Traza declarada: deepcode-R004-A; fuentes del requisito: FR-010, FR-011
+Traza declarada: deepcode-R005-A; fuentes del requisito: DR-006, FR-007, FR-008, NFR-014
+Traza declarada: deepcode-R009-A; fuentes del requisito: DR-013
+end note
+note right of CMP17
+Responsabilidad declarada: Almacenar datos temporales o de acceso frecuente y permitir que los servicios invaliden las entradas afectadas por cambios.
+Traza declarada: deepcode-R009-A; fuentes del requisito: DR-013
+end note
+note right of CMP18
+Responsabilidad declarada: Enviar correos desde el backend mediante un servicio SMTP, incluidas las notificaciones de rechazo de problemas.
+Traza declarada: deepcode-R004-A; fuentes del requisito: FR-010, FR-011
+Traza declarada: deepcode-R021; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP19
+Responsabilidad declarada: Recopilar métricas de infraestructura, aplicación y base de datos. Emitir alertas cuando el uso de CPU o memoria supere el 80 %, la tasa de errores de interfaz supere el 1 % o la latencia de consultas supere los 15 segundos.
+Traza declarada: deepcode-R010-A; fuentes del requisito: DR-015, NFR-015, NFR-016
+end note
+note right of CMP20
+Responsabilidad declarada: Realizar un respaldo diario de la base de datos y guardar copias en una ubicación externa.
+Traza declarada: deepcode-R010-B; fuentes del requisito: NFR-011
+end note
+note right of CMP21
+Responsabilidad declarada: Automatizar la construcción y el despliegue en contenedores, ajustar automáticamente la capacidad y permitir la reversión rápida a una versión desplegable anterior. Configurar la exposición de red para publicar solo los puertos necesarios.
+Traza declarada: deepcode-R011; fuentes del requisito: NFR-022
+Traza declarada: deepcode-R012; fuentes del requisito: NFR-004, NFR-007
+end note
+@enduml

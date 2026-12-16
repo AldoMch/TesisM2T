@@ -1,0 +1,141 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Servicios NNE para la interfaz visual" as CMP02
+}
+package "data" as CAPA_2 {
+component "Repositorio local SQLite" as CMP09
+component "Respaldo y recuperación" as CMP10
+}
+package "domain" as CAPA_3 {
+component "Configuración e inicialización de modelos" as CMP03
+component "Preparación de conjuntos de datos" as CMP04
+component "Flujo de entrenamiento y evaluación" as CMP05
+component "Flujo de inferencia" as CMP06
+}
+package "execution" as CAPA_4 {
+component "Integración con MyTorch" as CMP07
+component "Cómputo matricial en GPU" as CMP08
+}
+package "operations" as CAPA_5 {
+component "Monitoreo y manejo de fallos" as CMP11
+}
+package "presentation" as CAPA_6 {
+component "Interfaz visual" as CMP01
+}
+package "security" as CAPA_7 {
+component "Protección de datos de usuarios y modelos" as CMP12
+}
+CMP01 --> CMP02 : solicitud de operaciones NNE
+CMP02 --> CMP01 : entrega de progreso, resultados y orientación
+CMP02 --> CMP03 : configuración e inicialización de modelos
+CMP02 --> CMP05 : inicio y detención del entrenamiento
+CMP02 --> CMP06 : solicitud de inferencia
+CMP02 --> CMP09 : consulta y gestión de modelos persistidos
+CMP02 --> CMP12 : aplicación de controles sobre el acceso y el intercambio de datos
+CMP03 --> CMP02 : registro de definiciones clásicas en la API NNE
+CMP03 --> CMP07 : construcción del modelo e inicialización de pesos
+CMP03 --> CMP09 : lectura y escritura de configuraciones
+CMP04 --> CMP09 : lectura y persistencia de conjuntos de datos
+CMP05 --> CMP02 : notificación de progreso y resultados de entrenamiento
+CMP05 --> CMP03 : obtención del modelo inicializado con la configuración del usuario
+CMP05 --> CMP04 : preparación de cargadores para entrenamiento y evaluación
+CMP05 --> CMP07 : ejecución de entrenamiento y evaluación
+CMP05 --> CMP09 : persistencia del modelo entrenado, la evaluación y los registros
+CMP05 --> CMP11 : reporte de excepciones y rendimiento de entrenamiento
+CMP06 --> CMP02 : entrega de progreso, resultados o errores de carga
+CMP06 --> CMP04 : inicialización de cargadores del conjunto objetivo
+CMP06 --> CMP07 : ejecución de propagación hacia adelante
+CMP06 --> CMP09 : consulta del modelo por dirección y persistencia de registros de inferencia
+CMP06 --> CMP11 : reporte de excepciones y rendimiento de inferencia
+CMP07 --> CMP08 : ejecución de operaciones matriciales aceleradas
+CMP08 --> CMP11 : reporte de excepciones y rendimiento de GPU
+CMP09 --> CMP12 : aplicación de controles sobre datos persistidos
+CMP10 --> CMP09 : respaldo y restauración de la base de datos
+CMP10 --> CMP12 : aplicación de controles sobre respaldos y restauraciones
+CMP11 --> CMP02 : entrega de diagnóstico y orientación de resolución
+CMP11 --> CMP09 : persistencia de errores y métricas de rendimiento
+note right of CMP01
+Responsabilidad declarada: Permitir configurar la estructura y los parámetros del modelo, iniciar el entrenamiento y la inferencia y solicitar la detención del entrenamiento. Mostrar el progreso y los resultados con retroalimentación en tiempo real, ayuda contextual y orientación para resolver fallos.
+Traza declarada: mytorch-R001; fuentes del requisito: DR-001, FR-001
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+Traza declarada: mytorch-R009; fuentes del requisito: FR-022, NFR-003, NFR-007, NFR-008, NFR-009
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+end note
+note right of CMP02
+Responsabilidad declarada: Extender el código NNE existente para exponer operaciones de inicialización, configuración y gestión de modelos, entrenamiento e inferencia. Coordinar su ejecución y transmitir a la interfaz visual el progreso, los resultados y los errores. Aplicar los controles de protección de datos en las operaciones expuestas.
+Traza declarada: mytorch-R001; fuentes del requisito: DR-001, FR-001
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R004; fuentes del requisito: DR-005, FR-007, FR-008, FR-009
+Traza declarada: mytorch-R006; fuentes del requisito: DR-007, DR-008, FR-016, FR-017
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+Traza declarada: mytorch-R009; fuentes del requisito: FR-022, NFR-003, NFR-007, NFR-008, NFR-009
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+Traza declarada: mytorch-R011; fuentes del requisito: C-012, DR-012, NFR-016, NFR-017, NFR-018
+end note
+note right of CMP03
+Responsabilidad declarada: Validar y guardar la estructura y los parámetros de los modelos. Crear e inicializar modelos con el método de inicialización de pesos seleccionado y gestionar las definiciones clásicas integradas para que puedan registrarse en la API NNE, configurarse y entrenarse.
+Traza declarada: mytorch-R001; fuentes del requisito: DR-001, FR-001
+Traza declarada: mytorch-R006; fuentes del requisito: DR-007, DR-008, FR-016, FR-017
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+end note
+note right of CMP04
+Responsabilidad declarada: Cargar conjuntos de datos predefinidos e inicializar los cargadores para entrenamiento e inferencia. Aplicar las opciones de preprocesamiento, aumento de datos y división según la configuración.
+Traza declarada: mytorch-R002; fuentes del requisito: C-003, DR-002, DR-003, FR-002, FR-003, FR-018
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R004; fuentes del requisito: DR-005, FR-007, FR-008, FR-009
+end note
+note right of CMP05
+Responsabilidad declarada: Entrenar el modelo en MyTorch con la configuración del usuario y comprobar las solicitudes de detención durante la ejecución. Al completar el entrenamiento, evaluar el modelo y guardar el modelo entrenado y los resultados de evaluación. Emitir el progreso y registrar el historial de ejecución.
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+Traza declarada: mytorch-R008; fuentes del requisito: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014
+Traza declarada: mytorch-R009; fuentes del requisito: FR-022, NFR-003, NFR-007, NFR-008, NFR-009
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+end note
+note right of CMP06
+Responsabilidad declarada: Crear el flujo de inferencia, inicializar los cargadores, cargar el modelo por su dirección y ejecutar en MyTorch la propagación hacia adelante sobre el conjunto objetivo. Devolver los resultados o los errores de carga, emitir el progreso y registrar la ejecución.
+Traza declarada: mytorch-R004; fuentes del requisito: DR-005, FR-007, FR-008, FR-009
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+Traza declarada: mytorch-R008; fuentes del requisito: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014
+Traza declarada: mytorch-R009; fuentes del requisito: FR-022, NFR-003, NFR-007, NFR-008, NFR-009
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+end note
+note right of CMP07
+Responsabilidad declarada: Invocar el framework MyTorch desde el back end para construir e inicializar modelos y ejecutar entrenamiento, evaluación e inferencia. Integrar las operaciones matriciales aceleradas de forma compatible con el framework existente.
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R004; fuentes del requisito: DR-005, FR-007, FR-008, FR-009
+Traza declarada: mytorch-R005; fuentes del requisito: DR-006, FR-010, FR-011, FR-012, FR-013, FR-014, NFR-005
+Traza declarada: mytorch-R006; fuentes del requisito: DR-007, DR-008, FR-016, FR-017
+Traza declarada: mytorch-R007; fuentes del requisito: AD-002, C-001, FR-019
+end note
+note right of CMP08
+Responsabilidad declarada: Detectar y configurar automáticamente los recursos GPU y exponer una API sencilla y compatible para ejecutar operaciones matriciales aceleradas. Mejorar la eficiencia del entrenamiento cuando se use la GPU y reportar sus excepciones y métricas de ejecución.
+Traza declarada: mytorch-R005; fuentes del requisito: DR-006, FR-010, FR-011, FR-012, FR-013, FR-014, NFR-005
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+end note
+note right of CMP09
+Responsabilidad declarada: Conservar en SQLite local las configuraciones, los modelos, los conjuntos de datos, los resultados de evaluación, los registros de entrenamiento e inferencia y el historial. Aplicar controles de confidencialidad e integridad a los datos de usuarios y modelos durante el almacenamiento y la recuperación.
+Traza declarada: mytorch-R001; fuentes del requisito: DR-001, FR-001
+Traza declarada: mytorch-R003; fuentes del requisito: DR-004, FR-004, FR-005, FR-006, NFR-004
+Traza declarada: mytorch-R008; fuentes del requisito: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+Traza declarada: mytorch-R011; fuentes del requisito: C-012, DR-012, NFR-016, NFR-017, NFR-018
+end note
+note right of CMP10
+Responsabilidad declarada: Generar respaldos automáticos de la base local y coordinar su restauración automática o a solicitud manual. Verificar la integridad de los respaldos y preservar la confidencialidad de los datos respaldados.
+Traza declarada: mytorch-R008; fuentes del requisito: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014
+Traza declarada: mytorch-R011; fuentes del requisito: C-012, DR-012, NFR-016, NFR-017, NFR-018
+end note
+note right of CMP11
+Responsabilidad declarada: Supervisar las excepciones de entrenamiento, inferencia y GPU, registrar errores y métricas de rendimiento, aplicar las estrategias de manejo de fallos definidas y proporcionar orientación de resolución a la interfaz visual.
+Traza declarada: mytorch-R008; fuentes del requisito: C-008, C-009, DR-009, DR-010, FR-020, FR-021, NFR-014
+Traza declarada: mytorch-R009; fuentes del requisito: FR-022, NFR-003, NFR-007, NFR-008, NFR-009
+Traza declarada: mytorch-R010; fuentes del requisito: DR-011, FR-015, NFR-011, NFR-012, NFR-013, NFR-015
+end note
+note right of CMP12
+Responsabilidad declarada: Proporcionar controles de confidencialidad e integridad para el acceso, el intercambio, la persistencia y el respaldo de los datos de usuarios y modelos. Aplicar las obligaciones pertinentes de privacidad y los estándares aplicables al tratamiento de esos datos.
+Traza declarada: mytorch-R011; fuentes del requisito: C-012, DR-012, NFR-016, NFR-017, NFR-018
+end note
+@enduml

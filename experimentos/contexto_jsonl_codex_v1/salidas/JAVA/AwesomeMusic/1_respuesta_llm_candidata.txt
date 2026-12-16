@@ -1,0 +1,200 @@
+{
+  "requirements": [
+    {
+      "id": "AwesomeMusic-R001",
+      "description": "The system shall support user account registration and login with identity validation, duplicate-account checks, and failure feedback."
+    },
+    {
+      "id": "AwesomeMusic-R002",
+      "description": "The system shall support favoriting and unfavoriting scores, following and unfollowing users, and favoriting models and managing personal model lists, and shall persist the corresponding favorite and follow records."
+    },
+    {
+      "id": "AwesomeMusic-R003",
+      "description": "The system shall support web-based score generation from a selected model and source music, and support uploading generated scores for persistent storage."
+    },
+    {
+      "id": "AwesomeMusic-R004",
+      "description": "The system shall support score search by song name, hot-chart browsing, and score download as content discovery and retrieval functions."
+    },
+    {
+      "id": "AwesomeMusic-R005",
+      "description": "The system shall support retrieving personalized recommendation lists based on user favorites, follows, and similarity information, with random fallback when no playlist exists."
+    },
+    {
+      "id": "AwesomeMusic-R006",
+      "description": "The algorithm service shall support daily training and update of per-user generation models from user playlists, including midi-to-abc preprocessing, model-parameter persistence, and exception notification to the scheduler when midi conversion fails."
+    },
+    {
+      "id": "AwesomeMusic-R007",
+      "description": "The algorithm module shall generate a MIDI score from a seed score through conversion, track-seed extraction, and generation, retry failed conversion, and notify the backend to restore model parameters after two failed attempts."
+    },
+    {
+      "id": "AwesomeMusic-R008",
+      "description": "The algorithm service shall support classifying all scores using generated score representations, persisting classification labels, and notifying the backend when midi conversion fails."
+    },
+    {
+      "id": "AwesomeMusic-R009",
+      "description": "The system shall update score hot charts and user hot charts based on attention and popularity rules."
+    },
+    {
+      "id": "AwesomeMusic-R010",
+      "description": "The scheduling module shall orchestrate daily and user-triggered tasks through queue submission, status polling, logging, and retry handling for training, classification, recommendation, and generation jobs."
+    },
+    {
+      "id": "AwesomeMusic-R014",
+      "description": "The system shall use replicated storage and remain usable during partial failures."
+    },
+    {
+      "id": "AwesomeMusic-R015",
+      "description": "The system shall present simple, beginner-friendly interactions with instructions, prompts, and guidance."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_WEB",
+      "name": "Interfaz web",
+      "layer": "presentation",
+      "responsibility": "Presentar flujos sencillos con instrucciones, avisos y orientación para principiantes. Permitir elegir un modelo y música de origen, solicitar la generación y cargar la partitura resultante. Mostrar la respuesta de las operaciones y mantener accesibles las funciones disponibles durante fallos parciales.",
+      "tracesTo": ["AwesomeMusic-R001", "AwesomeMusic-R002", "AwesomeMusic-R003", "AwesomeMusic-R004", "AwesomeMusic-R005", "AwesomeMusic-R010", "AwesomeMusic-R014", "AwesomeMusic-R015"]
+    },
+    {
+      "id": "CMP_IDENTIDAD",
+      "name": "Servicio de cuentas e identidad",
+      "layer": "business",
+      "responsibility": "Registrar cuentas e iniciar sesión. Validar la identidad, comprobar si la cuenta ya existe y devolver información sobre los fallos de registro o inicio de sesión.",
+      "tracesTo": ["AwesomeMusic-R001"]
+    },
+    {
+      "id": "CMP_PREFERENCIAS",
+      "name": "Servicio de favoritos, seguimientos y listas",
+      "layer": "business",
+      "responsibility": "Añadir y quitar partituras de favoritos, seguir y dejar de seguir a usuarios, marcar modelos como favoritos y gestionar listas personales de modelos. Guardar los cambios y proporcionar las preferencias para recomendaciones personalizadas.",
+      "tracesTo": ["AwesomeMusic-R002", "AwesomeMusic-R005"]
+    },
+    {
+      "id": "CMP_PARTITURAS",
+      "name": "Servicio de partituras",
+      "layer": "business",
+      "responsibility": "Recibir cargas de partituras generadas y guardarlas de forma persistente. Buscar por nombre de canción, proporcionar las listas de popularidad de partituras y entregar las partituras solicitadas para su descarga.",
+      "tracesTo": ["AwesomeMusic-R003", "AwesomeMusic-R004"]
+    },
+    {
+      "id": "CMP_RECOMENDACIONES",
+      "name": "Servicio de recomendaciones",
+      "layer": "business",
+      "responsibility": "Generar y proporcionar listas personalizadas a partir de favoritos, seguimientos e información de similitud. Usar una selección aleatoria cuando el usuario carezca de lista de reproducción.",
+      "tracesTo": ["AwesomeMusic-R005", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_ENTRENAMIENTO",
+      "name": "Servicio de entrenamiento de modelos",
+      "layer": "algorithm",
+      "responsibility": "Ejecutar el entrenamiento diario y actualizar los modelos de generación por usuario a partir de sus listas de reproducción. Convertir MIDI a ABC como preprocesamiento, guardar los parámetros del modelo y avisar al planificador si falla la conversión.",
+      "tracesTo": ["AwesomeMusic-R006", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_GENERACION",
+      "name": "Módulo de generación de partituras",
+      "layer": "algorithm",
+      "responsibility": "Convertir la partitura semilla, extraer una semilla por pista y usar el modelo seleccionado para generar una partitura MIDI. Reintentar una conversión fallida y avisar al backend para restaurar los parámetros del modelo si fallan ambos intentos.",
+      "tracesTo": ["AwesomeMusic-R003", "AwesomeMusic-R007", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_CLASIFICACION",
+      "name": "Servicio de clasificación de partituras",
+      "layer": "algorithm",
+      "responsibility": "Generar representaciones para todas las partituras, clasificarlas mediante esas representaciones, guardar sus etiquetas y avisar al backend si falla una conversión MIDI.",
+      "tracesTo": ["AwesomeMusic-R008", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_RESULTADOS",
+      "name": "Servicio de resultados y recuperación",
+      "layer": "business",
+      "responsibility": "Recibir avisos de conversión fallida de generación y clasificación. Restaurar los parámetros del modelo afectado cuando la generación informa dos intentos fallidos de conversión y registrar la incidencia de clasificación.",
+      "tracesTo": ["AwesomeMusic-R007", "AwesomeMusic-R008", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_POPULARIDAD",
+      "name": "Servicio de listas de popularidad",
+      "layer": "business",
+      "responsibility": "Calcular y actualizar las listas de popularidad de partituras y usuarios mediante las reglas de atención y popularidad.",
+      "tracesTo": ["AwesomeMusic-R004", "AwesomeMusic-R009"]
+    },
+    {
+      "id": "CMP_PLANIFICADOR",
+      "name": "Planificador de tareas",
+      "layer": "application",
+      "responsibility": "Encolar tareas diarias y solicitadas por usuarios. Despachar trabajos de entrenamiento, clasificación, recomendación y generación, consultar periódicamente su estado, registrar su ejecución y gestionar reintentos. Recibir avisos de conversión fallida durante el entrenamiento y reflejar el fallo en el estado del trabajo.",
+      "tracesTo": ["AwesomeMusic-R003", "AwesomeMusic-R006", "AwesomeMusic-R007", "AwesomeMusic-R008", "AwesomeMusic-R010"]
+    },
+    {
+      "id": "CMP_CUENTAS_DATOS",
+      "name": "Repositorio de cuentas y preferencias",
+      "layer": "data",
+      "responsibility": "Persistir y consultar cuentas, favoritos, seguimientos y listas personales de modelos. Proporcionar acceso a las listas de reproducción de los usuarios.",
+      "tracesTo": ["AwesomeMusic-R001", "AwesomeMusic-R002", "AwesomeMusic-R005", "AwesomeMusic-R006", "AwesomeMusic-R014"]
+    },
+    {
+      "id": "CMP_PARTITURAS_DATOS",
+      "name": "Repositorio de partituras y popularidad",
+      "layer": "data",
+      "responsibility": "Persistir archivos de partituras y metadatos de búsqueda, guardar etiquetas de clasificación y listas de popularidad de partituras y usuarios, y proporcionar acceso a la información de similitud entre partituras.",
+      "tracesTo": ["AwesomeMusic-R003", "AwesomeMusic-R004", "AwesomeMusic-R005", "AwesomeMusic-R008", "AwesomeMusic-R009", "AwesomeMusic-R014"]
+    },
+    {
+      "id": "CMP_MODELOS_DATOS",
+      "name": "Repositorio de parámetros de modelos",
+      "layer": "data",
+      "responsibility": "Guardar los parámetros de los modelos de generación por usuario, proporcionar los parámetros del modelo seleccionado para generar partituras y conservar los parámetros previos necesarios para su restauración.",
+      "tracesTo": ["AwesomeMusic-R003", "AwesomeMusic-R006", "AwesomeMusic-R007", "AwesomeMusic-R014"]
+    },
+    {
+      "id": "CMP_TAREAS_DATOS",
+      "name": "Almacén de tareas",
+      "layer": "data",
+      "responsibility": "Mantener la cola de trabajos y conservar sus estados, intentos y registros de ejecución.",
+      "tracesTo": ["AwesomeMusic-R010", "AwesomeMusic-R014"]
+    },
+    {
+      "id": "CMP_REPLICACION",
+      "name": "Almacenamiento replicado",
+      "layer": "data",
+      "responsibility": "Mantener réplicas de los datos persistentes y atender operaciones mediante las réplicas disponibles durante fallos parciales.",
+      "tracesTo": ["AwesomeMusic-R014"]
+    }
+  ],
+  "connectors": [
+    {"source": "CMP_WEB", "target": "CMP_IDENTIDAD", "type": "registro_e_inicio_de_sesion"},
+    {"source": "CMP_WEB", "target": "CMP_PREFERENCIAS", "type": "gestion_de_favoritos_seguimientos_y_listas"},
+    {"source": "CMP_WEB", "target": "CMP_PARTITURAS", "type": "carga_busqueda_consulta_y_descarga"},
+    {"source": "CMP_WEB", "target": "CMP_RECOMENDACIONES", "type": "consulta_de_recomendaciones"},
+    {"source": "CMP_WEB", "target": "CMP_PLANIFICADOR", "type": "solicitud_y_consulta_de_trabajos"},
+    {"source": "CMP_IDENTIDAD", "target": "CMP_CUENTAS_DATOS", "type": "consulta_y_persistencia_de_cuentas"},
+    {"source": "CMP_PREFERENCIAS", "target": "CMP_CUENTAS_DATOS", "type": "consulta_y_persistencia_de_preferencias"},
+    {"source": "CMP_PARTITURAS", "target": "CMP_PARTITURAS_DATOS", "type": "almacenamiento_y_recuperacion_de_partituras_y_listas"},
+    {"source": "CMP_RECOMENDACIONES", "target": "CMP_PREFERENCIAS", "type": "consulta_de_favoritos_y_seguimientos"},
+    {"source": "CMP_RECOMENDACIONES", "target": "CMP_CUENTAS_DATOS", "type": "consulta_de_listas_de_reproduccion"},
+    {"source": "CMP_RECOMENDACIONES", "target": "CMP_PARTITURAS_DATOS", "type": "consulta_de_similitud_y_seleccion_aleatoria"},
+    {"source": "CMP_PLANIFICADOR", "target": "CMP_TAREAS_DATOS", "type": "gestion_de_cola_estados_intentos_y_registros"},
+    {"source": "CMP_PLANIFICADOR", "target": "CMP_ENTRENAMIENTO", "type": "despacho_y_consulta_de_estado_de_entrenamiento"},
+    {"source": "CMP_PLANIFICADOR", "target": "CMP_GENERACION", "type": "despacho_y_consulta_de_estado_de_generacion"},
+    {"source": "CMP_PLANIFICADOR", "target": "CMP_CLASIFICACION", "type": "despacho_y_consulta_de_estado_de_clasificacion"},
+    {"source": "CMP_PLANIFICADOR", "target": "CMP_RECOMENDACIONES", "type": "despacho_y_consulta_de_estado_de_recomendacion"},
+    {"source": "CMP_ENTRENAMIENTO", "target": "CMP_CUENTAS_DATOS", "type": "lectura_de_listas_de_reproduccion_para_entrenamiento"},
+    {"source": "CMP_ENTRENAMIENTO", "target": "CMP_PARTITURAS_DATOS", "type": "lectura_de_partituras_para_entrenamiento"},
+    {"source": "CMP_ENTRENAMIENTO", "target": "CMP_MODELOS_DATOS", "type": "persistencia_de_parametros_entrenados"},
+    {"source": "CMP_ENTRENAMIENTO", "target": "CMP_PLANIFICADOR", "type": "aviso_de_fallo_de_conversion"},
+    {"source": "CMP_GENERACION", "target": "CMP_MODELOS_DATOS", "type": "lectura_de_parametros_del_modelo_seleccionado"},
+    {"source": "CMP_GENERACION", "target": "CMP_RESULTADOS", "type": "aviso_para_restaurar_parametros_tras_dos_intentos"},
+    {"source": "CMP_CLASIFICACION", "target": "CMP_PARTITURAS_DATOS", "type": "lectura_de_partituras_y_persistencia_de_etiquetas"},
+    {"source": "CMP_CLASIFICACION", "target": "CMP_RESULTADOS", "type": "aviso_de_fallo_de_conversion"},
+    {"source": "CMP_RESULTADOS", "target": "CMP_MODELOS_DATOS", "type": "restauracion_de_parametros_anteriores"},
+    {"source": "CMP_RESULTADOS", "target": "CMP_TAREAS_DATOS", "type": "registro_de_incidencias_de_conversion"},
+    {"source": "CMP_POPULARIDAD", "target": "CMP_CUENTAS_DATOS", "type": "consulta_de_favoritos_y_seguimientos_para_las_listas"},
+    {"source": "CMP_POPULARIDAD", "target": "CMP_PARTITURAS_DATOS", "type": "consulta_de_partituras_y_actualizacion_de_listas_de_popularidad"},
+    {"source": "CMP_CUENTAS_DATOS", "target": "CMP_REPLICACION", "type": "persistencia_replicada"},
+    {"source": "CMP_PARTITURAS_DATOS", "target": "CMP_REPLICACION", "type": "persistencia_replicada"},
+    {"source": "CMP_MODELOS_DATOS", "target": "CMP_REPLICACION", "type": "persistencia_replicada"},
+    {"source": "CMP_TAREAS_DATOS", "target": "CMP_REPLICACION", "type": "persistencia_replicada"}
+  ]
+}

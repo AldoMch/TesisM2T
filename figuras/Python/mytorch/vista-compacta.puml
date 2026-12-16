@@ -1,0 +1,71 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+left to right direction
+title mytorch
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz visual" as CMP01
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Servicios NNE para la\ninterfaz visual" as CMP02
+}
+package "Dominio" as capa_6 #FFF6E7 {
+  component "Configuración e\ninicialización de modelos" as CMP03
+  component "Preparación de conjuntos\nde datos" as CMP04
+  component "Flujo de entrenamiento y\nevaluación" as CMP05
+  component "Flujo de inferencia" as CMP06
+}
+package "Ejecución" as capa_10 #F9F0EC {
+  component "Integración con MyTorch" as CMP07
+  component "Cómputo matricial en GPU" as CMP08
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio local SQLite" as CMP09
+  component "Respaldo y recuperación" as CMP10
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Protección de datos de\nusuarios y modelos" as CMP12
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Monitoreo y manejo de\nfallos" as CMP11
+}
+CMP01 --> CMP02
+CMP02 --> CMP01
+CMP02 --> CMP03
+CMP02 --> CMP05
+CMP02 --> CMP06
+CMP02 --> CMP09
+CMP02 --> CMP12
+CMP03 --> CMP02
+CMP03 --> CMP07
+CMP03 --> CMP09
+CMP04 --> CMP09
+CMP05 --> CMP02
+CMP05 --> CMP03
+CMP05 --> CMP04
+CMP05 --> CMP07
+CMP05 --> CMP09
+CMP05 --> CMP11
+CMP06 --> CMP02
+CMP06 --> CMP04
+CMP06 --> CMP07
+CMP06 --> CMP09
+CMP06 --> CMP11
+CMP07 --> CMP08
+CMP08 --> CMP11
+CMP09 --> CMP12
+CMP10 --> CMP09
+CMP10 --> CMP12
+CMP11 --> CMP02
+CMP11 --> CMP09
+@enduml

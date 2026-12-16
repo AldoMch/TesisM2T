@@ -1,0 +1,433 @@
+{
+  "requirements": [
+    {
+      "id": "POCD-R001",
+      "description": "The system shall support account registration and login, persist account data, and enforce role-based authorization for protected resources."
+    },
+    {
+      "id": "POCD-R002",
+      "description": "The system shall allow logged-in users to upload, modify the metadata of, delete, and download class-diagram and database files, persist the changes, and refresh the file list."
+    },
+    {
+      "id": "POCD-R003",
+      "description": "The system shall parse StarUML MDJ class diagrams and MySQL database design files, scripts, or connection information, extract entities, attributes, keys, triggers, and relationships as applicable, and normalize and store the parsing results for downstream analysis."
+    },
+    {
+      "id": "POCD-R004",
+      "description": "The system shall establish and retain matching relationships between class-diagram and database entities, attributes, and relationships for subsequent consistency detection."
+    },
+    {
+      "id": "POCD-R005",
+      "description": "The system shall detect and report inconsistencies between class diagrams and databases in field names, data types, attribute-to-column and class-to-table correspondences, relationship multiplicities and types, and missing or extra relationships."
+    },
+    {
+      "id": "POCD-R006",
+      "description": "The system shall allow logged-in users to select or customize inconsistency detection rules and detection exclusions for classes and database tables, and persist these configurations."
+    },
+    {
+      "id": "POCD-R007",
+      "description": "The system shall retain historical detection and modification records and allow logged-in users to view record details and export detection reports."
+    },
+    {
+      "id": "POCD-R008-A",
+      "description": "The system shall generate and display class-diagram and database repair suggestions from inconsistency detection results and user-selected repair targets."
+    },
+    {
+      "id": "POCD-R008-B",
+      "description": "The system shall execute class-diagram and database repairs after user selection or an explicit repair request, arrange dependent repair operations in the correct order, store repair operations and results, and report execution exceptions."
+    },
+    {
+      "id": "POCD-R009",
+      "description": "The system shall provide browsable and searchable help manuals and detection examples, and allow users to download example class-diagram and database files."
+    },
+    {
+      "id": "POCD-R010",
+      "description": "The system shall support independent development and deployment of functional modules and allow its data model to accommodate future data types and structures."
+    },
+    {
+      "id": "POCD-R011",
+      "description": "The system shall provide open APIs for integration with and extension by third-party applications."
+    },
+    {
+      "id": "POCD-R012",
+      "description": "The system shall protect sensitive data in transit and record operation logs for security audits, retrospective review, and monitoring."
+    },
+    {
+      "id": "POCD-R013",
+      "description": "The system shall run inconsistency detection asynchronously so users can continue other work, and shall complete detection for a database containing thousands of entities within 30 minutes."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Interfaz de usuario",
+      "layer": "presentation",
+      "responsibility": "Presentar el registro y el inicio de sesión, las operaciones sobre archivos y su lista actualizada, la configuración de detección, el estado de las tareas asíncronas, los hallazgos, el historial y la exportación. Permitir elegir objetivos, mostrar sugerencias, solicitar reparaciones y consultar sus resultados o excepciones. Facilitar la navegación, búsqueda y descarga de material de ayuda.",
+      "tracesTo": [
+        "POCD-R001",
+        "POCD-R002",
+        "POCD-R005",
+        "POCD-R006",
+        "POCD-R007",
+        "POCD-R008-A",
+        "POCD-R008-B",
+        "POCD-R009",
+        "POCD-R013"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "API de aplicación e integración",
+      "layer": "integration",
+      "responsibility": "Exponer contratos abiertos para la integración y extensión por terceros, enrutar solicitudes a módulos desarrollables y desplegables de forma independiente, y verificar el acceso a recursos protegidos. Proteger el tránsito de datos sensibles en los intercambios que gestiona y registrar las operaciones de entrada.",
+      "tracesTo": [
+        "POCD-R001",
+        "POCD-R010",
+        "POCD-R011",
+        "POCD-R012"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Servicio de identidad y autorización",
+      "layer": "business",
+      "responsibility": "Registrar cuentas, autenticar el inicio de sesión y resolver decisiones de acceso a recursos protegidos según los roles de la cuenta.",
+      "tracesTo": [
+        "POCD-R001"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Repositorio de cuentas",
+      "layer": "data",
+      "responsibility": "Persistir y recuperar los datos de cuenta y los roles asignados.",
+      "tracesTo": [
+        "POCD-R001"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio de archivos",
+      "layer": "business",
+      "responsibility": "Gestionar la carga, edición de metadatos, eliminación y descarga de archivos de diagramas de clases y bases de datos. Devolver el listado actualizado tras cada cambio y registrar las modificaciones en el historial.",
+      "tracesTo": [
+        "POCD-R002",
+        "POCD-R007"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Repositorio de archivos",
+      "layer": "data",
+      "responsibility": "Persistir el contenido y los metadatos de los archivos, y mantener el listado disponible para consulta.",
+      "tracesTo": [
+        "POCD-R002"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Servicio de análisis de entradas",
+      "layer": "business",
+      "responsibility": "Interpretar diagramas StarUML MDJ y diseños o scripts MySQL, y analizar esquemas MySQL a partir de datos de conexión. Extraer entidades, atributos, claves, disparadores y relaciones según corresponda, normalizar los resultados y almacenarlos para el análisis posterior.",
+      "tracesTo": [
+        "POCD-R003"
+      ]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Repositorio de modelos y correspondencias",
+      "layer": "data",
+      "responsibility": "Persistir y recuperar modelos normalizados y las correspondencias asociadas. Admitir la evolución del modelo de datos para incorporar nuevos tipos y estructuras.",
+      "tracesTo": [
+        "POCD-R003",
+        "POCD-R004",
+        "POCD-R010"
+      ]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Servicio de correspondencias",
+      "layer": "business",
+      "responsibility": "Establecer y conservar correspondencias de entidades, atributos y relaciones entre los modelos de diagramas de clases y de bases de datos para su uso en la detección.",
+      "tracesTo": [
+        "POCD-R004"
+      ]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Servicio de configuración de detección",
+      "layer": "business",
+      "responsibility": "Gestionar la selección y personalización de reglas de detección y de exclusiones para clases y tablas, y suministrar la configuración guardada que se aplicará en cada ejecución.",
+      "tracesTo": [
+        "POCD-R006"
+      ]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Repositorio de configuraciones",
+      "layer": "data",
+      "responsibility": "Persistir y recuperar la selección y personalización de reglas y las exclusiones de clases y tablas.",
+      "tracesTo": [
+        "POCD-R006"
+      ]
+    },
+    {
+      "id": "CMP_12",
+      "name": "Coordinador de detección asíncrona",
+      "layer": "application",
+      "responsibility": "Aceptar solicitudes de detección y devolver una referencia consultable sin esperar su finalización. Coordinar el análisis de entradas, el establecimiento de correspondencias y la ejecución de la detección en segundo plano. Registrar los resultados, exponer el estado y medir el tiempo total de detección para comprobar el límite de 30 minutos con bases de datos de miles de entidades.",
+      "tracesTo": [
+        "POCD-R003",
+        "POCD-R004",
+        "POCD-R005",
+        "POCD-R007",
+        "POCD-R012",
+        "POCD-R013"
+      ]
+    },
+    {
+      "id": "CMP_13",
+      "name": "Motor de detección de inconsistencias",
+      "layer": "business",
+      "responsibility": "Comparar los modelos y sus correspondencias según las reglas y exclusiones configuradas. Usar índices de entidades, atributos y relaciones para reducir las búsquedas repetidas. Emitir hallazgos sobre nombres de campos, tipos de datos, correspondencias de atributo a columna y de clase a tabla, multiplicidades y tipos de relación, y relaciones faltantes o sobrantes.",
+      "tracesTo": [
+        "POCD-R004",
+        "POCD-R005",
+        "POCD-R006",
+        "POCD-R013"
+      ]
+    },
+    {
+      "id": "CMP_14",
+      "name": "Servicio de historial e informes",
+      "layer": "business",
+      "responsibility": "Conservar los registros de detección y modificación, suministrar sus detalles para consulta y generar informes de detección exportables.",
+      "tracesTo": [
+        "POCD-R005",
+        "POCD-R007",
+        "POCD-R008-B"
+      ]
+    },
+    {
+      "id": "CMP_15",
+      "name": "Repositorio de historial y reparaciones",
+      "layer": "data",
+      "responsibility": "Persistir los registros de detección y modificación, los hallazgos y las operaciones y resultados de reparación.",
+      "tracesTo": [
+        "POCD-R007",
+        "POCD-R008-B"
+      ]
+    },
+    {
+      "id": "CMP_16",
+      "name": "Servicio de sugerencias de reparación",
+      "layer": "business",
+      "responsibility": "Generar sugerencias para diagramas de clases y bases de datos a partir de los hallazgos de detección y de los objetivos elegidos por el usuario. Entregar las sugerencias para su visualización y selección.",
+      "tracesTo": [
+        "POCD-R008-A"
+      ]
+    },
+    {
+      "id": "CMP_17",
+      "name": "Servicio de ejecución de reparaciones",
+      "layer": "business",
+      "responsibility": "Ejecutar reparaciones de diagramas de clases y bases de datos tras la selección del usuario o una solicitud explícita. Ordenar las operaciones según sus dependencias antes de aplicarlas, conservar las operaciones y sus resultados, y comunicar las excepciones de ejecución.",
+      "tracesTo": [
+        "POCD-R007",
+        "POCD-R008-B",
+        "POCD-R012"
+      ]
+    },
+    {
+      "id": "CMP_18",
+      "name": "Acceso a esquemas MySQL",
+      "layer": "integration",
+      "responsibility": "Consultar metadatos de esquemas MySQL para el análisis a partir de la información de conexión. Aplicar las operaciones de reparación que correspondan cuando el objetivo sea una base de datos conectada y proteger los datos sensibles durante el tránsito.",
+      "tracesTo": [
+        "POCD-R003",
+        "POCD-R008-B",
+        "POCD-R012"
+      ]
+    },
+    {
+      "id": "CMP_19",
+      "name": "Catálogo de ayuda y ejemplos",
+      "layer": "business",
+      "responsibility": "Servir manuales y ejemplos de detección para navegación y búsqueda, y entregar archivos de ejemplo de diagramas de clases y bases de datos para descarga.",
+      "tracesTo": [
+        "POCD-R009"
+      ]
+    },
+    {
+      "id": "CMP_20",
+      "name": "Registro de auditoría",
+      "layer": "security",
+      "responsibility": "Registrar y conservar los eventos de operación y sus resultados para auditorías de seguridad, revisión retrospectiva y monitoreo.",
+      "tracesTo": [
+        "POCD-R012"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "solicitudes_de_usuario"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_03",
+      "type": "registro_autenticacion_y_autorizacion"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_04",
+      "type": "persistencia_de_cuentas"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_05",
+      "type": "gestion_de_archivos"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_06",
+      "type": "persistencia_y_consulta_de_archivos"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_14",
+      "type": "registro_de_modificaciones_de_archivos"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_05",
+      "type": "lectura_de_archivos_para_analisis"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_18",
+      "type": "consulta_de_metadatos_mysql"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_08",
+      "type": "persistencia_de_modelos_normalizados"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_08",
+      "type": "lectura_de_modelos_y_persistencia_de_correspondencias"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_10",
+      "type": "gestion_de_reglas_y_exclusiones"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_11",
+      "type": "persistencia_y_consulta_de_configuraciones"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_12",
+      "type": "solicitud_asincrona_y_consulta_de_estado"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_07",
+      "type": "solicitud_de_analisis_de_entradas"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_09",
+      "type": "solicitud_de_establecimiento_de_correspondencias"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_13",
+      "type": "ejecucion_de_deteccion_en_segundo_plano"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_08",
+      "type": "lectura_de_modelos_y_correspondencias"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_10",
+      "type": "consulta_de_reglas_y_exclusiones"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_14",
+      "type": "registro_de_resultados_de_deteccion"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_14",
+      "type": "consulta_de_historial_y_exportacion_de_informes"
+    },
+    {
+      "source": "CMP_14",
+      "target": "CMP_15",
+      "type": "persistencia_y_consulta_del_historial"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_16",
+      "type": "seleccion_de_objetivos_y_consulta_de_sugerencias"
+    },
+    {
+      "source": "CMP_16",
+      "target": "CMP_14",
+      "type": "consulta_de_hallazgos"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_17",
+      "type": "envio_de_seleccion_o_solicitud_explicita_y_recepcion_de_resultados"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_16",
+      "type": "consulta_de_sugerencias_seleccionadas"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_05",
+      "type": "lectura_y_guardado_de_archivos_reparados"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_18",
+      "type": "aplicacion_de_reparaciones_mysql"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_14",
+      "type": "registro_de_operaciones_y_resultados_de_reparacion"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_19",
+      "type": "navegacion_busqueda_y_descarga_de_ejemplos"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_20",
+      "type": "registro_de_operaciones_de_entrada"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_20",
+      "type": "registro_de_ejecuciones_de_deteccion"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_20",
+      "type": "registro_de_ejecuciones_y_excepciones_de_reparacion"
+    }
+  ]
+}

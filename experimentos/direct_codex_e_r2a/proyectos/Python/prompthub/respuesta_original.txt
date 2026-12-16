@@ -1,0 +1,138 @@
+@startuml
+title Vista inicial de componentes de PromptHub
+
+package "Acceso y seguridad" {
+  component "Seguridad web" as Seguridad
+  component "Cuentas y credenciales" as Cuentas
+  component "Acceso y consultas administrativas" as Administracion
+}
+
+package "Funcionalidad de dominio" {
+  component "Perfiles y seguimiento" as Perfiles
+  component "Gestión y revisión de obras" as Obras
+  component "Catálogo de obras" as Catalogo
+  component "Recomendaciones" as Recomendaciones
+  component "Favoritos y categorías" as Favoritos
+  component "Comentarios y respuestas" as Comentarios
+  component "Notificaciones" as Notificaciones
+}
+
+Seguridad --> Cuentas : valida la autenticación cuando se requiere
+Seguridad --> Administracion : canaliza el acceso administrativo
+Seguridad --> Perfiles : canaliza las solicitudes de perfiles
+Seguridad --> Obras : canaliza las operaciones sobre obras
+Seguridad --> Catalogo : canaliza la consulta de visitantes y usuarios
+Seguridad --> Recomendaciones : canaliza las solicitudes de recomendaciones
+Seguridad --> Favoritos : canaliza las operaciones de favoritos
+Seguridad --> Comentarios : canaliza las operaciones de comentarios
+Seguridad --> Notificaciones : canaliza las operaciones de notificaciones
+
+Administracion --> Cuentas : usa la gestión de sesiones
+Administracion --> Perfiles : consulta el listado de usuarios
+Administracion --> Obras : consulta el listado administrativo de obras
+Perfiles --> Obras : consulta las obras subidas por el usuario
+Catalogo --> Obras : consulta las obras disponibles para exploración
+Recomendaciones --> Catalogo : consulta las obras recomendables
+Favoritos --> Catalogo : consulta las obras guardadas
+Comentarios --> Catalogo : identifica la obra comentada
+Comentarios ..> Notificaciones : emite eventos de comentario o respuesta
+Obras ..> Notificaciones : emite eventos de cambio en el progreso de revisión
+
+note right of Seguridad
+  Protege las solicitudes web, exige autenticación cuando corresponde
+  y aplica controles contra abusos en el servidor. Verifica las
+  dependencias en busca de vulnerabilidades y protege los datos
+  sensibles de usuarios mediante cifrado y revalidación.
+  Requisito prompthub-R010
+  Origen checked_srs.md, líneas 165, 166, 167, 168, 169, 195, 279, 280, 281, 282, 283, 304
+  IDs DR-015, NFR-009, NFR-010, NFR-011, NFR-012, NFR-013
+end note
+
+note right of Cuentas
+  Gestiona el registro, el inicio y cierre de sesión, y el cambio
+  y la recuperación de contraseñas. Valida las operaciones y
+  controla las transiciones de estado de las credenciales.
+  Requisito prompthub-R001
+  Origen checked_srs.md, líneas 100, 101, 102, 103, 104, 181, 219, 220, 221, 222, 223, 290
+  IDs DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+end note
+
+note right of Administracion
+  Gestiona el inicio y cierre de sesión de administradores.
+  Permite a los administradores autenticados consultar los
+  listados de usuarios y obras.
+  Requisito prompthub-R002
+  Origen checked_srs.md, líneas 117, 118, 119, 120, 182, 236, 237, 238, 239, 291
+  IDs DR-002, FR-018, FR-019, FR-020, FR-021
+end note
+
+note right of Perfiles
+  Presenta los perfiles, las obras subidas y el historial de
+  navegación. Gestiona las relaciones de seguimiento y permite
+  actualizar el avatar y el nombre de usuario.
+  Requisito prompthub-R003
+  Origen checked_srs.md, líneas 105, 106, 107, 110, 111, 112, 113, 114, 115, 116, 190, 191,
+  224, 225, 226, 229, 230, 231, 232, 233, 234, 235, 299, 300
+  IDs DR-010, DR-011, FR-006, FR-007, FR-008, FR-011, FR-012, FR-013, FR-014, FR-015, FR-016, FR-017
+end note
+
+note right of Obras
+  Gestiona el envío, la edición y la eliminación de obras.
+  Permite consultar el progreso de revisión y a los administradores
+  aprobar o rechazar las obras subidas.
+  Requisito prompthub-R004
+  Origen checked_srs.md, líneas 121, 126, 127, 128, 131, 183, 184, 240, 245, 246, 247, 250, 292, 293
+  IDs DR-003, DR-004, FR-022, FR-027, FR-028, FR-029, FR-032
+end note
+
+note right of Catalogo
+  Permite a visitantes y usuarios explorar obras, buscarlas por
+  palabra clave o etiqueta, ordenar y filtrar los resultados
+  y consultar el detalle de una obra.
+  Requisito prompthub-R005
+  Origen checked_srs.md, líneas 129, 130, 185, 248, 249, 294
+  IDs DR-005, FR-030, FR-031
+end note
+
+note right of Recomendaciones
+  Ofrece recomendaciones de obras populares y recomendaciones
+  personalizadas. Permite al usuario desactivar la personalización.
+  Requisito prompthub-R006
+  Origen checked_srs.md, líneas 146, 147, 148, 192, 265, 266, 267, 301
+  IDs DR-012, FR-047, FR-048, FR-049
+end note
+
+note right of Favoritos
+  Permite añadir, ver, consultar y quitar favoritos. Permite crear
+  categorías públicas o privadas, eliminarlas, renombrarlas y cambiar
+  su visibilidad, así como ver los favoritos visibles de otros usuarios.
+  Requisito prompthub-R007
+  Origen checked_srs.md, líneas 108, 109, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 188, 189,
+  227, 228, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 297, 298
+  IDs DR-008, DR-009, FR-009, FR-010, FR-033, FR-034, FR-035, FR-036, FR-037, FR-038, FR-039,
+  FR-040, FR-041, FR-042
+end note
+
+note right of Comentarios
+  Permite a los usuarios publicar comentarios y respuestas, y a los
+  administradores consultarlos y eliminarlos. Emite eventos cuando
+  se publica un comentario o una respuesta.
+  Requisito prompthub-R008
+  Origen checked_srs.md, líneas 122, 123, 124, 125, 142, 143, 144, 145, 149, 186, 187, 193,
+  241, 242, 243, 244, 261, 262, 263, 264, 268, 295, 296, 302
+  IDs DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+end note
+
+note right of Notificaciones
+  Crea notificaciones al recibir eventos de comentarios, respuestas
+  o cambios en el progreso de revisión. En la interfaz de notificaciones
+  permite consultar las no leídas, marcarlas como leídas y eliminarlas.
+  Requisito prompthub-R008
+  Origen checked_srs.md, líneas 122, 123, 124, 125, 142, 143, 144, 145, 149, 186, 187, 193,
+  241, 242, 243, 244, 261, 262, 263, 264, 268, 295, 296, 302
+  IDs DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+  Requisito prompthub-R009
+  Origen checked_srs.md, líneas 150, 151, 193, 269, 270, 302
+  IDs DR-013, FR-051, FR-052
+end note
+@enduml

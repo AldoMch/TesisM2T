@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="597px" preserveAspectRatio="none" style="width:804px;height:597px;" version="1.1" viewBox="0 0 804 597" width="804px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="64" x="372" y="16.0351">easylatex</text><!--MD5=[f7e45c6f59d9282b24592c01ee045a5b]
+cluster capa_1--><polygon fill="#EEF4FA" points="296.19,44.4301,401.19,44.4301,408.19,70.8603,434.19,70.8603,434.19,139.4301,296.19,139.4301,296.19,44.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="296.19" x2="408.19" y1="70.8603" y2="70.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="99" x="300.19" y="62.4653">Presentación</text><!--MD5=[69a870fa86176ddfe488f98d87ab1956]
+cluster capa_2--><polygon fill="#EEF4FA" points="196.19,163.4301,263.19,163.4301,270.19,189.8603,570.19,189.8603,570.19,258.4301,196.19,258.4301,196.19,163.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="196.19" x2="270.19" y1="189.8603" y2="189.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="61" x="200.19" y="181.4653">Interfaz</text><!--MD5=[686e640633b1c73172a7b790df97ead8]
+cluster capa_5--><polygon fill="#FFF6E7" points="25.19,282.4301,93.19,282.4301,100.19,308.8603,722.19,308.8603,722.19,466.4301,25.19,466.4301,25.19,282.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="25.19" x2="100.19" y1="308.8603" y2="308.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="62" x="29.19" y="300.4653">Negocio</text><!--MD5=[9e532f35fb5f6ecd6d7028e423ecb574]
+cluster capa_12--><polygon fill="#EDF4F6" points="640.19,490.4301,689.19,490.4301,696.19,516.8603,774.19,516.8603,774.19,585.4301,640.19,585.4301,640.19,490.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="640.19" x2="696.19" y1="516.8603" y2="516.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="644.19" y="508.4653">Datos</text><!--MD5=[b7d85dfff09bdb80e3005ce20ca637f6]
+entity CMP01--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="106" x="312.19" y="83.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="307.19" y="88.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="307.19" y="113.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="86" x="322.19" y="109.4653">Interfaz web</text><!--MD5=[b8a2519189f85c0fb9f451d7b220aacc]
+entity CMP02--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="123" x="212.69" y="202.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="207.69" y="207.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="207.69" y="232.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="103" x="222.69" y="228.4653">API HTTP/REST</text><!--MD5=[2d0d649f6f75ea76f5a2d2ac7156bc11]
+entity CMP03--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="195" x="359.69" y="202.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="354.69" y="207.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="354.69" y="232.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="175" x="369.69" y="228.4653">Canal web en tiempo real</text><!--MD5=[1892b60d19feb0453a9766eb50def7bc]
+entity CMP04--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="155" x="550.69" y="331.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="545.69" y="336.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="545.69" y="362.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="135" x="560.69" y="357.9653">Identidad y cuentas</text><!--MD5=[0df6b769b2fb1fba3fbc01c790f80c86]
+entity CMP05--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="193" x="230.69" y="410.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="225.69" y="415.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="225.69" y="440.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="173" x="240.69" y="436.4653">Proyectos y colaboración</text><!--MD5=[ef4ba0ac7644294e29aff557b9decdce]
+entity CMP06--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="162" x="193.19" y="331.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="188.19" y="336.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="188.19" y="362.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="142" x="203.19" y="357.9653">Control de versiones</text><!--MD5=[95e5967608ab79ee19f69df92cbcdbda]
+entity CMP07--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="128" x="41.19" y="321.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="36.19" y="326.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="36.19" y="372.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="97" x="51.19" y="347.4653">Importación y</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="108" x="51.19" y="367.8954">reconocimiento</text><!--MD5=[b548f6e55725c098bdfe48d03a17830f]
+entity CMP08--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="165" x="41.69" y="410.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="36.69" y="415.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="36.69" y="440.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="145" x="51.69" y="436.4653">Generación de LaTeX</text><!--MD5=[290ae5b75bc13f53250741c72bd78f77]
+entity CMP09--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="147" x="379.69" y="321.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="374.69" y="326.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="374.69" y="372.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="127" x="389.69" y="347.4653">Edición y salida de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="86" x="389.69" y="367.8954">documentos</text><!--MD5=[85721843da2aa301d83ba9a99d353e25]
+entity CMP10--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="172" x="448.19" y="410.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="443.19" y="415.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="443.19" y="440.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="152" x="458.19" y="436.4653">Renderizado de LaTeX</text><!--MD5=[edcf4305c74776e78f3833150d6b8deb]
+entity CMP11--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="102" x="656.19" y="529.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="651.19" y="534.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="651.19" y="559.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="82" x="666.19" y="555.4653">Persistencia</text><!--MD5=[bd25effecb389879dbb60d0eb852d870]
+link CMP01 to CMP02--><path d="M350.37,123.4901 C334.43,143.9701 309.11,176.5301 292.08,198.4201 " fill="none" id="CMP01-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="289.01,202.3801,297.6882,197.7231,292.0758,198.4303,291.3685,192.8178,289.01,202.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[6b7f0fe0b257e95976afa3918cc60df9]
+link CMP01 to CMP03--><path d="M380.17,123.4901 C396.28,143.9701 421.88,176.5301 439.1,198.4201 " fill="none" id="CMP01-&gt;CMP03" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="442.21,202.3801,439.7964,192.8316,439.1215,198.4481,433.5051,197.7732,442.21,202.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[99f84dcceb10aacaed1465a279b0b38b]
+link CMP02 to CMP04--><path d="M299.82,242.4901 C313.45,251.5101 330.93,261.3901 348.19,266.4301 C388.97,278.3401 499.67,258.8301 539.19,274.4301 C567.38,285.5601 592.86,309.5801 609.26,327.7601 " fill="none" id="CMP02-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="612.82,331.7701,609.8281,322.3867,609.4973,328.0339,603.8501,327.703,612.82,331.7701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[c5ffd38acbc92a22d2e88c3563fdcf60]
+link CMP02 to CMP05--><path d="M212.49,227.5901 C147.62,233.3901 51.87,246.5401 29.19,274.4301 C-1.1,311.6701 -2.18,346.1001 29.19,382.4301 C57.08,414.7301 177.06,403.6201 219.19,410.4301 C221.3,410.7701 223.44,411.1201 225.59,411.4701 " fill="none" id="CMP02-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="230.65,412.3101,222.4224,406.8966,225.7169,411.4951,221.1183,414.7896,230.65,412.3101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[759a541b9bf8cd279210e0aae6b4a1cd]
+link CMP02 to CMP06--><path d="M274.19,242.5201 C274.19,264.9601 274.19,302.2401 274.19,326.7001 " fill="none" id="CMP02-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="274.19,331.7101,278.19,322.7101,274.19,326.7101,270.19,322.7101,274.19,331.7101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[97cfce5641bde9a1cc160b64fa0f8941]
+link CMP02 to CMP07--><path d="M233.27,242.6301 C216.47,251.3201 197.23,262.3601 181.19,274.4301 C164.51,286.9801 147.94,303.1201 134.55,317.3301 " fill="none" id="CMP02-&gt;CMP07" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="130.86,321.2801,139.9256,317.4312,134.2721,317.6253,134.0779,311.9718,130.86,321.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[cb3b8d4f3eef2eb06fa4f63cf275f222]
+link CMP02 to CMP09--><path d="M305.03,242.5301 C318.13,250.3401 333.69,259.2001 348.19,266.4301 C356.39,270.5201 359.44,269.5401 367.19,274.4301 C386.35,286.5201 405.41,302.9101 420.7,317.4101 " fill="none" id="CMP02-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="424.5,321.0601,420.7791,311.9412,420.8936,317.5969,415.2379,317.7114,424.5,321.0601" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[b1cd5fb9445f4983addaef6cf2abe1ad]
+link CMP03 to CMP04--><path d="M490.67,242.6601 C505.84,251.7701 523.78,263.1201 539.19,274.4301 C562.09,291.2401 586.45,312.4401 603.89,328.2501 " fill="none" id="CMP03-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="607.72,331.7501,603.7599,322.7325,604.0235,328.3832,598.3728,328.6468,607.72,331.7501" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[18891560baa8ea85e4d2a17331455be5]
+link CMP03 to CMP09--><path d="M456.59,242.5201 C455.98,261.8901 455.03,292.3301 454.28,316.0301 " fill="none" id="CMP03-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="454.12,321.2801,458.4015,312.4106,454.2775,316.2826,450.4055,312.1586,454.12,321.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[e842b43c84533eb764fe7965eb4f6beb]
+link CMP04 to CMP11--><path d="M706.02,364.7701 C732.8,372.9801 760.08,386.8801 776.19,410.4301 C792.25,433.9001 786.61,447.9601 776.19,474.4301 C768.24,494.6001 751.93,512.5201 737.15,525.6701 " fill="none" id="CMP04-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="733.04,529.2501,742.4535,526.3541,736.81,525.9657,737.1984,520.3222,733.04,529.2501" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[312cc4fdba94ded35ccae8a370e6cffb]
+link CMP05 to CMP11--><path d="M372.13,450.4401 C391.63,458.3501 414.86,467.3301 436.19,474.4301 C509.52,498.8301 595.91,521.3701 651.09,535.0101 " fill="none" id="CMP05-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="656,536.2301,648.2221,530.1883,651.1459,535.0309,646.3033,537.9548,656,536.2301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[697343c36fa1f011e2215f8d299fc66f]
+link CMP06 to CMP05--><path d="M287.56,372.2301 C294.71,382.5501 303.56,395.3301 311.08,406.1801 " fill="none" id="CMP06-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="314,410.4001,312.1589,400.7249,311.151,406.2912,305.5846,405.2833,314,410.4001" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[2be88aee1a41a7f58467f3520a988524]
+link CMP06 to CMP11--><path d="M327.86,371.9401 C340.91,375.9601 354.94,379.7801 368.19,382.4301 C435.58,395.9101 624.53,365.1001 676.19,410.4301 C708.47,438.7501 711.11,492.7801 709.55,524.1801 " fill="none" id="CMP06-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="709.24,529.3901,713.7733,520.6466,709.5403,524.3992,705.7878,520.1661,709.24,529.3901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[0bc91b9250f39fd1a2d605da75b5fcc0]
+link CMP07 to CMP08--><path d="M112.59,382.7301 C114.42,390.0801 116.35,397.8701 118.11,404.9401 " fill="none" id="CMP07-&gt;CMP08" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="119.41,410.1901,121.128,400.4923,118.2074,405.3369,113.3628,402.4164,119.41,410.1901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[5f3df1e550f2f1f1d5134ef1409b86cf]
+link CMP07 to CMP11--><path d="M169.45,379.4301 C173.38,380.5601 177.32,381.5801 181.19,382.4301 C279.27,403.9601 547.51,356.4601 632.19,410.4301 C642.86,417.2301 677.5,486.7501 695.73,524.4401 " fill="none" id="CMP07-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="698.08,529.3201,697.7459,519.477,695.8955,524.8226,690.5498,522.9722,698.08,529.3201" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[a00a4fc74c6bdcb9304889765e60549e]
+link CMP09 to CMP05--><path d="M404.47,382.5101 C390.66,390.8901 375.88,399.8701 362.99,407.7001 " fill="none" id="CMP09-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="358.69,410.3101,368.4594,409.0619,362.9648,407.7167,364.31,402.2221,358.69,410.3101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[47cfdea91eac746b966b137a34fccae0]
+link CMP09 to CMP10--><path d="M484.74,382.7301 C493.14,390.6601 502.07,399.1001 510.01,406.5901 " fill="none" id="CMP09-&gt;CMP10" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="513.82,410.1901,510.0255,401.1016,510.1857,406.7562,504.5311,406.9164,513.82,410.1901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[2ad09518d0d3ce39b8364c366e62afb4]
+link CMP09 to CMP11--><path d="M527.05,379.2201 C531.14,380.3801 535.2,381.4601 539.19,382.4301 C580.01,392.4001 698.76,378.5901 726.19,410.4301 C753.61,442.2601 735.07,494.4301 720.32,524.6801 " fill="none" id="CMP09-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="717.99,529.3501,725.5846,523.0794,720.2203,524.8752,718.4246,519.5109,717.99,529.3501" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[19b7bbd5b6138fa453d9ea2f1a0d85b9]
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title easylatex
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMP01
+}
+package "Interfaz" as capa_2 #EEF4FA {
+  component "API HTTP/REST" as CMP02
+  component "Canal web en tiempo real" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Identidad y cuentas" as CMP04
+  component "Proyectos y colaboración" as CMP05
+  component "Control de versiones" as CMP06
+  component "Importación y\nreconocimiento" as CMP07
+  component "Generación de LaTeX" as CMP08
+  component "Edición y salida de\ndocumentos" as CMP09
+  component "Renderizado de LaTeX" as CMP10
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Persistencia" as CMP11
+}
+CMP01 - -> CMP02
+CMP01 - -> CMP03
+CMP02 - -> CMP04
+CMP02 - -> CMP05
+CMP02 - -> CMP06
+CMP02 - -> CMP07
+CMP02 - -> CMP09
+CMP03 - -> CMP04
+CMP03 - -> CMP09
+CMP04 - -> CMP11
+CMP05 - -> CMP11
+CMP06 - -> CMP05
+CMP06 - -> CMP11
+CMP07 - -> CMP08
+CMP07 - -> CMP11
+CMP09 - -> CMP05
+CMP09 - -> CMP10
+CMP09 - -> CMP11
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 05:22:07 PET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.12.1+1-1-24.04.4-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

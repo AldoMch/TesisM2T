@@ -1,0 +1,57 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title Indoor_Fitness_App
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz móvil" as CMP01
+}
+package "Dispositivo" as capa_3 #EEF4FA {
+  component "Captura de video móvil" as CMP04
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Gestión de planes de\nejercicio" as CMP02
+  component "Evaluación de postura" as CMP05
+  component "Seguimiento de la sesión" as CMP06
+  component "Historial y gestión\npersonal" as CMP08
+}
+package "Servidor" as capa_11 #F9F0EC {
+  component "Generación de resultados\nde entrenamiento" as CMP07
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Catálogo de ejercicios\nestándar" as CMP03
+  component "Acceso seguro a datos de\nusuario" as CMP10
+}
+package "Integración" as capa_13 #EDF4F6 {
+  component "Transmisión a dispositivos\nAndroid" as CMP11
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Identidad y autorización" as CMP09
+}
+CMP01 --> CMP02
+CMP01 --> CMP04
+CMP01 --> CMP07
+CMP01 --> CMP08
+CMP01 --> CMP09
+CMP01 --> CMP11
+CMP02 --> CMP03
+CMP04 --> CMP05
+CMP05 --> CMP03
+CMP05 --> CMP06
+CMP06 --> CMP01
+CMP06 --> CMP02
+CMP06 --> CMP07
+CMP06 --> CMP08
+CMP07 --> CMP09
+CMP08 --> CMP09
+CMP08 --> CMP10
+@enduml

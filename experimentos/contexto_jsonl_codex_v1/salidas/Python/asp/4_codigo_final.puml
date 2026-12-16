@@ -1,0 +1,145 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Cuentas y perfiles académicos" as CMP01
+component "Consulta y descubrimiento de literatura" as CMP02
+component "Interacción académica" as CMP03
+component "Gestión de logros académicos" as CMP04
+component "Gestión de instituciones de investigación" as CMP05
+component "Revisión de integridad académica" as CMP06
+}
+package "infrastructure" as CAPA_2 {
+component "Adquisición y preparación de datos académicos" as CMP13
+component "Persistencia híbrida y respaldos" as CMP14
+component "Canal de mensajería privada" as CMP15
+component "Ejecución de procesos periódicos" as CMP16
+}
+package "support" as CAPA_3 {
+component "Identidad y permisos" as CMP07
+component "Búsqueda multilingüe de literatura" as CMP08
+component "Personalización y diversidad" as CMP09
+component "Control de acceso y divulgación académica" as CMP10
+component "Análisis de actividad e influencia académica" as CMP11
+component "Detección de conductas académicas indebidas" as CMP12
+}
+CMP01 --> CMP07 : authentication_and_scholar_permissions
+CMP01 --> CMP10 : achievement_disclosure_check
+CMP01 --> CMP14 : account_and_profile_repository
+CMP02 --> CMP08 : literature_search
+CMP02 --> CMP09 : personalization_request
+CMP02 --> CMP14 : search_behavior_logging
+CMP03 --> CMP07 : participant_identity_verification
+CMP03 --> CMP10 : academic_data_disclosure_check
+CMP03 --> CMP11 : shareable_report_retrieval
+CMP03 --> CMP14 : academic_interaction_repository
+CMP03 --> CMP15 : encrypted_private_message_delivery
+CMP04 --> CMP07 : claimant_identity_lookup
+CMP04 --> CMP10 : unpublished_achievement_access_check
+CMP04 --> CMP14 : achievement_classification_claim_and_appeal_repository
+CMP05 --> CMP07 : administrator_role_check
+CMP05 --> CMP14 : institution_hierarchy_and_application_repository
+CMP06 --> CMP12 : misconduct_check
+CMP07 --> CMP14 : identity_and_permissions_repository
+CMP08 --> CMP10 : search_result_disclosure_check
+CMP08 --> CMP14 : literature_and_classification_query
+CMP09 --> CMP10 : recommendation_disclosure_check
+CMP09 --> CMP14 : profile_search_history_and_candidate_query
+CMP10 --> CMP14 : authorization_and_disclosure_data_lookup
+CMP11 --> CMP10 : analysis_disclosure_check
+CMP11 --> CMP14 : academic_data_read_and_analysis_storage
+CMP12 --> CMP14 : reference_literature_and_blacklist_lookup
+CMP13 --> CMP14 : normalized_academic_data_write
+CMP16 --> CMP11 : scheduled_analysis_trigger
+CMP16 --> CMP13 : scheduled_collection_and_sync_trigger
+CMP16 --> CMP14 : scheduled_backup_trigger
+note right of CMP01
+Responsabilidad declarada: Gestionar el registro con información personal básica, el inicio de sesión con credenciales, el trámite de certificación y la edición del apodo, correo y afiliación institucional de los académicos. Mostrar sus datos básicos, logros académicos y redes de colaboración.
+Traza declarada: asp-R001; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP02
+Responsabilidad declarada: Gestionar las búsquedas y sus turnos de conversación, exponer filtros y ordenamientos, registrar el comportamiento de búsqueda y presentar resultados, traducciones y recomendaciones personalizadas.
+Traza declarada: asp-R002; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R007; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R009; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP03
+Responsabilidad declarada: Gestionar comentarios en páginas de logros y publicarlos tras su revisión y aprobación. Permitir preguntas de usuarios regulares y académicos a los autores en páginas de literatura, seguimiento de académicos, anotaciones colaborativas y uso compartido de informes de análisis. Habilitar mensajes privados punto a punto tras verificar la identidad de ambos participantes y usar un canal cifrado.
+Traza declarada: asp-R003; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R008; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP04
+Responsabilidad declarada: Construir y actualizar clasificaciones multinivel de campos académicos. Verificar la asociación entre la identidad del solicitante y el logro reclamado, vincular los logros confirmados al académico y gestionar apelaciones con revisión preliminar del sistema, revisión de expertos y revisión final de la dirección.
+Traza declarada: asp-R004; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP05
+Responsabilidad declarada: Gestionar las solicitudes de incorporación y creación de instituciones, su revisión por administradores institucionales o del sistema y la actualización del árbol de tres niveles de universidades, institutos y laboratorios.
+Traza declarada: asp-R005; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP06
+Responsabilidad declarada: Recibir borradores para su revisión y presentar los resultados de las comprobaciones de plagio y del filtrado mediante listas de bloqueo.
+Traza declarada: asp-R010; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP07
+Responsabilidad declarada: Validar credenciales, gestionar la verificación de identidad de ambos participantes en la mensajería y conceder permisos de académico solo tras la aprobación de la certificación por un administrador.
+Traza declarada: asp-R001; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R003; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R004; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP08
+Responsabilidad declarada: Recuperar literatura por palabras clave, disciplinas, instituciones y autores. Interpretar consultas en lenguaje natural con contexto de varios turnos, corrección semántica y correspondencia de términos entre idiomas. Devolver resultados multilingües y ofrecer traducción para literatura en chino, inglés, japonés y alemán. Filtrar y ordenar resultados por relevancia, número de citas o fecha de publicación.
+Traza declarada: asp-R002; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP09
+Responsabilidad declarada: Personalizar las recomendaciones de contenido y la presentación de literatura con datos del perfil de usuario. Detectar búsquedas repetidas en un mismo campo y recomendar investigadores prometedores de otras disciplinas cuando se activen las reglas de diversidad.
+Traza declarada: asp-R007; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP10
+Responsabilidad declarada: Evaluar solicitudes de acceso a logros inéditos según la autorización del administrador institucional y diferir durante tres meses la divulgación de información sensible, incluidas las clasificaciones de influencia.
+Traza declarada: asp-R008; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP11
+Responsabilidad declarada: Generar periódicamente informes sobre temas de investigación emergentes y perfiles de influencia a partir de los datos académicos recopilados. Proporcionar los informes que se pueden compartir y aplicar las restricciones de divulgación al entregar resultados sensibles.
+Traza declarada: asp-R003; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R006; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R008; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP12
+Responsabilidad declarada: Comprobar indicios de plagio en borradores mediante comparación con literatura de referencia y aplicar filtros basados en listas de bloqueo.
+Traza declarada: asp-R010; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP13
+Responsabilidad declarada: Recolectar periódicamente perfiles de académicos y literatura de bases de datos públicas mediante rastreadores web y API. Estandarizar, deduplicar y estructurar los datos recolectados y sincronizar a diario las actualizaciones incrementales de logros académicos.
+Traza declarada: asp-R006; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP14
+Responsabilidad declarada: Persistir datos relacionales y no estructurados, incluidas las entradas bibliográficas y los registros de comportamiento de usuarios. Cifrar con AES-256 los datos sensibles de usuarios y logros académicos. Realizar respaldos completos diarios e incrementales cada hora y conservarlos durante 30 días.
+Traza declarada: asp-R008; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R009; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP15
+Responsabilidad declarada: Transportar mensajes privados punto a punto por un canal de comunicación cifrado para las conversaciones habilitadas por la aplicación.
+Traza declarada: asp-R003; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R008; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+note right of CMP16
+Responsabilidad declarada: Proporcionar ejecución programada para la recolección periódica, la sincronización incremental diaria de logros, la generación periódica de análisis y los respaldos completos diarios e incrementales por hora.
+Traza declarada: asp-R006; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R009; fuentes del requisito: sin identificador de origen en el catálogo
+Traza declarada: asp-R011; fuentes del requisito: sin identificador de origen en el catálogo
+end note
+@enduml

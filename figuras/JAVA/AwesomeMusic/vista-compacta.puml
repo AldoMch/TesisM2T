@@ -1,0 +1,73 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title AwesomeMusic
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMPWEB
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Planificador de tareas" as CMPPLANIFICADOR
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de cuentas e\nidentidad" as CMPIDENTIDAD
+  component "Servicio de partituras" as CMPPARTITURAS
+  component "Servicio de listas de\npopularidad" as CMPPOPULARIDAD
+  component "Servicio de favoritos,\nseguimientos y listas" as CMPPREFERENCIAS
+  component "Servicio de\nrecomendaciones" as CMPRECOMENDACIONES
+  component "Servicio de resultados y\nrecuperación" as CMPRESULTADOS
+}
+package "Algoritmos" as capa_7 #FFF6E7 {
+  component "Servicio de clasificación\nde partituras" as CMPCLASIFICACION
+  component "Servicio de entrenamiento\nde modelos" as CMPENTRENAMIENTO
+  component "Módulo de generación de\npartituras" as CMPGENERACION
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio de cuentas y\npreferencias" as CMPCUENTASDATOS
+  component "Repositorio de parámetros\nde modelos" as CMPMODELOSDATOS
+  component "Repositorio de partituras\ny popularidad" as CMPPARTITURASDATOS
+  component "Almacenamiento replicado" as CMPREPLICACION
+  component "Almacén de tareas" as CMPTAREASDATOS
+}
+CMPCLASIFICACION --> CMPPARTITURASDATOS
+CMPCLASIFICACION --> CMPRESULTADOS
+CMPCUENTASDATOS --> CMPREPLICACION
+CMPENTRENAMIENTO --> CMPCUENTASDATOS
+CMPENTRENAMIENTO --> CMPMODELOSDATOS
+CMPENTRENAMIENTO --> CMPPARTITURASDATOS
+CMPENTRENAMIENTO --> CMPPLANIFICADOR
+CMPGENERACION --> CMPMODELOSDATOS
+CMPGENERACION --> CMPRESULTADOS
+CMPIDENTIDAD --> CMPCUENTASDATOS
+CMPMODELOSDATOS --> CMPREPLICACION
+CMPPARTITURAS --> CMPPARTITURASDATOS
+CMPPARTITURASDATOS --> CMPREPLICACION
+CMPPLANIFICADOR --> CMPCLASIFICACION
+CMPPLANIFICADOR --> CMPENTRENAMIENTO
+CMPPLANIFICADOR --> CMPGENERACION
+CMPPLANIFICADOR --> CMPRECOMENDACIONES
+CMPPLANIFICADOR --> CMPTAREASDATOS
+CMPPOPULARIDAD --> CMPCUENTASDATOS
+CMPPOPULARIDAD --> CMPPARTITURASDATOS
+CMPPREFERENCIAS --> CMPCUENTASDATOS
+CMPRECOMENDACIONES --> CMPCUENTASDATOS
+CMPRECOMENDACIONES --> CMPPARTITURASDATOS
+CMPRECOMENDACIONES --> CMPPREFERENCIAS
+CMPRESULTADOS --> CMPMODELOSDATOS
+CMPRESULTADOS --> CMPTAREASDATOS
+CMPTAREASDATOS --> CMPREPLICACION
+CMPWEB --> CMPIDENTIDAD
+CMPWEB --> CMPPARTITURAS
+CMPWEB --> CMPPLANIFICADOR
+CMPWEB --> CMPPREFERENCIAS
+CMPWEB --> CMPRECOMENDACIONES
+@enduml

@@ -1,0 +1,491 @@
+{
+  "requirements": [
+    {
+      "id": "AI-DrivenTextAdventureGame-R001",
+      "description": "The system shall support community users' registration, login, logout, password recovery, and password changes, persist login-state data, and support administrator login and logout."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R002-A",
+      "description": "The system shall store user profiles, support viewing one's own and other users' homepages, and allow users to change their avatars and usernames."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R002-B",
+      "description": "The system shall store personal browsing history and allow users to query and view their own browsing history."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R003",
+      "description": "The system shall distinguish ordinary users from administrators and verify administrator identity during administrator login."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R004-A",
+      "description": "The system shall support administrator user management, including viewing user lists, banning violating users, and restoring banned accounts."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R004-B",
+      "description": "The system shall support administrator content management, including viewing and reviewing posts, managing comments and replies, and handling user reports and feedback."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R005",
+      "description": "The system shall support community content and post retrieval and lifecycle management, including searches by topic, user, and post content, as well as post publication, editing, deletion, detail viewing, review-status queries, and homepage recommendations."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R006",
+      "description": "The system shall support user-post interactions, including favoriting posts, viewing and removing favorites, commenting, replying to comments, and deleting users' own comments or replies."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R007",
+      "description": "The system shall support notification management and notification settings, including generating unread notifications for comments, replies, or post reviews, marking notifications as read, deleting notifications, and storing users' notification preferences."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R008",
+      "description": "The system shall support game-save management, including creating, viewing, deleting, continuing, and sharing saves; prioritize cloud saves with local temporary-save fallback when unavailable; and verify save integrity."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R009",
+      "description": "The system shall support an AI-driven text-adventure game flow in which players set background information and advance the plot through choices, while generated content and game state remain consistent with that background."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R010",
+      "description": "The system shall provide reliability and fault-recovery capabilities, including controlling unexpected-exception frequency, detecting and performing basic fault repair, maintaining service continuity during network or server failures, and providing fault tolerance."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R011",
+      "description": "The system shall protect sensitive data and privileged operations by encrypting sensitive data in transit and at rest, restricting sensitive functions to authorized administrators, managing vulnerabilities regularly, and logging and monitoring sensitive operations and system events."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R012",
+      "description": "The system shall provide responsive runtime performance for core interactions, including timely login, logout, and game entry or exit, support concurrent users, control service resource usage, and provide timely client feedback."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R013",
+      "description": "The system shall run compatibly across different client device types and operating-system versions and adapt to different resolutions and screen sizes."
+    },
+    {
+      "id": "AI-DrivenTextAdventureGame-R014",
+      "description": "The system shall use a modular, loosely coupled implementation that is easy to maintain and extend, and shall support automated testing."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_CLIENT",
+      "name": "Cliente de comunidad y juego",
+      "layer": "presentation",
+      "responsibility": "Presentar las funciones comunitarias, administrativas y de juego en los dispositivos y versiones de sistema operativo compatibles. Adaptar la interfaz al tamaño y a la resolución de pantalla e informar oportunamente del progreso, resultado o fallo de cada operación.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R001",
+        "AI-DrivenTextAdventureGame-R004-A",
+        "AI-DrivenTextAdventureGame-R004-B",
+        "AI-DrivenTextAdventureGame-R009",
+        "AI-DrivenTextAdventureGame-R012",
+        "AI-DrivenTextAdventureGame-R013"
+      ]
+    },
+    {
+      "id": "CMP_IDENTITY",
+      "name": "Identidad y sesiones",
+      "layer": "application",
+      "responsibility": "Registrar cuentas comunitarias, gestionar cambios y recuperación de contraseña, iniciar y cerrar sesiones de usuarios y administradores, verificar la identidad administrativa durante el inicio de sesión y comprobar la vigencia de la sesión, el rol y el estado de la cuenta al autorizar operaciones.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R001",
+        "AI-DrivenTextAdventureGame-R003",
+        "AI-DrivenTextAdventureGame-R004-A",
+        "AI-DrivenTextAdventureGame-R011",
+        "AI-DrivenTextAdventureGame-R012"
+      ]
+    },
+    {
+      "id": "CMP_ACCOUNTS",
+      "name": "Administración de cuentas",
+      "layer": "application",
+      "responsibility": "Permitir a administradores autorizados consultar la lista de usuarios, suspender cuentas por infracciones y restablecer cuentas suspendidas. Aplicar los cambios de estado a través del módulo de identidad.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R004-A",
+        "AI-DrivenTextAdventureGame-R011"
+      ]
+    },
+    {
+      "id": "CMP_PROFILES",
+      "name": "Perfiles de usuario",
+      "layer": "application",
+      "responsibility": "Gestionar la persistencia de perfiles, mostrar la página personal del usuario y las de otros usuarios, y permitir al titular cambiar su avatar y nombre de usuario.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R002-A"
+      ]
+    },
+    {
+      "id": "CMP_HISTORY",
+      "name": "Historial de navegación",
+      "layer": "application",
+      "responsibility": "Registrar las visitas a contenido comunitario en el historial personal y permitir que cada usuario consulte y vea su propio historial.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R002-B"
+      ]
+    },
+    {
+      "id": "CMP_POSTS",
+      "name": "Publicaciones de la comunidad",
+      "layer": "application",
+      "responsibility": "Publicar, editar y eliminar entradas, mostrar sus detalles y el estado de revisión, buscar por tema, usuario o contenido y generar recomendaciones para la página de inicio. Exponer la consulta de publicaciones y la actualización de su estado de revisión a los módulos que las necesitan.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R004-B",
+        "AI-DrivenTextAdventureGame-R005",
+        "AI-DrivenTextAdventureGame-R006"
+      ]
+    },
+    {
+      "id": "CMP_INTERACTIONS",
+      "name": "Interacciones con publicaciones",
+      "layer": "application",
+      "responsibility": "Agregar, consultar y quitar favoritos, crear comentarios y respuestas, verificar su autoría al permitir que los usuarios los eliminen y aplicar las acciones de moderación autorizadas sobre comentarios y respuestas.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R004-B",
+        "AI-DrivenTextAdventureGame-R006",
+        "AI-DrivenTextAdventureGame-R007"
+      ]
+    },
+    {
+      "id": "CMP_MODERATION",
+      "name": "Moderación de contenido",
+      "layer": "application",
+      "responsibility": "Permitir a administradores autorizados consultar y revisar publicaciones, moderar comentarios y respuestas, y tramitar reportes y comentarios de los usuarios sobre el servicio.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R004-B",
+        "AI-DrivenTextAdventureGame-R007",
+        "AI-DrivenTextAdventureGame-R011"
+      ]
+    },
+    {
+      "id": "CMP_NOTIFICATIONS",
+      "name": "Notificaciones y preferencias",
+      "layer": "application",
+      "responsibility": "Generar notificaciones inicialmente no leídas por comentarios, respuestas y revisiones de publicaciones según las preferencias guardadas de cada usuario. Permitir consultarlas, marcarlas como leídas y eliminarlas.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R007"
+      ]
+    },
+    {
+      "id": "CMP_COMMUNITY_DATA",
+      "name": "Repositorios de identidad y comunidad",
+      "layer": "data",
+      "responsibility": "Persistir cuentas, roles, estados de cuenta, estado de inicio de sesión, perfiles, historiales, publicaciones, estados de revisión, favoritos, comentarios, respuestas, reportes, comentarios sobre el servicio, notificaciones y preferencias mediante interfaces por dominio. Aplicar las políticas de cifrado a los datos sensibles.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R001",
+        "AI-DrivenTextAdventureGame-R002-A",
+        "AI-DrivenTextAdventureGame-R002-B",
+        "AI-DrivenTextAdventureGame-R003",
+        "AI-DrivenTextAdventureGame-R004-A",
+        "AI-DrivenTextAdventureGame-R004-B",
+        "AI-DrivenTextAdventureGame-R005",
+        "AI-DrivenTextAdventureGame-R006",
+        "AI-DrivenTextAdventureGame-R007",
+        "AI-DrivenTextAdventureGame-R011",
+        "AI-DrivenTextAdventureGame-R014"
+      ]
+    },
+    {
+      "id": "CMP_ADVENTURE",
+      "name": "Motor de aventura",
+      "layer": "domain",
+      "responsibility": "Gestionar la entrada y salida del juego, establecer el trasfondo del jugador, procesar sus decisiones y aplicar cambios al estado de la partida tras comprobar su coherencia con el trasfondo y la narración. Entregar el estado para guardarlo y reanudar sesiones desde partidas verificadas.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R008",
+        "AI-DrivenTextAdventureGame-R009",
+        "AI-DrivenTextAdventureGame-R012"
+      ]
+    },
+    {
+      "id": "CMP_NARRATIVE",
+      "name": "Generación narrativa con IA",
+      "layer": "domain",
+      "responsibility": "Generar la continuación de la aventura y proponer opciones y cambios de estado a partir del trasfondo, el estado vigente y la decisión del jugador para que el motor evalúe su coherencia.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R009"
+      ]
+    },
+    {
+      "id": "CMP_SAVES",
+      "name": "Gestión de partidas guardadas",
+      "layer": "application",
+      "responsibility": "Crear, consultar, eliminar y compartir partidas guardadas, y recuperar el estado para continuar una partida. Verificar la integridad de los datos al recuperarlos y antes de reanudar o compartir una partida. Dar prioridad a la nube y usar el almacenamiento temporal local cuando la nube no esté disponible.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R008",
+        "AI-DrivenTextAdventureGame-R010"
+      ]
+    },
+    {
+      "id": "CMP_CLOUD_SAVES",
+      "name": "Repositorio de partidas en la nube",
+      "layer": "data",
+      "responsibility": "Conservar las partidas guardadas y sus datos de integridad como almacenamiento prioritario e informar cuando la operación no pueda completarse por indisponibilidad.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R008",
+        "AI-DrivenTextAdventureGame-R010"
+      ]
+    },
+    {
+      "id": "CMP_LOCAL_SAVES",
+      "name": "Repositorio temporal local de partidas",
+      "layer": "data",
+      "responsibility": "Conservar y recuperar temporalmente en el dispositivo las partidas y sus datos de integridad cuando el almacenamiento en la nube no esté disponible.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R008",
+        "AI-DrivenTextAdventureGame-R010"
+      ]
+    },
+    {
+      "id": "CMP_SECURITY",
+      "name": "Protección y auditoría",
+      "layer": "security",
+      "responsibility": "Proveer controles de cifrado para datos sensibles en tránsito y en reposo, registrar y supervisar operaciones sensibles y eventos del sistema, y coordinar la revisión periódica y el seguimiento de vulnerabilidades.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R011"
+      ]
+    },
+    {
+      "id": "CMP_RUNTIME",
+      "name": "Control de ejecución y recuperación",
+      "layer": "operations",
+      "responsibility": "Controlar y medir la frecuencia de excepciones inesperadas, detectar fallos de red o de servidor y aplicar recuperaciones básicas o modos degradados cuando corresponda. Regular la concurrencia y el consumo de recursos y supervisar los tiempos de respuesta de las operaciones principales.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R010",
+        "AI-DrivenTextAdventureGame-R012"
+      ]
+    },
+    {
+      "id": "CMP_TESTS",
+      "name": "Pruebas automatizadas",
+      "layer": "verification",
+      "responsibility": "Verificar los módulos en aislamiento y sus interacciones mediante contratos explícitos entre el cliente, los servicios de aplicación, el dominio y la persistencia. Sustituir dependencias en pruebas para comprobar cambios de módulo sin acoplar las pruebas a su implementación interna.",
+      "tracesTo": [
+        "AI-DrivenTextAdventureGame-R014"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_IDENTITY",
+      "type": "gestión de cuenta y sesión"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_ACCOUNTS",
+      "type": "administración de usuarios"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_PROFILES",
+      "type": "consulta y edición de perfiles"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_HISTORY",
+      "type": "consulta de historial propio"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_POSTS",
+      "type": "búsqueda y gestión de publicaciones"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_INTERACTIONS",
+      "type": "gestión de favoritos, comentarios y respuestas"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_MODERATION",
+      "type": "moderación de contenido y gestión de reportes"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_NOTIFICATIONS",
+      "type": "gestión de notificaciones y preferencias"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_ADVENTURE",
+      "type": "control de sesión de juego y envío de decisiones"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_SAVES",
+      "type": "gestión de partidas guardadas"
+    },
+    {
+      "source": "CMP_CLIENT",
+      "target": "CMP_SECURITY",
+      "type": "cifrado de datos sensibles en tránsito"
+    },
+    {
+      "source": "CMP_ACCOUNTS",
+      "target": "CMP_IDENTITY",
+      "type": "autorización administrativa, consulta y cambio de estado de cuentas"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_IDENTITY",
+      "type": "autorización administrativa"
+    },
+    {
+      "source": "CMP_HISTORY",
+      "target": "CMP_IDENTITY",
+      "type": "validación de identidad para consultar el historial propio"
+    },
+    {
+      "source": "CMP_INTERACTIONS",
+      "target": "CMP_IDENTITY",
+      "type": "validación de identidad para comprobar autoría"
+    },
+    {
+      "source": "CMP_POSTS",
+      "target": "CMP_HISTORY",
+      "type": "registro de visitas a publicaciones"
+    },
+    {
+      "source": "CMP_INTERACTIONS",
+      "target": "CMP_POSTS",
+      "type": "consulta de publicaciones asociadas"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_POSTS",
+      "type": "consulta y actualización del estado de revisión"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_INTERACTIONS",
+      "type": "gestión administrativa de comentarios y respuestas"
+    },
+    {
+      "source": "CMP_INTERACTIONS",
+      "target": "CMP_NOTIFICATIONS",
+      "type": "aviso de comentario o respuesta"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_NOTIFICATIONS",
+      "type": "aviso de revisión de publicación"
+    },
+    {
+      "source": "CMP_IDENTITY",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de cuentas, roles y sesiones"
+    },
+    {
+      "source": "CMP_PROFILES",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de perfiles"
+    },
+    {
+      "source": "CMP_HISTORY",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de historial personal"
+    },
+    {
+      "source": "CMP_POSTS",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia y consulta de publicaciones"
+    },
+    {
+      "source": "CMP_INTERACTIONS",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de favoritos, comentarios y respuestas"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de reportes y comentarios sobre el servicio"
+    },
+    {
+      "source": "CMP_NOTIFICATIONS",
+      "target": "CMP_COMMUNITY_DATA",
+      "type": "persistencia de notificaciones y preferencias"
+    },
+    {
+      "source": "CMP_ADVENTURE",
+      "target": "CMP_NARRATIVE",
+      "type": "generación narrativa contextual"
+    },
+    {
+      "source": "CMP_ADVENTURE",
+      "target": "CMP_SAVES",
+      "type": "guardado y recuperación verificada del estado de juego"
+    },
+    {
+      "source": "CMP_SAVES",
+      "target": "CMP_CLOUD_SAVES",
+      "type": "persistencia prioritaria en la nube"
+    },
+    {
+      "source": "CMP_SAVES",
+      "target": "CMP_LOCAL_SAVES",
+      "type": "persistencia temporal por indisponibilidad de la nube"
+    },
+    {
+      "source": "CMP_COMMUNITY_DATA",
+      "target": "CMP_SECURITY",
+      "type": "cifrado de datos sensibles en reposo"
+    },
+    {
+      "source": "CMP_IDENTITY",
+      "target": "CMP_SECURITY",
+      "type": "registro de eventos de autenticación y sesión"
+    },
+    {
+      "source": "CMP_ACCOUNTS",
+      "target": "CMP_SECURITY",
+      "type": "auditoría de operaciones administrativas sobre cuentas"
+    },
+    {
+      "source": "CMP_MODERATION",
+      "target": "CMP_SECURITY",
+      "type": "auditoría de operaciones administrativas sobre contenido"
+    },
+    {
+      "source": "CMP_RUNTIME",
+      "target": "CMP_SECURITY",
+      "type": "registro y supervisión de fallos y recuperaciones"
+    },
+    {
+      "source": "CMP_RUNTIME",
+      "target": "CMP_IDENTITY",
+      "type": "supervisión de latencia, concurrencia y fallos de acceso"
+    },
+    {
+      "source": "CMP_RUNTIME",
+      "target": "CMP_ADVENTURE",
+      "type": "supervisión de tiempos y fallos de las sesiones de juego"
+    },
+    {
+      "source": "CMP_RUNTIME",
+      "target": "CMP_SAVES",
+      "type": "supervisión de disponibilidad y recuperación del guardado"
+    },
+    {
+      "source": "CMP_TESTS",
+      "target": "CMP_IDENTITY",
+      "type": "pruebas automatizadas de identidad y sesiones"
+    },
+    {
+      "source": "CMP_TESTS",
+      "target": "CMP_POSTS",
+      "type": "pruebas automatizadas de publicación y consulta"
+    },
+    {
+      "source": "CMP_TESTS",
+      "target": "CMP_ADVENTURE",
+      "type": "pruebas automatizadas de generación y coherencia narrativa"
+    },
+    {
+      "source": "CMP_TESTS",
+      "target": "CMP_SAVES",
+      "type": "pruebas automatizadas de integridad y respaldo local"
+    },
+    {
+      "source": "CMP_TESTS",
+      "target": "CMP_CLIENT",
+      "type": "pruebas automatizadas de flujos de usuario"
+    }
+  ]
+}

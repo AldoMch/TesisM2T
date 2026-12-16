@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="567px" preserveAspectRatio="none" style="width:799px;height:567px;" version="1.1" viewBox="0 0 799 567" width="799px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="79" x="366" y="16.0351">prompthub</text><!--MD5=[586a17ee7b7f6797b8cddf0989e99279]
+cluster capa_4--><polygon fill="#EFF6F3" points="619,184.4301,704,184.4301,711,210.8603,777,210.8603,777,279.4301,619,279.4301,619,184.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="619" x2="711" y1="210.8603" y2="210.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="79" x="623" y="202.4653">Aplicación</text><!--MD5=[686e640633b1c73172a7b790df97ead8]
+cluster capa_5--><polygon fill="#FFF6E7" points="22,184.4301,90,184.4301,97,210.8603,569,210.8603,569,555.4301,22,555.4301,22,184.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="22" x2="97" y1="210.8603" y2="210.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="62" x="26" y="202.4653">Negocio</text><!--MD5=[8c490361f05ef1e2d726047471a2a355]
+cluster capa_16--><polygon fill="#F4EEFA" points="199,44.4301,283,44.4301,290,70.8603,733,70.8603,733,160.4301,199,160.4301,199,44.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="199" x2="290" y1="70.8603" y2="70.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="78" x="203" y="62.4653">Seguridad</text><!--MD5=[2d0d649f6f75ea76f5a2d2ac7156bc11]
+entity CMP03--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="125" x="635.5" y="223.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="630.5" y="228.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="630.5" y="253.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="105" x="645.5" y="249.4653">Administración</text><!--MD5=[b8a2519189f85c0fb9f451d7b220aacc]
+entity CMP02--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="150" x="403" y="223.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="398" y="228.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="398" y="253.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="130" x="413" y="249.4653">Cuentas y sesiones</text><!--MD5=[1892b60d19feb0453a9766eb50def7bc]
+entity CMP04--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="149" x="259.5" y="363.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="254.5" y="368.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="254.5" y="393.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="129" x="269.5" y="389.4653">Perfiles y actividad</text><!--MD5=[0df6b769b2fb1fba3fbc01c790f80c86]
+entity CMP05--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="133" x="197.5" y="431.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="192.5" y="436.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="192.5" y="461.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="113" x="207.5" y="457.4653">Obras y revisión</text><!--MD5=[ef4ba0ac7644294e29aff557b9decdce]
+entity CMP06--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="145" x="163.5" y="295.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="158.5" y="300.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="158.5" y="325.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="125" x="173.5" y="321.4653">Catálogo de obras</text><!--MD5=[95e5967608ab79ee19f69df92cbcdbda]
+entity CMP07--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="145" x="233.5" y="223.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="228.5" y="228.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="228.5" y="253.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="125" x="243.5" y="249.4653">Recomendaciones</text><!--MD5=[b548f6e55725c098bdfe48d03a17830f]
+entity CMP08--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="171" x="38.5" y="223.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33.5" y="228.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33.5" y="253.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="151" x="48.5" y="249.4653">Favoritos y categorías</text><!--MD5=[290ae5b75bc13f53250741c72bd78f77]
+entity CMP09--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="198" x="355" y="431.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="350" y="436.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="350" y="461.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="178" x="365" y="457.4653">Comentarios y respuestas</text><!--MD5=[85721843da2aa301d83ba9a99d353e25]
+entity CMP10--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="117" x="300.5" y="499.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="295.5" y="504.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="295.5" y="529.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="97" x="310.5" y="525.4653">Notificaciones</text><!--MD5=[b7d85dfff09bdb80e3005ce20ca637f6]
+entity CMP01--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="175" x="541.5" y="93.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="536.5" y="98.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="536.5" y="124.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="155" x="551.5" y="119.9653">Control de acceso web</text><!--MD5=[edcf4305c74776e78f3833150d6b8deb]
+entity CMP11--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="156" x="361" y="83.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="356" y="88.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="356" y="134.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="136" x="371" y="109.4653">Protección de datos</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="63" x="371" y="129.8954">sensibles</text><!--MD5=[1128bebfad3abd7046929b383ec9a6a2]
+entity CMP12--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="121" x="215.5" y="83.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="210.5" y="88.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="210.5" y="134.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="101" x="225.5" y="109.4653">Verificación de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="95" x="225.5" y="129.8954">dependencias</text><!--MD5=[bd25effecb389879dbb60d0eb852d870]
+link CMP01 to CMP02--><path d="M606.39,134.0201 C579.26,156.9301 533.81,195.3001 504.9,219.7101 " fill="none" id="CMP01-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="500.76,223.2101,510.2138,220.4486,504.5764,219.9798,505.0452,214.3424,500.76,223.2101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[6b7f0fe0b257e95976afa3918cc60df9]
+link CMP01 to CMP03--><path d="M639.33,134.0201 C651.58,156.6501 671.99,194.3601 685.22,218.8101 " fill="none" id="CMP01-&gt;CMP03" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="687.6,223.2101,686.8265,213.3917,685.2167,218.8147,679.7938,217.2049,687.6,223.2101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[09c5e0d00119ed6b23ee9e7475be8bd4]
+link CMP01 to CMP06--><path d="M624.59,134.2301 C614.83,175.1101 590.26,268.2801 565,287.4301 C562.51,289.3201 410.33,301.1901 313.84,308.5501 " fill="none" id="CMP01-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="308.71,308.9401,317.9823,312.2605,313.6962,308.5687,317.388,304.2826,308.71,308.9401" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[c63fa0d0b9d64795b0fe0c53c2df8cdd]
+link CMP02 to CMP11--><path d="M472.15,223.3101 C466.19,203.8301 456.82,173.1901 449.56,149.4601 " fill="none" id="CMP02-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="448.05,144.5001,446.8449,154.275,449.5064,149.2833,454.498,151.9448,448.05,144.5001" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[28ad029638c4793897c6804388b46851]
+link CMP03 to CMP02--><path d="M635.5,243.4301 C609.78,243.4301 584.06,243.4301 558.34,243.4301 " fill="none" id="CMP03-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="553.2,243.4301,562.2,247.4301,558.2,243.4301,562.2,239.4301,553.2,243.4301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[96625c328e91ead5470899e54143a699]
+link CMP03 to CMP05--><path d="M658.28,263.5701 C639.52,272.8401 616.91,284.3501 597,295.4301 C516.47,340.2401 504.14,365.8301 420,403.4301 C393.26,415.3801 362.62,425.3501 335.62,432.9901 " fill="none" id="CMP03-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="330.63,434.3901,340.3738,435.825,335.4462,433.0468,338.2244,428.1191,330.63,434.3901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[18891560baa8ea85e4d2a17331455be5]
+link CMP03 to CMP09--><path d="M678.42,263.6701 C646.69,294.5001 581.56,356.2701 522,403.4301 C511.17,412.0001 498.88,420.7701 487.75,428.3801 " fill="none" id="CMP03-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="483.38,431.3401,493.0765,429.6145,487.5226,428.5403,488.5968,422.9864,483.38,431.3401" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[87cd2133fe35bbd335014d4647b7ab82]
+link CMP04 to CMP05--><path d="M313.75,403.5201 C305.84,410.9801 296.7,419.6001 288.43,427.4001 " fill="none" id="CMP04-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="284.44,431.1501,293.7353,427.8947,288.081,427.7233,288.2523,422.0691,284.44,431.1501" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[7cb555eb7a1b52d7d4e1e549b485cf00]
+link CMP05 to CMP10--><path d="M291.48,471.5201 C302.7,479.3201 315.75,488.3901 327.37,496.4601 " fill="none" id="CMP05-&gt;CMP10" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="331.58,499.3801,326.4693,490.9611,327.4732,496.5282,321.9061,497.5321,331.58,499.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[c38467e9bf354efe541dcf409222754e]
+link CMP06 to CMP04--><path d="M264.35,335.5201 C275.93,343.3201 289.39,352.3901 301.38,360.4601 " fill="none" id="CMP06-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="305.72,363.3801,300.5032,355.0264,301.5774,360.5803,296.0235,361.6545,305.72,363.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[697343c36fa1f011e2215f8d299fc66f]
+link CMP06 to CMP05--><path d="M237.59,335.6301 C239.3,353.3901 242.55,380.4301 248,403.4301 C249.78,410.9301 252.26,418.9201 254.75,426.1401 " fill="none" id="CMP06-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="256.46,431.0101,257.249,421.1929,254.8019,426.2931,249.7017,423.8459,256.46,431.0101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[673b3f292a0c36e53aa873389fca185c]
+link CMP07 to CMP04--><path d="M312.33,263.6401 C315.28,273.1301 318.65,284.8001 321,295.4301 C325.62,316.3801 329.09,340.5301 331.27,358.0701 " fill="none" id="CMP07-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="331.91,363.2801,334.7996,353.8647,331.3092,358.3164,326.8575,354.826,331.91,363.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[b4cf49d2c925ef9f2a82ae313fab075c]
+link CMP07 to CMP06--><path d="M286.87,263.5601 C278.23,272.2001 267.95,282.4801 258.9,291.5301 " fill="none" id="CMP07-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="255.1,295.3301,264.2924,291.7946,258.6355,291.7946,258.6355,286.1378,255.1,295.3301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[fa73b95c5537163cd7063b849c57f782]
+link CMP08 to CMP06--><path d="M154.6,263.5601 C168.93,272.5101 186.06,283.2201 200.9,292.5001 " fill="none" id="CMP08-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="205.43,295.3301,199.9254,287.1632,201.1924,292.6763,195.6793,293.9433,205.43,295.3301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[47cfdea91eac746b966b137a34fccae0]
+link CMP09 to CMP10--><path d="M426.52,471.5201 C415.3,479.3201 402.25,488.3901 390.63,496.4601 " fill="none" id="CMP09-&gt;CMP10" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="386.42,499.3801,396.0939,497.5321,390.5268,496.5282,391.5307,490.9611,386.42,499.3801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[c92186d35fc1f5837a29a44a2c7649ac]
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title prompthub
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Administración" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Cuentas y sesiones" as CMP02
+  component "Perfiles y actividad" as CMP04
+  component "Obras y revisión" as CMP05
+  component "Catálogo de obras" as CMP06
+  component "Recomendaciones" as CMP07
+  component "Favoritos y categorías" as CMP08
+  component "Comentarios y respuestas" as CMP09
+  component "Notificaciones" as CMP10
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Control de acceso web" as CMP01
+  component "Protección de datos\nsensibles" as CMP11
+  component "Verificación de\ndependencias" as CMP12
+}
+CMP01 - -> CMP02
+CMP01 - -> CMP03
+CMP01 - -> CMP06
+CMP02 - -> CMP11
+CMP03 - -> CMP02
+CMP03 - -> CMP05
+CMP03 - -> CMP09
+CMP04 - -> CMP05
+CMP05 - -> CMP10
+CMP06 - -> CMP04
+CMP06 - -> CMP05
+CMP07 - -> CMP04
+CMP07 - -> CMP06
+CMP08 - -> CMP06
+CMP09 - -> CMP10
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 05:22:07 PET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.12.1+1-1-24.04.4-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

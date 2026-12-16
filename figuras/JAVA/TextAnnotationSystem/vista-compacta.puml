@@ -1,0 +1,75 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title TextAnnotationSystem
+package "Presentación" as capa_1 #EEF4FA {
+  component "Cliente web" as CMPWEB
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de anotaciones" as CMPANNOTATIONS
+  component "Servicio de documentos de\nanotación" as CMPDOCUMENTS
+  component "Servicio de identidad y\ncontexto" as CMPIDENTITY
+  component "Servicio de minería de\ntexto" as CMPMINING
+  component "Servicio de configuración\nde anotación y extracción" as CMPPRESETS
+  component "Servicio de proyectos" as CMPPROJECTS
+  component "Servicio de etiquetas" as CMPTAGS
+  component "Servicio de tareas" as CMPTASKS
+}
+package "Procesamiento" as capa_9 #FFF6E7 {
+  component "Servicio de conversión de\ndocumentos" as CMPCONVERSION
+  component "Integración y ejecución de\nmodelos" as CMPMODELS
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Caché de consultas" as CMPCACHE
+  component "Almacén de archivos" as CMPFILES
+  component "Repositorio de registros e\níndices" as CMPRECORDS
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Configuración de ejecución\ny despliegue" as CMPDEPLOYMENT
+}
+CMPANNOTATIONS --> CMPIDENTITY
+CMPANNOTATIONS --> CMPPRESETS
+CMPANNOTATIONS --> CMPRECORDS
+CMPANNOTATIONS --> CMPTAGS
+CMPCONVERSION --> CMPFILES
+CMPCONVERSION --> CMPRECORDS
+CMPDEPLOYMENT --> CMPCONVERSION
+CMPDEPLOYMENT --> CMPMINING
+CMPDOCUMENTS --> CMPFILES
+CMPDOCUMENTS --> CMPPROJECTS
+CMPDOCUMENTS --> CMPRECORDS
+CMPIDENTITY --> CMPRECORDS
+CMPMINING --> CMPANNOTATIONS
+CMPMINING --> CMPCONVERSION
+CMPMINING --> CMPIDENTITY
+CMPMINING --> CMPMODELS
+CMPMINING --> CMPPRESETS
+CMPMODELS --> CMPFILES
+CMPPRESETS --> CMPIDENTITY
+CMPPRESETS --> CMPRECORDS
+CMPPROJECTS --> CMPIDENTITY
+CMPPROJECTS --> CMPRECORDS
+CMPRECORDS --> CMPCACHE
+CMPTAGS --> CMPRECORDS
+CMPTASKS --> CMPIDENTITY
+CMPTASKS --> CMPPROJECTS
+CMPTASKS --> CMPRECORDS
+CMPWEB --> CMPANNOTATIONS
+CMPWEB --> CMPDOCUMENTS
+CMPWEB --> CMPIDENTITY
+CMPWEB --> CMPMINING
+CMPWEB --> CMPPRESETS
+CMPWEB --> CMPPROJECTS
+CMPWEB --> CMPTAGS
+CMPWEB --> CMPTASKS
+@enduml

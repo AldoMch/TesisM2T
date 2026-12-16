@@ -1,0 +1,403 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Business Logic Layer - Django::Community Module::Like/Favorite",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Comunidad y Moderación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Community Module::Post/Comment Display",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Comunidad y Moderación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Community Module::Publish Post/Comment",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Comunidad y Moderación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Management Module::Admin Info Maintenance",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Management Module::Post/Comment Audit",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Comunidad y Moderación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Management Module::User Qualification Audit",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Verificación y Certificación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Favorite Project",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Enrollment",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión de Proyectos y Postulaciones"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Info View",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Descubrimiento de Proyectos"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Management",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Chat de Mentores y Postulantes",
+        "business::Gestión de Proyectos y Postulaciones"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Message Reminder",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Notificaciones"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Recommendation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Descubrimiento de Proyectos"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Project Search",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Descubrimiento de Proyectos"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Publish Project",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión de Proyectos y Postulaciones"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::Project Module::Teacher-Student Interaction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::User Module::Login/Registration",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "security::Identidad y Autenticación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::User Module::Personal Info Maintenance",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Perfiles y Currículos"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::User Module::Resume Maintenance",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Perfiles y Currículos"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::User Module::Student/Enterprise Verification",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Verificación y Certificación"
+      ]
+    },
+    {
+      "gt_node": "Business Logic Layer - Django::User Module::User Search & Favorite",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Access Layer - PyMySQL::Database Connection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Access Layer - PyMySQL::File Data Parsing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer - MySQL::Community Data DB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer - MySQL::Other Data DB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer - MySQL::Project Data DB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer - MySQL::User Info DB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::File Transfer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::Message Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::Personal Info",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::Post Information",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::Project Info",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "User Interface Layer - WeChat Mini Program / Vue.js::Project Registration",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "business::Chat de Mentores y Postulantes",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Management",
+        "Business Logic Layer - Django::Project Module::Teacher-Student Interaction"
+      ]
+    },
+    {
+      "predicted_node": "business::Comunidad y Moderación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Community Module::Like/Favorite",
+        "Business Logic Layer - Django::Community Module::Post/Comment Display",
+        "Business Logic Layer - Django::Community Module::Publish Post/Comment",
+        "Business Logic Layer - Django::Management Module::Post/Comment Audit"
+      ]
+    },
+    {
+      "predicted_node": "business::Descubrimiento de Proyectos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Info View",
+        "Business Logic Layer - Django::Project Module::Project Recommendation",
+        "Business Logic Layer - Django::Project Module::Project Search"
+      ]
+    },
+    {
+      "predicted_node": "business::Gestión de Proyectos y Postulaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Enrollment",
+        "Business Logic Layer - Django::Project Module::Project Management",
+        "Business Logic Layer - Django::Project Module::Publish Project"
+      ]
+    },
+    {
+      "predicted_node": "business::Notificaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Message Reminder"
+      ]
+    },
+    {
+      "predicted_node": "business::Perfiles y Currículos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::User Module::Personal Info Maintenance",
+        "Business Logic Layer - Django::User Module::Resume Maintenance"
+      ]
+    },
+    {
+      "predicted_node": "business::Verificación y Certificación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::Management Module::User Qualification Audit",
+        "Business Logic Layer - Django::User Module::Student/Enterprise Verification"
+      ]
+    },
+    {
+      "predicted_node": "security::Control de Acceso",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "security::Control de Riesgos y Auditoría",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "security::Identidad y Autenticación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Logic Layer - Django::User Module::Login/Registration"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "business::Chat de Mentores y Postulantes"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Logic Layer - Django::Project Module::Teacher-Student Interaction"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Logic Layer - Django::Community Module::Like/Favorite",
+        "Business Logic Layer - Django::Community Module::Post/Comment Display",
+        "Business Logic Layer - Django::Community Module::Publish Post/Comment",
+        "Business Logic Layer - Django::Management Module::Post/Comment Audit"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Comunidad y Moderación"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Info View",
+        "Business Logic Layer - Django::Project Module::Project Recommendation",
+        "Business Logic Layer - Django::Project Module::Project Search"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Descubrimiento de Proyectos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Enrollment",
+        "Business Logic Layer - Django::Project Module::Project Management",
+        "Business Logic Layer - Django::Project Module::Publish Project"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Gestión de Proyectos y Postulaciones"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Notificaciones"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Logic Layer - Django::Project Module::Project Message Reminder"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Logic Layer - Django::User Module::Personal Info Maintenance",
+        "Business Logic Layer - Django::User Module::Resume Maintenance"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Perfiles y Currículos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Logic Layer - Django::Management Module::User Qualification Audit",
+        "Business Logic Layer - Django::User Module::Student/Enterprise Verification"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Verificación y Certificación"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "security::Identidad y Autenticación"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Business Logic Layer - Django::User Module::Login/Registration"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Business Logic Layer - Django::Management Module::Admin Info Maintenance",
+    "Business Logic Layer - Django::Project Module::Favorite Project",
+    "Business Logic Layer - Django::User Module::User Search & Favorite",
+    "Data Access Layer - PyMySQL::Database Connection",
+    "Data Access Layer - PyMySQL::File Data Parsing",
+    "Storage Layer - MySQL::Community Data DB",
+    "Storage Layer - MySQL::Other Data DB",
+    "Storage Layer - MySQL::Project Data DB",
+    "Storage Layer - MySQL::User Info DB",
+    "User Interface Layer - WeChat Mini Program / Vue.js::File Transfer",
+    "User Interface Layer - WeChat Mini Program / Vue.js::Message Notification",
+    "User Interface Layer - WeChat Mini Program / Vue.js::Personal Info",
+    "User Interface Layer - WeChat Mini Program / Vue.js::Post Information",
+    "User Interface Layer - WeChat Mini Program / Vue.js::Project Info",
+    "User Interface Layer - WeChat Mini Program / Vue.js::Project Registration"
+  ],
+  "unmatched_predicted_nodes": [
+    "security::Control de Acceso",
+    "security::Control de Riesgos y Auditoría"
+  ],
+  "_provenance": {
+    "fingerprint": "8f8cb584f5ff116f808aff330eec0ceb479818c0d436d9a9358c62f56b291d7c",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

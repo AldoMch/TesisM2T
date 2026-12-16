@@ -1,0 +1,590 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_ewipy68f/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.7970790620001935
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_ewipy68f/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.3253093069997703,
+    "artifact_sha256": "22018a990a5e06dc6a4f4bc0a44b19fd37cc0236302f0abe2676668b15e419e0",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AwesomeMusic/svg/JAVA_AwesomeMusic_2026-12-16_02-00-28_513770.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 35,
+      "l1_predicted_node_count": 13,
+      "l1_reference_edge_count": 2,
+      "l1_predicted_edge_count": 24,
+      "l1_node_coverage": 0.142857,
+      "l1_gen_precision": 0.692308,
+      "l1_edge_precision": 0.26087,
+      "l1_edge_recall": 0.5,
+      "l1_edge_f1": 0.342857,
+      "l1_boundary_accuracy": 0.833333,
+      "l1_matched_group_count": 6,
+      "l1_structural_similarity": 34.177215,
+      "l1_structural_discrepancy": 52,
+      "l1_structural_denominator": 79,
+      "l1_unmatched_reference_node_count": 29,
+      "l1_unmatched_predicted_node_count": 4,
+      "l1_matched_node_count": 9,
+      "l1_layer_disagreement_count": 1,
+      "l1_unmatched_reference_edge_count": 1,
+      "l1_unmatched_predicted_edge_count": 17,
+      "l1_comparable_reference_edge_count": 2,
+      "l1_comparable_predicted_edge_count": 23,
+      "l1_covered_reference_edge_count": 1,
+      "l1_supported_predicted_edge_count": 6,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 1,
+      "l1_reference_grouping_node_count": 1,
+      "l1_reference_container_edge_count": 0,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 5,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 36,
+      "l1_reference_unanchored_edge_count": 1,
+      "l1_reference_included_container_edge_count": 0,
+      "l1_predicted_graph_node_count": 18,
+      "l1_predicted_unanchored_edge_count": 11,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.076923
+    },
+    "edge_audit": {
+      "precision": 0.2608695652173913,
+      "recall": 0.5,
+      "f1": 0.3428571428571428,
+      "reference_edges": [
+        [
+          "Awesome Music System::Micro Service Layer",
+          "Awesome Music System::Infra Layer"
+        ],
+        [
+          "Awesome Music System::Security Critical Zone::Spring Cloud Gateway",
+          "Awesome Music System::Micro Service Layer"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Orquestación::Planificador de tareas"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Recomendaciones personalizadas",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Descubrimiento de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Favoritos y seguimientos",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Generación y carga de partituras",
+          "Orquestación::Planificador de tareas"
+        ],
+        [
+          "Aplicación::Generación y carga de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Gestión de cuentas",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Listas de popularidad",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Clasificación de partituras"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Entrenamiento de modelos"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Generador de partituras MIDI"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Recomendaciones personalizadas"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Orquestación::Cola de trabajos"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Descubrimiento de partituras"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Favoritos y seguimientos"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Gestión de cuentas"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Orquestación::Planificador de tareas"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Awesome Music System::Micro Service Layer",
+          "Awesome Music System::Infra Layer"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Aplicación::Descubrimiento de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Favoritos y seguimientos",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Generación y carga de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Gestión de cuentas",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Listas de popularidad",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Orquestación::Cola de trabajos"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Awesome Music System::Security Critical Zone::Spring Cloud Gateway",
+          "Awesome Music System::Micro Service Layer"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Orquestación::Planificador de tareas"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Recomendaciones personalizadas",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Aplicación::Generación y carga de partituras",
+          "Orquestación::Planificador de tareas"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Clasificación de partituras"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Entrenamiento de modelos"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Generador de partituras MIDI"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Recomendaciones personalizadas"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Descubrimiento de partituras"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Favoritos y seguimientos"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Aplicación::Gestión de cuentas"
+        ],
+        [
+          "Presentación::Interfaz web",
+          "Orquestación::Planificador de tareas"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [
+        [
+          "Aplicación::Descubrimiento de partituras",
+          "Aplicación::Listas de popularidad"
+        ]
+      ],
+      "reference_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 11,
+          "source_group": 2,
+          "target_group": 0
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 7,
+          "counterpart_index": 0,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 8,
+          "counterpart_index": 0,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 10,
+          "counterpart_index": 0,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 11,
+          "counterpart_index": 0,
+          "source_group": 2,
+          "target_group": 0
+        },
+        {
+          "edge_index": 12,
+          "counterpart_index": 0,
+          "source_group": 4,
+          "target_group": 0
+        },
+        {
+          "edge_index": 17,
+          "counterpart_index": 0,
+          "source_group": 3,
+          "target_group": 1
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Awesome Music System::Infra Layer": [
+          0,
+          1
+        ],
+        "Awesome Music System::Infra Layer::MySQL": [
+          0
+        ],
+        "Awesome Music System::Infra Layer::Prometheus": [],
+        "Awesome Music System::Infra Layer::RabbitMQ": [
+          1
+        ],
+        "Awesome Music System::Infra Layer::Redis": [],
+        "Awesome Music System::Micro Service Layer": [
+          2,
+          3,
+          4
+        ],
+        "Awesome Music System::Micro Service Layer::service-auth": [
+          2
+        ],
+        "Awesome Music System::Micro Service Layer::service-auth::auth1": [],
+        "Awesome Music System::Micro Service Layer::service-auth::auth2": [],
+        "Awesome Music System::Micro Service Layer::service-auth::auth3": [],
+        "Awesome Music System::Micro Service Layer::service-discovery": [],
+        "Awesome Music System::Micro Service Layer::service-discovery::discovery1": [],
+        "Awesome Music System::Micro Service Layer::service-discovery::discovery2": [],
+        "Awesome Music System::Micro Service Layer::service-discovery::discovery3": [],
+        "Awesome Music System::Micro Service Layer::service-scheduler": [
+          3
+        ],
+        "Awesome Music System::Micro Service Layer::service-scheduler::scheduler1": [],
+        "Awesome Music System::Micro Service Layer::service-scheduler::scheduler2": [],
+        "Awesome Music System::Micro Service Layer::service-scheduler::scheduler3": [],
+        "Awesome Music System::Micro Service Layer::service-web": [
+          4
+        ],
+        "Awesome Music System::Micro Service Layer::service-web::web1": [],
+        "Awesome Music System::Micro Service Layer::service-web::web2": [],
+        "Awesome Music System::Micro Service Layer::service-web::web3": [],
+        "Awesome Music System::Security Critical Zone": [
+          5
+        ],
+        "Awesome Music System::Security Critical Zone::Nginx Cluster": [],
+        "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx1": [],
+        "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx2": [],
+        "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx3": [],
+        "Awesome Music System::Security Critical Zone::Spring Cloud Gateway": [],
+        "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway1": [],
+        "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway2": [],
+        "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway3": [],
+        "Awesome Music System::Security Critical Zone::Static Resource Server": [
+          5
+        ],
+        "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server1": [],
+        "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server2": [],
+        "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server3": [],
+        "Global::Awesome Music System": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "predicted_endpoint_anchors": {
+        "Algoritmos::Clasificación de partituras": [],
+        "Algoritmos::Entrenamiento de modelos": [],
+        "Algoritmos::Generador de partituras MIDI": [],
+        "Algoritmos::Recomendaciones personalizadas": [],
+        "Aplicación::Descubrimiento de partituras": [
+          4
+        ],
+        "Aplicación::Favoritos y seguimientos": [
+          4
+        ],
+        "Aplicación::Generación y carga de partituras": [
+          4
+        ],
+        "Aplicación::Gestión de cuentas": [
+          2
+        ],
+        "Aplicación::Listas de popularidad": [
+          4
+        ],
+        "Global::Algoritmos": [],
+        "Global::Aplicación": [
+          2,
+          4
+        ],
+        "Global::Orquestación": [
+          1,
+          3
+        ],
+        "Global::Persistencia": [
+          0
+        ],
+        "Global::Presentación": [
+          5
+        ],
+        "Orquestación::Cola de trabajos": [
+          1
+        ],
+        "Orquestación::Planificador de tareas": [
+          3
+        ],
+        "Persistencia::Almacenamiento replicado": [
+          0
+        ],
+        "Presentación::Interfaz web": [
+          5
+        ]
+      },
+      "reference_unanchored_edges": [
+        [
+          "Awesome Music System::Security Critical Zone::Spring Cloud Gateway",
+          "Awesome Music System::Micro Service Layer"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Clasificación de partituras",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Orquestación::Planificador de tareas"
+        ],
+        [
+          "Algoritmos::Entrenamiento de modelos",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Aplicación::Generación y carga de partituras"
+        ],
+        [
+          "Algoritmos::Generador de partituras MIDI",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Algoritmos::Recomendaciones personalizadas",
+          "Persistencia::Almacenamiento replicado"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Clasificación de partituras"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Entrenamiento de modelos"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Generador de partituras MIDI"
+        ],
+        [
+          "Orquestación::Planificador de tareas",
+          "Algoritmos::Recomendaciones personalizadas"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AwesomeMusic/evidencias/l1-48b932827ef89222ee3e81fe7752609ef5326909fae324d784fb0f1a9778bdd0.json",
+    "alignment_provenance": {
+      "fingerprint": "f9a916ee8488dd24fa26dbd7b030e42c47288ab3e61a94b60e9ccc8aa695818a",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "445c46cec337136f59dfc2326640dce635f75ea8f4a7b95a1e629953966b2e10"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/AwesomeMusic/evidencias/l2-114b0b0887a732fb2663661e135e4ae64290480db7624f30c341eca8ee9aea3d.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 2,
+      "l2_completeness_reasoning": "Faltan la pasarela con aislamiento de red (NFR-020), el balanceo de carga (NFR-025), las metas de 2000 QPS y 100 TPS (NFR-016 y NFR-017), los presupuestos de latencia y el despliegue exigido de cuatro máquinas virtuales con la pila y los protocolos especificados (C-001, C-002 y C-010 a C-012). El almacenamiento se etiqueta como replicado sin indicar las tres réplicas de NFR-021 ni mostrar cómo se conserva la disponibilidad de NFR-022. En los flujos faltan el arranque a las 02:00 (FR-016), la espera a que el algoritmo esté libre (FR-017), el disparo de la actualización de rankings al acceder al producto (FR-018) y la entrega de la partitura generada al usuario (FR-005 y FR-013). Los componentes sí identifican las principales capacidades funcionales y la persistencia de partituras, modelos y etiquetas.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "La flecha Web → Planificador atribuye al usuario una solicitud y consulta de estado de recomendaciones que FR-008 y FR-016 no establecen. Las cuatro flechas de ejecución desde Planificador hacia Algoritmos sugieren invocaciones directas sin mostrar su relación con la cola exigida por FR-016 y FR-017. La nota de Cola le atribuye la custodia del estado sin que DR-015 asigne esa responsabilidad al intermediario, y Recomendación → Datos presenta la similitud como dato consultado aunque FR-015 exige calcularla. La separación funcional y las notificaciones por fallos de conversión sí tienen respaldo en FR-012 a FR-014.",
+      "l2_architectural_rationality_score": 2,
+      "l2_architectural_rationality_reasoning": "El recorrido de generación termina en el generador y no muestra cómo vuelven el estado y el resultado al backend y al usuario. La cola queda fuera del camino visible de ejecución, lo que impide evaluar el desacoplamiento, la espera a un generador libre y el efecto de los lotes diarios sobre la generación interactiva. Tampoco se distingue el presupuesto web de 200 ms de NFR-007 del presupuesto algorítmico de un minuto de NFR-013. El almacenamiento replicado contribuye a la fiabilidad de los datos, pero el diagrama no muestra cómo seguirían disponibles la aplicación, el planificador o la cola ante los fallos de NFR-022.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores AwesomeMusic-Rxxx son alias definidos en la leyenda. Sus correspondencias con el SRS se pueden comprobar por ID, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto proporcionado. Algunas asociaciones son demasiado amplias o asignan evidencia al componente equivocado. AwesomeMusic-R006 incluye DR-010, que exige extraer cinco semillas en generación, aunque la nota enlazada describe entrenamiento. AwesomeMusic-R007 agrupa NFR-007 y NFR-013 bajo el generador y pierde el alcance web del primero. Las flechas carecen de trazas propias y el vínculo Web → Planificador no queda respaldado por FR-008 ni FR-016. Otras correspondencias, como Cuentas con FR-001, FR-002 y DR-001, sí se verifican.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Los paquetes permiten localizar presentación, aplicación, orquestación, algoritmos y persistencia. Sin embargo, las notas extensas y la leyenda con listas de números dificultan seguir un flujo completo. La misma notación de flecha representa interacción web, persistencia, ejecución de tareas y consulta de estado. Sin una distinción entre invocación directa y procesamiento por cola, cuesta auditar la ruta de generación y las responsabilidades de ejecución.",
+      "l2_asr_coverage": 0.25,
+      "l2_unsupported_inference_rate": 0.189189,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"Faltan la pasarela con aislamiento de red (NFR-020), el balanceo de carga (NFR-025), las metas de 2000 QPS y 100 TPS (NFR-016 y NFR-017), los presupuestos de latencia y el despliegue exigido de cuatro máquinas virtuales con la pila y los protocolos especificados (C-001, C-002 y C-010 a C-012). El almacenamiento se etiqueta como replicado sin indicar las tres réplicas de NFR-021 ni mostrar cómo se conserva la disponibilidad de NFR-022. En los flujos faltan el arranque a las 02:00 (FR-016), la espera a que el algoritmo esté libre (FR-017), el disparo de la actualización de rankings al acceder al producto (FR-018) y la entrega de la partitura generada al usuario (FR-005 y FR-013). Los componentes sí identifican las principales capacidades funcionales y la persistencia de partituras, modelos y etiquetas.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"La flecha Web → Planificador atribuye al usuario una solicitud y consulta de estado de recomendaciones que FR-008 y FR-016 no establecen. Las cuatro flechas de ejecución desde Planificador hacia Algoritmos sugieren invocaciones directas sin mostrar su relación con la cola exigida por FR-016 y FR-017. La nota de Cola le atribuye la custodia del estado sin que DR-015 asigne esa responsabilidad al intermediario, y Recomendación → Datos presenta la similitud como dato consultado aunque FR-015 exige calcularla. La separación funcional y las notificaciones por fallos de conversión sí tienen respaldo en FR-012 a FR-014.\"}, \"architectural_rationality\": {\"score\": 2, \"reasoning\": \"El recorrido de generación termina en el generador y no muestra cómo vuelven el estado y el resultado al backend y al usuario. La cola queda fuera del camino visible de ejecución, lo que impide evaluar el desacoplamiento, la espera a un generador libre y el efecto de los lotes diarios sobre la generación interactiva. Tampoco se distingue el presupuesto web de 200 ms de NFR-007 del presupuesto algorítmico de un minuto de NFR-013. El almacenamiento replicado contribuye a la fiabilidad de los datos, pero el diagrama no muestra cómo seguirían disponibles la aplicación, el planificador o la cola ante los fallos de NFR-022.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores AwesomeMusic-Rxxx son alias definidos en la leyenda. Sus correspondencias con el SRS se pueden comprobar por ID, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto proporcionado. Algunas asociaciones son demasiado amplias o asignan evidencia al componente equivocado. AwesomeMusic-R006 incluye DR-010, que exige extraer cinco semillas en generación, aunque la nota enlazada describe entrenamiento. AwesomeMusic-R007 agrupa NFR-007 y NFR-013 bajo el generador y pierde el alcance web del primero. Las flechas carecen de trazas propias y el vínculo Web → Planificador no queda respaldado por FR-008 ni FR-016. Otras correspondencias, como Cuentas con FR-001, FR-002 y DR-001, sí se verifican.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Los paquetes permiten localizar presentación, aplicación, orquestación, algoritmos y persistencia. Sin embargo, las notas extensas y la leyenda con listas de números dificultan seguir un flujo completo. La misma notación de flecha representa interacción web, persistencia, ejecución de tareas y consulta de estado. Sin una distinción entre invocación directa y procesamiento por cola, cuesta auditar la ruta de generación y las responsabilidades de ejecución.\"}}, \"metrics\": {\"asr_coverage\": 0.25, \"unsupported_inference_rate\": 0.189189}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 2,\n      \"reasoning\": \"Faltan la pasarela con aislamiento de red (NFR-020), el balanceo de carga (NFR-025), las metas de 2000 QPS y 100 TPS (NFR-016 y NFR-017), los presupuestos de latencia y el despliegue exigido de cuatro máquinas virtuales con la pila y los protocolos especificados (C-001, C-002 y C-010 a C-012). El almacenamiento se etiqueta como replicado sin indicar las tres réplicas de NFR-021 ni mostrar cómo se conserva la disponibilidad de NFR-022. En los flujos faltan el arranque a las 02:00 (FR-016), la espera a que el algoritmo esté libre (FR-017), el disparo de la actualización de rankings al acceder al producto (FR-018) y la entrega de la partitura generada al usuario (FR-005 y FR-013). Los componentes sí identifican las principales capacidades funcionales y la persistencia de partituras, modelos y etiquetas.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"La flecha Web → Planificador atribuye al usuario una solicitud y consulta de estado de recomendaciones que FR-008 y FR-016 no establecen. Las cuatro flechas de ejecución desde Planificador hacia Algoritmos sugieren invocaciones directas sin mostrar su relación con la cola exigida por FR-016 y FR-017. La nota de Cola le atribuye la custodia del estado sin que DR-015 asigne esa responsabilidad al intermediario, y Recomendación → Datos presenta la similitud como dato consultado aunque FR-015 exige calcularla. La separación funcional y las notificaciones por fallos de conversión sí tienen respaldo en FR-012 a FR-014.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 2,\n      \"reasoning\": \"El recorrido de generación termina en el generador y no muestra cómo vuelven el estado y el resultado al backend y al usuario. La cola queda fuera del camino visible de ejecución, lo que impide evaluar el desacoplamiento, la espera a un generador libre y el efecto de los lotes diarios sobre la generación interactiva. Tampoco se distingue el presupuesto web de 200 ms de NFR-007 del presupuesto algorítmico de un minuto de NFR-013. El almacenamiento replicado contribuye a la fiabilidad de los datos, pero el diagrama no muestra cómo seguirían disponibles la aplicación, el planificador o la cola ante los fallos de NFR-022.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores AwesomeMusic-Rxxx son alias definidos en la leyenda. Sus correspondencias con el SRS se pueden comprobar por ID, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto proporcionado. Algunas asociaciones son demasiado amplias o asignan evidencia al componente equivocado. AwesomeMusic-R006 incluye DR-010, que exige extraer cinco semillas en generación, aunque la nota enlazada describe entrenamiento. AwesomeMusic-R007 agrupa NFR-007 y NFR-013 bajo el generador y pierde el alcance web del primero. Las flechas carecen de trazas propias y el vínculo Web → Planificador no queda respaldado por FR-008 ni FR-016. Otras correspondencias, como Cuentas con FR-001, FR-002 y DR-001, sí se verifican.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los paquetes permiten localizar presentación, aplicación, orquestación, algoritmos y persistencia. Sin embargo, las notas extensas y la leyenda con listas de números dificultan seguir un flujo completo. La misma notación de flecha representa interacción web, persistencia, ejecución de tareas y consulta de estado. Sin una distinción entre invocación directa y procesamiento por cola, cuesta auditar la ruta de generación y las responsabilidades de ejecución.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.25,\n    \"unsupported_inference_rate\": 0.189189\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"Faltan la pasarela con aislamiento de red (NFR-020), el balanceo de carga (NFR-025), las metas de 2000 QPS y 100 TPS (NFR-016 y NFR-017), los presupuestos de latencia y el despliegue exigido de cuatro máquinas virtuales con la pila y los protocolos especificados (C-001, C-002 y C-010 a C-012). El almacenamiento se etiqueta como replicado sin indicar las tres réplicas de NFR-021 ni mostrar cómo se conserva la disponibilidad de NFR-022. En los flujos faltan el arranque a las 02:00 (FR-016), la espera a que el algoritmo esté libre (FR-017), el disparo de la actualización de rankings al acceder al producto (FR-018) y la entrega de la partitura generada al usuario (FR-005 y FR-013). Los componentes sí identifican las principales capacidades funcionales y la persistencia de partituras, modelos y etiquetas.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"La flecha Web → Planificador atribuye al usuario una solicitud y consulta de estado de recomendaciones que FR-008 y FR-016 no establecen. Las cuatro flechas de ejecución desde Planificador hacia Algoritmos sugieren invocaciones directas sin mostrar su relación con la cola exigida por FR-016 y FR-017. La nota de Cola le atribuye la custodia del estado sin que DR-015 asigne esa responsabilidad al intermediario, y Recomendación → Datos presenta la similitud como dato consultado aunque FR-015 exige calcularla. La separación funcional y las notificaciones por fallos de conversión sí tienen respaldo en FR-012 a FR-014.\"}, \"architectural_rationality\": {\"score\": 2, \"reasoning\": \"El recorrido de generación termina en el generador y no muestra cómo vuelven el estado y el resultado al backend y al usuario. La cola queda fuera del camino visible de ejecución, lo que impide evaluar el desacoplamiento, la espera a un generador libre y el efecto de los lotes diarios sobre la generación interactiva. Tampoco se distingue el presupuesto web de 200 ms de NFR-007 del presupuesto algorítmico de un minuto de NFR-013. El almacenamiento replicado contribuye a la fiabilidad de los datos, pero el diagrama no muestra cómo seguirían disponibles la aplicación, el planificador o la cola ante los fallos de NFR-022.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores AwesomeMusic-Rxxx son alias definidos en la leyenda. Sus correspondencias con el SRS se pueden comprobar por ID, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto proporcionado. Algunas asociaciones son demasiado amplias o asignan evidencia al componente equivocado. AwesomeMusic-R006 incluye DR-010, que exige extraer cinco semillas en generación, aunque la nota enlazada describe entrenamiento. AwesomeMusic-R007 agrupa NFR-007 y NFR-013 bajo el generador y pierde el alcance web del primero. Las flechas carecen de trazas propias y el vínculo Web → Planificador no queda respaldado por FR-008 ni FR-016. Otras correspondencias, como Cuentas con FR-001, FR-002 y DR-001, sí se verifican.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Los paquetes permiten localizar presentación, aplicación, orquestación, algoritmos y persistencia. Sin embargo, las notas extensas y la leyenda con listas de números dificultan seguir un flujo completo. La misma notación de flecha representa interacción web, persistencia, ejecución de tareas y consulta de estado. Sin una distinción entre invocación directa y procesamiento por cola, cuesta auditar la ruta de generación y las responsabilidades de ejecución.\"}}, \"metrics\": {\"asr_coverage\": 0.25, \"unsupported_inference_rate\": 0.189189}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 12,
+      "l2_covered_requirement_count": 12,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"AwesomeMusic-R001\", \"main_responsibility\": \"Registro e inicio de sesión con validación de identidad, comprobación de cuentas duplicadas y avisos de fallo.\", \"covered\": 1, \"evidence\": [\"component \\\"Gestión de cuentas\\\" as Cuentas\", \"Gestiona el registro y el inicio de sesión, valida la identidad,\\n    comprueba si la cuenta ya existe e informa de los fallos.\"], \"reason\": \"Gestión de cuentas tiene asignados el registro, el inicio de sesión y las comprobaciones y avisos asociados.\"}, {\"req_id\": \"AwesomeMusic-R002\", \"main_responsibility\": \"Gestión de favoritos de partituras y modelos, seguimientos y listas personales de modelos, con persistencia de registros.\", \"covered\": 1, \"evidence\": [\"Permite agregar y quitar partituras de favoritos, seguir y\\n    dejar de seguir a usuarios, marcar modelos como favoritos y\\n    gestionar listas personales de modelos. Persiste los registros.\", \"Social --> Datos : guarda favoritos y seguimientos\"], \"reason\": \"El componente de favoritos y seguimientos gestiona las relaciones y listas personales y utiliza el almacenamiento para conservar los registros.\"}, {\"req_id\": \"AwesomeMusic-R003\", \"main_responsibility\": \"Generación web de partituras a partir de un modelo y música de origen seleccionados, con carga y almacenamiento del resultado.\", \"covered\": 1, \"evidence\": [\"Permite seleccionar un modelo y música de origen,\\n    solicitar la generación de una partitura y cargar el resultado.\", \"Backend --> Planificador : solicita generación\", \"Backend --> Datos : guarda partituras y restaura parámetros\"], \"reason\": \"La interfaz admite la selección y carga, y el backend delega la generación al planificador y guarda las partituras cargadas.\"}, {\"req_id\": \"AwesomeMusic-R004\", \"main_responsibility\": \"Descubrimiento y descarga de partituras mediante búsqueda por canción y consulta de listas de popularidad.\", \"covered\": 1, \"evidence\": [\"component \\\"Descubrimiento de partituras\\\" as Descubrimiento\", \"Busca partituras por nombre de canción, muestra las listas\\n    de popularidad de partituras y permite descargarlas.\"], \"reason\": \"El componente de descubrimiento reúne la búsqueda por nombre, la consulta de listas y la descarga de partituras.\"}, {\"req_id\": \"AwesomeMusic-R005\", \"main_responsibility\": \"Obtención de recomendaciones personalizadas a partir de favoritos, seguimientos y similitud, con selección aleatoria si no hay lista de reproducción.\", \"covered\": 1, \"evidence\": [\"Obtiene listas personalizadas mediante favoritos, seguimientos\\n    e información de similitud. Recurre a una selección aleatoria\\n    cuando no existe una lista de reproducción.\", \"Web --> Planificador : solicitud y estado de recomendaciones\"], \"reason\": \"El componente de recomendaciones tiene asignadas la selección personalizada y la alternativa aleatoria, y la interfaz puede solicitar recomendaciones mediante el planificador.\"}, {\"req_id\": \"AwesomeMusic-R006\", \"main_responsibility\": \"Entrenamiento y actualización diarios de modelos por usuario a partir de sus listas de reproducción.\", \"covered\": 1, \"evidence\": [\"Entrena y actualiza a diario modelos por usuario a partir\\n    de sus listas de reproducción. Convierte MIDI a ABC,\\n    persiste los parámetros y avisa al planificador si falla\\n    la conversión.\", \"Planificador --> Entrenamiento : ejecuta entrenamiento diario\"], \"reason\": \"El planificador activa el entrenamiento diario, y el componente de entrenamiento convierte las listas, guarda los parámetros y comunica los fallos de conversión.\"}, {\"req_id\": \"AwesomeMusic-R007\", \"main_responsibility\": \"Generación algorítmica de una partitura MIDI a partir de una partitura semilla, con reintento de conversión y solicitud de restauración de parámetros.\", \"covered\": 1, \"evidence\": [\"Convierte la partitura semilla, extrae semillas por pista\\n    y genera una partitura MIDI. Si falla la conversión,\\n    la reintenta. Tras dos intentos fallidos, solicita al backend\\n    que restaure los parámetros del modelo.\", \"Generador ..> Backend : solicita restauración de parámetros\"], \"reason\": \"El generador tiene asignadas la conversión, la extracción de semillas y la generación MIDI, y solicita al backend restaurar los parámetros tras dos intentos fallidos.\"}, {\"req_id\": \"AwesomeMusic-R008\", \"main_responsibility\": \"Clasificación de todas las partituras a partir de sus representaciones, con persistencia de etiquetas y aviso de fallos de conversión.\", \"covered\": 1, \"evidence\": [\"Clasifica todas las partituras a partir de las representaciones\\n    generadas, persiste las etiquetas y avisa al backend\\n    cuando falla la conversión MIDI.\", \"Clasificacion --> Datos : lee partituras y guarda etiquetas\", \"Clasificacion ..> Backend : notifica fallos de conversión\"], \"reason\": \"El componente de clasificación utiliza las representaciones generadas, guarda las etiquetas y notifica al backend los fallos de conversión MIDI.\"}, {\"req_id\": \"AwesomeMusic-R009\", \"main_responsibility\": \"Actualización de las listas de popularidad de partituras y usuarios según reglas de atención y popularidad.\", \"covered\": 1, \"evidence\": [\"Actualiza las listas de popularidad de partituras y usuarios\\n    según las reglas de atención y popularidad.\", \"Popularidad --> Datos : consulta datos de atención y popularidad\"], \"reason\": \"El componente de listas de popularidad actualiza ambos tipos de listas y consulta los datos que sirven de base para aplicar las reglas.\"}, {\"req_id\": \"AwesomeMusic-R010\", \"main_responsibility\": \"Orquestación de trabajos diarios y bajo demanda de entrenamiento, clasificación, recomendación y generación.\", \"covered\": 1, \"evidence\": [\"Orquesta tareas diarias y bajo demanda de entrenamiento,\\n    clasificación, recomendación y generación. Envía trabajos\\n    a la cola, consulta su estado, registra eventos y gestiona\\n    reintentos.\", \"Planificador --> Cola : encola y consulta estado\"], \"reason\": \"El planificador coordina los cuatro tipos de trabajos, usa la cola para enviarlos y consultar su estado, y se encarga del registro y los reintentos.\"}, {\"req_id\": \"AwesomeMusic-R014\", \"main_responsibility\": \"Disponibilidad ante fallos parciales mediante almacenamiento replicado.\", \"covered\": 1, \"evidence\": [\"component \\\"Almacenamiento replicado\\\" as Datos\", \"Replica los datos para mantener el sistema utilizable\\n    durante fallos parciales.\"], \"reason\": \"La vista asigna la replicación al componente de persistencia como mecanismo de soporte para la disponibilidad ante fallos parciales.\"}, {\"req_id\": \"AwesomeMusic-R015\", \"main_responsibility\": \"Interacciones sencillas para principiantes con instrucciones, avisos y orientación.\", \"covered\": 1, \"evidence\": [\"note right of Web\\n    Ofrece instrucciones, avisos y orientación para principiantes.\"], \"reason\": \"La interfaz web tiene asignada la responsabilidad de proporcionar ayudas concretas para orientar a principiantes.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"AwesomeMusic-R001\",\n      \"main_responsibility\": \"Registro e inicio de sesión con validación de identidad, comprobación de cuentas duplicadas y avisos de fallo.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Gestión de cuentas\\\" as Cuentas\",\n        \"Gestiona el registro y el inicio de sesión, valida la identidad,\\n    comprueba si la cuenta ya existe e informa de los fallos.\"\n      ],\n      \"reason\": \"Gestión de cuentas tiene asignados el registro, el inicio de sesión y las comprobaciones y avisos asociados.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R002\",\n      \"main_responsibility\": \"Gestión de favoritos de partituras y modelos, seguimientos y listas personales de modelos, con persistencia de registros.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite agregar y quitar partituras de favoritos, seguir y\\n    dejar de seguir a usuarios, marcar modelos como favoritos y\\n    gestionar listas personales de modelos. Persiste los registros.\",\n        \"Social --> Datos : guarda favoritos y seguimientos\"\n      ],\n      \"reason\": \"El componente de favoritos y seguimientos gestiona las relaciones y listas personales y utiliza el almacenamiento para conservar los registros.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R003\",\n      \"main_responsibility\": \"Generación web de partituras a partir de un modelo y música de origen seleccionados, con carga y almacenamiento del resultado.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite seleccionar un modelo y música de origen,\\n    solicitar la generación de una partitura y cargar el resultado.\",\n        \"Backend --> Planificador : solicita generación\",\n        \"Backend --> Datos : guarda partituras y restaura parámetros\"\n      ],\n      \"reason\": \"La interfaz admite la selección y carga, y el backend delega la generación al planificador y guarda las partituras cargadas.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R004\",\n      \"main_responsibility\": \"Descubrimiento y descarga de partituras mediante búsqueda por canción y consulta de listas de popularidad.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Descubrimiento de partituras\\\" as Descubrimiento\",\n        \"Busca partituras por nombre de canción, muestra las listas\\n    de popularidad de partituras y permite descargarlas.\"\n      ],\n      \"reason\": \"El componente de descubrimiento reúne la búsqueda por nombre, la consulta de listas y la descarga de partituras.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R005\",\n      \"main_responsibility\": \"Obtención de recomendaciones personalizadas a partir de favoritos, seguimientos y similitud, con selección aleatoria si no hay lista de reproducción.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Obtiene listas personalizadas mediante favoritos, seguimientos\\n    e información de similitud. Recurre a una selección aleatoria\\n    cuando no existe una lista de reproducción.\",\n        \"Web --> Planificador : solicitud y estado de recomendaciones\"\n      ],\n      \"reason\": \"El componente de recomendaciones tiene asignadas la selección personalizada y la alternativa aleatoria, y la interfaz puede solicitar recomendaciones mediante el planificador.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R006\",\n      \"main_responsibility\": \"Entrenamiento y actualización diarios de modelos por usuario a partir de sus listas de reproducción.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Entrena y actualiza a diario modelos por usuario a partir\\n    de sus listas de reproducción. Convierte MIDI a ABC,\\n    persiste los parámetros y avisa al planificador si falla\\n    la conversión.\",\n        \"Planificador --> Entrenamiento : ejecuta entrenamiento diario\"\n      ],\n      \"reason\": \"El planificador activa el entrenamiento diario, y el componente de entrenamiento convierte las listas, guarda los parámetros y comunica los fallos de conversión.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R007\",\n      \"main_responsibility\": \"Generación algorítmica de una partitura MIDI a partir de una partitura semilla, con reintento de conversión y solicitud de restauración de parámetros.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Convierte la partitura semilla, extrae semillas por pista\\n    y genera una partitura MIDI. Si falla la conversión,\\n    la reintenta. Tras dos intentos fallidos, solicita al backend\\n    que restaure los parámetros del modelo.\",\n        \"Generador ..> Backend : solicita restauración de parámetros\"\n      ],\n      \"reason\": \"El generador tiene asignadas la conversión, la extracción de semillas y la generación MIDI, y solicita al backend restaurar los parámetros tras dos intentos fallidos.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R008\",\n      \"main_responsibility\": \"Clasificación de todas las partituras a partir de sus representaciones, con persistencia de etiquetas y aviso de fallos de conversión.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Clasifica todas las partituras a partir de las representaciones\\n    generadas, persiste las etiquetas y avisa al backend\\n    cuando falla la conversión MIDI.\",\n        \"Clasificacion --> Datos : lee partituras y guarda etiquetas\",\n        \"Clasificacion ..> Backend : notifica fallos de conversión\"\n      ],\n      \"reason\": \"El componente de clasificación utiliza las representaciones generadas, guarda las etiquetas y notifica al backend los fallos de conversión MIDI.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R009\",\n      \"main_responsibility\": \"Actualización de las listas de popularidad de partituras y usuarios según reglas de atención y popularidad.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Actualiza las listas de popularidad de partituras y usuarios\\n    según las reglas de atención y popularidad.\",\n        \"Popularidad --> Datos : consulta datos de atención y popularidad\"\n      ],\n      \"reason\": \"El componente de listas de popularidad actualiza ambos tipos de listas y consulta los datos que sirven de base para aplicar las reglas.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R010\",\n      \"main_responsibility\": \"Orquestación de trabajos diarios y bajo demanda de entrenamiento, clasificación, recomendación y generación.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Orquesta tareas diarias y bajo demanda de entrenamiento,\\n    clasificación, recomendación y generación. Envía trabajos\\n    a la cola, consulta su estado, registra eventos y gestiona\\n    reintentos.\",\n        \"Planificador --> Cola : encola y consulta estado\"\n      ],\n      \"reason\": \"El planificador coordina los cuatro tipos de trabajos, usa la cola para enviarlos y consultar su estado, y se encarga del registro y los reintentos.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R014\",\n      \"main_responsibility\": \"Disponibilidad ante fallos parciales mediante almacenamiento replicado.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Almacenamiento replicado\\\" as Datos\",\n        \"Replica los datos para mantener el sistema utilizable\\n    durante fallos parciales.\"\n      ],\n      \"reason\": \"La vista asigna la replicación al componente de persistencia como mecanismo de soporte para la disponibilidad ante fallos parciales.\"\n    },\n    {\n      \"req_id\": \"AwesomeMusic-R015\",\n      \"main_responsibility\": \"Interacciones sencillas para principiantes con instrucciones, avisos y orientación.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Web\\n    Ofrece instrucciones, avisos y orientación para principiantes.\"\n      ],\n      \"reason\": \"La interfaz web tiene asignada la responsabilidad de proporcionar ayudas concretas para orientar a principiantes.\"\n    }\n  ]\n}",
+      "l2_input_signature": "b3f1bf733151e0b6d5534341ce0895d271c3374d0528e4615b45b3123eb25b65",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

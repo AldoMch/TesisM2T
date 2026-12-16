@@ -1,0 +1,144 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Entrada y despacho de solicitudes" as CMP02
+}
+package "business" as CAPA_2 {
+component "Catálogo de productos" as CMP04
+component "Servicio de pedidos" as CMP05
+component "Centro personal" as CMP06
+component "Gestión administrativa de productos" as CMP07
+component "Gestión administrativa de pedidos" as CMP08
+component "Gestión administrativa de usuarios" as CMP09
+component "Auditoría administrativa" as CMP10
+}
+package "data" as CAPA_3 {
+component "Acceso y persistencia de datos" as CMP11
+}
+package "operations" as CAPA_4 {
+component "Observabilidad operativa" as CMP12
+component "Recuperación de servicios" as CMP13
+}
+package "presentation" as CAPA_5 {
+component "Miniprograma de WeChat" as CMP01
+}
+package "security" as CAPA_6 {
+component "Identidad y permisos" as CMP03
+}
+CMP01 --> CMP02 : service_request
+CMP02 --> CMP03 : authentication_and_authorization
+CMP02 --> CMP04 : product_discovery_request
+CMP02 --> CMP05 : authenticated_order_request
+CMP02 --> CMP06 : authenticated_personal_center_request
+CMP02 --> CMP07 : authorized_product_management_request
+CMP02 --> CMP08 : authorized_order_management_request
+CMP02 --> CMP09 : authorized_user_management_request
+CMP02 --> CMP10 : authorized_audit_search
+CMP02 --> CMP12 : request_metrics_and_error_logs
+CMP03 --> CMP11 : identity_and_permission_lookup
+CMP04 --> CMP11 : product_catalog_query
+CMP05 --> CMP11 : order_persistence
+CMP06 --> CMP11 : user_scoped_favorites_and_order_query
+CMP07 --> CMP10 : admin_operation_recording
+CMP07 --> CMP11 : product_administration_data_access
+CMP08 --> CMP10 : admin_operation_recording
+CMP08 --> CMP11 : order_administration_data_access
+CMP09 --> CMP10 : admin_operation_recording
+CMP09 --> CMP11 : user_administration_data_access
+CMP10 --> CMP11 : audit_log_persistence_and_search
+CMP11 --> CMP12 : database_and_storage_telemetry
+CMP13 --> CMP02 : module_availability_coordination
+CMP13 --> CMP12 : fault_diagnostics_query
+note right of CMP01
+Responsabilidad declarada: Presentar las funciones del catálogo, pedidos, centro personal y administración mediante un estilo visual uniforme, accesos fáciles de encontrar, navegación y ayuda contextual. Operar en Android 5.0 o posterior con WeChat 8.0 o posterior.
+Traza declarada: Campus_Helper-R001; fuentes del requisito: AD-002, AD-003, DR-002, DR-003, FR-001, FR-002
+Traza declarada: Campus_Helper-R002; fuentes del requisito: DR-004, FR-003, FR-004, FR-005, FR-006
+Traza declarada: Campus_Helper-R003; fuentes del requisito: DR-005, FR-007, FR-008
+Traza declarada: Campus_Helper-R004; fuentes del requisito: AD-004, DR-002, DR-003, FR-009, FR-010, FR-011, FR-012
+Traza declarada: Campus_Helper-R005; fuentes del requisito: AD-004, DR-004, FR-013, FR-014, FR-015
+Traza declarada: Campus_Helper-R006; fuentes del requisito: AD-004, DR-001, FR-016, FR-017, FR-018
+Traza declarada: Campus_Helper-R014; fuentes del requisito: NFR-009, NFR-010, NFR-011, NFR-012
+Traza declarada: Campus_Helper-R015; fuentes del requisito: AD-001, C-001, C-002, C-003
+end note
+note right of CMP02
+Responsabilidad declarada: Validar parámetros en el servidor, distinguir actividad humana y automatizada, detectar comportamiento malicioso y exigir la autorización correspondiente antes de despachar las solicitudes. Mantener contratos y puntos de extensión para el despacho, acotar los tiempos de espera por módulo y contener sus fallos para que las rutas independientes sigan disponibles.
+Traza declarada: Campus_Helper-R008; fuentes del requisito: AD-004, DR-001, NFR-003
+Traza declarada: Campus_Helper-R009; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: Campus_Helper-R010; fuentes del requisito: DR-008, NFR-004
+Traza declarada: Campus_Helper-R011; fuentes del requisito: NFR-006, NFR-007
+Traza declarada: Campus_Helper-R012-A; fuentes del requisito: NFR-013, NFR-020
+Traza declarada: Campus_Helper-R013; fuentes del requisito: NFR-014, NFR-016
+Traza declarada: Campus_Helper-R015; fuentes del requisito: AD-001, C-001, C-002, C-003
+end note
+note right of CMP03
+Responsabilidad declarada: Autenticar usuarios y resolver permisos para invitados, usuarios registrados que participan como compradores o vendedores y administradores. Comprobar los permisos de administración y establecer la identidad con la que se acota el acceso a datos personales.
+Traza declarada: Campus_Helper-R004; fuentes del requisito: AD-004, DR-002, DR-003, FR-009, FR-010, FR-011, FR-012
+Traza declarada: Campus_Helper-R005; fuentes del requisito: AD-004, DR-004, FR-013, FR-014, FR-015
+Traza declarada: Campus_Helper-R006; fuentes del requisito: AD-004, DR-001, FR-016, FR-017, FR-018
+Traza declarada: Campus_Helper-R008; fuentes del requisito: AD-004, DR-001, NFR-003
+Traza declarada: Campus_Helper-R010; fuentes del requisito: DR-008, NFR-004
+end note
+note right of CMP04
+Responsabilidad declarada: Servir a invitados y usuarios registrados la exploración de productos por popularidad y categoría y la vista de detalle.
+Traza declarada: Campus_Helper-R001; fuentes del requisito: AD-002, AD-003, DR-002, DR-003, FR-001, FR-002
+end note
+note right of CMP05
+Responsabilidad declarada: Crear pedidos de usuarios autenticados, validar entradas y estados, permitir modificar observaciones antes de la entrega o finalización, confirmar pedidos recibidos que permanezcan incompletos y cancelar pedidos antes de la entrega. Solicitar la persistencia de cada pedido y de sus cambios de estado de forma consistente.
+Traza declarada: Campus_Helper-R002; fuentes del requisito: DR-004, FR-003, FR-004, FR-005, FR-006
+Traza declarada: Campus_Helper-R008; fuentes del requisito: AD-004, DR-001, NFR-003
+Traza declarada: Campus_Helper-R012-A; fuentes del requisito: NFR-013, NFR-020
+end note
+note right of CMP06
+Responsabilidad declarada: Consultar los productos favoritos y el historial de pedidos y limitar ambas consultas al usuario autenticado.
+Traza declarada: Campus_Helper-R003; fuentes del requisito: DR-005, FR-007, FR-008
+Traza declarada: Campus_Helper-R008; fuentes del requisito: AD-004, DR-001, NFR-003
+Traza declarada: Campus_Helper-R010; fuentes del requisito: DR-008, NFR-004
+end note
+note right of CMP07
+Responsabilidad declarada: Ofrecer a administradores la vista del estado general de los productos, la inspección de detalles, la búsqueda, la modificación y la eliminación. Registrar las operaciones mediante el servicio de auditoría.
+Traza declarada: Campus_Helper-R004; fuentes del requisito: AD-004, DR-002, DR-003, FR-009, FR-010, FR-011, FR-012
+Traza declarada: Campus_Helper-R007; fuentes del requisito: DR-006
+Traza declarada: Campus_Helper-R011; fuentes del requisito: NFR-006, NFR-007
+end note
+note right of CMP08
+Responsabilidad declarada: Ofrecer a administradores el listado, la consulta de detalle y la modificación de pedidos. Registrar las operaciones mediante el servicio de auditoría.
+Traza declarada: Campus_Helper-R005; fuentes del requisito: AD-004, DR-004, FR-013, FR-014, FR-015
+Traza declarada: Campus_Helper-R007; fuentes del requisito: DR-006
+end note
+note right of CMP09
+Responsabilidad declarada: Ofrecer a administradores el listado, la consulta de detalle y la modificación de usuarios con acceso restringido a su información. Registrar las operaciones mediante el servicio de auditoría.
+Traza declarada: Campus_Helper-R006; fuentes del requisito: AD-004, DR-001, FR-016, FR-017, FR-018
+Traza declarada: Campus_Helper-R007; fuentes del requisito: DR-006
+Traza declarada: Campus_Helper-R010; fuentes del requisito: DR-008, NFR-004
+end note
+note right of CMP10
+Responsabilidad declarada: Recibir y conservar registros de las operaciones administrativas del servidor y recuperar los registros mediante consultas que combinan múltiples condiciones de búsqueda.
+Traza declarada: Campus_Helper-R007; fuentes del requisito: DR-006
+end note
+note right of CMP11
+Responsabilidad declarada: Proporcionar interfaces de acceso y almacenamiento para productos, favoritos, pedidos, usuarios y registros de auditoría. Restringir las lecturas y escrituras al alcance autorizado, revisar los datos antes o durante la persistencia, usar consultas parametrizadas para proteger contra la inyección SQL y optimizar la búsqueda por número o nombre mediante índices adecuados.
+Traza declarada: Campus_Helper-R001; fuentes del requisito: AD-002, AD-003, DR-002, DR-003, FR-001, FR-002
+Traza declarada: Campus_Helper-R002; fuentes del requisito: DR-004, FR-003, FR-004, FR-005, FR-006
+Traza declarada: Campus_Helper-R003; fuentes del requisito: DR-005, FR-007, FR-008
+Traza declarada: Campus_Helper-R004; fuentes del requisito: AD-004, DR-002, DR-003, FR-009, FR-010, FR-011, FR-012
+Traza declarada: Campus_Helper-R005; fuentes del requisito: AD-004, DR-004, FR-013, FR-014, FR-015
+Traza declarada: Campus_Helper-R006; fuentes del requisito: AD-004, DR-001, FR-016, FR-017, FR-018
+Traza declarada: Campus_Helper-R007; fuentes del requisito: DR-006
+Traza declarada: Campus_Helper-R008; fuentes del requisito: AD-004, DR-001, NFR-003
+Traza declarada: Campus_Helper-R009; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: Campus_Helper-R010; fuentes del requisito: DR-008, NFR-004
+Traza declarada: Campus_Helper-R011; fuentes del requisito: NFR-006, NFR-007
+Traza declarada: Campus_Helper-R013; fuentes del requisito: NFR-014, NFR-016
+end note
+note right of CMP12
+Responsabilidad declarada: Recopilar y correlacionar métricas y registros de recursos del servidor, tiempos de respuesta, tasas de solicitudes, códigos de error, actividad de base de datos, middleware y almacenamiento para localizar fallos. Medir el cumplimiento del 95 % dentro de 1,5 segundos en periodos normales y 4 segundos en periodos de alta demanda, y verificar el límite de 3 segundos para búsquedas por número o nombre fuera de picos.
+Traza declarada: Campus_Helper-R011; fuentes del requisito: NFR-006, NFR-007
+Traza declarada: Campus_Helper-R012-B; fuentes del requisito: DR-007, NFR-019
+end note
+note right of CMP13
+Responsabilidad declarada: Usar diagnósticos de ejecución para localizar módulos afectados y coordinar su reinicio, reversión o actualización de emergencia, manteniendo disponibles los módulos independientes.
+Traza declarada: Campus_Helper-R012-A; fuentes del requisito: NFR-013, NFR-020
+Traza declarada: Campus_Helper-R012-B; fuentes del requisito: DR-007, NFR-019
+Traza declarada: Campus_Helper-R013; fuentes del requisito: NFR-014, NFR-016
+end note
+@enduml

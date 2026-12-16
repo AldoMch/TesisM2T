@@ -1,0 +1,38 @@
+{
+  "SmartRecipe": {
+    "requirements": 21,
+    "components": 25,
+    "connectors": 49,
+    "layers": {
+      "presentation": 2,
+      "application": 1,
+      "business": 11,
+      "data": 10,
+      "operations": 1
+    },
+    "artifacts": {
+      "salidas/JAVA/SmartRecipe/4_codigo_final.puml": "0ca374b47453932fbf8ded92c54f970632e51d9aedffdce3d4681c1aab53a64a",
+      "salidas/JAVA/SmartRecipe/2_candidato_materializado.json": "2c2b45db8624a50295769a9f5a668c3cbe2be1b1fbba4b901e9974b3b3009ffa",
+      "salidas/JAVA/SmartRecipe/3_modelo_validado.json": "c8ea735d09b5e0df450da1cc8c03fb2784f822bd9ef84f76e6d56ac0d7becc07",
+      "salidas/JAVA/SmartRecipe/1_respuesta_llm_candidata.txt": "9b9213f9fe6ac54635032590750e7263b981bf1eb834f70deaaff2da02fa96bd"
+    }
+  },
+  "ModelSharePlatform": {
+    "requirements": 20,
+    "components": 22,
+    "connectors": 42,
+    "layers": {
+      "presentation": 1,
+      "application": 3,
+      "business": 9,
+      "data": 7,
+      "operations": 2
+    },
+    "artifacts": {
+      "salidas/JAVA/ModelSharePlatform/4_codigo_final.puml": "650ae3919209182cc6fa5319d538f92dc139cfcf9e735119408a6264cc3fc85f",
+      "salidas/JAVA/ModelSharePlatform/2_candidato_materializado.json": "4b22ccc38dcca83f8d18d52a0c70d673a42089b08754613cba963cf12592f3fb",
+      "salidas/JAVA/ModelSharePlatform/3_modelo_validado.json": "0794a7a5388442e21347f6966e5457ede8309115fb9ab8cde547c9f4878bed93",
+      "salidas/JAVA/ModelSharePlatform/1_respuesta_llm_candidata.txt": "9e90a94da09f0393508ef7a90c69195b3672a0d9424ab864001d2d3e14046499"
+    }
+  }
+}

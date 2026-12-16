@@ -1,0 +1,143 @@
+@startuml
+title Vista inicial de componentes de EIVAS
+
+package "Presentación" {
+  component "Aplicación web" as Web
+  component "Visualización geográfica" as Geo
+}
+
+package "Aplicación" {
+  component "Entrada de solicitudes" as Entrada
+  component "Registro de investigaciones" as Registro
+  component "Gestión de casos" as Casos
+  component "Asistencia de itinerarios" as Itinerarios
+  component "Análisis de asociaciones" as Asociaciones
+  component "Análisis de brotes" as Brotes
+  component "Estadísticas de brotes" as Estadisticas
+}
+
+package "Servicios de apoyo" {
+  component "Protección de consultas" as Proteccion
+  component "Algoritmos de flujo y agrupamiento" as Algoritmos
+}
+
+package "Persistencia" {
+  database "Base de datos" as BD
+}
+
+Web --> Entrada : envía registros, cambios y consultas
+Web --> Geo : presenta ubicaciones y trayectorias
+Entrada --> Proteccion : aplica controles a las consultas
+Entrada --> Registro : remite reportes
+Entrada --> Casos : remite consultas y cambios de casos
+Entrada --> Itinerarios : remite consultas de itinerarios
+Entrada --> Asociaciones : solicita análisis individual
+Entrada --> Brotes : solicita análisis de brote
+Entrada --> Estadisticas : solicita indicadores
+
+Registro --> BD : guarda registros de investigación
+Casos --> BD : consulta y actualiza casos
+Itinerarios --> BD : consulta trayectorias históricas
+Asociaciones --> BD : consulta casos, itinerarios y asociaciones
+Brotes --> BD : consulta datos para el análisis
+Brotes --> Algoritmos : solicita cálculos con datos suficientes
+Estadisticas --> BD : consulta datos de casos y escalas
+
+note right of Web
+  Captura y envía reportes de investigación.
+  Presenta registros, búsquedas y estados de completitud,
+  y permite completar o corregir casos.
+  Presenta sugerencias de lugares, solicitudes de confirmación,
+  grafos, indicadores y avisos de análisis.
+  Requisitos: eivas-R001, eivas-R002, eivas-R003,
+  eivas-R004, eivas-R005, eivas-R006, eivas-R007
+end note
+
+note right of Geo
+  Representa lugares, direcciones ambiguas para confirmación
+  y trayectorias de casos. Renderiza mapas de flujo regional
+  y mapas de calor de brotes.
+  Requisitos: eivas-R001, eivas-R004, eivas-R006, eivas-R007
+end note
+
+note right of Entrada
+  Recibe y encamina las solicitudes web. Valida las entradas
+  y devuelve respuestas controladas ante datos anómalos
+  o fuera de especificación.
+  Requisitos: eivas-R001, eivas-R002, eivas-R008, eivas-R009
+end note
+
+note right of Registro
+  Formatea y almacena los reportes recibidos y deja los registros
+  disponibles para análisis. Incluye datos básicos, información
+  de la enfermedad, trayectorias y datos opcionales de casos importados.
+  Requisito: eivas-R002
+end note
+
+note right of Casos
+  Recupera registros para su visualización, admite búsqueda,
+  ordenación y filtrado, y gestiona la completitud y corrección
+  de casos existentes.
+  Requisito: eivas-R003
+end note
+
+note right of Itinerarios
+  Consulta itinerarios históricos, sugiere lugares de actividad
+  cuando el caso no los recuerda y prepara direcciones ambiguas
+  y trayectorias para su visualización.
+  Requisito: eivas-R004
+end note
+
+note right of Asociaciones
+  Filtra casos asociados por umbrales espaciales y temporales
+  y construye un grafo centrado en el caso confirmado.
+  Requisito: eivas-R005
+end note
+
+note right of Brotes
+  Comprueba si los datos son suficientes y devuelve errores
+  y avisos de gestión cuando detecta problemas. Con datos
+  suficientes, coordina la generación de mapas de flujo regional
+  y grafos de agrupamiento de casos.
+  Requisito: eivas-R006
+end note
+
+note right of Estadisticas
+  Prepara mapas de calor, tendencias de temperatura y humedad,
+  distribuciones por edad y ocupación y estadísticas de transporte
+  a partir de datos de casos, escalas y clima.
+  Requisito: eivas-R007
+end note
+
+note right of Proteccion
+  Protege mediante cifrado las consultas de información personal
+  y limita su frecuencia por dirección IP para reducir el abuso
+  de recursos y proteger el registro y el análisis.
+  Requisito: eivas-R008
+end note
+
+note right of Algoritmos
+  Calcula flujos regionales y agrupamientos de casos para
+  los mapas y grafos del análisis de brotes.
+  Requisitos: eivas-R001, eivas-R006
+end note
+
+note right of BD
+  Persiste los registros de investigación y los datos
+  de casos, itinerarios y asociaciones.
+  Requisitos: eivas-R001, eivas-R002
+end note
+
+legend bottom
+  |= Requisito |= Archivo de origen |= Líneas |= Identificadores de origen |
+  | eivas-R001 | checked_srs.md | 44, 45, 46, 138, 185 | AD-001, AD-002, AD-003, C-001 |
+  | eivas-R002 | checked_srs.md | 88, 125, 126, 127, 128, 150, 177, 178, 179, 180 | DR-001, DR-002, DR-003, DR-004, FR-001 |
+  | eivas-R003 | checked_srs.md | 91, 92, 93, 94, 95, 129, 153, 154, 155, 156, 157, 181 | DR-005, FR-004, FR-005, FR-006, FR-007, FR-008 |
+  | eivas-R004 | checked_srs.md | 89, 90, 96, 151, 152, 158 | FR-002, FR-003, FR-009 |
+  | eivas-R005 | checked_srs.md | 97, 98, 130, 159, 160, 182 | DR-006, FR-010, FR-011 |
+  | eivas-R006 | checked_srs.md | 45, 99, 100, 132, 161, 162, 184 | AD-002, DR-008, FR-012, FR-013 |
+  | eivas-R007 | checked_srs.md | 101, 102, 103, 104, 105, 131, 163, 164, 165, 166, 167, 183 | DR-007, FR-014, FR-015, FR-016, FR-017, FR-018 |
+  | eivas-R008 | checked_srs.md | 114, 115, 141, 171, 172, 188 | C-004, NFR-004, NFR-005 |
+  | eivas-R009 | checked_srs.md | 111, 168 | NFR-001 |
+endlegend
+@enduml

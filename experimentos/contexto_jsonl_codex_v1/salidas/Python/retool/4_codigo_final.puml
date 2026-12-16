@@ -1,0 +1,88 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Servicio local de usuarios" as CMP03
+component "Servicio local de proyectos" as CMP04
+component "Servicio local de requisitos" as CMP05
+}
+package "data" as CAPA_2 {
+component "Base de datos MongoDB" as CMP07
+}
+package "gateway" as CAPA_3 {
+component "Pasarela web" as CMP02
+}
+package "presentation" as CAPA_4 {
+component "Interfaz web" as CMP01
+}
+package "processing" as CAPA_5 {
+component "Servicio de algoritmos" as CMP06
+}
+CMP01 --> CMP02 : solicitud web y carga de documentos
+CMP02 --> CMP03 : invocación por red para operaciones de cuenta, administración y validación de sesión
+CMP02 --> CMP04 : invocación por red para operaciones de proyectos y membresías
+CMP02 --> CMP05 : invocación por red para operaciones de requisitos, líneas base, importaciones, análisis y trazas
+CMP03 --> CMP07 : persistencia CRUD de cuentas, roles y permisos del sistema
+CMP04 --> CMP03 : consulta por red de cuentas y permisos del sistema
+CMP04 --> CMP07 : persistencia CRUD de proyectos, membresías y permisos por proyecto
+CMP05 --> CMP04 : consulta por red de proyectos y autorización por proyecto
+CMP05 --> CMP06 : invocación por red para descomposición de documentos y análisis de requisitos
+CMP05 --> CMP07 : persistencia de ítems, líneas base, resultados de análisis y trazas
+note right of CMP01
+Responsabilidad declarada: Presentar las operaciones de cuenta, administración de usuarios, proyectos y membresías. Mostrar líneas base, árboles y detalles de requisitos, resultados de análisis y trazas hacia adelante. Enviar documentos Word para importación y mostrar fallos de carga o de descomposición en ítems.
+Traza declarada: retool-R001; fuentes del requisito: DR-001, FR-001, FR-002, FR-003, FR-005, FR-007
+Traza declarada: retool-R002; fuentes del requisito: DR-002, FR-004, FR-006, FR-008, FR-009, FR-010
+Traza declarada: retool-R003; fuentes del requisito: AD-005, DR-003, DR-004, DR-005, FR-011, FR-012, FR-013, FR-014, FR-015, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023, FR-024
+Traza declarada: retool-R004; fuentes del requisito: DR-006, FR-016, FR-017
+Traza declarada: retool-R005; fuentes del requisito: DR-007, DR-009, FR-025, FR-026, FR-029, FR-030, FR-031, FR-032, FR-039, FR-040
+Traza declarada: retool-R006; fuentes del requisito: DR-008, FR-027, FR-028
+Traza declarada: retool-R007; fuentes del requisito: DR-010, DR-011, DR-012, DR-013, FR-034, FR-035, FR-036, FR-037, FR-038
+Traza declarada: retool-R008; fuentes del requisito: DR-014, FR-033, FR-041
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+end note
+note right of CMP02
+Responsabilidad declarada: Recibir las solicitudes del frontal y encaminarlas por red a los microservicios locales. Controlar el acceso web mediante la validación de sesiones, proteger las interfaces expuestas y las transferencias de archivos, y detectar entradas inválidas y comportamientos maliciosos.
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+Traza declarada: retool-R010; fuentes del requisito: DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+end note
+note right of CMP03
+Responsabilidad declarada: Gestionar el registro, el inicio y cierre de sesión, el cambio de contraseña y la consulta del perfil. Autorizar las operaciones administrativas de listado, alta y eliminación de usuarios, restablecimiento de contraseñas y cambio de roles y permisos del sistema. Persistir los datos de cuenta, proteger la información personal y validar las sesiones y los permisos del sistema consultados por otros componentes.
+Traza declarada: retool-R001; fuentes del requisito: DR-001, FR-001, FR-002, FR-003, FR-005, FR-007
+Traza declarada: retool-R002; fuentes del requisito: DR-002, FR-004, FR-006, FR-008, FR-009, FR-010
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+Traza declarada: retool-R010; fuentes del requisito: DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+end note
+note right of CMP04
+Responsabilidad declarada: Crear, consultar, listar, modificar y eliminar proyectos. Gestionar las relaciones de membresía y los roles y permisos de cada proyecto. Validar los permisos de proyecto para operaciones de desarrolladores y comandos sensibles, y verificar las cuentas asociadas a las membresías.
+Traza declarada: retool-R003; fuentes del requisito: AD-005, DR-003, DR-004, DR-005, FR-011, FR-012, FR-013, FR-014, FR-015, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023, FR-024
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+Traza declarada: retool-R010; fuentes del requisito: DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+end note
+note right of CMP05
+Responsabilidad declarada: Crear, editar individualmente, mover, consultar y eliminar ítems del árbol de requisitos, con protección de la raíz y validación de entradas contra inyección. Crear y mostrar líneas base versionadas por proyecto, archivando los ítems vigentes y conservando copias inmutables. Gestionar la recepción segura de documentos Word, solicitar su descomposición en ítems, incorporar los ítems resultantes y comunicar fallos de carga o análisis. Solicitar los análisis de requisitos, persistir los resultados estructurados y almacenar o presentar los demás resultados según corresponda. Guardar y mostrar las trazas de código, casos de prueba y personal. Comprobar los permisos aplicables antes de ejecutar operaciones protegidas.
+Traza declarada: retool-R004; fuentes del requisito: DR-006, FR-016, FR-017
+Traza declarada: retool-R005; fuentes del requisito: DR-007, DR-009, FR-025, FR-026, FR-029, FR-030, FR-031, FR-032, FR-039, FR-040
+Traza declarada: retool-R006; fuentes del requisito: DR-008, FR-027, FR-028
+Traza declarada: retool-R007; fuentes del requisito: DR-010, DR-011, DR-012, DR-013, FR-034, FR-035, FR-036, FR-037, FR-038
+Traza declarada: retool-R008; fuentes del requisito: DR-014, FR-033, FR-041
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+Traza declarada: retool-R010; fuentes del requisito: DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+end note
+note right of CMP06
+Responsabilidad declarada: Ejecutar en un despliegue separado por motivos de rendimiento la descomposición y el análisis de documentos Word, la estructuración de requisitos, la identificación de requisitos comunes, la detección de conflictos y el análisis de asociaciones. Devolver los resultados o los fallos de procesamiento al servicio de requisitos mediante una interfaz de red protegida.
+Traza declarada: retool-R006; fuentes del requisito: DR-008, FR-027, FR-028
+Traza declarada: retool-R007; fuentes del requisito: DR-010, DR-011, DR-012, DR-013, FR-034, FR-035, FR-036, FR-037, FR-038
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+Traza declarada: retool-R010; fuentes del requisito: DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+end note
+note right of CMP07
+Responsabilidad declarada: Proporcionar persistencia CRUD para cuentas, roles y permisos del sistema, proyectos y membresías, permisos por proyecto, ítems del árbol, líneas base versionadas, resultados de análisis que deban almacenarse y trazas hacia adelante.
+Traza declarada: retool-R001; fuentes del requisito: DR-001, FR-001, FR-002, FR-003, FR-005, FR-007
+Traza declarada: retool-R002; fuentes del requisito: DR-002, FR-004, FR-006, FR-008, FR-009, FR-010
+Traza declarada: retool-R003; fuentes del requisito: AD-005, DR-003, DR-004, DR-005, FR-011, FR-012, FR-013, FR-014, FR-015, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023, FR-024
+Traza declarada: retool-R004; fuentes del requisito: DR-006, FR-016, FR-017
+Traza declarada: retool-R005; fuentes del requisito: DR-007, DR-009, FR-025, FR-026, FR-029, FR-030, FR-031, FR-032, FR-039, FR-040
+Traza declarada: retool-R007; fuentes del requisito: DR-010, DR-011, DR-012, DR-013, FR-034, FR-035, FR-036, FR-037, FR-038
+Traza declarada: retool-R008; fuentes del requisito: DR-014, FR-033, FR-041
+Traza declarada: retool-R009; fuentes del requisito: AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+end note
+@enduml

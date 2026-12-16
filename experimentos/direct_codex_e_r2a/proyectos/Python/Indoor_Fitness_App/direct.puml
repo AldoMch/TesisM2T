@@ -1,0 +1,164 @@
+@startuml
+title Indoor Fitness App — Vista inicial de componentes
+left to right direction
+skinparam componentStyle rectangle
+
+package "Presentación móvil" {
+  component "Interfaz de la app" as App
+  note right of App
+    Muestra la vista previa del plan de hoy, el plan completo
+    y la evaluación en tiempo real. Permite seleccionar vídeos
+    para un plan personalizado, consultar el historial, gestionar
+    el perfil y las preferencias, y guardar o compartir el póster.
+    Indoor_Fitness_App-R001, Indoor_Fitness_App-R002
+    Indoor_Fitness_App-R004, Indoor_Fitness_App-R005
+  end note
+}
+
+package "Entrenamiento e integraciones móviles" {
+  component "Captura de vídeo" as Captura
+  note right of Captura
+    Obtiene vídeo del ejercicio mediante la cámara móvil.
+    Indoor_Fitness_App-R002
+  end note
+
+  component "Evaluación de postura" as Evaluacion
+  note right of Evaluacion
+    Extrae el esqueleto en tiempo real, compara los movimientos
+    con movimientos estándar y calcula la puntuación de postura.
+    Indoor_Fitness_App-R002
+  end note
+
+  component "Seguimiento de sesión" as Sesion
+  note right of Sesion
+    Monitoriza el estado del ejercicio y determina el inicio,
+    el fin y la finalización del entrenamiento.
+    Indoor_Fitness_App-R002, Indoor_Fitness_App-R003
+  end note
+
+  component "Transmisión en red local" as Transmision
+  note right of Transmision
+    Descubre receptores Android en la misma LAN, establece
+    la conexión y gestiona los comandos y el flujo de la
+    interfaz de ejercicio en tiempo real, con la
+    capacidad de respuesta requerida.
+    Indoor_Fitness_App-R008
+  end note
+}
+
+package "Servicios de aplicación" {
+  component "Planificación de entrenamiento" as Planes
+  note right of Planes
+    Proporciona los planes para su visualización y compone
+    planes personalizados con vídeos estándar seleccionados.
+    Genera planes según metas, condición física y restricciones.
+    Usa la evaluación y el estado de la sesión para recomendar
+    o ajustar el plan, la siguiente serie y el descanso.
+    Indoor_Fitness_App-R001, Indoor_Fitness_App-R003
+  end note
+
+  component "Historial y gestión personal" as Historial
+  note right of Historial
+    Proporciona el historial, el resumen mensual y los registros
+    de entrenamiento. Gestiona los datos personales y las
+    preferencias de ejercicio.
+    Indoor_Fitness_App-R005
+  end note
+
+  component "Resúmenes e informes (servidor)" as Informes
+  note right of Informes
+    Recopila y procesa materiales de entrenamiento en el servidor.
+    Genera un póster que se puede guardar o compartir y un informe
+    profesional con gráficos y explicaciones textuales.
+    Indoor_Fitness_App-R004
+  end note
+
+  component "Identidad y autorización" as Identidad
+  note right of Identidad
+    Verifica la identidad y aplica permisos distintos para
+    administradores y usuarios ordinarios en funciones protegidas.
+    Indoor_Fitness_App-R006
+  end note
+}
+
+package "Acceso a datos" {
+  component "Acceso protegido a datos de usuario" as Datos
+  note right of Datos
+    Protege los datos de usuario contra fugas y previene
+    la inyección SQL en el límite de acceso a datos.
+    Indoor_Fitness_App-R007
+  end note
+}
+
+package "Dispositivos" {
+  component "Cámara móvil" as Camara
+  note right of Camara
+    Proporciona el vídeo del ejercicio.
+    Indoor_Fitness_App-R002
+  end note
+
+  component "Receptor Android en la LAN" as Receptor
+  note right of Receptor
+    Recibe la transmisión de la interfaz de ejercicio.
+    Indoor_Fitness_App-R008
+  end note
+}
+
+App --> Planes : consulta y personaliza planes
+App --> Sesion : consulta el estado del entrenamiento
+App --> Evaluacion : obtiene la evaluación en tiempo real
+App --> Historial : consulta registros y gestiona el perfil
+App --> Informes : solicita el póster y el informe
+App --> Identidad : verifica la identidad
+App --> Transmision : entrega la interfaz de ejercicio
+Evaluacion --> Captura : consume vídeo
+Captura --> Camara : obtiene imágenes
+Sesion --> Evaluacion : consulta señales de movimiento
+Planes --> Evaluacion : consulta resultados
+Planes --> Sesion : consulta el estado en tiempo real
+Planes --> Historial : consulta datos personales y preferencias
+Planes --> Identidad : verifica permisos en funciones protegidas
+Historial --> Identidad : verifica permisos en funciones protegidas
+Informes --> Identidad : verifica permisos en funciones protegidas
+Historial --> Datos : consulta y actualiza datos de usuario
+Informes --> Datos : accede a materiales de entrenamiento
+Transmision --> Receptor : descubre, conecta y transmite
+
+legend bottom
+  Referencias de origen en checked_srs.md
+
+  Indoor_Fitness_App-R001
+  IDs: DR-001, FR-001, FR-002
+  Líneas: 109, 110, 148, 176, 177, 205
+
+  Indoor_Fitness_App-R002
+  IDs: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006,
+  NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+  Líneas: 54, 111, 112, 113, 114, 130, 131, 132, 133, 134, 135, 150, 151, 162,
+  178, 179, 180, 181, 192, 193, 194, 195, 196, 197, 207, 208, 214
+
+  Indoor_Fitness_App-R003
+  IDs: AD-003, DR-005, FR-007, FR-008, NFR-008
+  Líneas: 56, 115, 116, 136, 152, 182, 183, 198, 209
+
+  Indoor_Fitness_App-R004
+  IDs: AD-003, DR-006, FR-009, FR-010, NFR-009
+  Líneas: 56, 117, 118, 137, 153, 184, 185, 199, 210
+
+  Indoor_Fitness_App-R005
+  IDs: DR-002, DR-007, FR-011, FR-012
+  Líneas: 119, 120, 149, 154, 186, 187, 206, 211
+
+  Indoor_Fitness_App-R006
+  ID: FR-013
+  Líneas: 121, 188
+
+  Indoor_Fitness_App-R007
+  IDs: AD-005, NFR-012, NFR-013
+  Líneas: 58, 140, 141, 202, 203
+
+  Indoor_Fitness_App-R008
+  IDs: AD-002, C-002, DR-008, FR-014, FR-015, NFR-010, NFR-011
+  Líneas: 55, 122, 123, 138, 139, 155, 163, 189, 190, 200, 201, 212, 215
+endlegend
+@enduml

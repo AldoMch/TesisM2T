@@ -1,0 +1,68 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+left to right direction
+title asp
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Cuentas y perfiles\nacadémicos" as CMP01
+  component "Consulta y descubrimiento\nde literatura" as CMP02
+  component "Interacción académica" as CMP03
+  component "Gestión de logros\nacadémicos" as CMP04
+  component "Gestión de instituciones\nde investigación" as CMP05
+  component "Revisión de integridad\nacadémica" as CMP06
+}
+package "Infraestructura" as capa_15 #F9F0EC {
+  component "Adquisición y preparación\nde datos académicos" as CMP13
+  component "Persistencia híbrida y\nrespaldos" as CMP14
+  component "Canal de mensajería\nprivada" as CMP15
+  component "Ejecución de procesos\nperiódicos" as CMP16
+}
+package "Soporte" as capa_18 #F1F4F7 {
+  component "Identidad y permisos" as CMP07
+  component "Búsqueda multilingüe de\nliteratura" as CMP08
+  component "Personalización y\ndiversidad" as CMP09
+  component "Control de acceso y\ndivulgación académica" as CMP10
+  component "Análisis de actividad e\ninfluencia académica" as CMP11
+  component "Detección de conductas\nacadémicas indebidas" as CMP12
+}
+CMP01 --> CMP07
+CMP01 --> CMP10
+CMP01 --> CMP14
+CMP02 --> CMP08
+CMP02 --> CMP09
+CMP02 --> CMP14
+CMP03 --> CMP07
+CMP03 --> CMP10
+CMP03 --> CMP11
+CMP03 --> CMP14
+CMP03 --> CMP15
+CMP04 --> CMP07
+CMP04 --> CMP10
+CMP04 --> CMP14
+CMP05 --> CMP07
+CMP05 --> CMP14
+CMP06 --> CMP12
+CMP07 --> CMP14
+CMP08 --> CMP10
+CMP08 --> CMP14
+CMP09 --> CMP10
+CMP09 --> CMP14
+CMP10 --> CMP14
+CMP11 --> CMP10
+CMP11 --> CMP14
+CMP12 --> CMP14
+CMP13 --> CMP14
+CMP16 --> CMP11
+CMP16 --> CMP13
+CMP16 --> CMP14
+@enduml

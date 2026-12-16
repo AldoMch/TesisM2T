@@ -1,0 +1,11 @@
+{
+  "modelo": "gpt-6.2-sol",
+  "esfuerzo": "medium",
+  "huellas_evaluacion": {
+    "req_final.jsonl": "681adf82534eb20d1e5da4bc467495d77971b1343b77ed08edb255c5cbe60b76",
+    "checked_srs.md": "d98894bda70394d5f39eea1c2dc9d708cc4347f62e11328edb7c19d27730c9a3",
+    "ad.puml": "bac1c0eba3780568aa69be42178258b262f1d9d5fb238fcae4890efc17ba6a3f",
+    "4_codigo_final.puml": "29f47c9865469cf6b043cd96bcbaed41e8ffbac0e6b7f1c50aa382e4927e5df2"
+  },
+  "huella_mensaje": "6a0a25ea752683946c51051d599e10d039d7551a531d7b806f0bf3d89a0cdc8f"
+}

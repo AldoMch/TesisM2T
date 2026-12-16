@@ -1,0 +1,51 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_cnkny959/candidate.puml"
+    ],
+    "returncode": 200,
+    "stdout": "",
+    "stderr": "Some diagram description contains errors\n",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "failed",
+    "cause": "undetermined",
+    "duration_seconds": 0.9240443199996662
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_cnkny959/candidate.puml"
+    ],
+    "returncode": 200,
+    "stdout": "",
+    "stderr": "Error line 110 in file: /tmp/tesis_m2t_cnkny959/candidate.puml\nSome diagram description contains errors\n",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "failed",
+    "cause": "syntax",
+    "duration_seconds": 1.1348088720005762
+  },
+  "l1": {
+    "status": "not_run",
+    "reason": "No solicitado"
+  },
+  "l2": {
+    "status": "not_run",
+    "reason": "No solicitado"
+  },
+  "estado": "fallo_tecnico"
+}

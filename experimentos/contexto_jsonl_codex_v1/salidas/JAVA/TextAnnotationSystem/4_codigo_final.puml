@@ -1,0 +1,146 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Servicio de anotaciones" as CMPANNOTATIONS
+component "Servicio de documentos de anotación" as CMPDOCUMENTS
+component "Servicio de identidad y contexto" as CMPIDENTITY
+component "Servicio de minería de texto" as CMPMINING
+component "Servicio de configuración de anotación y extracción" as CMPPRESETS
+component "Servicio de proyectos" as CMPPROJECTS
+component "Servicio de etiquetas" as CMPTAGS
+component "Servicio de tareas" as CMPTASKS
+}
+package "data" as CAPA_2 {
+component "Caché de consultas" as CMPCACHE
+component "Almacén de archivos" as CMPFILES
+component "Repositorio de registros e índices" as CMPRECORDS
+}
+package "operations" as CAPA_3 {
+component "Configuración de ejecución y despliegue" as CMPDEPLOYMENT
+}
+package "presentation" as CAPA_4 {
+component "Cliente web" as CMPWEB
+}
+package "processing" as CAPA_5 {
+component "Servicio de conversión de documentos" as CMPCONVERSION
+component "Integración y ejecución de modelos" as CMPMODELS
+}
+CMPANNOTATIONS --> CMPIDENTITY : validacion_de_rol_y_contexto_de_tarea
+CMPANNOTATIONS --> CMPPRESETS : consulta_de_reglas_y_plantillas_de_anotacion
+CMPANNOTATIONS --> CMPRECORDS : persistencia_de_marcas_y_ubicaciones
+CMPANNOTATIONS --> CMPTAGS : consulta_de_etiquetas_aplicables
+CMPCONVERSION --> CMPFILES : lectura_de_originales_y_escritura_de_representaciones
+CMPCONVERSION --> CMPRECORDS : persistencia_de_referencias_de_conversion
+CMPDEPLOYMENT --> CMPCONVERSION : configuracion_de_ejecucion_y_escalado
+CMPDEPLOYMENT --> CMPMINING : configuracion_de_ejecucion_y_escalado
+CMPDOCUMENTS --> CMPFILES : almacenamiento_y_recuperacion_de_documentos
+CMPDOCUMENTS --> CMPPROJECTS : consulta_de_proyecto
+CMPDOCUMENTS --> CMPRECORDS : persistencia_de_metadatos_y_referencias
+CMPIDENTITY --> CMPRECORDS : persistencia_de_cuentas_y_contextos
+CMPMINING --> CMPANNOTATIONS : recuperacion_de_resultados_anotados_y_ejemplos
+CMPMINING --> CMPCONVERSION : solicitud_asincrona_de_conversion_y_consulta_de_referencias
+CMPMINING --> CMPIDENTITY : validacion_de_rol_investigador
+CMPMINING --> CMPMODELS : seleccion_e_invocacion_de_modelo
+CMPMINING --> CMPPRESETS : consulta_de_preajustes_y_reglas_de_extraccion
+CMPMODELS --> CMPFILES : lectura_de_representacion_para_extraccion
+CMPPRESETS --> CMPIDENTITY : validacion_de_rol_administrador
+CMPPRESETS --> CMPRECORDS : persistencia_de_configuracion
+CMPPROJECTS --> CMPIDENTITY : validacion_de_rol_administrador
+CMPPROJECTS --> CMPRECORDS : persistencia_de_proyectos_y_asignaciones
+CMPRECORDS --> CMPCACHE : lectura_en_cache_e_invalidacion_por_actualizacion
+CMPTAGS --> CMPRECORDS : persistencia_de_etiquetas_y_consulta_de_asociaciones
+CMPTASKS --> CMPIDENTITY : validacion_de_rol_y_contexto_de_tarea
+CMPTASKS --> CMPPROJECTS : consulta_de_anotadores_del_proyecto
+CMPTASKS --> CMPRECORDS : persistencia_de_tareas_y_consulta_de_estadisticas
+CMPWEB --> CMPANNOTATIONS : solicitud_asincrona_de_anotaciones
+CMPWEB --> CMPDOCUMENTS : solicitud_asincrona_de_documentos
+CMPWEB --> CMPIDENTITY : solicitud_asincrona_de_cuenta_y_contexto
+CMPWEB --> CMPMINING : solicitud_asincrona_de_carga_extraccion_y_resultados
+CMPWEB --> CMPPRESETS : solicitud_asincrona_de_configuracion
+CMPWEB --> CMPPROJECTS : solicitud_asincrona_de_proyectos
+CMPWEB --> CMPTAGS : solicitud_asincrona_de_etiquetas
+CMPWEB --> CMPTASKS : solicitud_asincrona_de_tareas
+note right of CMPANNOTATIONS
+Responsabilidad declarada: Permitir que los anotadores creen, visualicen, modifiquen y eliminen marcas. Conservar contenido, observaciones, etiquetas, ubicaciones, desplazamientos, autores y marcas temporales, y devolver o exportar los resultados para flujos de minería.
+Traza declarada: TextAnnotationSystem-R002-A; fuentes del requisito: DR-010, FR-005, NFR-001
+Traza declarada: TextAnnotationSystem-R004; fuentes del requisito: AD-001, DIO-003, DR-009, FR-014, FR-015, FR-016
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPCACHE
+Responsabilidad declarada: Reutilizar resultados de consultas frecuentes para agilizar el acceso, distinguir los contextos de acceso pertinentes e invalidar las entradas cuando cambien los datos de origen.
+Traza declarada: TextAnnotationSystem-R007-B; fuentes del requisito: COM-001, DSR-003, NFR-003
+end note
+note right of CMPCONVERSION
+Responsabilidad declarada: Aceptar documentos cargados para minería, programar y ejecutar de forma asíncrona las conversiones necesarias a representaciones compatibles y conservar las referencias PDF, HTML y TXT cuando se realice la conversión.
+Traza declarada: TextAnnotationSystem-R005-A; fuentes del requisito: DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPDEPLOYMENT
+Responsabilidad declarada: Definir dependencias, parámetros y condiciones de ejecución reproducibles para los servicios. Mantener configuraciones portables entre entornos y permitir el despliegue y escalado independiente de los servicios de minería y conversión.
+Traza declarada: TextAnnotationSystem-R007-C; fuentes del requisito: NFR-004, NFR-006
+end note
+note right of CMPDOCUMENTS
+Responsabilidad declarada: Cargar, eliminar, visualizar y consultar documentos de anotación por proyecto, mantener sus metadatos y referencias de archivo y servir la descarga de los archivos referenciados.
+Traza declarada: TextAnnotationSystem-R003-A; fuentes del requisito: DIF-003, DR-004, DR-005, FR-008, FR-009
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPFILES
+Responsabilidad declarada: Guardar y recuperar el contenido no estructurado de los documentos y sus representaciones convertidas mediante referencias que los vinculen con los registros indexados. Eliminar los archivos de anotación cuando corresponda.
+Traza declarada: TextAnnotationSystem-R003-A; fuentes del requisito: DIF-003, DR-004, DR-005, FR-008, FR-009
+Traza declarada: TextAnnotationSystem-R005-A; fuentes del requisito: DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPIDENTITY
+Responsabilidad declarada: Registrar cuentas, autenticar usuarios, iniciar y cerrar sesiones y permitir la consulta de información personal. Validar el acceso como administrador de anotación, anotador o investigador, y guardar y recuperar el estado pertinente al cambiar entre contextos autorizados de rol y tarea.
+Traza declarada: TextAnnotationSystem-R001-A; fuentes del requisito: FR-003, FR-004
+Traza declarada: TextAnnotationSystem-R001-B; fuentes del requisito: DR-002, FR-001, FR-002, NFR-005
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPMINING
+Responsabilidad declarada: Permitir que los investigadores seleccionen modelos preestablecidos, modelos compartidos por la comunidad o interfaces de terceros. Coordinar la preparación del documento, invocar el flujo seleccionado y devolver párrafos localizados, entidades reconocidas y la demás información clave solicitada.
+Traza declarada: TextAnnotationSystem-R002-A; fuentes del requisito: DR-010, FR-005, NFR-001
+Traza declarada: TextAnnotationSystem-R004; fuentes del requisito: AD-001, DIO-003, DR-009, FR-014, FR-015, FR-016
+Traza declarada: TextAnnotationSystem-R005-A; fuentes del requisito: DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+Traza declarada: TextAnnotationSystem-R005-B; fuentes del requisito: API-002, API-003, DIO-004, FR-019, FR-020, FR-021
+Traza declarada: TextAnnotationSystem-R010; fuentes del requisito: FR-022
+end note
+note right of CMPMODELS
+Responsabilidad declarada: Resolver e invocar modelos preestablecidos, modelos compartidos por la comunidad e interfaces de terceros mediante un contrato extensible. Ejecutar la extracción con aprendizaje de pocos ejemplos cuando escaseen las anotaciones y devolver los resultados al servicio de minería.
+Traza declarada: TextAnnotationSystem-R005-B; fuentes del requisito: API-002, API-003, DIO-004, FR-019, FR-020, FR-021
+Traza declarada: TextAnnotationSystem-R007-C; fuentes del requisito: NFR-004, NFR-006
+Traza declarada: TextAnnotationSystem-R010; fuentes del requisito: FR-022
+end note
+note right of CMPPRESETS
+Responsabilidad declarada: Permitir que los administradores definan y mantengan preajustes, reglas y plantillas para anotar y extraer párrafos y entidades, y entregar la configuración aplicable a cada flujo.
+Traza declarada: TextAnnotationSystem-R002-A; fuentes del requisito: DR-010, FR-005, NFR-001
+end note
+note right of CMPPROJECTS
+Responsabilidad declarada: Permitir que los administradores creen, actualicen, listen y consulten proyectos de anotación, y que incorporen, retiren y consulten a los anotadores asignados a cada proyecto.
+Traza declarada: TextAnnotationSystem-R002-B; fuentes del requisito: DR-003, DR-006, FR-006, FR-007
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPRECORDS
+Responsabilidad declarada: Persistir registros estructurados de usuarios, proyectos, tareas y anotaciones, junto con configuraciones, etiquetas, metadatos de documentos y referencias de conversión. Mantener los índices que relacionan los registros con sus archivos.
+Traza declarada: TextAnnotationSystem-R002-A; fuentes del requisito: DR-010, FR-005, NFR-001
+Traza declarada: TextAnnotationSystem-R003-A; fuentes del requisito: DIF-003, DR-004, DR-005, FR-008, FR-009
+Traza declarada: TextAnnotationSystem-R003-B; fuentes del requisito: DR-007, FR-010
+Traza declarada: TextAnnotationSystem-R004; fuentes del requisito: AD-001, DIO-003, DR-009, FR-014, FR-015, FR-016
+Traza declarada: TextAnnotationSystem-R005-A; fuentes del requisito: DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPTAGS
+Responsabilidad declarada: Crear, editar, eliminar y consultar etiquetas de anotación, y resolver las consultas de etiquetas asociadas con tareas o documentos.
+Traza declarada: TextAnnotationSystem-R003-B; fuentes del requisito: DR-007, FR-010
+end note
+note right of CMPTASKS
+Responsabilidad declarada: Permitir que los administradores asignen tareas, mostrar listas y detalles de tareas incluidas las propias, permitir que los anotadores marquen sus tareas asignadas como completadas y proporcionar estadísticas por tarea.
+Traza declarada: TextAnnotationSystem-R003-C; fuentes del requisito: DR-008, FR-011, FR-012, FR-013
+Traza declarada: TextAnnotationSystem-R007-A; fuentes del requisito: AD-003, DIF-003, DSR-001, DSR-002
+end note
+note right of CMPWEB
+Responsabilidad declarada: Presentar páginas de registro, inicio de sesión, gestión del perfil, minería, carga de documentos, visualización de resultados, creación y gestión de proyectos y ejecución de tareas. Enviar solicitudes asíncronas a los servicios y restaurar el estado de la interfaz al retomar un contexto autorizado.
+Traza declarada: TextAnnotationSystem-R001-B; fuentes del requisito: DR-002, FR-001, FR-002, NFR-005
+Traza declarada: TextAnnotationSystem-R006; fuentes del requisito: FR-023, NFR-007, UI-001, UI-002, UI-003, UI-004
+Traza declarada: TextAnnotationSystem-R007-B; fuentes del requisito: COM-001, DSR-003, NFR-003
+end note
+@enduml

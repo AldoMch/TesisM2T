@@ -1,0 +1,175 @@
+{
+  "status": "completed",
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "projects": [
+    "SmartRecipe",
+    "ModelSharePlatform"
+  ],
+  "results": [
+    {
+      "project": "SmartRecipe",
+      "metric": "l1_edge_precision",
+      "original": 0.0,
+      "enriched": 0.0,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l1_edge_recall",
+      "original": 0.0,
+      "enriched": 0.0,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l1_edge_f1",
+      "original": 0.0,
+      "enriched": 0.0,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_completeness_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_faithfulness_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_architectural_rationality_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_traceability_score",
+      "original": 2,
+      "enriched": 3,
+      "delta": 1,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_readability_score",
+      "original": 3,
+      "enriched": 3,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "SmartRecipe",
+      "metric": "l2_requirement_coverage_percent",
+      "original": 52.38095238095238,
+      "enriched": 85.71428571428571,
+      "delta": 33.33333333333333,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l1_edge_precision",
+      "original": 0.25,
+      "enriched": 0.25,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l1_edge_recall",
+      "original": 0.5,
+      "enriched": 0.5,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l1_edge_f1",
+      "original": 0.333333,
+      "enriched": 0.333333,
+      "delta": 0.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_completeness_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_faithfulness_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_architectural_rationality_score",
+      "original": 2,
+      "enriched": 2,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_traceability_score",
+      "original": 2,
+      "enriched": 3,
+      "delta": 1,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_readability_score",
+      "original": 3,
+      "enriched": 3,
+      "delta": 0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    },
+    {
+      "project": "ModelSharePlatform",
+      "metric": "l2_requirement_coverage_percent",
+      "original": 70.0,
+      "enriched": 95.0,
+      "delta": 25.0,
+      "original_status": "passed",
+      "enriched_status": "passed"
+    }
+  ]
+}

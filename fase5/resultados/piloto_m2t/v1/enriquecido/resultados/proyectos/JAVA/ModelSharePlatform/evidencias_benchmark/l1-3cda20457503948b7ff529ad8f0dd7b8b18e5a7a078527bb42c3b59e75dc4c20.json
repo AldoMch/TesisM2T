@@ -1,0 +1,312 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Single Page Web Application"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Blog Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Dataset Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Distributed Object Storage",
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Following Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Model Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Distributed Object Storage",
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Q&A Community Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::User Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "persistence::Relational Data Store"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::User & Social Management Service"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Admin Module",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Blog & Comments Service"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Dataset Management Service"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::User & Social Management Service"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Model Catalog & Review Service",
+        "business::Online Model Execution Service",
+        "business::Order & Payment Service",
+        "business::Recommendation Engine"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Community & Q&A Service"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "business::Blog & Comments Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Community & Q&A Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Dataset Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Model Catalog & Review Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Online Model Execution Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Order & Payment Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Recommendation Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "business::User & Social Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module",
+        "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module"
+      ]
+    },
+    {
+      "predicted_node": "cross-cutting::Fault Monitor & Auto-Recovery System",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "integration::Real-time Synchronization Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "persistence::Distributed Object Storage",
+      "grounded": true,
+      "reference_nodes": [
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Model Data"
+      ]
+    },
+    {
+      "predicted_node": "persistence::Relational Data Store",
+      "grounded": true,
+      "reference_nodes": [
+        "Database Layer\\n(MySQL)::Blog Data",
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Following Data",
+        "Database Layer\\n(MySQL)::Model Data",
+        "Database Layer\\n(MySQL)::Q&A Community Data",
+        "Database Layer\\n(MySQL)::User Data"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Single Page Web Application",
+      "grounded": true,
+      "reference_nodes": [
+        "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)"
+      ]
+    },
+    {
+      "predicted_node": "security::API Gateway & Security Layer",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "presentation::Single Page Web Application"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Database Layer\\n(MySQL)::Blog Data",
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Following Data",
+        "Database Layer\\n(MySQL)::Model Data",
+        "Database Layer\\n(MySQL)::Q&A Community Data",
+        "Database Layer\\n(MySQL)::User Data"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "persistence::Relational Data Store"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module",
+        "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::User & Social Management Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Blog & Comments Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Dataset Management Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Model Catalog & Review Service",
+        "business::Online Model Execution Service",
+        "business::Order & Payment Service",
+        "business::Recommendation Engine"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "business::Community & Q&A Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Server Layer\\n(Spring Boot)::Core Modules::Admin Module"
+  ],
+  "unmatched_predicted_nodes": [
+    "cross-cutting::Fault Monitor & Auto-Recovery System",
+    "integration::Real-time Synchronization Service",
+    "persistence::Distributed Object Storage",
+    "security::API Gateway & Security Layer"
+  ],
+  "_provenance": {
+    "fingerprint": "3a4eda6dee9c87d3c890a34b9e2ba67297d4d0b883cde7d35543daee4ba41756",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

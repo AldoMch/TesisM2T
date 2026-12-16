@@ -1,0 +1,92 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title AI-DrivenTextAdventureGame
+package "Presentación" as capa_presentation #EEF4FA {
+  component "Cliente de comunidad y\njuego" as CMPCLIENT
+}
+package "Aplicación" as capa_application #EFF6F3 {
+  component "Administración de\ncuentas" as CMPACCOUNTS
+  component "Gestión de partidas\nguardadas" as CMPSAVES
+  component "Historial de navegación" as CMPHISTORY
+  component "Identidad y sesiones" as CMPIDENTITY
+  component "Interacciones con\npublicaciones" as CMPINTERACTIONS
+  component "Moderación de contenido" as CMPMODERATION
+  component "Notificaciones y\npreferencias" as CMPNOTIFICATIONS
+  component "Perfiles de usuario" as CMPPROFILES
+  component "Publicaciones de la\ncomunidad" as CMPPOSTS
+}
+package "Dominio" as capa_domain #FFF6E7 {
+  component "Generación narrativa\ncon IA" as CMPNARRATIVE
+  component "Motor de aventura" as CMPADVENTURE
+}
+package "Datos" as capa_data #EDF4F6 {
+  component "Repositorio de partidas\nen la nube" as CMPCLOUDSAVES
+  component "Repositorio temporal\nlocal de partidas" as CMPLOCALSAVES
+  component "Repositorios de\nidentidad y comunidad" as CMPCOMMUNITYDATA
+}
+package "Seguridad" as capa_security #F4EEFA {
+  component "Protección y auditoría" as CMPSECURITY
+}
+package "Operaciones" as capa_operations #F9F0EC {
+  component "Control de ejecución y\nrecuperación" as CMPRUNTIME
+}
+package "Verificación" as capa_verification #F1F4F7 {
+  component "Pruebas automatizadas" as CMPTESTS
+}
+CMPACCOUNTS --> CMPIDENTITY
+CMPACCOUNTS --> CMPSECURITY
+CMPADVENTURE --> CMPNARRATIVE
+CMPADVENTURE --> CMPSAVES
+CMPCLIENT --> CMPACCOUNTS
+CMPCLIENT --> CMPADVENTURE
+CMPCLIENT --> CMPHISTORY
+CMPCLIENT --> CMPIDENTITY
+CMPCLIENT --> CMPINTERACTIONS
+CMPCLIENT --> CMPMODERATION
+CMPCLIENT --> CMPNOTIFICATIONS
+CMPCLIENT --> CMPPOSTS
+CMPCLIENT --> CMPPROFILES
+CMPCLIENT --> CMPSAVES
+CMPCLIENT --> CMPSECURITY
+CMPCOMMUNITYDATA --> CMPSECURITY
+CMPHISTORY --> CMPCOMMUNITYDATA
+CMPHISTORY --> CMPIDENTITY
+CMPIDENTITY --> CMPCOMMUNITYDATA
+CMPIDENTITY --> CMPSECURITY
+CMPINTERACTIONS --> CMPCOMMUNITYDATA
+CMPINTERACTIONS --> CMPIDENTITY
+CMPINTERACTIONS --> CMPNOTIFICATIONS
+CMPINTERACTIONS --> CMPPOSTS
+CMPMODERATION --> CMPCOMMUNITYDATA
+CMPMODERATION --> CMPIDENTITY
+CMPMODERATION --> CMPINTERACTIONS
+CMPMODERATION --> CMPNOTIFICATIONS
+CMPMODERATION --> CMPPOSTS
+CMPMODERATION --> CMPSECURITY
+CMPNOTIFICATIONS --> CMPCOMMUNITYDATA
+CMPPOSTS --> CMPCOMMUNITYDATA
+CMPPOSTS --> CMPHISTORY
+CMPPROFILES --> CMPCOMMUNITYDATA
+CMPRUNTIME --> CMPADVENTURE
+CMPRUNTIME --> CMPIDENTITY
+CMPRUNTIME --> CMPSAVES
+CMPRUNTIME --> CMPSECURITY
+CMPSAVES --> CMPCLOUDSAVES
+CMPSAVES --> CMPLOCALSAVES
+CMPTESTS --> CMPADVENTURE
+CMPTESTS --> CMPCLIENT
+CMPTESTS --> CMPIDENTITY
+CMPTESTS --> CMPPOSTS
+CMPTESTS --> CMPSAVES
+@enduml

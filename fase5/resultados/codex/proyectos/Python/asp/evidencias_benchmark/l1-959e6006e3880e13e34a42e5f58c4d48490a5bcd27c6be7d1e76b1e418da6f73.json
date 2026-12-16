@@ -1,0 +1,346 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Client Layer::Client Terminal",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client Layer::Cloud DNS",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Client Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Network / Gateway Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::API Gateway & Security Controller"
+      ]
+    },
+    {
+      "gt_node": "Global::Service / Backend Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Academic Collaboration & Messaging Service",
+        "Global::Academic Misconduct Detection Service",
+        "Global::Achievement & Claim Lifecycle Service",
+        "Global::Conversational Search & Translation Gateway",
+        "Global::Hotspot & Influence Analytics Engine",
+        "Global::Institution Hierarchy Management Service",
+        "Global::Multilingual Semantic Search Engine",
+        "Global::Recommendation & Discovery Engine",
+        "Global::User and Scholar Profile Service"
+      ]
+    },
+    {
+      "gt_node": "Global::Storage / Database Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Secure Hybrid Persistence Layer"
+      ]
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Back-office Management",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Django Service Clusters",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Literature Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Achievement & Claim Lifecycle Service",
+        "Global::Conversational Search & Translation Gateway",
+        "Global::Multilingual Semantic Search Engine",
+        "Global::Recommendation & Discovery Engine"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Socializing Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Academic Collaboration & Messaging Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::User Information Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::User and Scholar Profile Service"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Elasticsearch",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Database Layer::MySQL Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Secure Hybrid Persistence Layer"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Redis Cache",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::API Gateway & Security Controller",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Network / Gateway Layer"
+      ]
+    },
+    {
+      "predicted_node": "Global::Academic Collaboration & Messaging Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Socializing Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Academic Misconduct Detection Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Achievement & Claim Lifecycle Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Back-office Management",
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Automated Backup & Retention System",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Conversational Search & Translation Gateway",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Data Collection & ETL Pipeline",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Hotspot & Influence Analytics Engine",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Institution Hierarchy Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Back-office Management"
+      ]
+    },
+    {
+      "predicted_node": "Global::Multilingual Semantic Search Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service",
+        "Storage / Database Layer::Elasticsearch"
+      ]
+    },
+    {
+      "predicted_node": "Global::Recommendation & Discovery Engine",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Secure Hybrid Persistence Layer",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Storage / Database Layer",
+        "Storage / Database Layer::MySQL Database"
+      ]
+    },
+    {
+      "predicted_node": "Global::User and Scholar Profile Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::User Information Service"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Global::API Gateway & Security Controller"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Network / Gateway Layer"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Global::Storage / Database Layer",
+        "Storage / Database Layer::MySQL Database"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Secure Hybrid Persistence Layer"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Achievement & Claim Lifecycle Service",
+        "Global::Institution Hierarchy Management Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Back-office Management"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Conversational Search & Translation Gateway",
+        "Global::Recommendation & Discovery Engine"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Academic Collaboration & Messaging Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Socializing Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::User and Scholar Profile Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::User Information Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Multilingual Semantic Search Engine"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Storage / Database Layer::Elasticsearch"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Client Layer::Client Terminal",
+    "Client Layer::Cloud DNS",
+    "Global::Client Layer",
+    "Global::Service / Backend Layer",
+    "Network / Gateway Layer::Machine 01",
+    "Network / Gateway Layer::Machine 01::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 01::Nginx",
+    "Network / Gateway Layer::Machine 02",
+    "Network / Gateway Layer::Machine 02::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 02::Nginx",
+    "Network / Gateway Layer::Machine 03",
+    "Network / Gateway Layer::Machine 03::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 03::Nginx",
+    "Service / Backend Layer::Django Service Clusters",
+    "Storage / Database Layer::Redis Cache"
+  ],
+  "unmatched_predicted_nodes": [
+    "Global::Academic Misconduct Detection Service",
+    "Global::Automated Backup & Retention System",
+    "Global::Data Collection & ETL Pipeline",
+    "Global::Hotspot & Influence Analytics Engine"
+  ],
+  "_provenance": {
+    "fingerprint": "2bf37b8e657d649e701d3b93db97763ea0840f19cd715b291793154a36f323de",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

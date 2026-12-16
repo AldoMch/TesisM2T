@@ -1,0 +1,289 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend (Flask Microservices)::Internal HTTP",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend (Flask Microservices)::Microservices",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio local de proyectos",
+        "business::Servicio local de requisitos",
+        "business::Servicio local de usuarios",
+        "processing::Servicio de algoritmos"
+      ]
+    },
+    {
+      "gt_node": "Backend (Flask Microservices)::Microservices::Algorithm Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "processing::Servicio de algoritmos"
+      ]
+    },
+    {
+      "gt_node": "Backend (Flask Microservices)::Microservices::Project Management Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio local de proyectos"
+      ]
+    },
+    {
+      "gt_node": "Backend (Flask Microservices)::Microservices::Requirement Management Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio local de requisitos"
+      ]
+    },
+    {
+      "gt_node": "Backend (Flask Microservices)::Microservices::User Management Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio local de usuarios"
+      ]
+    },
+    {
+      "gt_node": "Frontend (Vue.js 2.0)::Browser / Client",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz web"
+      ]
+    },
+    {
+      "gt_node": "Global::Backend (Flask Microservices)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio local de proyectos",
+        "business::Servicio local de requisitos",
+        "business::Servicio local de usuarios",
+        "processing::Servicio de algoritmos"
+      ]
+    },
+    {
+      "gt_node": "Global::Frontend (Vue.js 2.0)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz web"
+      ]
+    },
+    {
+      "gt_node": "Global::Network & Gateway Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "gateway::Pasarela web"
+      ]
+    },
+    {
+      "gt_node": "Global::Storage Layer (MongoDB)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Base de datos MongoDB"
+      ]
+    },
+    {
+      "gt_node": "Network & Gateway Layer::API Gateway",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "gateway::Pasarela web"
+      ]
+    },
+    {
+      "gt_node": "Network & Gateway Layer::API Gateway::Identity Verification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network & Gateway Layer::API Gateway::Request Forwarding",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "gateway::Pasarela web"
+      ]
+    },
+    {
+      "gt_node": "Network & Gateway Layer::API Gateway::Return Response",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "gateway::Pasarela web"
+      ]
+    },
+    {
+      "gt_node": "Network & Gateway Layer::HTTP Protocol",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer (MongoDB)::Project Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer (MongoDB)::Requirement Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage Layer (MongoDB)::User Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "business::Servicio local de proyectos",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend (Flask Microservices)::Microservices::Project Management Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio local de requisitos",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend (Flask Microservices)::Microservices::Requirement Management Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio local de usuarios",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend (Flask Microservices)::Microservices::User Management Service"
+      ]
+    },
+    {
+      "predicted_node": "data::Base de datos MongoDB",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Storage Layer (MongoDB)"
+      ]
+    },
+    {
+      "predicted_node": "gateway::Pasarela web",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Network & Gateway Layer",
+        "Network & Gateway Layer::API Gateway",
+        "Network & Gateway Layer::API Gateway::Request Forwarding",
+        "Network & Gateway Layer::API Gateway::Return Response"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Interfaz web",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (Vue.js 2.0)::Browser / Client",
+        "Global::Frontend (Vue.js 2.0)"
+      ]
+    },
+    {
+      "predicted_node": "processing::Servicio de algoritmos",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend (Flask Microservices)::Microservices::Algorithm Service"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "business::Servicio local de proyectos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend (Flask Microservices)::Microservices::Project Management Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio local de requisitos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend (Flask Microservices)::Microservices::Requirement Management Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio local de usuarios"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend (Flask Microservices)::Microservices::User Management Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Base de datos MongoDB"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Storage Layer (MongoDB)"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Global::Network & Gateway Layer",
+        "Network & Gateway Layer::API Gateway",
+        "Network & Gateway Layer::API Gateway::Request Forwarding",
+        "Network & Gateway Layer::API Gateway::Return Response"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "gateway::Pasarela web"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend (Vue.js 2.0)::Browser / Client",
+        "Global::Frontend (Vue.js 2.0)"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "presentation::Interfaz web"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "processing::Servicio de algoritmos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend (Flask Microservices)::Microservices::Algorithm Service"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend (Flask Microservices)::Internal HTTP",
+    "Backend (Flask Microservices)::Microservices",
+    "Global::Backend (Flask Microservices)",
+    "Network & Gateway Layer::API Gateway::Identity Verification",
+    "Network & Gateway Layer::HTTP Protocol",
+    "Storage Layer (MongoDB)::Project Collection",
+    "Storage Layer (MongoDB)::Requirement Collection",
+    "Storage Layer (MongoDB)::User Collection"
+  ],
+  "unmatched_predicted_nodes": [],
+  "_provenance": {
+    "fingerprint": "31b1eb04275dabea943f943c5b18daefa67b6561366193c5d471c9fb22e2f403",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend Layer::Flask: Backend Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend Layer::Netron: Model Conversion & Parsing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend Layer::SQLAlchemy: ORM Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Presentation Layer::Netron: Graph Representation Language",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Presentation Layer::RESTful API Design",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer::Netron: Node Drawing Features",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer::React Framework",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz web"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::React-Router: Page Navigation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Database Layer::MySQL: Relational Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Repositorio de cuentas y modelos en MySQL"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Neo4j: Graph Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Repositorio de evolución en Neo4j"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "algorithm::Módulo de soporte algorítmico",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend Layer::Netron: Model Conversion & Parsing"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de cuentas y permisos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "business::Servicio de evolución de modelos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "business::Servicio de modelos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "data::Repositorio de cuentas y modelos en MySQL",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend Layer::SQLAlchemy: ORM Framework",
+        "Storage / Database Layer::MySQL: Relational Database"
+      ]
+    },
+    {
+      "predicted_node": "data::Repositorio de evolución en Neo4j",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Interfaz web",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer::React Framework"
+      ]
+    },
+    {
+      "predicted_node": "security::Autenticación y control de acceso",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "security::Protección de datos en tránsito",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "algorithm::Módulo de soporte algorítmico"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Backend Layer::Netron: Model Conversion & Parsing"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "presentation::Interfaz web"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Frontend Layer::React Framework"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Repositorio de cuentas y modelos en MySQL"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::MySQL: Relational Database"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Repositorio de evolución en Neo4j"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend Layer::Flask: Backend Framework",
+    "Backend Layer::SQLAlchemy: ORM Framework",
+    "Data Presentation Layer::Netron: Graph Representation Language",
+    "Data Presentation Layer::RESTful API Design",
+    "Frontend Layer::Netron: Node Drawing Features",
+    "Frontend Layer::React-Router: Page Navigation"
+  ],
+  "unmatched_predicted_nodes": [
+    "business::Servicio de cuentas y permisos",
+    "business::Servicio de evolución de modelos",
+    "business::Servicio de modelos",
+    "security::Autenticación y control de acceso",
+    "security::Protección de datos en tránsito"
+  ],
+  "_provenance": {
+    "fingerprint": "993524773e4e6a7b523bd17a88c6276611834ac14bc76022100d5dd2f1700deb",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

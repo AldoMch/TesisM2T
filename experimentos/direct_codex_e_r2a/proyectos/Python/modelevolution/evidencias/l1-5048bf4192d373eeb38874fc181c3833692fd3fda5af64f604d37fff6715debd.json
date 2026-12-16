@@ -1,0 +1,193 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend Layer::Flask: Backend Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend Layer::Netron: Model Conversion & Parsing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend Layer::SQLAlchemy: ORM Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Presentation Layer::Netron: Graph Representation Language",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Soporte algorítmico::Preparación de vistas topológicas"
+      ]
+    },
+    {
+      "gt_node": "Data Presentation Layer::RESTful API Design",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend Layer::Netron: Node Drawing Features",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz web en el navegador"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::React Framework",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz web en el navegador"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::React-Router: Page Navigation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Database Layer::MySQL: Relational Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia::MySQL"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Neo4j: Graph Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia::Neo4j"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Persistencia::MySQL",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Database Layer::MySQL: Relational Database"
+      ]
+    },
+    {
+      "predicted_node": "Persistencia::Neo4j",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ]
+    },
+    {
+      "predicted_node": "Presentación::Interfaz web en el navegador",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer::Netron: Node Drawing Features",
+        "Frontend Layer::React Framework"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación (back-end)::Administración de usuarios",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación (back-end)::Catálogo de modelos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación (back-end)::Gestión de evolución",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación (back-end)::Identidad y autorización",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación (back-end)::Protección de datos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Soporte algorítmico::Preparación de vistas topológicas",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Presentation Layer::Netron: Graph Representation Language"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Soporte algorítmico::Preparación de vistas topológicas"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Data Presentation Layer::Netron: Graph Representation Language"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend Layer::Netron: Node Drawing Features",
+        "Frontend Layer::React Framework"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Presentación::Interfaz web en el navegador"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Persistencia::MySQL"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::MySQL: Relational Database"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Persistencia::Neo4j"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend Layer::Flask: Backend Framework",
+    "Backend Layer::Netron: Model Conversion & Parsing",
+    "Backend Layer::SQLAlchemy: ORM Framework",
+    "Data Presentation Layer::RESTful API Design",
+    "Frontend Layer::React-Router: Page Navigation"
+  ],
+  "unmatched_predicted_nodes": [
+    "Servicios de aplicación (back-end)::Administración de usuarios",
+    "Servicios de aplicación (back-end)::Catálogo de modelos",
+    "Servicios de aplicación (back-end)::Gestión de evolución",
+    "Servicios de aplicación (back-end)::Identidad y autorización",
+    "Servicios de aplicación (back-end)::Protección de datos"
+  ],
+  "_provenance": {
+    "fingerprint": "1d39dd5974e68091ae891b72ea213b80b2bb581ff0d83b52bb20e655811f7b0b",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

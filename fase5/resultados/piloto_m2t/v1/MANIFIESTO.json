@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-11-24T05:15:46.905016-05:00",
+  "source_report": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/codex/general/TODOS_L1_L2.json",
+  "source_verification_id": "a6713c022a1540a59e9bfe36bb33aef8",
+  "source_hashes": {
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/req_final.jsonl": "2331c1a50df7fcff5bb0ce5ef91a90176e94cc194efd72e65b81df45e2e917a7",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/AD/ad.puml": "3737f70c5575977b2b5f16fd78d123b66ab2ad4cce932edffd9a140f90a0519d",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/SmartRecipe/3_modelo_validado.json": "80ea79e32e1cb867884057eecb6c0081f09e285ffa15cae2508381b47f009fa4",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/SmartRecipe/4_codigo_final.puml": "482d3c2f212a05a1ec80e52feb6aa9b7ddb2cc637795bdd647ce583ff311efc2",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/checked_srs.md": "08865ef07fc09fdcd93691d95b0bb8c9f413377d6175b2808cf28eb59b8df9ed",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/req_final.jsonl": "c0bb58a6545f5e24887ae0ac2bae2171e090bb80ad1e98a55af6ebd86720ba30",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/AD/ad.puml": "db329440b3ea30f3983dbb1cf2b323dfb5cfc38dfa36a86022c3aba47d049516",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/ModelSharePlatform/3_modelo_validado.json": "e9c862deca36bd54b8bb9daddc1cdb91ed25b37308b9b8a5e031e99fb3bfb5f4",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/ModelSharePlatform/4_codigo_final.puml": "1e3ea7eee9b49f12e95a419ff6e793f8b30fcbfc3dbe225c7dee827b0e459bcc",
+    "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/checked_srs.md": "0c6a6e2dbcff30f79d16e044e93ae4538868d814d56a992c72144a80d2c78333"
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "projects": [
+    "SmartRecipe",
+    "ModelSharePlatform"
+  ],
+  "status": "completed",
+  "intervention": "Capas, responsabilidades y trazas declaradas; mismo JSON y mismas relaciones.",
+  "artifacts": {
+    "entradas/JAVA/SmartRecipe/req_final.jsonl": "2331c1a50df7fcff5bb0ce5ef91a90176e94cc194efd72e65b81df45e2e917a7",
+    "entradas/JAVA/SmartRecipe/checked_srs.md": "08865ef07fc09fdcd93691d95b0bb8c9f413377d6175b2808cf28eb59b8df9ed",
+    "entradas/JAVA/SmartRecipe/AD/ad.puml": "3737f70c5575977b2b5f16fd78d123b66ab2ad4cce932edffd9a140f90a0519d",
+    "original/salidas/JAVA/SmartRecipe/3_modelo_validado.json": "80ea79e32e1cb867884057eecb6c0081f09e285ffa15cae2508381b47f009fa4",
+    "original/salidas/JAVA/SmartRecipe/4_codigo_final.puml": "482d3c2f212a05a1ec80e52feb6aa9b7ddb2cc637795bdd647ce583ff311efc2",
+    "enriquecido/salidas/JAVA/SmartRecipe/3_modelo_validado.json": "80ea79e32e1cb867884057eecb6c0081f09e285ffa15cae2508381b47f009fa4",
+    "enriquecido/salidas/JAVA/SmartRecipe/4_codigo_final.puml": "924f6a5fda52ad5043e889f95806f7142e5378fa039e2d5c85e8d86e59cb2ba8",
+    "original/resultados/proyectos/JAVA/SmartRecipe/evidencias_benchmark/l1-77eb962f1168c08823f99b11c7fc47feeebb8914a36b520ae69e1549f5ab1c3a.json": "a202a866f54d5e98dd32525b7738dbbb328e19e10f39a07117da4d61843bbcf8",
+    "original/resultados/proyectos/JAVA/SmartRecipe/evidencias_benchmark/l2-3a47e4683ce8ff94d3a36811058443edc563eca516b3ff57ed44ec65d18ad13b.json": "e2b48a7b5889282bb3852ed7e85f20ff604b8b5e988e7d3a1bff335b2c492ccb",
+    "entradas/JAVA/ModelSharePlatform/req_final.jsonl": "c0bb58a6545f5e24887ae0ac2bae2171e090bb80ad1e98a55af6ebd86720ba30",
+    "entradas/JAVA/ModelSharePlatform/checked_srs.md": "0c6a6e2dbcff30f79d16e044e93ae4538868d814d56a992c72144a80d2c78333",
+    "entradas/JAVA/ModelSharePlatform/AD/ad.puml": "db329440b3ea30f3983dbb1cf2b323dfb5cfc38dfa36a86022c3aba47d049516",
+    "original/salidas/JAVA/ModelSharePlatform/3_modelo_validado.json": "e9c862deca36bd54b8bb9daddc1cdb91ed25b37308b9b8a5e031e99fb3bfb5f4",
+    "original/salidas/JAVA/ModelSharePlatform/4_codigo_final.puml": "1e3ea7eee9b49f12e95a419ff6e793f8b30fcbfc3dbe225c7dee827b0e459bcc",
+    "enriquecido/salidas/JAVA/ModelSharePlatform/3_modelo_validado.json": "e9c862deca36bd54b8bb9daddc1cdb91ed25b37308b9b8a5e031e99fb3bfb5f4",
+    "enriquecido/salidas/JAVA/ModelSharePlatform/4_codigo_final.puml": "f3f994eabdabda30230dcb66baec8a4fa11d8ba85005c0cb38d91947d705f405",
+    "original/resultados/proyectos/JAVA/ModelSharePlatform/evidencias_benchmark/l1-aa4eb9c0e5a5076abd401ed2cd87e26e858e7874a8ad64aeb862e97d2e3a9580.json": "c469049562262279d432b80f1d19b18871067037c79a89fe889f5f05232260b6",
+    "original/resultados/proyectos/JAVA/ModelSharePlatform/evidencias_benchmark/l2-5d9efa7c8257b4a1ffb1945422b2dece73581b531c5d72d9ac1b6f3818b68934.json": "f65414d9668cfe6d937080f4b91b2c49b1f5d85d46c4f4c55009eddde6b174b1"
+  }
+}

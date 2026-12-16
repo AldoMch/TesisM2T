@@ -1,0 +1,446 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Business Layer::Core Services::Admin Mgmt Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión administrativa de pedidos",
+        "business::Gestión administrativa de productos",
+        "business::Gestión administrativa de usuarios"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Help Goods Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de productos"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Order Mgmt Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión administrativa de pedidos",
+        "business::Servicio de pedidos"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Personal Center Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Centro personal"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::......",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Create Order Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de pedidos"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Favorites Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Centro personal"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Goods Category Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de productos"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Hot Items Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Catálogo de productos"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Modify User Info Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión administrativa de usuarios"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Order Record Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Centro personal"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Platform Mgmt Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Gestión administrativa de pedidos",
+        "business::Gestión administrativa de productos",
+        "business::Gestión administrativa de usuarios"
+      ]
+    },
+    {
+      "gt_node": "Data Layer::Custom Functions",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Data Backup",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Data Cache",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Data Recovery",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Read/Write Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Acceso y persistencia de datos"
+      ]
+    },
+    {
+      "gt_node": "Data Layer::Stored Procedures",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Database::MySQL",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Display Layer::GET Request",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Display Layer::POST Request",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Display Layer::Template Engine Rendering\\n(pages)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Miniprograma de WeChat"
+      ]
+    },
+    {
+      "gt_node": "Display Layer::wx.request Interaction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Log Recording",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Auditoría administrativa",
+        "operations::Observabilidad operativa"
+      ]
+    },
+    {
+      "gt_node": "Global::Permission Control",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "security::Identidad y permisos"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::JavaScript",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Miniprograma de WeChat"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::Wxml",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Miniprograma de WeChat"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::Wxss",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Miniprograma de WeChat"
+      ]
+    },
+    {
+      "gt_node": "Runtime Environment::MySQL 106.55.224.139\\n2 Cores 4GB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Runtime Environment::Tencent Cloud\\nLightweight App Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "application::Entrada y despacho de solicitudes",
+      "grounded": true,
+      "reference_nodes": [
+        "Display Layer::GET Request",
+        "Display Layer::POST Request"
+      ]
+    },
+    {
+      "predicted_node": "business::Auditoría administrativa",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Log Recording"
+      ]
+    },
+    {
+      "predicted_node": "business::Catálogo de productos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Help Goods Service",
+        "Business Layer::Functional Modules::Goods Category Module",
+        "Business Layer::Functional Modules::Hot Items Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Centro personal",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Personal Center Service",
+        "Business Layer::Functional Modules::Favorites Module",
+        "Business Layer::Functional Modules::Order Record Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Gestión administrativa de pedidos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service",
+        "Business Layer::Core Services::Order Mgmt Service",
+        "Business Layer::Functional Modules::Platform Mgmt Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Gestión administrativa de productos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service",
+        "Business Layer::Functional Modules::Platform Mgmt Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Gestión administrativa de usuarios",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service",
+        "Business Layer::Functional Modules::Modify User Info Module",
+        "Business Layer::Functional Modules::Platform Mgmt Module"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de pedidos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Order Mgmt Service",
+        "Business Layer::Functional Modules::Create Order Module"
+      ]
+    },
+    {
+      "predicted_node": "data::Acceso y persistencia de datos",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Layer::Read/Write Database"
+      ]
+    },
+    {
+      "predicted_node": "operations::Observabilidad operativa",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Log Recording"
+      ]
+    },
+    {
+      "predicted_node": "operations::Recuperación de servicios",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "presentation::Miniprograma de WeChat",
+      "grounded": true,
+      "reference_nodes": [
+        "Display Layer::Template Engine Rendering\\n(pages)",
+        "Mini-program UI::JavaScript",
+        "Mini-program UI::Wxml",
+        "Mini-program UI::Wxss"
+      ]
+    },
+    {
+      "predicted_node": "security::Identidad y permisos",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Permission Control"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "business::Gestión administrativa de pedidos",
+        "business::Gestión administrativa de productos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Help Goods Service",
+        "Business Layer::Functional Modules::Goods Category Module",
+        "Business Layer::Functional Modules::Hot Items Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Catálogo de productos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Order Mgmt Service",
+        "Business Layer::Functional Modules::Create Order Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Servicio de pedidos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Personal Center Service",
+        "Business Layer::Functional Modules::Favorites Module",
+        "Business Layer::Functional Modules::Order Record Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Centro personal"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Gestión administrativa de usuarios"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer::Functional Modules::Modify User Info Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Acceso y persistencia de datos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Layer::Read/Write Database"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Display Layer::GET Request",
+        "Display Layer::POST Request"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "application::Entrada y despacho de solicitudes"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Display Layer::Template Engine Rendering\\n(pages)",
+        "Mini-program UI::JavaScript",
+        "Mini-program UI::Wxml",
+        "Mini-program UI::Wxss"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "presentation::Miniprograma de WeChat"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Auditoría administrativa",
+        "operations::Observabilidad operativa"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Log Recording"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "security::Identidad y permisos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Permission Control"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Business Layer::Functional Modules::......",
+    "Business Layer::Functional Modules::Platform Mgmt Module",
+    "Data Layer::Custom Functions",
+    "Data Layer::Data Backup",
+    "Data Layer::Data Cache",
+    "Data Layer::Data Recovery",
+    "Data Layer::Stored Procedures",
+    "Database::MySQL",
+    "Display Layer::wx.request Interaction",
+    "Runtime Environment::MySQL 106.55.224.139\\n2 Cores 4GB",
+    "Runtime Environment::Tencent Cloud\\nLightweight App Server"
+  ],
+  "unmatched_predicted_nodes": [
+    "operations::Recuperación de servicios"
+  ],
+  "_provenance": {
+    "fingerprint": "2d5572f2fba0941d18b0cfd4a4ba44f6babd715e4c894bb5f705515bb11ed0fe",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

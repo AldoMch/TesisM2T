@@ -1,0 +1,94 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Administración" as CMP03
+}
+package "business" as CAPA_2 {
+component "Cuentas y sesiones" as CMP02
+component "Perfiles y actividad" as CMP04
+component "Obras y revisión" as CMP05
+component "Catálogo de obras" as CMP06
+component "Recomendaciones" as CMP07
+component "Favoritos y categorías" as CMP08
+component "Comentarios y respuestas" as CMP09
+component "Notificaciones" as CMP10
+}
+package "security" as CAPA_3 {
+component "Control de acceso web" as CMP01
+component "Protección de datos sensibles" as CMP11
+component "Verificación de dependencias" as CMP12
+}
+CMP01 --> CMP02 : validacion_de_sesion_y_rol
+CMP01 --> CMP03 : acceso_administrativo_autorizado
+CMP01 --> CMP06 : acceso_al_catalogo
+CMP02 --> CMP11 : proteccion_de_datos_sensibles_de_cuenta
+CMP03 --> CMP02 : consulta_administrativa_de_usuarios
+CMP03 --> CMP05 : consulta_y_revision_administrativa_de_obras
+CMP03 --> CMP09 : consulta_y_moderacion_administrativa
+CMP04 --> CMP05 : consulta_de_obras_subidas_por_usuario
+CMP05 --> CMP10 : evento_de_cambio_de_progreso_de_revision
+CMP06 --> CMP04 : registro_de_navegacion_del_usuario
+CMP06 --> CMP05 : consulta_de_obras_disponibles
+CMP07 --> CMP04 : consulta_de_historial_con_personalizacion_habilitada
+CMP07 --> CMP06 : consulta_de_obras_recomendables
+CMP08 --> CMP06 : consulta_de_obras_favoritas
+CMP09 --> CMP10 : evento_de_publicacion_de_comentario_o_respuesta
+note right of CMP01
+Responsabilidad declarada: Exigir solicitudes web seguras, aplicar controles contra abusos en el servidor y verificar la identidad y el rol exigidos por cada operación protegida.
+Traza declarada: prompthub-R002; fuentes del requisito: DR-002, FR-018, FR-019, FR-020, FR-021
+Traza declarada: prompthub-R005; fuentes del requisito: DR-005, FR-030, FR-031
+Traza declarada: prompthub-R010; fuentes del requisito: DR-015, NFR-009, NFR-010, NFR-011, NFR-012, NFR-013
+end note
+note right of CMP02
+Responsabilidad declarada: Gestionar el registro, el inicio y cierre de sesión y el cambio y la recuperación de contraseña. Validar las transiciones del ciclo de credenciales, gestionar las sesiones de administradores y proporcionar la lista de cuentas a la administración.
+Traza declarada: prompthub-R001; fuentes del requisito: DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: prompthub-R002; fuentes del requisito: DR-002, FR-018, FR-019, FR-020, FR-021
+Traza declarada: prompthub-R010; fuentes del requisito: DR-015, NFR-009, NFR-010, NFR-011, NFR-012, NFR-013
+end note
+note right of CMP03
+Responsabilidad declarada: Presentar las listas de usuarios y obras a administradores autenticados y canalizar sus operaciones de revisión de obras y moderación de comentarios y respuestas.
+Traza declarada: prompthub-R002; fuentes del requisito: DR-002, FR-018, FR-019, FR-020, FR-021
+Traza declarada: prompthub-R004; fuentes del requisito: DR-003, DR-004, FR-022, FR-027, FR-028, FR-029, FR-032
+Traza declarada: prompthub-R008; fuentes del requisito: DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+end note
+note right of CMP04
+Responsabilidad declarada: Gestionar las páginas de perfil, el avatar, el nombre de usuario, las relaciones de seguimiento y el historial de navegación. Consultar las obras subidas para mostrarlas en el perfil correspondiente.
+Traza declarada: prompthub-R003; fuentes del requisito: DR-010, DR-011, FR-006, FR-007, FR-008, FR-011, FR-012, FR-013, FR-014, FR-015, FR-016, FR-017
+end note
+note right of CMP05
+Responsabilidad declarada: Gestionar el envío, la edición y la eliminación de obras, mantener su estado de revisión, registrar la aprobación o el rechazo por un administrador y emitir eventos de cambio de progreso.
+Traza declarada: prompthub-R002; fuentes del requisito: DR-002, FR-018, FR-019, FR-020, FR-021
+Traza declarada: prompthub-R003; fuentes del requisito: DR-010, DR-011, FR-006, FR-007, FR-008, FR-011, FR-012, FR-013, FR-014, FR-015, FR-016, FR-017
+Traza declarada: prompthub-R004; fuentes del requisito: DR-003, DR-004, FR-022, FR-027, FR-028, FR-029, FR-032
+Traza declarada: prompthub-R008; fuentes del requisito: DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+end note
+note right of CMP06
+Responsabilidad declarada: Permitir a visitantes y usuarios explorar las obras disponibles, buscar por palabras clave o etiquetas, ordenar y filtrar los resultados y consultar el detalle de cada obra.
+Traza declarada: prompthub-R005; fuentes del requisito: DR-005, FR-030, FR-031
+end note
+note right of CMP07
+Responsabilidad declarada: Generar recomendaciones populares y personalizadas, gestionar la preferencia de personalización de cada usuario y respetarla al generar recomendaciones.
+Traza declarada: prompthub-R006; fuentes del requisito: DR-012, FR-047, FR-048, FR-049
+end note
+note right of CMP08
+Responsabilidad declarada: Agregar, listar, consultar y quitar favoritos. Crear, eliminar y renombrar categorías, modificar su visibilidad y aplicar esa visibilidad a las consultas de favoritos de otros usuarios.
+Traza declarada: prompthub-R007; fuentes del requisito: DR-008, DR-009, FR-009, FR-010, FR-033, FR-034, FR-035, FR-036, FR-037, FR-038, FR-039, FR-040, FR-041, FR-042
+end note
+note right of CMP09
+Responsabilidad declarada: Gestionar comentarios y respuestas de usuarios, permitir que los administradores los consulten y eliminen y emitir eventos cuando se publiquen.
+Traza declarada: prompthub-R008; fuentes del requisito: DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+end note
+note right of CMP10
+Responsabilidad declarada: Crear notificaciones a partir de eventos de comentarios, respuestas y cambios en el progreso de revisión. Proporcionar a la interfaz operaciones para consultar las notificaciones no leídas, marcarlas como leídas y eliminarlas.
+Traza declarada: prompthub-R008; fuentes del requisito: DR-006, DR-007, DR-013, FR-023, FR-024, FR-025, FR-026, FR-043, FR-044, FR-045, FR-046, FR-050
+Traza declarada: prompthub-R009; fuentes del requisito: DR-013, FR-051, FR-052
+end note
+note right of CMP11
+Responsabilidad declarada: Aplicar el cifrado y la revalidación requeridos al gestionar datos sensibles de usuarios.
+Traza declarada: prompthub-R010; fuentes del requisito: DR-015, NFR-009, NFR-010, NFR-011, NFR-012, NFR-013
+end note
+note right of CMP12
+Responsabilidad declarada: Comprobar si las dependencias utilizadas por el sistema presentan vulnerabilidades conocidas.
+Traza declarada: prompthub-R010; fuentes del requisito: DR-015, NFR-009, NFR-010, NFR-011, NFR-012, NFR-013
+end note
+@enduml

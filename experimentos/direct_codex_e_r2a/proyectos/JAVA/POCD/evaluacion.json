@@ -1,0 +1,742 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_i65hkaqn/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.7691994209999393
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_i65hkaqn/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.440579300000536,
+    "artifact_sha256": "4da8819d52c396bc2d1054f01627f6a504575a55def620a4c717fc6d8f57c977",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/POCD/svg/JAVA_POCD_2026-12-16_02-04-38_579351.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 27,
+      "l1_predicted_node_count": 15,
+      "l1_reference_edge_count": 4,
+      "l1_predicted_edge_count": 34,
+      "l1_node_coverage": 0.62963,
+      "l1_gen_precision": 0.666667,
+      "l1_edge_precision": 0.0,
+      "l1_edge_recall": 0.0,
+      "l1_edge_f1": 0.0,
+      "l1_boundary_accuracy": 0.333333,
+      "l1_matched_group_count": 9,
+      "l1_structural_similarity": 32.58427,
+      "l1_structural_discrepancy": 60,
+      "l1_structural_denominator": 89,
+      "l1_unmatched_reference_node_count": 10,
+      "l1_unmatched_predicted_node_count": 6,
+      "l1_matched_node_count": 9,
+      "l1_layer_disagreement_count": 6,
+      "l1_unmatched_reference_edge_count": 4,
+      "l1_unmatched_predicted_edge_count": 34,
+      "l1_comparable_reference_edge_count": 4,
+      "l1_comparable_predicted_edge_count": 34,
+      "l1_covered_reference_edge_count": 0,
+      "l1_supported_predicted_edge_count": 0,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 0,
+      "l1_reference_grouping_node_count": 6,
+      "l1_reference_container_edge_count": 4,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 3,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 33,
+      "l1_reference_unanchored_edge_count": 2,
+      "l1_reference_included_container_edge_count": 4,
+      "l1_predicted_graph_node_count": 18,
+      "l1_predicted_unanchored_edge_count": 29,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.066667
+    },
+    "edge_audit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "reference_edges": [
+        [
+          "Backend::Base Algorithm Layer",
+          "Backend::Unified Abstraction Layer"
+        ],
+        [
+          "Backend::Business Logic Layer",
+          "Backend::Base Algorithm Layer"
+        ],
+        [
+          "Backend::Unified Abstraction Layer",
+          "Backend::Data Access Layer"
+        ],
+        [
+          "Global::Frontend (User Interface Layer)",
+          "Backend::Business Logic Layer"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ayuda y ejemplos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ejecución de reparaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Reglas y exclusiones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Sugerencias de reparación"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Análisis y normalización de diseños",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de aplicación y dominio::Análisis y normalización de diseños",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Ayuda y ejemplos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Correspondencias de diseño",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Correspondencias de diseño"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Reglas y exclusiones"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Sugerencias de reparación"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Gestión de archivos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Historial e informes",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Identidad y autorización",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Reglas y exclusiones",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Sugerencias de reparación",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de aplicación y dominio::Detección de inconsistencias"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de infraestructura::Registro de operaciones",
+          "Capa de infraestructura::Persistencia"
+        ]
+      ],
+      "covered_reference_edges": [],
+      "supported_predicted_edges": [],
+      "unmatched_reference_edges": [
+        [
+          "Backend::Base Algorithm Layer",
+          "Backend::Unified Abstraction Layer"
+        ],
+        [
+          "Backend::Business Logic Layer",
+          "Backend::Base Algorithm Layer"
+        ],
+        [
+          "Backend::Unified Abstraction Layer",
+          "Backend::Data Access Layer"
+        ],
+        [
+          "Global::Frontend (User Interface Layer)",
+          "Backend::Business Logic Layer"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ayuda y ejemplos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ejecución de reparaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Reglas y exclusiones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Sugerencias de reparación"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Análisis y normalización de diseños",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de aplicación y dominio::Análisis y normalización de diseños",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Ayuda y ejemplos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Correspondencias de diseño",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Correspondencias de diseño"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Reglas y exclusiones"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Sugerencias de reparación"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Gestión de archivos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Historial e informes",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Identidad y autorización",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Reglas y exclusiones",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Sugerencias de reparación",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de aplicación y dominio::Detección de inconsistencias"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de infraestructura::Registro de operaciones",
+          "Capa de infraestructura::Persistencia"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [],
+      "reference_witnesses": [],
+      "predicted_witnesses": [],
+      "reference_endpoint_anchors": {
+        "Backend::Base Algorithm Layer": [],
+        "Backend::Base Algorithm Layer::Bipartite Matching": [],
+        "Backend::Base Algorithm Layer::Strict Matching": [],
+        "Backend::Base Algorithm Layer::String Similarity": [],
+        "Backend::Base Algorithm Layer::Type Similarity": [],
+        "Backend::Base Algorithm Layer::Weighted Graph Construction": [],
+        "Backend::Business Logic Layer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Backend::Business Logic Layer::Build Topology": [],
+        "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection": [
+          2
+        ],
+        "Backend::Business Logic Layer::Class Diagram Modification": [
+          3
+        ],
+        "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection": [
+          2
+        ],
+        "Backend::Business Logic Layer::DB & Class Diagram Format Conversion": [
+          0
+        ],
+        "Backend::Business Logic Layer::DB & Class Diagram Matching": [
+          1
+        ],
+        "Backend::Business Logic Layer::Generate Modification Command": [],
+        "Backend::Business Logic Layer::Relationship Inconsistency Detection": [
+          2
+        ],
+        "Backend::Business Logic Layer::User Input Acquisition": [],
+        "Backend::Data Access Layer": [
+          0
+        ],
+        "Backend::Data Access Layer::Class Diagram Parser": [
+          0
+        ],
+        "Backend::Data Access Layer::Database Connection": [],
+        "Backend::Data Access Layer::Database Parser": [
+          0
+        ],
+        "Backend::Unified Abstraction Layer": [
+          0
+        ],
+        "Backend::Unified Abstraction Layer::Comparable Entity Construction": [
+          0
+        ],
+        "Backend::Unified Abstraction Layer::Data Type Mapping": [
+          0
+        ],
+        "Backend::Unified Abstraction Layer::Database Relationship Identification": [
+          0
+        ],
+        "Frontend (User Interface Layer)::Detection Settings": [
+          4
+        ],
+        "Frontend (User Interface Layer)::Display Modification Results": [],
+        "Frontend (User Interface Layer)::File Management": [
+          5
+        ],
+        "Frontend (User Interface Layer)::Generate Modification Suggestions": [
+          6
+        ],
+        "Frontend (User Interface Layer)::New User Tutorial": [
+          7
+        ],
+        "Frontend (User Interface Layer)::User Login": [
+          8
+        ],
+        "Frontend (User Interface Layer)::User Registration": [
+          8
+        ],
+        "Global::Backend": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Global::Frontend (User Interface Layer)": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "predicted_endpoint_anchors": {
+        "Capa de acceso::API abierta": [],
+        "Capa de acceso::Interfaz de usuario": [],
+        "Capa de aplicación y dominio::Análisis y normalización de diseños": [
+          0
+        ],
+        "Capa de aplicación y dominio::Ayuda y ejemplos": [
+          7
+        ],
+        "Capa de aplicación y dominio::Correspondencias de diseño": [
+          1
+        ],
+        "Capa de aplicación y dominio::Detección de inconsistencias": [
+          2
+        ],
+        "Capa de aplicación y dominio::Ejecución de reparaciones": [
+          3
+        ],
+        "Capa de aplicación y dominio::Gestión de archivos": [
+          5
+        ],
+        "Capa de aplicación y dominio::Historial e informes": [],
+        "Capa de aplicación y dominio::Identidad y autorización": [
+          8
+        ],
+        "Capa de aplicación y dominio::Reglas y exclusiones": [
+          4
+        ],
+        "Capa de aplicación y dominio::Sugerencias de reparación": [
+          6
+        ],
+        "Capa de infraestructura::Ejecución asíncrona": [],
+        "Capa de infraestructura::Persistencia": [],
+        "Capa de infraestructura::Registro de operaciones": [],
+        "Global::Capa de acceso": [],
+        "Global::Capa de aplicación y dominio": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Global::Capa de infraestructura": []
+      },
+      "reference_unanchored_edges": [
+        [
+          "Backend::Base Algorithm Layer",
+          "Backend::Unified Abstraction Layer"
+        ],
+        [
+          "Backend::Business Logic Layer",
+          "Backend::Base Algorithm Layer"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::API abierta",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Análisis y normalización de diseños"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ayuda y ejemplos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Ejecución de reparaciones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Gestión de archivos"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Identidad y autorización"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Reglas y exclusiones"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de aplicación y dominio::Sugerencias de reparación"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Ejecución asíncrona"
+        ],
+        [
+          "Capa de acceso::Interfaz de usuario",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Análisis y normalización de diseños",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Ayuda y ejemplos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Correspondencias de diseño",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Detección de inconsistencias",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de aplicación y dominio::Ejecución de reparaciones",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de aplicación y dominio::Gestión de archivos",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Historial e informes",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Identidad y autorización",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Reglas y exclusiones",
+          "Capa de infraestructura::Persistencia"
+        ],
+        [
+          "Capa de aplicación y dominio::Sugerencias de reparación",
+          "Capa de aplicación y dominio::Historial e informes"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de aplicación y dominio::Detección de inconsistencias"
+        ],
+        [
+          "Capa de infraestructura::Ejecución asíncrona",
+          "Capa de infraestructura::Registro de operaciones"
+        ],
+        [
+          "Capa de infraestructura::Registro de operaciones",
+          "Capa de infraestructura::Persistencia"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/POCD/evidencias/l1-272422b03085161cabb3053fc75d48a1d5c0d80e7d480d793f51c9cd929c42fb.json",
+    "alignment_provenance": {
+      "fingerprint": "aab404595a4be436223b97eb8bf88acd2d1d2f1293dd4ff6a8f728f0a272264d",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "24c8a10406fb1a23bdd149e857fae688a1b7c091eae8eb7e09983ab069daad63"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/POCD/evidencias/l2-4cacc7ed3146187334712e7b192839da59a35e5f887a09fef45990847040332f.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "«Análisis y normalización de diseños» admite entradas MDJ y MySQL, pero omite el conector JDBC, el MySQL externo y el flujo de objetos Java a JSON mediante Jackson exigido por C-005 a C-007. La detección asíncrona y el plazo de 30 minutos están representados, mientras que faltan los límites de CPU y memoria de NFR-002 y NFR-003. Las notas de la interfaz y la API mencionan protección en tránsito sin especificar SSL ni cubrir la conexión a MySQL, como exigen NFR-007 y C-008. Tampoco se distingue el acceso anónimo a la detección básica del acceso autenticado a archivos, configuración e historial. Los componentes y sus notas sí cubren las funciones principales de cuenta, archivos, configuración, detección, reparación, historial y ayuda.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "Las flechas de la API hacia análisis, ejecución asíncrona e historial fijan un alcance que NFR-012 deja abierto. La dependencia de Ayuda respecto de Persistencia impone una ubicación para manuales y ejemplos que DR-012 no exige. Las conexiones directas de la interfaz y de la API con Registro de operaciones asignan puntos de instrumentación que NFR-010 y DR-013 no especifican. En cambio, separar las sugerencias de la ejecución de reparaciones se ajusta a FR-024 a FR-027, y la identidad basada en roles tiene respaldo en NFR-008.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "La interfaz inicia y consulta detecciones directamente en un componente de infraestructura, por lo que el límite de aplicación para autorizar y coordinar esos trabajos queda sin representar. Identidad aparece como dependencia directa de la interfaz y la API, pero no se muestra cómo se aplican los roles a las operaciones protegidas de archivos, configuración, historial y reparación. La única dependencia de Ejecución de reparaciones hacia los diseños pasa por Gestión de archivos y deja sin aclarar cómo se aplica una reparación a un MySQL conectado. El procesamiento en segundo plano responde a NFR-004, pero el diagrama no muestra cómo sostener el plazo de NFR-001 bajo los límites simultáneos de NFR-002 y NFR-003. La separación entre análisis, correspondencias, reglas, detección y reparación sí refleja el flujo funcional.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores POCD-R son alias definidos en la leyenda y no aparecen como IDs en el SRS. La tabla permite resolver buena parte de ellos a IDs existentes, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto. POCD-R011 incluye una referencia a la línea 85 sin un identificador de origen correspondiente. POCD-R003 omite C-005 y C-007, y POCD-R012 agrupa SSL, auditorías periódicas y registro de operaciones sin distinguir qué satisface cada componente. Las flechas de la API hacia análisis, ejecución asíncrona e historial carecen de evidencia específica. Sí se pueden verificar vínculos como Correspondencias con FR-016 y DR-008, y Ejecución asíncrona con NFR-004.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Las 15 notas y la leyenda de equivalencias hacen densa la vista y obligan a consultar la tabla para identificar los requisitos de cada componente. La misma notación de flecha se usa para invocación, consulta de datos, persistencia y registro, y varias relaciones carecen de etiqueta. «Capa de acceso» agrupa la interfaz y la API sin hacer visible la frontera entre frontend y backend. Los nombres de los componentes y las etiquetas de las interacciones principales permiten seguir el flujo general de detección y reparación.",
+      "l2_asr_coverage": 0.37,
+      "l2_unsupported_inference_rate": 0.12,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"«Análisis y normalización de diseños» admite entradas MDJ y MySQL, pero omite el conector JDBC, el MySQL externo y el flujo de objetos Java a JSON mediante Jackson exigido por C-005 a C-007. La detección asíncrona y el plazo de 30 minutos están representados, mientras que faltan los límites de CPU y memoria de NFR-002 y NFR-003. Las notas de la interfaz y la API mencionan protección en tránsito sin especificar SSL ni cubrir la conexión a MySQL, como exigen NFR-007 y C-008. Tampoco se distingue el acceso anónimo a la detección básica del acceso autenticado a archivos, configuración e historial. Los componentes y sus notas sí cubren las funciones principales de cuenta, archivos, configuración, detección, reparación, historial y ayuda.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las flechas de la API hacia análisis, ejecución asíncrona e historial fijan un alcance que NFR-012 deja abierto. La dependencia de Ayuda respecto de Persistencia impone una ubicación para manuales y ejemplos que DR-012 no exige. Las conexiones directas de la interfaz y de la API con Registro de operaciones asignan puntos de instrumentación que NFR-010 y DR-013 no especifican. En cambio, separar las sugerencias de la ejecución de reparaciones se ajusta a FR-024 a FR-027, y la identidad basada en roles tiene respaldo en NFR-008.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La interfaz inicia y consulta detecciones directamente en un componente de infraestructura, por lo que el límite de aplicación para autorizar y coordinar esos trabajos queda sin representar. Identidad aparece como dependencia directa de la interfaz y la API, pero no se muestra cómo se aplican los roles a las operaciones protegidas de archivos, configuración, historial y reparación. La única dependencia de Ejecución de reparaciones hacia los diseños pasa por Gestión de archivos y deja sin aclarar cómo se aplica una reparación a un MySQL conectado. El procesamiento en segundo plano responde a NFR-004, pero el diagrama no muestra cómo sostener el plazo de NFR-001 bajo los límites simultáneos de NFR-002 y NFR-003. La separación entre análisis, correspondencias, reglas, detección y reparación sí refleja el flujo funcional.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores POCD-R son alias definidos en la leyenda y no aparecen como IDs en el SRS. La tabla permite resolver buena parte de ellos a IDs existentes, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto. POCD-R011 incluye una referencia a la línea 85 sin un identificador de origen correspondiente. POCD-R003 omite C-005 y C-007, y POCD-R012 agrupa SSL, auditorías periódicas y registro de operaciones sin distinguir qué satisface cada componente. Las flechas de la API hacia análisis, ejecución asíncrona e historial carecen de evidencia específica. Sí se pueden verificar vínculos como Correspondencias con FR-016 y DR-008, y Ejecución asíncrona con NFR-004.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las 15 notas y la leyenda de equivalencias hacen densa la vista y obligan a consultar la tabla para identificar los requisitos de cada componente. La misma notación de flecha se usa para invocación, consulta de datos, persistencia y registro, y varias relaciones carecen de etiqueta. «Capa de acceso» agrupa la interfaz y la API sin hacer visible la frontera entre frontend y backend. Los nombres de los componentes y las etiquetas de las interacciones principales permiten seguir el flujo general de detección y reparación.\"}}, \"metrics\": {\"asr_coverage\": 0.37, \"unsupported_inference_rate\": 0.12}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"«Análisis y normalización de diseños» admite entradas MDJ y MySQL, pero omite el conector JDBC, el MySQL externo y el flujo de objetos Java a JSON mediante Jackson exigido por C-005 a C-007. La detección asíncrona y el plazo de 30 minutos están representados, mientras que faltan los límites de CPU y memoria de NFR-002 y NFR-003. Las notas de la interfaz y la API mencionan protección en tránsito sin especificar SSL ni cubrir la conexión a MySQL, como exigen NFR-007 y C-008. Tampoco se distingue el acceso anónimo a la detección básica del acceso autenticado a archivos, configuración e historial. Los componentes y sus notas sí cubren las funciones principales de cuenta, archivos, configuración, detección, reparación, historial y ayuda.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"Las flechas de la API hacia análisis, ejecución asíncrona e historial fijan un alcance que NFR-012 deja abierto. La dependencia de Ayuda respecto de Persistencia impone una ubicación para manuales y ejemplos que DR-012 no exige. Las conexiones directas de la interfaz y de la API con Registro de operaciones asignan puntos de instrumentación que NFR-010 y DR-013 no especifican. En cambio, separar las sugerencias de la ejecución de reparaciones se ajusta a FR-024 a FR-027, y la identidad basada en roles tiene respaldo en NFR-008.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"La interfaz inicia y consulta detecciones directamente en un componente de infraestructura, por lo que el límite de aplicación para autorizar y coordinar esos trabajos queda sin representar. Identidad aparece como dependencia directa de la interfaz y la API, pero no se muestra cómo se aplican los roles a las operaciones protegidas de archivos, configuración, historial y reparación. La única dependencia de Ejecución de reparaciones hacia los diseños pasa por Gestión de archivos y deja sin aclarar cómo se aplica una reparación a un MySQL conectado. El procesamiento en segundo plano responde a NFR-004, pero el diagrama no muestra cómo sostener el plazo de NFR-001 bajo los límites simultáneos de NFR-002 y NFR-003. La separación entre análisis, correspondencias, reglas, detección y reparación sí refleja el flujo funcional.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores POCD-R son alias definidos en la leyenda y no aparecen como IDs en el SRS. La tabla permite resolver buena parte de ellos a IDs existentes, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto. POCD-R011 incluye una referencia a la línea 85 sin un identificador de origen correspondiente. POCD-R003 omite C-005 y C-007, y POCD-R012 agrupa SSL, auditorías periódicas y registro de operaciones sin distinguir qué satisface cada componente. Las flechas de la API hacia análisis, ejecución asíncrona e historial carecen de evidencia específica. Sí se pueden verificar vínculos como Correspondencias con FR-016 y DR-008, y Ejecución asíncrona con NFR-004.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las 15 notas y la leyenda de equivalencias hacen densa la vista y obligan a consultar la tabla para identificar los requisitos de cada componente. La misma notación de flecha se usa para invocación, consulta de datos, persistencia y registro, y varias relaciones carecen de etiqueta. «Capa de acceso» agrupa la interfaz y la API sin hacer visible la frontera entre frontend y backend. Los nombres de los componentes y las etiquetas de las interacciones principales permiten seguir el flujo general de detección y reparación.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.37,\n    \"unsupported_inference_rate\": 0.12\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"«Análisis y normalización de diseños» admite entradas MDJ y MySQL, pero omite el conector JDBC, el MySQL externo y el flujo de objetos Java a JSON mediante Jackson exigido por C-005 a C-007. La detección asíncrona y el plazo de 30 minutos están representados, mientras que faltan los límites de CPU y memoria de NFR-002 y NFR-003. Las notas de la interfaz y la API mencionan protección en tránsito sin especificar SSL ni cubrir la conexión a MySQL, como exigen NFR-007 y C-008. Tampoco se distingue el acceso anónimo a la detección básica del acceso autenticado a archivos, configuración e historial. Los componentes y sus notas sí cubren las funciones principales de cuenta, archivos, configuración, detección, reparación, historial y ayuda.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Las flechas de la API hacia análisis, ejecución asíncrona e historial fijan un alcance que NFR-012 deja abierto. La dependencia de Ayuda respecto de Persistencia impone una ubicación para manuales y ejemplos que DR-012 no exige. Las conexiones directas de la interfaz y de la API con Registro de operaciones asignan puntos de instrumentación que NFR-010 y DR-013 no especifican. En cambio, separar las sugerencias de la ejecución de reparaciones se ajusta a FR-024 a FR-027, y la identidad basada en roles tiene respaldo en NFR-008.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La interfaz inicia y consulta detecciones directamente en un componente de infraestructura, por lo que el límite de aplicación para autorizar y coordinar esos trabajos queda sin representar. Identidad aparece como dependencia directa de la interfaz y la API, pero no se muestra cómo se aplican los roles a las operaciones protegidas de archivos, configuración, historial y reparación. La única dependencia de Ejecución de reparaciones hacia los diseños pasa por Gestión de archivos y deja sin aclarar cómo se aplica una reparación a un MySQL conectado. El procesamiento en segundo plano responde a NFR-004, pero el diagrama no muestra cómo sostener el plazo de NFR-001 bajo los límites simultáneos de NFR-002 y NFR-003. La separación entre análisis, correspondencias, reglas, detección y reparación sí refleja el flujo funcional.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores POCD-R son alias definidos en la leyenda y no aparecen como IDs en el SRS. La tabla permite resolver buena parte de ellos a IDs existentes, pero las líneas atribuidas a checked_srs.md no son verificables con el extracto. POCD-R011 incluye una referencia a la línea 85 sin un identificador de origen correspondiente. POCD-R003 omite C-005 y C-007, y POCD-R012 agrupa SSL, auditorías periódicas y registro de operaciones sin distinguir qué satisface cada componente. Las flechas de la API hacia análisis, ejecución asíncrona e historial carecen de evidencia específica. Sí se pueden verificar vínculos como Correspondencias con FR-016 y DR-008, y Ejecución asíncrona con NFR-004.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las 15 notas y la leyenda de equivalencias hacen densa la vista y obligan a consultar la tabla para identificar los requisitos de cada componente. La misma notación de flecha se usa para invocación, consulta de datos, persistencia y registro, y varias relaciones carecen de etiqueta. «Capa de acceso» agrupa la interfaz y la API sin hacer visible la frontera entre frontend y backend. Los nombres de los componentes y las etiquetas de las interacciones principales permiten seguir el flujo general de detección y reparación.\"}}, \"metrics\": {\"asr_coverage\": 0.37, \"unsupported_inference_rate\": 0.12}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 14,
+      "l2_covered_requirement_count": 14,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"POCD-R001\", \"main_responsibility\": \"Registro y autenticación de cuentas, persistencia de sus datos y autorización por roles\", \"covered\": 1, \"evidence\": [\"Registra y autentica cuentas, conserva sus datos\\n  y autoriza el acceso a recursos protegidos según el rol.\", \"Identidad --> Persistencia\"], \"reason\": \"El componente de identidad gestiona las cuentas, aplica la autorización por rol y cuenta con un enlace a persistencia.\"}, {\"req_id\": \"POCD-R002\", \"main_responsibility\": \"Gestión persistente de archivos de diagramas de clases y bases de datos para usuarios autenticados\", \"covered\": 1, \"evidence\": [\"Permite a usuarios autenticados cargar, descargar y eliminar\\n  archivos de diagramas de clases y bases de datos.\", \"Modifica metadatos, conserva los cambios y devuelve la lista actualizada.\", \"Archivos --> Persistencia\"], \"reason\": \"Gestión de archivos reúne las operaciones sobre los archivos y sus metadatos, conserva los cambios y devuelve la lista actualizada.\"}, {\"req_id\": \"POCD-R003\", \"main_responsibility\": \"Análisis de diseños StarUML MDJ y MySQL, con extracción, normalización y almacenamiento de resultados\", \"covered\": 1, \"evidence\": [\"Interpreta diagramas MDJ de StarUML y archivos de diseño,\\n  scripts o datos de conexión de MySQL. Extrae y normaliza\\n  entidades, atributos, claves, disparadores y relaciones\\n  según corresponda, y almacena el resultado.\", \"Analisis --> Persistencia : guarda los diseños normalizados\"], \"reason\": \"El componente de análisis interpreta ambos tipos de entrada y guarda los diseños normalizados para su uso posterior.\"}, {\"req_id\": \"POCD-R004\", \"main_responsibility\": \"Establecimiento y conservación de correspondencias entre diagramas de clases y bases de datos para la detección\", \"covered\": 1, \"evidence\": [\"Establece y conserva las correspondencias de entidades,\\n  atributos y relaciones entre diagramas y bases de datos.\", \"Correspondencias --> Persistencia : lee los diseños y guarda las correspondencias\", \"Deteccion --> Correspondencias : obtiene las correspondencias\"], \"reason\": \"El módulo de correspondencias establece y guarda los emparejamientos que consume la detección.\"}, {\"req_id\": \"POCD-R005\", \"main_responsibility\": \"Detección y reporte de inconsistencias estructurales entre diagramas de clases y bases de datos\", \"covered\": 1, \"evidence\": [\"Detecta y reporta diferencias en nombres y tipos de datos,\\n  correspondencias atributo-columna y clase-tabla, tipos y\\n  multiplicidades de relaciones, y relaciones faltantes o sobrantes.\", \"Deteccion --> Historial : registra resultados\"], \"reason\": \"El componente de detección compara las estructuras, reporta las diferencias y registra los resultados en el historial.\"}, {\"req_id\": \"POCD-R006\", \"main_responsibility\": \"Configuración persistente de reglas de detección y exclusiones de clases y tablas\", \"covered\": 1, \"evidence\": [\"Permite a usuarios autenticados seleccionar o personalizar\\n  reglas de detección y exclusiones de clases y tablas.\\n  Conserva la configuración.\", \"Reglas --> Persistencia\", \"Deteccion --> Reglas : obtiene las reglas y exclusiones\"], \"reason\": \"El módulo de reglas conserva la configuración de los usuarios autenticados y la pone a disposición de la detección.\"}, {\"req_id\": \"POCD-R007\", \"main_responsibility\": \"Conservación y consulta del historial de detección y modificación, con exportación de informes\", \"covered\": 1, \"evidence\": [\"Conserva los registros de detección y modificación.\\n  Permite a usuarios autenticados consultar sus detalles\\n  y exportar informes de detección.\", \"Historial --> Persistencia\"], \"reason\": \"Historial e informes conserva los registros y ofrece a usuarios autenticados la consulta de detalles y la exportación.\"}, {\"req_id\": \"POCD-R008-A\", \"main_responsibility\": \"Generación y presentación de sugerencias de reparación a partir de hallazgos y objetivos seleccionados\", \"covered\": 1, \"evidence\": [\"Genera sugerencias de reparación para diagramas y bases de datos\\n  a partir de los hallazgos y los objetivos seleccionados por el usuario.\\n  Entrega las sugerencias para su presentación.\", \"UI --> Sugerencias\", \"Sugerencias --> Historial : recupera resultados de detección\"], \"reason\": \"El componente de sugerencias recupera los resultados de detección y entrega a la interfaz propuestas basadas en la selección del usuario.\"}, {\"req_id\": \"POCD-R008-B\", \"main_responsibility\": \"Ejecución solicitada de reparaciones con ordenamiento de dependencias, registro de resultados y reporte de excepciones\", \"covered\": 1, \"evidence\": [\"UI --> Reparacion : remite la selección o solicitud explícita\", \"Ejecuta reparaciones de diagramas o bases de datos tras\\n  la selección del usuario o una solicitud explícita.\\n  Ordena las operaciones dependientes, conserva lo ejecutado\\n  y su resultado, e informa las excepciones.\", \"Reparacion --> Historial : registra operaciones y resultados\"], \"reason\": \"El módulo de reparación recibe la solicitud, ordena y ejecuta las operaciones, informa las excepciones y registra los resultados.\"}, {\"req_id\": \"POCD-R009\", \"main_responsibility\": \"Navegación y búsqueda de ayuda y ejemplos de detección, con descarga de archivos de muestra\", \"covered\": 1, \"evidence\": [\"UI --> Ayuda\", \"Permite navegar y buscar en manuales y ejemplos de detección,\\n  y descargar archivos de ejemplo de diagramas y bases de datos.\"], \"reason\": \"Ayuda y ejemplos reúne la consulta de manuales y casos y la descarga de diseños de muestra.\"}, {\"req_id\": \"POCD-R010\", \"main_responsibility\": \"Desarrollo y despliegue independientes de módulos y extensibilidad del modelo de datos\", \"covered\": 1, \"evidence\": [\"component \\\"Análisis y normalización de diseños\\\" as Analisis\", \"component \\\"Detección de inconsistencias\\\" as Deteccion\", \"component \\\"Persistencia\\\" as Persistencia\", \"Los módulos funcionales tienen límites explícitos para permitir su desarrollo y despliegue independientes (POCD-R010).\", \"Admite la incorporación de nuevos tipos y estructuras de datos.\"], \"reason\": \"La vista delimita los módulos funcionales y vincula esos límites al desarrollo y despliegue independientes. También asigna a Persistencia la incorporación de nuevos tipos y estructuras.\"}, {\"req_id\": \"POCD-R011\", \"main_responsibility\": \"API abierta para integración y extensión por aplicaciones de terceros\", \"covered\": 1, \"evidence\": [\"component \\\"API abierta\\\" as API\", \"Expone operaciones para la integración y extensión por terceros.\"], \"reason\": \"La capa de acceso incluye una API que expone operaciones para aplicaciones de terceros.\"}, {\"req_id\": \"POCD-R012\", \"main_responsibility\": \"Protección de datos sensibles en tránsito y registro de operaciones para auditoría, revisión y monitoreo\", \"covered\": 1, \"evidence\": [\"Protege los datos sensibles en tránsito.\", \"Aplica la autorización de los recursos protegidos y protege\\n  los datos sensibles en tránsito.\", \"API --> Auditoria : registra operaciones de integración\", \"Auditoria --> Persistencia\", \"Registra operaciones para auditorías de seguridad,\\n  revisión retrospectiva y monitoreo.\"], \"reason\": \"La interfaz y la API tienen asignada la protección de datos en tránsito. El componente de auditoría recibe operaciones y las conserva mediante Persistencia.\"}, {\"req_id\": \"POCD-R013\", \"main_responsibility\": \"Detección asíncrona que permite al usuario seguir trabajando y tiene un objetivo de tiempo para bases de datos con miles de entidades\", \"covered\": 1, \"evidence\": [\"UI --> Asincrona : inicia y consulta detecciones\", \"Asincrona --> Deteccion : ejecuta la detección en segundo plano\", \"Debe completar la detección en un máximo de 30 minutos\\n  para una base de datos con miles de entidades.\"], \"reason\": \"El ejecutor en segundo plano permite iniciar y consultar detecciones sin bloquear el trabajo del usuario. La nota de Detección consigna el objetivo de tiempo.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"POCD-R001\",\n      \"main_responsibility\": \"Registro y autenticación de cuentas, persistencia de sus datos y autorización por roles\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Registra y autentica cuentas, conserva sus datos\\n  y autoriza el acceso a recursos protegidos según el rol.\",\n        \"Identidad --> Persistencia\"\n      ],\n      \"reason\": \"El componente de identidad gestiona las cuentas, aplica la autorización por rol y cuenta con un enlace a persistencia.\"\n    },\n    {\n      \"req_id\": \"POCD-R002\",\n      \"main_responsibility\": \"Gestión persistente de archivos de diagramas de clases y bases de datos para usuarios autenticados\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a usuarios autenticados cargar, descargar y eliminar\\n  archivos de diagramas de clases y bases de datos.\",\n        \"Modifica metadatos, conserva los cambios y devuelve la lista actualizada.\",\n        \"Archivos --> Persistencia\"\n      ],\n      \"reason\": \"Gestión de archivos reúne las operaciones sobre los archivos y sus metadatos, conserva los cambios y devuelve la lista actualizada.\"\n    },\n    {\n      \"req_id\": \"POCD-R003\",\n      \"main_responsibility\": \"Análisis de diseños StarUML MDJ y MySQL, con extracción, normalización y almacenamiento de resultados\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Interpreta diagramas MDJ de StarUML y archivos de diseño,\\n  scripts o datos de conexión de MySQL. Extrae y normaliza\\n  entidades, atributos, claves, disparadores y relaciones\\n  según corresponda, y almacena el resultado.\",\n        \"Analisis --> Persistencia : guarda los diseños normalizados\"\n      ],\n      \"reason\": \"El componente de análisis interpreta ambos tipos de entrada y guarda los diseños normalizados para su uso posterior.\"\n    },\n    {\n      \"req_id\": \"POCD-R004\",\n      \"main_responsibility\": \"Establecimiento y conservación de correspondencias entre diagramas de clases y bases de datos para la detección\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Establece y conserva las correspondencias de entidades,\\n  atributos y relaciones entre diagramas y bases de datos.\",\n        \"Correspondencias --> Persistencia : lee los diseños y guarda las correspondencias\",\n        \"Deteccion --> Correspondencias : obtiene las correspondencias\"\n      ],\n      \"reason\": \"El módulo de correspondencias establece y guarda los emparejamientos que consume la detección.\"\n    },\n    {\n      \"req_id\": \"POCD-R005\",\n      \"main_responsibility\": \"Detección y reporte de inconsistencias estructurales entre diagramas de clases y bases de datos\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Detecta y reporta diferencias en nombres y tipos de datos,\\n  correspondencias atributo-columna y clase-tabla, tipos y\\n  multiplicidades de relaciones, y relaciones faltantes o sobrantes.\",\n        \"Deteccion --> Historial : registra resultados\"\n      ],\n      \"reason\": \"El componente de detección compara las estructuras, reporta las diferencias y registra los resultados en el historial.\"\n    },\n    {\n      \"req_id\": \"POCD-R006\",\n      \"main_responsibility\": \"Configuración persistente de reglas de detección y exclusiones de clases y tablas\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a usuarios autenticados seleccionar o personalizar\\n  reglas de detección y exclusiones de clases y tablas.\\n  Conserva la configuración.\",\n        \"Reglas --> Persistencia\",\n        \"Deteccion --> Reglas : obtiene las reglas y exclusiones\"\n      ],\n      \"reason\": \"El módulo de reglas conserva la configuración de los usuarios autenticados y la pone a disposición de la detección.\"\n    },\n    {\n      \"req_id\": \"POCD-R007\",\n      \"main_responsibility\": \"Conservación y consulta del historial de detección y modificación, con exportación de informes\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Conserva los registros de detección y modificación.\\n  Permite a usuarios autenticados consultar sus detalles\\n  y exportar informes de detección.\",\n        \"Historial --> Persistencia\"\n      ],\n      \"reason\": \"Historial e informes conserva los registros y ofrece a usuarios autenticados la consulta de detalles y la exportación.\"\n    },\n    {\n      \"req_id\": \"POCD-R008-A\",\n      \"main_responsibility\": \"Generación y presentación de sugerencias de reparación a partir de hallazgos y objetivos seleccionados\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Genera sugerencias de reparación para diagramas y bases de datos\\n  a partir de los hallazgos y los objetivos seleccionados por el usuario.\\n  Entrega las sugerencias para su presentación.\",\n        \"UI --> Sugerencias\",\n        \"Sugerencias --> Historial : recupera resultados de detección\"\n      ],\n      \"reason\": \"El componente de sugerencias recupera los resultados de detección y entrega a la interfaz propuestas basadas en la selección del usuario.\"\n    },\n    {\n      \"req_id\": \"POCD-R008-B\",\n      \"main_responsibility\": \"Ejecución solicitada de reparaciones con ordenamiento de dependencias, registro de resultados y reporte de excepciones\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"UI --> Reparacion : remite la selección o solicitud explícita\",\n        \"Ejecuta reparaciones de diagramas o bases de datos tras\\n  la selección del usuario o una solicitud explícita.\\n  Ordena las operaciones dependientes, conserva lo ejecutado\\n  y su resultado, e informa las excepciones.\",\n        \"Reparacion --> Historial : registra operaciones y resultados\"\n      ],\n      \"reason\": \"El módulo de reparación recibe la solicitud, ordena y ejecuta las operaciones, informa las excepciones y registra los resultados.\"\n    },\n    {\n      \"req_id\": \"POCD-R009\",\n      \"main_responsibility\": \"Navegación y búsqueda de ayuda y ejemplos de detección, con descarga de archivos de muestra\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"UI --> Ayuda\",\n        \"Permite navegar y buscar en manuales y ejemplos de detección,\\n  y descargar archivos de ejemplo de diagramas y bases de datos.\"\n      ],\n      \"reason\": \"Ayuda y ejemplos reúne la consulta de manuales y casos y la descarga de diseños de muestra.\"\n    },\n    {\n      \"req_id\": \"POCD-R010\",\n      \"main_responsibility\": \"Desarrollo y despliegue independientes de módulos y extensibilidad del modelo de datos\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Análisis y normalización de diseños\\\" as Analisis\",\n        \"component \\\"Detección de inconsistencias\\\" as Deteccion\",\n        \"component \\\"Persistencia\\\" as Persistencia\",\n        \"Los módulos funcionales tienen límites explícitos para permitir su desarrollo y despliegue independientes (POCD-R010).\",\n        \"Admite la incorporación de nuevos tipos y estructuras de datos.\"\n      ],\n      \"reason\": \"La vista delimita los módulos funcionales y vincula esos límites al desarrollo y despliegue independientes. También asigna a Persistencia la incorporación de nuevos tipos y estructuras.\"\n    },\n    {\n      \"req_id\": \"POCD-R011\",\n      \"main_responsibility\": \"API abierta para integración y extensión por aplicaciones de terceros\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"API abierta\\\" as API\",\n        \"Expone operaciones para la integración y extensión por terceros.\"\n      ],\n      \"reason\": \"La capa de acceso incluye una API que expone operaciones para aplicaciones de terceros.\"\n    },\n    {\n      \"req_id\": \"POCD-R012\",\n      \"main_responsibility\": \"Protección de datos sensibles en tránsito y registro de operaciones para auditoría, revisión y monitoreo\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Protege los datos sensibles en tránsito.\",\n        \"Aplica la autorización de los recursos protegidos y protege\\n  los datos sensibles en tránsito.\",\n        \"API --> Auditoria : registra operaciones de integración\",\n        \"Auditoria --> Persistencia\",\n        \"Registra operaciones para auditorías de seguridad,\\n  revisión retrospectiva y monitoreo.\"\n      ],\n      \"reason\": \"La interfaz y la API tienen asignada la protección de datos en tránsito. El componente de auditoría recibe operaciones y las conserva mediante Persistencia.\"\n    },\n    {\n      \"req_id\": \"POCD-R013\",\n      \"main_responsibility\": \"Detección asíncrona que permite al usuario seguir trabajando y tiene un objetivo de tiempo para bases de datos con miles de entidades\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"UI --> Asincrona : inicia y consulta detecciones\",\n        \"Asincrona --> Deteccion : ejecuta la detección en segundo plano\",\n        \"Debe completar la detección en un máximo de 30 minutos\\n  para una base de datos con miles de entidades.\"\n      ],\n      \"reason\": \"El ejecutor en segundo plano permite iniciar y consultar detecciones sin bloquear el trabajo del usuario. La nota de Detección consigna el objetivo de tiempo.\"\n    }\n  ]\n}",
+      "l2_input_signature": "af3be8d347a9a8fedcd4e6a86e817f87253e5ba202dd2c3806602832df186a1b",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

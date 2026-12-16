@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "verification_id": "a6713c022a1540a59e9bfe36bb33aef8",
+  "generated_at": "2026-11-23T17:13:30.127621-05:00",
+  "unit": "carpeta de proyecto; execution_id desconocido (no equivale a número de intentos)",
+  "total_projects": 1,
+  "eligible_projects": 0,
+  "states": {
+    "prior": {
+      "failed": 1
+    },
+    "requirements": {
+      "not_run": 1
+    },
+    "grammar": {
+      "not_run": 1
+    },
+    "fidelity": {
+      "not_run": 1
+    },
+    "syntax": {
+      "not_run": 1
+    },
+    "render": {
+      "not_run": 1
+    },
+    "reference": {
+      "passed": 1
+    },
+    "l1": {
+      "not_run": 1
+    },
+    "l2": {
+      "not_run": 1
+    }
+  },
+  "descriptive_statistics": {
+    "input_requirements": {
+      "n": 1,
+      "mean": 12,
+      "median": 12,
+      "min": 12,
+      "max": 12
+    },
+    "requirements": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "components": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "connectors": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "coverage": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "reference_elements": {
+      "n": 1,
+      "mean": 36,
+      "median": 36,
+      "min": 36,
+      "max": 36
+    },
+    "reference_relations": {
+      "n": 1,
+      "mean": 2,
+      "median": 2,
+      "min": 2,
+      "max": 2
+    },
+    "components_per_reference_element": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "connectors_per_reference_relation": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "renderer": "deshabilitado mediante --sin-render",
+  "projects": [
+    {
+      "paths": {
+        "language": "JAVA",
+        "name": "AwesomeMusic",
+        "dataset_dir": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/AwesomeMusic",
+        "output_dir": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/AwesomeMusic"
+      },
+      "status": "Rechazado F3",
+      "issues": [
+        "El id de requisito 'AwesomeMusic-R008' está duplicado en requirements.",
+        "ambiguous: rechazo y artefactos posteriores sin manifiesto de intento"
+      ],
+      "input_requirement_count": 12,
+      "model": null,
+      "puml": {
+        "errors": [],
+        "component_count": 10,
+        "connector_count": 15
+      },
+      "render": null,
+      "reference": {
+        "element_counts": {
+          "rectangle": 33,
+          "component": 0,
+          "database": 2,
+          "package": 1,
+          "node": 0,
+          "interface": 0
+        },
+        "relation_counts": {
+          "-->": 2,
+          "..>": 0,
+          "--": 0,
+          "..": 0
+        }
+      },
+      "dimensions": {
+        "prior": {
+          "status": "failed",
+          "phase2": "not_run",
+          "phase3": "failed",
+          "rejection_reports": [
+            "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/AwesomeMusic/reporte_de_errores_fase3.json"
+          ]
+        },
+        "requirements": {
+          "status": "not_run",
+          "reason": "No solicitado"
+        },
+        "grammar": {
+          "status": "not_run",
+          "reason": "No solicitado"
+        },
+        "fidelity": {
+          "status": "not_run",
+          "reason": "No solicitado"
+        },
+        "syntax": {
+          "status": "not_run",
+          "reason": "No solicitado"
+        },
+        "render": {
+          "status": "not_run",
+          "reason": "No solicitado"
+        },
+        "reference": {
+          "status": "passed",
+          "reason": "Archivo legible; no implica correspondencia."
+        },
+        "l1": {
+          "status": "not_run",
+          "reason": "Salida excluida por rechazo previo."
+        },
+        "l2": {
+          "status": "not_run",
+          "reason": "Salida excluida por rechazo previo."
+        }
+      },
+      "fidelity": {
+        "status": "not_run",
+        "reason": "No solicitado"
+      },
+      "requirements": {
+        "status": "not_run",
+        "reason": "No solicitado"
+      },
+      "hashes": {
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/AwesomeMusic/req_final.jsonl": "edbe33b0d75ee8ec421681f6eca90db6d435236540161c1c15b98f2ccef3ea4c",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/AwesomeMusic/AD/ad.puml": "803cd0b209a55e728f0c08204cde92795d081c3fc3c3405feced63b36bf4e998",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/AwesomeMusic/4_codigo_final.puml": "fd3a9ca6fbe0e0e3368cb505e40aa78be3386a8c6a08d236fed4d5c5b87501f6",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/salidas_evaluacion/JAVA/AwesomeMusic/reporte_de_errores_fase3.json": "8b3382f1dcd46054bded0284a06ef313fd3dd07ffac45e2c15e4c049e48206a0",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/AwesomeMusic/checked_srs.md": "00537e4ea559b60273b5b9b2e237d331d0ad6c06e3d988a7f358461127ebb3e6"
+      },
+      "provenance": "ambiguous: rechazo y artefactos posteriores sin manifiesto de intento",
+      "execution_id": null,
+      "puml_content": null
+    }
+  ],
+  "limitations": [
+    "Hashes identifican contenido, no prueban pertenencia al mismo intento.",
+    "L1 mide correspondencia con una referencia. L2 y ReqCov son juicios sobre el PlantUML y el SRS.",
+    "Cobertura declarada no implica satisfacción de requisitos.",
+    "Fidelidad verifica solo alias, nombres y relaciones dirigidas etiquetadas.",
+    "layer, responsibility, tracesTo y requisitos no se representan en PlantUML."
+  ]
+}

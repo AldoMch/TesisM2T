@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title retool
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMP01
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio local de usuarios" as CMP03
+  component "Servicio local de\nproyectos" as CMP04
+  component "Servicio local de\nrequisitos" as CMP05
+}
+package "Procesamiento" as capa_9 #FFF6E7 {
+  component "Servicio de algoritmos" as CMP06
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Base de datos MongoDB" as CMP07
+}
+package "Pasarela" as capa_14 #EDF4F6 {
+  component "Pasarela web" as CMP02
+}
+CMP01 --> CMP02
+CMP02 --> CMP03
+CMP02 --> CMP04
+CMP02 --> CMP05
+CMP03 --> CMP07
+CMP04 --> CMP03
+CMP04 --> CMP07
+CMP05 --> CMP04
+CMP05 --> CMP06
+CMP05 --> CMP07
+@enduml

@@ -1,0 +1,164 @@
+@startuml
+title AwesomeMusic — Vista inicial de componentes
+skinparam componentStyle uml2
+
+package "Presentación" {
+  component "Interfaz web" as Web
+  note right of Web
+    Ofrece instrucciones, avisos y orientación para principiantes.
+    Permite seleccionar un modelo y música de origen,
+    solicitar la generación de una partitura y cargar el resultado.
+    AwesomeMusic-R003, AwesomeMusic-R015
+  end note
+}
+
+package "Aplicación" {
+  component "Gestión de cuentas" as Cuentas
+  note right of Cuentas
+    Gestiona el registro y el inicio de sesión, valida la identidad,
+    comprueba si la cuenta ya existe e informa de los fallos.
+    AwesomeMusic-R001
+  end note
+
+  component "Favoritos y seguimientos" as Social
+  note right of Social
+    Permite agregar y quitar partituras de favoritos, seguir y
+    dejar de seguir a usuarios, marcar modelos como favoritos y
+    gestionar listas personales de modelos. Persiste los registros.
+    AwesomeMusic-R002
+  end note
+
+  component "Generación y carga de partituras" as Backend
+  note right of Backend
+    Envía solicitudes de generación con el modelo y la música elegidos.
+    Guarda las partituras generadas que el usuario carga.
+    Recibe los avisos de conversión del servicio de clasificación
+    y restaura parámetros de modelo cuando el generador lo solicita.
+    AwesomeMusic-R003, AwesomeMusic-R007, AwesomeMusic-R008
+  end note
+
+  component "Descubrimiento de partituras" as Descubrimiento
+  note right of Descubrimiento
+    Busca partituras por nombre de canción, muestra las listas
+    de popularidad de partituras y permite descargarlas.
+    AwesomeMusic-R004
+  end note
+
+  component "Listas de popularidad" as Popularidad
+  note right of Popularidad
+    Actualiza las listas de popularidad de partituras y usuarios
+    según las reglas de atención y popularidad.
+    AwesomeMusic-R009
+  end note
+}
+
+package "Orquestación" {
+  component "Planificador de tareas" as Planificador
+  note right of Planificador
+    Orquesta tareas diarias y bajo demanda de entrenamiento,
+    clasificación, recomendación y generación. Envía trabajos
+    a la cola, consulta su estado, registra eventos y gestiona
+    reintentos. Recibe avisos de conversión del entrenamiento.
+    AwesomeMusic-R006, AwesomeMusic-R010
+  end note
+
+  component "Cola de trabajos" as Cola
+  note right of Cola
+    Mantiene los trabajos encolados y su estado para consulta.
+    AwesomeMusic-R010
+  end note
+}
+
+package "Algoritmos" {
+  component "Entrenamiento de modelos" as Entrenamiento
+  note right of Entrenamiento
+    Entrena y actualiza a diario modelos por usuario a partir
+    de sus listas de reproducción. Convierte MIDI a ABC,
+    persiste los parámetros y avisa al planificador si falla
+    la conversión.
+    AwesomeMusic-R006
+  end note
+
+  component "Generador de partituras MIDI" as Generador
+  note right of Generador
+    Convierte la partitura semilla, extrae semillas por pista
+    y genera una partitura MIDI. Si falla la conversión,
+    la reintenta. Tras dos intentos fallidos, solicita al backend
+    que restaure los parámetros del modelo.
+    AwesomeMusic-R007
+  end note
+
+  component "Clasificación de partituras" as Clasificacion
+  note right of Clasificacion
+    Clasifica todas las partituras a partir de las representaciones
+    generadas, persiste las etiquetas y avisa al backend
+    cuando falla la conversión MIDI.
+    AwesomeMusic-R008
+  end note
+
+  component "Recomendaciones personalizadas" as Recomendacion
+  note right of Recomendacion
+    Obtiene listas personalizadas mediante favoritos, seguimientos
+    e información de similitud. Recurre a una selección aleatoria
+    cuando no existe una lista de reproducción.
+    AwesomeMusic-R005
+  end note
+}
+
+package "Persistencia" {
+  component "Almacenamiento replicado" as Datos
+  note right of Datos
+    Conserva registros de favoritos y seguimientos, partituras
+    cargadas, parámetros de modelos y etiquetas de clasificación.
+    Replica los datos para mantener el sistema utilizable
+    durante fallos parciales.
+    AwesomeMusic-R002, AwesomeMusic-R003, AwesomeMusic-R006,
+    AwesomeMusic-R007, AwesomeMusic-R008, AwesomeMusic-R014
+  end note
+}
+
+Web --> Cuentas : registro e inicio de sesión
+Web --> Social : favoritos, seguimientos y listas de modelos
+Web --> Backend : generación y carga de partituras
+Web --> Descubrimiento : búsqueda, consulta y descarga
+Web --> Planificador : solicitud y estado de recomendaciones
+
+Cuentas --> Datos : consulta y registro de cuentas
+Social --> Datos : guarda favoritos y seguimientos
+Backend --> Planificador : solicita generación
+Backend --> Datos : guarda partituras y restaura parámetros
+Descubrimiento --> Datos : busca y recupera partituras
+Descubrimiento --> Popularidad : consulta listas de partituras
+Popularidad --> Datos : consulta datos de atención y popularidad
+
+Planificador --> Cola : encola y consulta estado
+Planificador --> Entrenamiento : ejecuta entrenamiento diario
+Planificador --> Generador : ejecuta generación
+Planificador --> Clasificacion : ejecuta clasificación
+Planificador --> Recomendacion : ejecuta recomendación
+
+Entrenamiento --> Datos : consulta listas y guarda parámetros
+Entrenamiento ..> Planificador : notifica fallos de conversión
+Generador --> Datos : consulta parámetros del modelo
+Generador ..> Backend : solicita restauración de parámetros
+Clasificacion --> Datos : lee partituras y guarda etiquetas
+Clasificacion ..> Backend : notifica fallos de conversión
+Recomendacion --> Datos : consulta favoritos, seguimientos y similitud
+
+legend bottom
+  Referencias de origen en checked_srs.md
+  | Requisito | Identificadores de origen | Líneas |
+  | AwesomeMusic-R001 | DR-001, FR-001, FR-002, NFR-001, NFR-002 | 102, 103, 125, 126, 155, 196, 197, 214, 215, 239 |
+  | AwesomeMusic-R002 | DR-002, DR-003, DR-005, FR-003, FR-004, FR-007 | 104, 105, 108, 156, 157, 159, 198, 199, 202, 240, 241, 243 |
+  | AwesomeMusic-R003 | DR-004, FR-005, FR-006 | 106, 107, 158, 200, 201, 242 |
+  | AwesomeMusic-R004 | DR-007, FR-009, FR-010, FR-011 | 110, 111, 112, 161, 204, 205, 206, 245 |
+  | AwesomeMusic-R005 | DR-006, DR-012, FR-008, FR-015 | 109, 116, 160, 166, 203, 210, 244, 250 |
+  | AwesomeMusic-R006 | C-004, DR-008, DR-009, DR-010, DR-011, FR-012, NFR-012 | 113, 136, 162, 163, 164, 165, 179, 207, 225, 246, 247, 248, 249, 258 |
+  | AwesomeMusic-R007 | C-007, DR-008, DR-009, DR-010, DR-011, FR-013, NFR-007, NFR-013 | 114, 131, 137, 162, 163, 164, 165, 182, 208, 220, 226, 246, 247, 248, 249, 261 |
+  | AwesomeMusic-R008 | DR-012, DR-013, FR-014, NFR-014 | 115, 138, 166, 167, 209, 227, 250, 251 |
+  | AwesomeMusic-R009 | DR-016, FR-018 | 119, 170, 213, 254 |
+  | AwesomeMusic-R010 | C-013, C-014, DR-014, DR-015, FR-016, FR-017 | 117, 118, 168, 169, 188, 189, 211, 212, 252, 253, 267, 268 |
+  | AwesomeMusic-R014 | NFR-021, NFR-022 | 145, 146, 234, 235 |
+  | AwesomeMusic-R015 | C-008, NFR-018, NFR-019 | 142, 143, 183, 231, 232, 262 |
+endlegend
+@enduml

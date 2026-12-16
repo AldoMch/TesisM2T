@@ -1,0 +1,235 @@
+{
+  "requirements": [
+    {
+      "id": "Indoor_Fitness_App-R001",
+      "description": "The system shall present today's exercise plan preview and the full exercise plan in the app, and allow users to assemble a custom exercise plan from selected standard videos."
+    },
+    {
+      "id": "Indoor_Fitness_App-R002",
+      "description": "The system shall capture exercise video through the mobile camera, perform real-time skeleton extraction and comparison with standard movements for posture scoring, display the real-time exercise evaluation interface, and monitor exercise state to determine training start/end and completion."
+    },
+    {
+      "id": "Indoor_Fitness_App-R003",
+      "description": "The system shall create a training plan from the user's goals, physical condition, and restrictions, and then recommend or adjust the exercise plan, next set plan, and rest plan based on evaluation results and real-time exercise state."
+    },
+    {
+      "id": "Indoor_Fitness_App-R004",
+      "description": "The system shall collect and process training materials on the server to generate a training summary poster that can be saved or shared and a professional training report with charts and textual explanations."
+    },
+    {
+      "id": "Indoor_Fitness_App-R005",
+      "description": "The system shall provide history and personal-management functions for viewing exercise history and monthly overview, maintaining personal information and exercise preferences, and accessing historical training records."
+    },
+    {
+      "id": "Indoor_Fitness_App-R006",
+      "description": "The system shall verify user identity and enforce distinct administrator and ordinary-user permissions for protected functions."
+    },
+    {
+      "id": "Indoor_Fitness_App-R007",
+      "description": "The system shall protect user data against leakage and prevent SQL injection at the data-access boundary."
+    },
+    {
+      "id": "Indoor_Fitness_App-R008",
+      "description": "The system shall discover Android casting devices on the same LAN, establish a connection, and cast the exercise interface in real time, including command and stream handling that meets the required responsiveness."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Interfaz móvil",
+      "layer": "presentation",
+      "responsibility": "Presentar la vista previa del plan de hoy y el plan completo, permitir la selección de videos estándar, recoger los objetivos, la condición física y las restricciones del usuario, mostrar la evaluación y las recomendaciones en tiempo real, y ofrecer acceso al historial, al resumen mensual, a los datos personales y a los resultados del entrenamiento. Permitir guardar o compartir el póster e iniciar y controlar la transmisión de la interfaz de ejercicio.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R001",
+        "Indoor_Fitness_App-R002",
+        "Indoor_Fitness_App-R003",
+        "Indoor_Fitness_App-R004",
+        "Indoor_Fitness_App-R005",
+        "Indoor_Fitness_App-R008"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Gestión de planes de ejercicio",
+      "layer": "business",
+      "responsibility": "Proporcionar el plan vigente y su vista previa para hoy, componer planes personalizados a partir de videos estándar seleccionados y generar el plan inicial según los objetivos, la condición física y las restricciones del usuario. Usar las puntuaciones y el estado de la sesión en tiempo real para recomendar o ajustar el plan de ejercicio, la siguiente serie y el descanso.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R001",
+        "Indoor_Fitness_App-R003"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Catálogo de ejercicios estándar",
+      "layer": "data",
+      "responsibility": "Proporcionar los videos estándar que se pueden seleccionar para los planes y las referencias de movimiento utilizadas para evaluar la postura.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R001",
+        "Indoor_Fitness_App-R002"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Captura de video móvil",
+      "layer": "device",
+      "responsibility": "Capturar el video del ejercicio con la cámara del móvil y entregar los fotogramas al evaluador durante la sesión.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R002"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Evaluación de postura",
+      "layer": "business",
+      "responsibility": "Extraer el esqueleto corporal de los fotogramas en tiempo real, comparar el movimiento observado con la referencia estándar del ejercicio y emitir puntuaciones de postura.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R002"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Seguimiento de la sesión",
+      "layer": "business",
+      "responsibility": "Determinar el inicio, el fin y el grado de cumplimiento del entrenamiento a partir de la evaluación del movimiento. Publicar las puntuaciones y el estado en tiempo real y reunir los resultados de la sesión para el historial y los entregables del entrenamiento.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R002",
+        "Indoor_Fitness_App-R003",
+        "Indoor_Fitness_App-R004",
+        "Indoor_Fitness_App-R005"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Generación de resultados de entrenamiento",
+      "layer": "server",
+      "responsibility": "Recopilar y procesar en el servidor los materiales de entrenamiento para generar un póster que se pueda guardar o compartir y un informe profesional con gráficos y explicaciones textuales.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R004"
+      ]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Historial y gestión personal",
+      "layer": "business",
+      "responsibility": "Registrar los resultados de las sesiones, consultar los registros históricos, calcular el resumen mensual y gestionar la información personal y las preferencias de ejercicio.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R005"
+      ]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Identidad y autorización",
+      "layer": "security",
+      "responsibility": "Verificar la identidad del usuario y decidir el acceso a cada función protegida según los permisos del rol de administrador o de usuario ordinario.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R006"
+      ]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Acceso seguro a datos de usuario",
+      "layer": "data",
+      "responsibility": "Persistir y consultar datos personales, preferencias y registros de entrenamiento con acceso delimitado a los registros autorizados. Proteger los datos de usuario contra divulgación y usar consultas SQL parametrizadas en el límite de acceso a datos.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R005",
+        "Indoor_Fitness_App-R007"
+      ]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Transmisión a dispositivos Android",
+      "layer": "integration",
+      "responsibility": "Descubrir dispositivos Android de transmisión en la misma red local, establecer la conexión con el dispositivo seleccionado y gestionar los comandos y el flujo de la interfaz de ejercicio en tiempo real con la capacidad de respuesta requerida.",
+      "tracesTo": [
+        "Indoor_Fitness_App-R008"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "consulta y personalización del plan"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_03",
+      "type": "consulta de videos estándar"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_04",
+      "type": "control de captura"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_05",
+      "type": "flujo de fotogramas"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_03",
+      "type": "consulta de la referencia de movimiento"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_06",
+      "type": "resultados de evaluación del movimiento"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_01",
+      "type": "actualización de puntuación y estado en tiempo real"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_02",
+      "type": "evaluación y estado en tiempo real para ajustar el plan"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_07",
+      "type": "entrega de materiales de entrenamiento"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_07",
+      "type": "obtención del póster y del informe"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_08",
+      "type": "registro de resultados de la sesión"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_08",
+      "type": "consulta del historial y gestión de datos personales"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_09",
+      "type": "verificación de identidad"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_09",
+      "type": "verificación de permisos para operaciones protegidas"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_09",
+      "type": "verificación de permisos de acceso a los resultados"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_10",
+      "type": "lectura y escritura autorizadas de datos de usuario"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_11",
+      "type": "comandos de transmisión y flujo de la interfaz de ejercicio"
+    }
+  ]
+}

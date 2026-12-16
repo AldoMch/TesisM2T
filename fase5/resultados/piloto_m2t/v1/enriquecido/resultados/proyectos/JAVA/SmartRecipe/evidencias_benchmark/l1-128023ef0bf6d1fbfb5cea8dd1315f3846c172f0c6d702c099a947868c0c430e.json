@@ -1,0 +1,286 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::Admin Audit",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::Community Sharing",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Community and Merchant Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::Health Management",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Nutrition and Diet Management Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::Recipe Search",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Recipe Management & Search Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::Smart Recommendation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Personalized Recommendation Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer (Spring Boot Framework)::Modules::User Information",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::User and Authentication Service"
+      ]
+    },
+    {
+      "gt_node": "Data Layer::Data Cleaning",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Dataset",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Read/Write Database",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Database::MySQL",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "data::Relational/Persistent Database"
+      ]
+    },
+    {
+      "gt_node": "Database::Redis",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "infrastructure::Distributed Cache Manager"
+      ]
+    },
+    {
+      "gt_node": "Frontend UI::Recipe App",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Mobile Client Application"
+      ]
+    },
+    {
+      "gt_node": "Runtime Environment::Flask Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Food Image Recognition Service"
+      ]
+    },
+    {
+      "gt_node": "Runtime Environment::Springboot Service",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "business::Community and Merchant Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Community Sharing"
+      ]
+    },
+    {
+      "predicted_node": "business::Food Image Recognition Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Runtime Environment::Flask Service"
+      ]
+    },
+    {
+      "predicted_node": "business::Nutrition and Diet Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Health Management"
+      ]
+    },
+    {
+      "predicted_node": "business::Personalized Recommendation Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Smart Recommendation"
+      ]
+    },
+    {
+      "predicted_node": "business::Recipe Management & Search Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Recipe Search"
+      ]
+    },
+    {
+      "predicted_node": "business::User and Authentication Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::User Information"
+      ]
+    },
+    {
+      "predicted_node": "data::Relational/Persistent Database",
+      "grounded": true,
+      "reference_nodes": [
+        "Database::MySQL"
+      ]
+    },
+    {
+      "predicted_node": "data::Secure Media Storage",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "entrypoint::API Gateway & Security Filter",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "infrastructure::Distributed Cache Manager",
+      "grounded": true,
+      "reference_nodes": [
+        "Database::Redis"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Mobile Client Application",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend UI::Recipe App"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "business::Community and Merchant Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Community Sharing"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Nutrition and Diet Management Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Health Management"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Recipe Management & Search Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Recipe Search"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Personalized Recommendation Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::Smart Recommendation"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::User and Authentication Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer (Spring Boot Framework)::Modules::User Information"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "data::Relational/Persistent Database"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Database::MySQL"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "infrastructure::Distributed Cache Manager"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Database::Redis"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "presentation::Mobile Client Application"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Frontend UI::Recipe App"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Food Image Recognition Service"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Runtime Environment::Flask Service"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Business Layer (Spring Boot Framework)::Modules::Admin Audit",
+    "Data Layer::Data Cleaning",
+    "Data Layer::Dataset",
+    "Data Layer::Read/Write Database",
+    "Runtime Environment::Springboot Service"
+  ],
+  "unmatched_predicted_nodes": [
+    "data::Secure Media Storage",
+    "entrypoint::API Gateway & Security Filter"
+  ],
+  "_provenance": {
+    "fingerprint": "29b9992f9585b1a996ccba1141e5272bd0ae1727953428e767f724279fb6f8a7",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

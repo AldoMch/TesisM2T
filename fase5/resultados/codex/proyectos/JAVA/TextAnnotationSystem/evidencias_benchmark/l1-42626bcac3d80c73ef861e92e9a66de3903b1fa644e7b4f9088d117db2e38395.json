@@ -1,0 +1,311 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Annotation Models::Entity Model - ChatGPT/\\nLLM",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Annotation Models::Paragraph Model - Google\\nBERT",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Single Page Web Application"
+      ]
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Preset Sharing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Text Annotation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Single Page Web Application"
+      ]
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Annotation Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Annotation Core Service"
+      ]
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Management Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Authentication and Role Management Service",
+        "Global::Document Management Service",
+        "Global::Project and Task Management Service"
+      ]
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Mining Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Document Conversion Worker",
+        "Global::Document Management Service",
+        "Global::Information Mining and Few-Shot Service"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::MinIO Object Storage",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Object Storage Service"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::MySQL Structured\\nDatabase",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Relational Database"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::Redis Cache",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Distributed Cache Layer"
+      ]
+    },
+    {
+      "gt_node": "Gateway Layer::Nginx Gateway",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::API Gateway and Reverse Proxy"
+      ]
+    },
+    {
+      "gt_node": "Infrastructure Layer::Docker Containerization",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure Layer::RabbitMQ Message Queue",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Message and Event Broker"
+      ]
+    },
+    {
+      "gt_node": "Infrastructure Layer::Tencent Cloud Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::API Gateway and Reverse Proxy",
+      "grounded": true,
+      "reference_nodes": [
+        "Gateway Layer::Nginx Gateway"
+      ]
+    },
+    {
+      "predicted_node": "Global::Annotation Core Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Authentication and Role Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Distributed Cache Layer",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::Redis Cache"
+      ]
+    },
+    {
+      "predicted_node": "Global::Document Conversion Worker",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Document Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service",
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Information Mining and Few-Shot Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Message and Event Broker",
+      "grounded": true,
+      "reference_nodes": [
+        "Infrastructure Layer::RabbitMQ Message Queue"
+      ]
+    },
+    {
+      "predicted_node": "Global::Object Storage Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::MinIO Object Storage"
+      ]
+    },
+    {
+      "predicted_node": "Global::Project and Task Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Relational Database",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::MySQL Structured\\nDatabase"
+      ]
+    },
+    {
+      "predicted_node": "Global::Single Page Web Application",
+      "grounded": true,
+      "reference_nodes": [
+        "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+        "Application Layer-Ant\\nDesign / Vue.js::Text Annotation"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+        "Application Layer-Ant\\nDesign / Vue.js::Text Annotation"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Single Page Web Application"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Annotation Core Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Authentication and Role Management Service",
+        "Global::Document Management Service",
+        "Global::Project and Task Management Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Document Conversion Worker",
+        "Global::Information Mining and Few-Shot Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Object Storage Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::MinIO Object Storage"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Relational Database"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::MySQL Structured\\nDatabase"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Distributed Cache Layer"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::Redis Cache"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::API Gateway and Reverse Proxy"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Gateway Layer::Nginx Gateway"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Message and Event Broker"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Infrastructure Layer::RabbitMQ Message Queue"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Annotation Models::Entity Model - ChatGPT/\\nLLM",
+    "Annotation Models::Paragraph Model - Google\\nBERT",
+    "Application Layer-Ant\\nDesign / Vue.js::Preset Sharing",
+    "Infrastructure Layer::Docker Containerization",
+    "Infrastructure Layer::Tencent Cloud Server"
+  ],
+  "unmatched_predicted_nodes": [],
+  "_provenance": {
+    "fingerprint": "c89e818843fb6cb882733cfb31ce85a4ecccbae7647b726968b3c8a12c87e2bb",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

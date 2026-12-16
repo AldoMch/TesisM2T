@@ -1,0 +1,110 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Identidad y cuentas" as CMP04
+component "Proyectos y colaboración" as CMP05
+component "Control de versiones" as CMP06
+component "Importación y reconocimiento" as CMP07
+component "Generación de LaTeX" as CMP08
+component "Edición y salida de documentos" as CMP09
+component "Renderizado de LaTeX" as CMP10
+}
+package "data" as CAPA_2 {
+component "Persistencia" as CMP11
+}
+package "interface" as CAPA_3 {
+component "API HTTP/REST" as CMP02
+component "Canal web en tiempo real" as CMP03
+}
+package "presentation" as CAPA_4 {
+component "Interfaz web" as CMP01
+}
+CMP01 --> CMP02 : solicitudes HTTP/REST de los flujos web
+CMP01 --> CMP03 : intercambio de solicitudes y actualizaciones de vista previa por WebSocket
+CMP02 --> CMP04 : operaciones de cuenta y verificación de identidad
+CMP02 --> CMP05 : operaciones de proyectos, grupos y recursos compartidos
+CMP02 --> CMP06 : operaciones de historial, archivos versionados y comentarios
+CMP02 --> CMP07 : solicitud de importación y reconocimiento de entradas
+CMP02 --> CMP09 : operaciones de edición, vista previa y exportación
+CMP03 --> CMP04 : verificación de identidad de clientes WebSocket
+CMP03 --> CMP09 : solicitud de vista previa actualizada
+CMP04 --> CMP11 : persistencia y consulta de datos de cuenta
+CMP05 --> CMP11 : persistencia y consulta de proyectos, grupos y membresías
+CMP06 --> CMP05 : verificación de permisos para versiones y comentarios del proyecto
+CMP06 --> CMP11 : persistencia y consulta del árbol de versiones, rutas de archivos y comentarios
+CMP07 --> CMP08 : conversión de fórmulas y tablas reconocidas a LaTeX normalizado
+CMP07 --> CMP11 : persistencia de rutas de entrada y contenido analizado
+CMP09 --> CMP05 : verificación de permisos sobre el contenido compartido
+CMP09 --> CMP10 : renderizado de vista previa y artefactos de exportación
+CMP09 --> CMP11 : persistencia y consulta del contenido del espacio de trabajo y sus tiempos de edición
+note right of CMP01
+Responsabilidad declarada: Ofrecer en navegadores modernos los flujos de cuentas, proyectos, colaboración, importación, edición, vista previa, exportación e historial. Mostrar contenido de usuario con codificación segura y actualizar la vista previa en tiempo real.
+Traza declarada: easylatex-R001; fuentes del requisito: FR-001, FR-002, FR-003, FR-004, FR-011, NFR-006
+Traza declarada: easylatex-R002; fuentes del requisito: C-004, FR-005, FR-006, FR-007
+Traza declarada: easylatex-R003; fuentes del requisito: FR-008, FR-009, NFR-009
+Traza declarada: easylatex-R004; fuentes del requisito: DR-003, FR-010
+Traza declarada: easylatex-R005; fuentes del requisito: DR-005, FR-012, FR-013, FR-014, NFR-007
+Traza declarada: easylatex-R007; fuentes del requisito: C-001, NFR-005
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+note right of CMP02
+Responsabilidad declarada: Exponer operaciones de usuarios, proyectos, archivos, colaboración, vista previa, versiones y comentarios. Validar las entradas web, aplicar protección contra CSRF donde corresponda, verificar la identidad en operaciones protegidas y delegar cada operación al servicio correspondiente.
+Traza declarada: easylatex-R002; fuentes del requisito: C-004, FR-005, FR-006, FR-007
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+note right of CMP03
+Responsabilidad declarada: Aceptar conexiones WebSocket de clientes autenticados y autorizados, validar las solicitudes de vista previa y devolver las actualizaciones de renderizado al navegador.
+Traza declarada: easylatex-R005; fuentes del requisito: DR-005, FR-012, FR-013, FR-014, NFR-007
+Traza declarada: easylatex-R007; fuentes del requisito: C-001, NFR-005
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+note right of CMP04
+Responsabilidad declarada: Gestionar el registro, la autenticación, la recuperación de contraseñas y la información de cuenta. Validar credenciales, informar de intentos de inicio de sesión inválidos, proteger las contraseñas mediante hashes y exponer una interfaz interna de verificación de identidad.
+Traza declarada: easylatex-R002; fuentes del requisito: C-004, FR-005, FR-006, FR-007
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+note right of CMP05
+Responsabilidad declarada: Gestionar la creación y exploración de proyectos y grupos, la incorporación de usuarios, los miembros y los recursos compartidos. Verificar los permisos de propietarios y colaboradores mediante la interfaz interna de colaboración.
+Traza declarada: easylatex-R003; fuentes del requisito: FR-008, FR-009, NFR-009
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+end note
+note right of CMP06
+Responsabilidad declarada: Exponer la interfaz interna de control de versiones y gestionar el árbol de versiones de cada proyecto, la consulta del historial, la creación de versiones hijas, la edición de archivos, la restauración, la descarga y los comentarios.
+Traza declarada: easylatex-R003; fuentes del requisito: FR-008, FR-009, NFR-009
+Traza declarada: easylatex-R004; fuentes del requisito: DR-003, FR-010
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+end note
+note right of CMP07
+Responsabilidad declarada: Ingerir entradas manuscritas, imágenes, hojas de cálculo y archivos PDF. Analizar automáticamente los formatos admitidos, exponer la interfaz interna de reconocimiento de fórmulas y tablas y solicitar su conversión a LaTeX.
+Traza declarada: easylatex-R001; fuentes del requisito: FR-001, FR-002, FR-003, FR-004, FR-011, NFR-006
+Traza declarada: easylatex-R006; fuentes del requisito: FR-015
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+end note
+note right of CMP08
+Responsabilidad declarada: Exponer la interfaz interna de generación y convertir las fórmulas y tablas reconocidas en código LaTeX normalizado y compatible con los flujos habituales de LaTeX.
+Traza declarada: easylatex-R001; fuentes del requisito: FR-001, FR-002, FR-003, FR-004, FR-011, NFR-006
+Traza declarada: easylatex-R005; fuentes del requisito: DR-005, FR-012, FR-013, FR-014, NFR-007
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+end note
+note right of CMP09
+Responsabilidad declarada: Aplicar cambios al código LaTeX en el espacio de trabajo, coordinar la vista previa en tiempo real y gestionar la exportación como código fuente LaTeX, PDF, PNG o JPEG.
+Traza declarada: easylatex-R003; fuentes del requisito: FR-008, FR-009, NFR-009
+Traza declarada: easylatex-R005; fuentes del requisito: DR-005, FR-012, FR-013, FR-014, NFR-007
+Traza declarada: easylatex-R006; fuentes del requisito: FR-015
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+end note
+note right of CMP10
+Responsabilidad declarada: Exponer la interfaz interna de renderizado y transformar el código LaTeX en una representación para la vista previa o en artefactos PDF, PNG y JPEG. Generar representaciones seguras para su presentación en el navegador.
+Traza declarada: easylatex-R005; fuentes del requisito: DR-005, FR-012, FR-013, FR-014, NFR-007
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+note right of CMP11
+Responsabilidad declarada: Exponer la interfaz interna de almacenamiento y persistir y recuperar usuarios, grupos, proyectos, versiones, rutas de archivos, contenido analizado, espacios de trabajo, tiempos de edición y comentarios conforme a las restricciones del esquema. Usar consultas parametrizadas y proteger mediante cifrado los datos sensibles que lo requieran.
+Traza declarada: easylatex-R006; fuentes del requisito: FR-015
+Traza declarada: easylatex-R008; fuentes del requisito: C-011
+Traza declarada: easylatex-R009; fuentes del requisito: C-012, NFR-008, NFR-010
+end note
+@enduml

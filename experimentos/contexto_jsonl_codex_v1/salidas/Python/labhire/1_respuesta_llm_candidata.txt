@@ -1,0 +1,127 @@
+{
+  "requirements": [
+    {
+      "id": "labhire-R001",
+      "description": "The system shall provide personalized research internship project discovery, including recommendation, project detail viewing, rule-based search, and project favorites."
+    },
+    {
+      "id": "labhire-R002",
+      "description": "The system shall support the lifecycle of publishing, managing, applying to, and mutually evaluating research internship projects, including mentor-side applicant chat."
+    },
+    {
+      "id": "labhire-R003",
+      "description": "The system shall support user registration and login with university-email verification, enterprise certification with enterprise-email verification, and administrator login without an administrator self-registration entry; enterprise certification shall gate internship referral post publication permission."
+    },
+    {
+      "id": "labhire-R004",
+      "description": "The system shall support user personal information completion, student resume upload and permission-controlled viewing, mentor search and favorites, and authorized information display during two-way selection."
+    },
+    {
+      "id": "labhire-R005",
+      "description": "The system shall support community post display, publication, modification, deletion, comments, favorites, and popularity sorting, and shall distinguish ordinary posts from internship referral posts so that only enterprise-certified students can publish referral posts."
+    },
+    {
+      "id": "labhire-R006",
+      "description": "The system shall generate reminders for project and user-interaction events through in-site notifications, email push, or equivalent mechanisms, and maintain mentor-applicant chat and notification records."
+    },
+    {
+      "id": "labhire-R007",
+      "description": "The system shall support administrator review workflows for identity and enterprise certification, including automatic field validation, manual approval or rejection, state tracking, feedback, resubmission, and deletion of violating posts and comments."
+    },
+    {
+      "id": "labhire-R008",
+      "description": "The system shall enforce access permissions, encrypt login, registration, and chat data, restrict abnormal login and operation behavior, and provide risk-control logs and behavior audits."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Descubrimiento de Proyectos",
+      "layer": "business",
+      "responsibility": "Ofrecer recomendaciones personalizadas, búsqueda basada en reglas, consulta de detalles y gestión de proyectos favoritos a partir del catálogo de proyectos publicados.",
+      "tracesTo": ["labhire-R001"]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Gestión de Proyectos y Postulaciones",
+      "layer": "business",
+      "responsibility": "Gestionar la publicación y el mantenimiento del catálogo de proyectos, las postulaciones y las evaluaciones mutuas. Proporcionar el contexto de la postulación para la selección bilateral y el acceso del mentor al chat, y comunicar eventos de proyectos y postulaciones para generar recordatorios.",
+      "tracesTo": ["labhire-R001", "labhire-R002", "labhire-R004", "labhire-R006"]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Identidad y Autenticación",
+      "layer": "security",
+      "responsibility": "Gestionar el registro y el inicio de sesión de usuarios con verificación del correo universitario, autenticar cuentas administrativas previamente habilitadas y cifrar los datos de registro e inicio de sesión. Aplicar las restricciones de riesgo al inicio de sesión y proporcionar la identidad y el rol autenticados.",
+      "tracesTo": ["labhire-R003", "labhire-R008"]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Verificación y Certificación",
+      "layer": "business",
+      "responsibility": "Verificar el correo empresarial y gestionar las solicitudes de revisión de identidad y certificación empresarial, con validación automática de campos, aprobación o rechazo manual por administradores autorizados, seguimiento del estado, retroalimentación y reenvío de solicitudes. Proporcionar el estado de certificación empresarial para las decisiones de acceso.",
+      "tracesTo": ["labhire-R003", "labhire-R007"]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Perfiles y Currículos",
+      "layer": "business",
+      "responsibility": "Gestionar la cumplimentación de datos personales, la carga de currículos de estudiantes, la búsqueda de mentores y los mentores favoritos. Aplicar permisos a la consulta de currículos y mostrar solo la información autorizada según la postulación en la selección bilateral.",
+      "tracesTo": ["labhire-R004", "labhire-R008"]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Comunidad y Moderación",
+      "layer": "business",
+      "responsibility": "Mostrar, publicar, modificar y eliminar publicaciones, y gestionar comentarios, favoritos y ordenación por popularidad. Distinguir publicaciones ordinarias de publicaciones de referidos a prácticas y exigir autorización de estudiante con certificación empresarial para publicar estas últimas. Permitir a administradores autorizados eliminar publicaciones y comentarios infractores.",
+      "tracesTo": ["labhire-R003", "labhire-R005", "labhire-R007", "labhire-R008"]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Chat de Mentores y Postulantes",
+      "layer": "business",
+      "responsibility": "Gestionar el chat entre mentores y postulantes vinculados por una postulación y conservar el historial cifrado con acceso limitado a los participantes autorizados. Comunicar eventos de mensajería para generar recordatorios.",
+      "tracesTo": ["labhire-R002", "labhire-R006", "labhire-R008"]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Notificaciones",
+      "layer": "business",
+      "responsibility": "Generar recordatorios ante eventos de proyectos e interacciones de usuarios, entregarlos mediante notificaciones internas o correo electrónico y conservar los registros de notificaciones.",
+      "tracesTo": ["labhire-R006"]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Control de Acceso",
+      "layer": "security",
+      "responsibility": "Evaluar permisos según la identidad y el rol autenticados, el recurso solicitado y el contexto de la operación. Exigir el rol administrativo para revisión y moderación, y el rol de estudiante y una certificación empresarial aprobada para publicar referidos a prácticas.",
+      "tracesTo": ["labhire-R003", "labhire-R004", "labhire-R005", "labhire-R007", "labhire-R008"]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Control de Riesgos y Auditoría",
+      "layer": "security",
+      "responsibility": "Detectar comportamientos anómalos en intentos de inicio de sesión y operaciones, determinar las restricciones aplicables y conservar registros de control de riesgos y de actividad para auditoría.",
+      "tracesTo": ["labhire-R008"]
+    }
+  ],
+  "connectors": [
+    {"source": "CMP_01", "target": "CMP_02", "type": "consulta de proyectos publicados"},
+    {"source": "CMP_01", "target": "CMP_09", "type": "autorización de operaciones sobre favoritos"},
+    {"source": "CMP_02", "target": "CMP_09", "type": "autorización de operaciones sobre proyectos y postulaciones"},
+    {"source": "CMP_02", "target": "CMP_07", "type": "apertura del chat con el contexto de la postulación"},
+    {"source": "CMP_02", "target": "CMP_08", "type": "notificación de eventos de proyectos y postulaciones"},
+    {"source": "CMP_03", "target": "CMP_10", "type": "evaluación y registro de intentos de inicio de sesión"},
+    {"source": "CMP_04", "target": "CMP_09", "type": "autorización de solicitudes y revisiones administrativas"},
+    {"source": "CMP_05", "target": "CMP_02", "type": "consulta del vínculo de postulación para la selección bilateral"},
+    {"source": "CMP_05", "target": "CMP_09", "type": "autorización de acceso a perfiles y currículos"},
+    {"source": "CMP_06", "target": "CMP_09", "type": "autorización de operaciones comunitarias, publicación de referidos y moderación"},
+    {"source": "CMP_06", "target": "CMP_08", "type": "notificación de eventos de interacción comunitaria"},
+    {"source": "CMP_07", "target": "CMP_09", "type": "autorización de acceso al chat y su historial"},
+    {"source": "CMP_07", "target": "CMP_08", "type": "notificación de eventos de mensajería"},
+    {"source": "CMP_08", "target": "CMP_09", "type": "autorización de acceso a notificaciones internas"},
+    {"source": "CMP_09", "target": "CMP_03", "type": "consulta de identidad y rol autenticados"},
+    {"source": "CMP_09", "target": "CMP_04", "type": "consulta del estado de certificación empresarial"},
+    {"source": "CMP_09", "target": "CMP_10", "type": "evaluación de restricciones y registro de operaciones para auditoría"}
+  ]
+}

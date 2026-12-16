@@ -1,0 +1,201 @@
+@startuml
+title Campus Helper — Vista inicial de componentes
+
+package "Presentación" {
+  component "Miniprograma WeChat" as Cliente
+  note left of Cliente
+    Ofrece navegación, ayuda, accesos visibles a las funciones
+    y un estilo visual uniforme.
+    Campus_Helper-R014
+    checked_srs.md, líneas 130, 131, 132, 133
+    NFR-009, NFR-010, NFR-011, NFR-012
+
+    Ejecuta el cliente en Android 5.0 o posterior
+    con WeChat 8.0 o posterior.
+    Campus_Helper-R015
+    checked_srs.md, líneas 49, 51, 58, 83, 160, 161, 162
+    AD-001, C-001, C-002, C-003
+  end note
+}
+
+package "Acceso y seguridad" {
+  component "Entrada del servidor" as Entrada
+  note left of Entrada
+    Valida parámetros en el servidor, distingue actividad
+    humana y automatizada e identifica conducta maliciosa.
+    Campus_Helper-R009
+    checked_srs.md, líneas 122, 123
+    NFR-001, NFR-002
+
+    Encauza solicitudes por interfaces de módulo, con límites
+    desacoplados y puntos de extensión.
+    Campus_Helper-R013
+    checked_srs.md, líneas 135, 137
+    NFR-014, NFR-016
+
+    Aplica la validación de entrada y los límites entre módulos
+    para que un fallo permita seguir usando los módulos sanos.
+    Campus_Helper-R012-A, NFR-013, NFR-020
+  end note
+
+  component "Identidad y permisos" as Identidad
+  note right of Identidad
+    Autentica y distingue invitados, usuarios registrados
+    y administradores. Reconoce la participación de usuarios
+    registrados como clientes o vendedores.
+    Campus_Helper-R008
+    checked_srs.md, líneas 39, 40, 41, 42, 43, 61, 124, 147
+    AD-004, DR-001, NFR-003
+  end note
+}
+
+package "Aplicación" {
+  component "Descubrimiento de productos" as Catalogo
+  note bottom of Catalogo
+    Permite a invitados y usuarios registrados explorar por
+    popularidad o categoría y consultar detalles de productos.
+    Campus_Helper-R001
+    checked_srs.md, líneas 28, 59, 60, 70, 71, 72, 99, 100, 148, 149
+    AD-002, AD-003, DR-002, DR-003, FR-001, FR-002
+  end note
+
+  component "Pedidos del usuario" as Pedidos
+  note bottom of Pedidos
+    Valida y registra la creación de pedidos y sus cambios
+    de estado. Permite editar observaciones antes de la entrega
+    o finalización, confirmar pedidos recibidos aún incompletos
+    y cancelar antes de la entrega.
+    Campus_Helper-R002
+    checked_srs.md, líneas 29, 73, 84, 101, 102, 103, 104, 150
+    DR-004, FR-003, FR-004, FR-005, FR-006
+  end note
+
+  component "Centro personal" as Centro
+  note bottom of Centro
+    Muestra los productos favoritos y el historial de pedidos
+    del usuario autenticado.
+    Campus_Helper-R003
+    checked_srs.md, líneas 30, 74, 105, 106, 151
+    DR-005, FR-007, FR-008
+  end note
+
+  component "Administración de productos" as AdminProductos
+  note bottom of AdminProductos
+    Permite al administrador consultar el estado general y los
+    detalles de productos, así como buscarlos, modificarlos y eliminarlos.
+    Campus_Helper-R004
+    checked_srs.md, líneas 31, 61, 75, 107, 108, 109, 110, 148, 149
+    AD-004, DR-002, DR-003, FR-009, FR-010, FR-011, FR-012
+  end note
+
+  component "Administración de pedidos" as AdminPedidos
+  note bottom of AdminPedidos
+    Permite al administrador listar pedidos, consultar sus
+    detalles y modificarlos.
+    Campus_Helper-R005
+    checked_srs.md, líneas 32, 61, 76, 111, 112, 113, 150
+    AD-004, DR-004, FR-013, FR-014, FR-015
+  end note
+
+  component "Administración de usuarios" as AdminUsuarios
+  note bottom of AdminUsuarios
+    Permite al administrador listar usuarios, consultar sus
+    detalles y modificarlos.
+    Campus_Helper-R006
+    checked_srs.md, líneas 33, 61, 77, 114, 115, 116, 147
+    AD-004, DR-001, FR-016, FR-017, FR-018
+  end note
+}
+
+package "Datos" {
+  component "Acceso a datos" as Datos
+  note left of Datos
+    Bloquea el acceso no autorizado, protege la información
+    personal y revisa los datos antes de guardarlos o al guardarlos.
+    Campus_Helper-R010
+    checked_srs.md, líneas 125, 154
+    DR-008, NFR-004
+
+    Ejecuta consultas parametrizadas como protección contra
+    la inyección SQL.
+    Campus_Helper-R009, NFR-002
+  end note
+
+  database "Base de datos" as BD
+  note right of BD
+    Conserva los registros de usuarios, productos, favoritos,
+    pedidos y sus estados, y operaciones administrativas.
+    Campus_Helper-R001, R002, R003, R004, R005, R006, R007, R008
+  end note
+}
+
+package "Operación" {
+  component "Auditoría administrativa" as Auditoria
+  note left of Auditoria
+    Registra las operaciones administrativas del servidor
+    y permite buscar los registros por múltiples condiciones.
+    Campus_Helper-R007
+    checked_srs.md, líneas 85, 152
+    DR-006
+  end note
+
+  component "Observabilidad" as Observabilidad
+  note right of Observabilidad
+    Recopila métricas y registros para localizar fallos.
+    Cubre recursos del servidor, tiempos de respuesta,
+    tasas de solicitudes, códigos de error, actividad de base
+    de datos, middleware y almacenamiento.
+    Campus_Helper-R012-B
+    checked_srs.md, líneas 140, 153
+    DR-007, NFR-019
+
+    Mide el cumplimiento de los límites de 1,5 s en periodos
+    normales y 4 s en picos, en al menos el 95 % de los casos.
+    Verifica el límite de 3 s para búsquedas por número o
+    nombre específico fuera de los periodos pico.
+    Campus_Helper-R011
+    checked_srs.md, líneas 127, 128
+    NFR-006, NFR-007
+  end note
+
+  component "Recuperación de servicios" as Recuperacion
+  note right of Recuperacion
+    Usa diagnósticos para gestionar reinicios, reversiones
+    y actualizaciones de emergencia por servicio.
+    Campus_Helper-R012-A
+    checked_srs.md, líneas 134, 141
+    NFR-013, NFR-020
+  end note
+}
+
+Cliente --> Entrada : envía solicitudes
+Entrada --> Identidad : autentica y comprueba permisos
+Entrada --> Catalogo : invitados y usuarios registrados
+Entrada --> Pedidos : usuarios autenticados
+Entrada --> Centro : usuarios autenticados
+Entrada --> AdminProductos : administradores
+Entrada --> AdminPedidos : administradores
+Entrada --> AdminUsuarios : administradores
+Entrada --> Auditoria : consulta administrativa de registros
+
+Identidad --> Datos : consulta usuarios y roles
+Catalogo --> Datos : consulta productos
+Pedidos --> Datos : registra pedidos y cambios de estado
+Centro --> Datos : consulta favoritos e historial propios
+AdminProductos --> Datos : consulta y gestiona productos
+AdminPedidos --> Datos : consulta y modifica pedidos
+AdminUsuarios --> Datos : consulta y modifica usuarios
+AdminProductos --> Auditoria : registra operaciones
+AdminPedidos --> Auditoria : registra operaciones
+AdminUsuarios --> Auditoria : registra operaciones
+Auditoria --> Datos : guarda y busca registros
+Datos --> BD : lee y escribe datos revisados
+
+Entrada ..> Observabilidad : emite métricas y registros de solicitudes
+Datos ..> Observabilidad : emite métricas y registros de acceso a datos
+Observabilidad ..> BD : recopila actividad de la base de datos
+Recuperacion --> Observabilidad : consulta diagnósticos
+Recuperacion ..> Entrada : gestiona la recuperación del servicio de entrada
+Recuperacion ..> Pedidos : gestiona la recuperación del módulo de pedidos
+
+@enduml

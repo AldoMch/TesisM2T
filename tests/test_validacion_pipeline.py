@@ -10,10 +10,10 @@ from fase3_validacion import process_project, validate_candidate
 from fase5_reporte_validacion import (
     STATUS_REJECTED_PHASE3,
     ProjectPaths,
-    analyze_reference_puml,
-    build_project_report,
-    check_generated_puml,
-    extract_model_metrics,
+    analizar_plantuml_referencia,
+    preparar_reporte_proyecto,
+    comprobar_plantuml_generado,
+    extraer_metricas_modelo,
 )
 
 
@@ -35,7 +35,7 @@ class IntegrityTests(unittest.TestCase):
     def test_valid_model_and_full_declared_coverage(self):
         model = valid_model()
         self.assertEqual(validate_candidate(model), [])
-        self.assertEqual(extract_model_metrics(model).coverage_percent, 100.0)
+        self.assertEqual(extraer_metricas_modelo(model).porcentaje_cobertura, 100.0)
 
     def test_duplicate_requirement_and_component_are_both_reported(self):
         model = valid_model()
@@ -51,7 +51,7 @@ class IntegrityTests(unittest.TestCase):
         errors = validate_candidate(model)
         self.assertTrue(any("inexistente 'R404'" in error for error in errors))
         self.assertTrue(any("'R2' no está cubierto" in error for error in errors))
-        self.assertEqual(extract_model_metrics(model).coverage_percent, 50.0)
+        self.assertEqual(extraer_metricas_modelo(model).porcentaje_cobertura, 50.0)
 
     def test_malformed_endpoints_do_not_crash_batch(self):
         model = valid_model()
@@ -80,8 +80,8 @@ class IntegrityTests(unittest.TestCase):
 class PumlReportTests(unittest.TestCase):
     def test_puml_counts_and_escaped_name(self):
         text = VALID_PUML.replace('"Servicio"', '"Servicio \\"Central\\""')
-        result = check_generated_puml(text)
-        self.assertTrue(result.is_valid, result.errors)
+        result = comprobar_plantuml_generado(text)
+        self.assertTrue(result.es_valido, result.errors)
         self.assertEqual((result.component_count, result.connector_count), (2, 1))
 
     def test_invalid_puml_is_rejected(self):
@@ -93,7 +93,7 @@ class PumlReportTests(unittest.TestCase):
         ]
         for text in mutations:
             with self.subTest(text=text):
-                self.assertFalse(check_generated_puml(text).is_valid)
+                self.assertFalse(comprobar_plantuml_generado(text).es_valido)
 
     def test_reference_counts_include_containers_and_distinguish_arrows(self):
         text = '''@startuml
@@ -113,9 +113,9 @@ end note
 ' component "Comentario"
 @enduml
 '''
-        result = analyze_reference_puml(text)
-        self.assertEqual(result.total_elements, 4)
-        self.assertEqual(result.total_relations, 4)
+        result = analizar_plantuml_referencia(text)
+        self.assertEqual(result.total_elementos, 4)
+        self.assertEqual(result.total_relaciones, 4)
         self.assertEqual(list(result.relation_counts.values()), [1, 1, 1, 1])
 
     def test_rejected_project_keeps_historical_puml_out_of_model_metrics(self):
@@ -131,10 +131,10 @@ end note
             (output / "reporte_de_errores_fase3.json").write_text(
                 '{"detalles":["ID duplicado"]}', encoding="utf-8"
             )
-            report = build_project_report(ProjectPaths("JAVA", "Prueba", dataset, output))
+            report = preparar_reporte_proyecto(ProjectPaths("JAVA", "Prueba", dataset, output))
             self.assertEqual(report.status, STATUS_REJECTED_PHASE3)
             self.assertIsNone(report.model)
-            self.assertTrue(report.puml.is_valid)
+            self.assertTrue(report.puml.es_valido)
 
 
 if __name__ == "__main__":

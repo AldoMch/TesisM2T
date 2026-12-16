@@ -1,0 +1,345 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Annotation Models::Entity Model - ChatGPT/\\nLLM",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Integración externa::Interfaces de modelos de terceros"
+      ]
+    },
+    {
+      "gt_node": "Annotation Models::Paragraph Model - Google\\nBERT",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Preset Sharing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer-Ant\\nDesign / Vue.js::Text Annotation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Annotation Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+        "Servicios de aplicación::Anotación::Documentos de proyecto",
+        "Servicios de aplicación::Anotación::Etiquetas de anotación",
+        "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+        "Servicios de aplicación::Anotación::Tareas de anotación"
+      ]
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Management Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Servicios de aplicación::Anotación::Documentos de proyecto",
+        "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+        "Servicios de aplicación::Anotación::Tareas de anotación",
+        "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones",
+        "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+      ]
+    },
+    {
+      "gt_node": "Business Service Layer-\\nSpring Boot::Mining Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+        "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos",
+        "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+        "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::MinIO Object Storage",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia y acceso a datos::Almacén de archivos"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::MySQL Structured\\nDatabase",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia y acceso a datos::Almacén de registros e índices"
+      ]
+    },
+    {
+      "gt_node": "Data Storage Layer::Redis Cache",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia y acceso a datos::Caché de datos"
+      ]
+    },
+    {
+      "gt_node": "Gateway Layer::Nginx Gateway",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure Layer::Docker Containerization",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure Layer::RabbitMQ Message Queue",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure Layer::Tencent Cloud Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Integración externa::Interfaces de modelos de terceros",
+      "grounded": true,
+      "reference_nodes": [
+        "Annotation Models::Entity Model - ChatGPT/\\nLLM"
+      ]
+    },
+    {
+      "predicted_node": "Persistencia y acceso a datos::Almacén de archivos",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::MinIO Object Storage"
+      ]
+    },
+    {
+      "predicted_node": "Persistencia y acceso a datos::Almacén de registros e índices",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::MySQL Structured\\nDatabase"
+      ]
+    },
+    {
+      "predicted_node": "Persistencia y acceso a datos::Caché de datos",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Storage Layer::Redis Cache"
+      ]
+    },
+    {
+      "predicted_node": "Presentación::Cliente web",
+      "grounded": true,
+      "reference_nodes": [
+        "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+        "Application Layer-Ant\\nDesign / Vue.js::Text Annotation"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Documentos de proyecto",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service",
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Etiquetas de anotación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Anotación::Tareas de anotación",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service",
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Integración externa::Interfaces de modelos de terceros"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Annotation Models::Entity Model - ChatGPT/\\nLLM"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining",
+        "Application Layer-Ant\\nDesign / Vue.js::Text Annotation"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Presentación::Cliente web"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+        "Servicios de aplicación::Anotación::Etiquetas de anotación",
+        "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+        "Servicios de aplicación::Anotación::Tareas de anotación"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Annotation Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Servicios de aplicación::Anotación::Documentos de proyecto",
+        "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+        "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones",
+        "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Management Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+        "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos",
+        "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+        "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Service Layer-\\nSpring Boot::Mining Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Persistencia y acceso a datos::Almacén de archivos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::MinIO Object Storage"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Persistencia y acceso a datos::Almacén de registros e índices"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::MySQL Structured\\nDatabase"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Persistencia y acceso a datos::Caché de datos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Storage Layer::Redis Cache"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Annotation Models::Paragraph Model - Google\\nBERT",
+    "Application Layer-Ant\\nDesign / Vue.js::Preset Sharing",
+    "Gateway Layer::Nginx Gateway",
+    "Infrastructure Layer::Docker Containerization",
+    "Infrastructure Layer::RabbitMQ Message Queue",
+    "Infrastructure Layer::Tencent Cloud Server"
+  ],
+  "unmatched_predicted_nodes": [],
+  "_provenance": {
+    "fingerprint": "a3483383c6d2a7210bb39b2829c89d140a18ab5fbd7d51d8719145c2af7142f6",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Frontend / Client Layer::Admin System",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Administrator Portal Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::Admin Login",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Administrator Portal Service",
+        "Global::Authentication & Identity Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::Audit / Review Works",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Administrator Portal Service",
+        "Global::Artwork Lifecycle & Moderation Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::View User List",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Administrator Portal Service",
+        "Global::User Profile & Social Graph Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Admin System::View Works List",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Administrator Portal Service",
+        "Global::Artwork Catalog & Search Service"
+      ]
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Add Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Collection Category",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Edit Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Collection System::Query Collection",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Comment on Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Delete Comment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Delete Reply",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Comment System::Reply to Comment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Query Upload Progress",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Query Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::Upload Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Display System::View Works",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Audit Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Comment Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Private Message - TBD",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Notification System::Reply Notification",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Close Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Hot Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::Recommendation System::Personalized Recommendations",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::Browse History",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::Follow Others",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::User Login",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Frontend / Client Layer::User System::View Home Page",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Frontend / Client Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Infrastructure",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Service / Backend Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Artwork Catalog & Search Service",
+        "Global::Artwork Lifecycle & Moderation Service",
+        "Global::Authentication & Identity Service",
+        "Global::Comments & Discussion Service",
+        "Global::Favorites & Collections Service",
+        "Global::Notification Management Service",
+        "Global::Recommendation Engine Service",
+        "Global::Security & API Gateway",
+        "Global::User Profile & Social Graph Service"
+      ]
+    },
+    {
+      "gt_node": "Infrastructure::Docker Deployment",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Backend Framework: Django",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Artwork Catalog & Search Service",
+        "Global::Artwork Lifecycle & Moderation Service",
+        "Global::Authentication & Identity Service",
+        "Global::Comments & Discussion Service",
+        "Global::Favorites & Collections Service",
+        "Global::Notification Management Service",
+        "Global::User Profile & Social Graph Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Account Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Authentication & Identity Service",
+        "Global::User Profile & Social Graph Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Audit Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Artwork Lifecycle & Moderation Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Authentication Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Authentication & Identity Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Notification Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Notification Management Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Resource Service",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Business Services::Works Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Artwork Catalog & Search Service",
+        "Global::Artwork Lifecycle & Moderation Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Recommendation Engine Service"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::Content Heat / Popularity Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::Social Relation Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Recommendation Algorithms::User Collection / History Based",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::SQLite Database",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::Administrator Portal Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Admin System",
+        "Frontend / Client Layer::Admin System::Admin Login",
+        "Frontend / Client Layer::Admin System::Audit / Review Works",
+        "Frontend / Client Layer::Admin System::View User List",
+        "Frontend / Client Layer::Admin System::View Works List"
+      ]
+    },
+    {
+      "predicted_node": "Global::Artwork Catalog & Search Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Display System::Query Works",
+        "Frontend / Client Layer::Display System::View Works",
+        "Service / Backend Layer::Business Services::Works Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Artwork Lifecycle & Moderation Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Admin System::Audit / Review Works",
+        "Frontend / Client Layer::Display System::Query Upload Progress",
+        "Frontend / Client Layer::Display System::Upload Works",
+        "Service / Backend Layer::Business Services::Audit Service",
+        "Service / Backend Layer::Business Services::Works Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Authentication & Identity Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Admin System::Admin Login",
+        "Frontend / Client Layer::User System::User Login",
+        "Service / Backend Layer::Business Services::Account Service",
+        "Service / Backend Layer::Business Services::Authentication Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Comments & Discussion Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Comment System",
+        "Frontend / Client Layer::Comment System::Comment on Works",
+        "Frontend / Client Layer::Comment System::Delete Comment",
+        "Frontend / Client Layer::Comment System::Delete Reply",
+        "Frontend / Client Layer::Comment System::Reply to Comment"
+      ]
+    },
+    {
+      "predicted_node": "Global::Favorites & Collections Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Collection System",
+        "Frontend / Client Layer::Collection System::Add Collection",
+        "Frontend / Client Layer::Collection System::Collection Category",
+        "Frontend / Client Layer::Collection System::Edit Collection",
+        "Frontend / Client Layer::Collection System::Query Collection"
+      ]
+    },
+    {
+      "predicted_node": "Global::Notification Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Notification System",
+        "Frontend / Client Layer::Notification System::Audit Notification",
+        "Frontend / Client Layer::Notification System::Comment Notification",
+        "Frontend / Client Layer::Notification System::Reply Notification",
+        "Service / Backend Layer::Business Services::Notification Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Recommendation Engine Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::Recommendation System",
+        "Service / Backend Layer::Recommendation Algorithms"
+      ]
+    },
+    {
+      "predicted_node": "Global::Security & API Gateway",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::User Profile & Social Graph Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend / Client Layer::User System",
+        "Frontend / Client Layer::User System::Follow Others",
+        "Frontend / Client Layer::User System::View Home Page",
+        "Service / Backend Layer::Business Services::Account Service"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "Frontend / Client Layer::Admin System",
+        "Frontend / Client Layer::Admin System::Admin Login",
+        "Frontend / Client Layer::Admin System::Audit / Review Works",
+        "Frontend / Client Layer::Admin System::View User List",
+        "Frontend / Client Layer::Admin System::View Works List"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Administrator Portal Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Artwork Catalog & Search Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Works Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Artwork Lifecycle & Moderation Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Audit Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Authentication & Identity Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Authentication Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend / Client Layer::Comment System",
+        "Frontend / Client Layer::Comment System::Comment on Works",
+        "Frontend / Client Layer::Comment System::Delete Comment",
+        "Frontend / Client Layer::Comment System::Delete Reply",
+        "Frontend / Client Layer::Comment System::Reply to Comment"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "Global::Comments & Discussion Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend / Client Layer::Collection System",
+        "Frontend / Client Layer::Collection System::Add Collection",
+        "Frontend / Client Layer::Collection System::Collection Category",
+        "Frontend / Client Layer::Collection System::Edit Collection",
+        "Frontend / Client Layer::Collection System::Query Collection"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "Global::Favorites & Collections Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Notification Management Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Notification Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Recommendation Engine Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Recommendation Algorithms"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::User Profile & Social Graph Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Business Services::Account Service"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Frontend / Client Layer::Display System",
+    "Frontend / Client Layer::Display System::Query Upload Progress",
+    "Frontend / Client Layer::Display System::Query Works",
+    "Frontend / Client Layer::Display System::Upload Works",
+    "Frontend / Client Layer::Display System::View Works",
+    "Frontend / Client Layer::Notification System",
+    "Frontend / Client Layer::Notification System::Audit Notification",
+    "Frontend / Client Layer::Notification System::Comment Notification",
+    "Frontend / Client Layer::Notification System::Private Message - TBD",
+    "Frontend / Client Layer::Notification System::Reply Notification",
+    "Frontend / Client Layer::Recommendation System",
+    "Frontend / Client Layer::Recommendation System::Close Recommendations",
+    "Frontend / Client Layer::Recommendation System::Hot Recommendations",
+    "Frontend / Client Layer::Recommendation System::Personalized Recommendations",
+    "Frontend / Client Layer::User System",
+    "Frontend / Client Layer::User System::Browse History",
+    "Frontend / Client Layer::User System::Follow Others",
+    "Frontend / Client Layer::User System::User Login",
+    "Frontend / Client Layer::User System::View Home Page",
+    "Global::Frontend / Client Layer",
+    "Global::Infrastructure",
+    "Global::Service / Backend Layer",
+    "Infrastructure::Docker Deployment",
+    "Service / Backend Layer::Backend Framework: Django",
+    "Service / Backend Layer::Business Services",
+    "Service / Backend Layer::Business Services::Resource Service",
+    "Service / Backend Layer::Recommendation Algorithms::Content Heat / Popularity Based",
+    "Service / Backend Layer::Recommendation Algorithms::Social Relation Based",
+    "Service / Backend Layer::Recommendation Algorithms::User Collection / History Based",
+    "Service / Backend Layer::SQLite Database"
+  ],
+  "unmatched_predicted_nodes": [
+    "Global::Security & API Gateway"
+  ],
+  "_provenance": {
+    "fingerprint": "7c2c8cf2e7d3051c811b86385253425331b44b3fcae8c48287ddd8e936c05777",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

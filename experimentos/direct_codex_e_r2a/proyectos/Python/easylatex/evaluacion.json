@@ -1,0 +1,51 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_4i5iaqay/candidate.puml"
+    ],
+    "returncode": 200,
+    "stdout": "",
+    "stderr": "Some diagram description contains errors\n",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "failed",
+    "cause": "undetermined",
+    "duration_seconds": 0.8538582459996178
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_4i5iaqay/candidate.puml"
+    ],
+    "returncode": 200,
+    "stdout": "",
+    "stderr": "Error line 20 in file: /tmp/tesis_m2t_4i5iaqay/candidate.puml\nSome diagram description contains errors\n",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "failed",
+    "cause": "syntax",
+    "duration_seconds": 1.2052985029995398
+  },
+  "l1": {
+    "status": "not_run",
+    "reason": "No solicitado"
+  },
+  "l2": {
+    "status": "not_run",
+    "reason": "No solicitado"
+  },
+  "estado": "fallo_tecnico"
+}

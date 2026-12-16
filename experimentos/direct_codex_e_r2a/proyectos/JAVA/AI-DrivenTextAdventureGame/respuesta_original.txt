@@ -1,0 +1,237 @@
+@startuml
+title Vista inicial de componentes del juego y la comunidad
+left to right direction
+skinparam componentStyle rectangle
+
+package "Presentación" {
+  component "Cliente de comunidad y juego" as Cliente
+  note right of Cliente
+    Presenta las funciones de comunidad y juego, adapta la
+    interfaz a dispositivos, versiones de SO y tamaños de
+    pantalla, y ofrece respuesta oportuna al usuario.
+    AI-DrivenTextAdventureGame-R012, AI-DrivenTextAdventureGame-R013
+  end note
+
+  component "Consola de administración" as Consola
+  note right of Consola
+    Ofrece acceso administrativo y vistas para gestionar
+    usuarios, publicaciones, comentarios, reportes y feedback.
+    AI-DrivenTextAdventureGame-R001, AI-DrivenTextAdventureGame-R003
+    AI-DrivenTextAdventureGame-R004-A, AI-DrivenTextAdventureGame-R004-B
+  end note
+}
+
+package "Servicios de aplicación" {
+  component "Identidad y acceso" as Identidad
+  note right of Identidad
+    Registra usuarios, gestiona sesiones y contraseñas,
+    distingue roles, verifica la identidad de los administradores
+    al iniciar sesión y autoriza operaciones privilegiadas.
+    AI-DrivenTextAdventureGame-R001, AI-DrivenTextAdventureGame-R003
+    AI-DrivenTextAdventureGame-R011
+  end note
+
+  component "Perfiles e historial" as Perfiles
+  note right of Perfiles
+    Gestiona páginas de usuario, avatares y nombres de usuario.
+    Registra el historial de navegación y permite que cada
+    usuario consulte el suyo.
+    AI-DrivenTextAdventureGame-R002-A, AI-DrivenTextAdventureGame-R002-B
+  end note
+
+  component "Publicaciones" as Publicaciones
+  note right of Publicaciones
+    Busca por tema, usuario y contenido. Gestiona publicación,
+    edición, eliminación, consulta del detalle y del estado de
+    revisión, y recomendaciones para la página de inicio.
+    AI-DrivenTextAdventureGame-R005
+  end note
+
+  component "Interacciones" as Interacciones
+  note right of Interacciones
+    Permite marcar, consultar y quitar favoritos, comentar,
+    responder y eliminar comentarios o respuestas propios.
+    AI-DrivenTextAdventureGame-R006
+  end note
+
+  component "Notificaciones" as Notificaciones
+  note right of Notificaciones
+    Genera avisos sin leer por comentarios, respuestas y
+    revisiones de publicaciones. Gestiona lectura, eliminación
+    y preferencias de notificación.
+    AI-DrivenTextAdventureGame-R007
+  end note
+
+  component "Administración de usuarios" as AdminUsuarios
+  note right of AdminUsuarios
+    Lista usuarios, suspende cuentas por infracciones
+    y restablece cuentas suspendidas.
+    AI-DrivenTextAdventureGame-R004-A, AI-DrivenTextAdventureGame-R011
+  end note
+
+  component "Moderación de contenido" as Moderacion
+  note right of Moderacion
+    Permite consultar y revisar publicaciones, gestionar
+    comentarios y respuestas, y atender reportes y feedback.
+    AI-DrivenTextAdventureGame-R004-B, AI-DrivenTextAdventureGame-R011
+  end note
+
+  component "Motor de aventura" as Motor
+  note right of Motor
+    Recibe el trasfondo del jugador y avanza la trama
+    mediante sus elecciones. Mantiene el estado de juego
+    y el contenido generado coherentes con el trasfondo.
+    AI-DrivenTextAdventureGame-R009
+  end note
+
+  component "Generación narrativa con IA" as Generacion
+  note right of Generacion
+    Genera texto narrativo a partir del trasfondo,
+    el estado de la partida y la elección del jugador.
+    AI-DrivenTextAdventureGame-R009
+  end note
+
+  component "Gestión de partidas guardadas" as Partidas
+  note right of Partidas
+    Crea, lista, elimina, recupera y comparte partidas guardadas.
+    Verifica su integridad y prioriza el guardado en la nube,
+    con respaldo temporal local cuando la nube no está disponible.
+    AI-DrivenTextAdventureGame-R008
+  end note
+}
+
+package "Persistencia" {
+  component "Almacén de datos de comunidad" as Datos
+  note right of Datos
+    Conserva datos de cuentas y sesiones, perfiles, historial,
+    publicaciones y su revisión, interacciones, reportes,
+    feedback, notificaciones y preferencias.
+    AI-DrivenTextAdventureGame-R001, AI-DrivenTextAdventureGame-R002-A
+    AI-DrivenTextAdventureGame-R002-B, AI-DrivenTextAdventureGame-R004-A
+    AI-DrivenTextAdventureGame-R004-B, AI-DrivenTextAdventureGame-R005
+    AI-DrivenTextAdventureGame-R006, AI-DrivenTextAdventureGame-R007
+  end note
+
+  component "Almacén de partidas en la nube" as Nube
+  note right of Nube
+    Persiste y recupera los guardados en la ubicación prioritaria.
+    AI-DrivenTextAdventureGame-R008
+  end note
+
+  component "Almacén temporal en el dispositivo" as Local
+  note right of Local
+    Conserva guardados temporales durante la indisponibilidad
+    del almacenamiento en la nube.
+    AI-DrivenTextAdventureGame-R008, AI-DrivenTextAdventureGame-R010
+  end note
+}
+
+package "Infraestructura y operación" {
+  component "Protección de datos" as Proteccion
+  note right of Proteccion
+    Proporciona cifrado de datos sensibles en tránsito y en reposo.
+    AI-DrivenTextAdventureGame-R011
+  end note
+
+  component "Auditoría y vigilancia de seguridad" as Auditoria
+  note right of Auditoria
+    Registra y monitorea operaciones sensibles y eventos del
+    sistema. Da soporte a la gestión periódica de vulnerabilidades.
+    AI-DrivenTextAdventureGame-R011
+  end note
+
+  component "Control de ejecución y recuperación" as Operacion
+  note right of Operacion
+    Supervisa excepciones, detecta fallos y aplica reparaciones
+    básicas. Da soporte a la tolerancia a fallos y a la continuidad
+    ante fallos de red o servidor. Gestiona concurrencia y uso de
+    recursos para sostener los tiempos de respuesta.
+    AI-DrivenTextAdventureGame-R010, AI-DrivenTextAdventureGame-R012
+  end note
+}
+
+package "Verificación" {
+  component "Pruebas automatizadas" as Pruebas
+  note right of Pruebas
+    Verifica módulos de forma aislada y prueba los contratos
+    entre ellos para facilitar el mantenimiento y la extensión.
+    AI-DrivenTextAdventureGame-R014
+  end note
+}
+
+Cliente --> Identidad : registro, acceso y sesión
+Cliente --> Perfiles : perfiles e historial propio
+Cliente --> Publicaciones : búsqueda y gestión de publicaciones
+Cliente --> Interacciones : favoritos, comentarios y respuestas
+Cliente --> Notificaciones : avisos y preferencias
+Cliente --> Motor : trasfondo y elecciones
+Cliente --> Partidas : consulta, eliminación y uso compartido
+
+Consola --> Identidad : inicio y cierre de sesión administrativa
+Consola --> AdminUsuarios : gestión de usuarios
+Consola --> Moderacion : gestión de contenido
+
+Identidad --> Datos : cuentas y estado de sesión
+Perfiles --> Datos : perfiles e historial
+Publicaciones --> Datos : publicaciones y estado de revisión
+Interacciones --> Datos : favoritos, comentarios y respuestas
+Notificaciones --> Datos : avisos y preferencias
+AdminUsuarios --> Identidad : autorización, suspensión y restitución
+Moderacion --> Identidad : autorización administrativa
+Moderacion --> Publicaciones : consulta y revisión de publicaciones
+Moderacion --> Interacciones : gestión de comentarios y respuestas
+Moderacion --> Datos : reportes y feedback
+Publicaciones --> Perfiles : registro de vistas en el historial
+Interacciones --> Publicaciones : consulta de la publicación asociada
+Interacciones --> Notificaciones : eventos de comentario y respuesta
+Moderacion --> Notificaciones : eventos de revisión
+
+Motor --> Generacion : contexto narrativo y elección
+Motor --> Partidas : guardar y restaurar el estado
+Partidas --> Nube : almacenamiento prioritario
+Partidas --> Local : respaldo temporal
+
+Cliente ..> Proteccion : datos sensibles en tránsito
+Consola ..> Proteccion : datos sensibles en tránsito
+Datos ..> Proteccion : datos sensibles en reposo
+Nube ..> Proteccion : datos sensibles en reposo
+Local ..> Proteccion : datos sensibles en reposo
+Identidad ..> Auditoria : eventos de acceso
+AdminUsuarios ..> Auditoria : operaciones sobre cuentas
+Moderacion ..> Auditoria : operaciones de moderación
+Operacion ..> Auditoria : eventos del sistema
+Identidad ..> Operacion : ejecución de inicio y cierre de sesión
+Motor ..> Operacion : ejecución de entrada y salida del juego
+Partidas ..> Operacion : detección de indisponibilidad
+
+Pruebas ..> Identidad
+Pruebas ..> Perfiles
+Pruebas ..> Publicaciones
+Pruebas ..> Interacciones
+Pruebas ..> Notificaciones
+Pruebas ..> AdminUsuarios
+Pruebas ..> Moderacion
+Pruebas ..> Motor
+Pruebas ..> Generacion
+Pruebas ..> Partidas
+
+legend bottom
+  |= Sufijo del requisito |= IDs de origen en checked_srs.md |= Líneas de origen |
+  | R001 | DR-001, FR-001, FR-002, FR-003, FR-004, FR-008, FR-011, FR-012 | 101, 102, 103, 104, 108, 111, 112, 189, 229, 230, 231, 232, 236, 239, 240, 307 |
+  | R002-A | DR-002, FR-005, FR-006, FR-009, FR-010 | 105, 106, 109, 110, 190, 233, 234, 237, 238, 308 |
+  | R002-B | DR-002, FR-007 | 107, 190, 235, 308 |
+  | R003 | FR-011 | 42, 111, 239 |
+  | R004-A | C-005, DR-003, DR-017, FR-013, FR-043 | 42, 113, 143, 191, 205, 215, 241, 243, 270, 271, 309, 323, 328 |
+  | R004-B | C-005, DR-003, DR-017, FR-014, FR-015, FR-042 | 42, 114, 115, 142, 143, 191, 205, 241, 242, 243, 270, 271, 309, 323, 328 |
+  | R005 | DR-004, DR-005, DR-015, FR-016, FR-017, FR-018, FR-019, FR-025, FR-026, FR-027 | 40, 116, 117, 118, 119, 125, 126, 127, 192, 193, 203, 244, 245, 246, 247, 253, 254, 255, 310, 311, 321 |
+  | R006 | AD-005, DR-006, DR-007, DR-008, FR-020, FR-021, FR-022, FR-023, FR-024, FR-028, FR-029, FR-030 | 63, 120, 121, 122, 123, 124, 128, 129, 130, 194, 195, 196, 248, 249, 250, 251, 252, 256, 257, 258, 312, 313, 314 |
+  | R007 | DR-009, FR-031, FR-032, FR-033, FR-041 | 131, 132, 133, 141, 197, 259, 260, 261, 269, 315 |
+  | R008 | DR-010, DR-011, DR-012, FR-034, FR-035, FR-036, FR-037, FR-038, NFR-005, NFR-007 | 134, 135, 136, 137, 138, 153, 155, 198, 199, 200, 262, 263, 264, 265, 266, 276, 278, 316, 317, 318 |
+  | R009 | AD-004, C-013, DR-011, DR-012, DR-013, FR-039, FR-040, NFR-001, NFR-029, NFR-030 | 62, 139, 140, 149, 177, 178, 199, 200, 201, 223, 267, 268, 272, 300, 301, 317, 318, 319, 336 |
+  | R010 | NFR-006, NFR-008, NFR-009, NFR-016 | 154, 156, 157, 164, 277, 279, 280, 287 |
+  | R011 | C-003, DR-016, NFR-010, NFR-011, NFR-012, NFR-013 | 158, 159, 160, 161, 204, 213, 281, 282, 283, 284, 322, 326 |
+  | R012 | NFR-002, NFR-003, NFR-004, NFR-019 | 150, 151, 152, 167, 273, 274, 275, 290 |
+  | R013 | C-011, NFR-026 | 174, 221, 297, 334 |
+  | R014 | NFR-014, NFR-017 | 162, 165, 285, 288 |
+endlegend
+@enduml

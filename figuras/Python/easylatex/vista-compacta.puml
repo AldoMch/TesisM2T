@@ -1,0 +1,52 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title easylatex
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMP01
+}
+package "Interfaz" as capa_2 #EEF4FA {
+  component "API HTTP/REST" as CMP02
+  component "Canal web en tiempo real" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Identidad y cuentas" as CMP04
+  component "Proyectos y colaboración" as CMP05
+  component "Control de versiones" as CMP06
+  component "Importación y\nreconocimiento" as CMP07
+  component "Generación de LaTeX" as CMP08
+  component "Edición y salida de\ndocumentos" as CMP09
+  component "Renderizado de LaTeX" as CMP10
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Persistencia" as CMP11
+}
+CMP01 --> CMP02
+CMP01 --> CMP03
+CMP02 --> CMP04
+CMP02 --> CMP05
+CMP02 --> CMP06
+CMP02 --> CMP07
+CMP02 --> CMP09
+CMP03 --> CMP04
+CMP03 --> CMP09
+CMP04 --> CMP11
+CMP05 --> CMP11
+CMP06 --> CMP05
+CMP06 --> CMP11
+CMP07 --> CMP08
+CMP07 --> CMP11
+CMP09 --> CMP05
+CMP09 --> CMP10
+CMP09 --> CMP11
+@enduml

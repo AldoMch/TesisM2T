@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "prompt_version": "contrato-contextual-v1",
+  "context": "metadatos",
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "temperature": null,
+  "source_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/Python/Indoor_Fitness_App/req_final.jsonl",
+  "source_sha256": "ac99e68c8f77c134781009060e9b2a9b3c8baa173ce7cff8bce29da584589761",
+  "requirement_count": 8,
+  "system_sha256": "23c5c11d613ec283e6893fbda6a236bb0556d1796b12c97d11790274345d441e",
+  "user_sha256": "2888f509d8c02a79c89dc7fa46e7f5fdfeeb7a2f29414dd365609c5d39456012",
+  "includes_srs_text": false,
+  "includes_reference_diagram": false,
+  "candidate_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/contexto_jsonl_codex_v1/salidas/Python/Indoor_Fitness_App/1_respuesta_llm_candidata.txt",
+  "transport": "codex-cli",
+  "auth": "chatgpt",
+  "reasoning_effort": "medium",
+  "output_schema_sha256": "e5b17a7180cac3b928170fd8d44cb3f1ada121d7dd5cbb0542219f1b70c751a4"
+}

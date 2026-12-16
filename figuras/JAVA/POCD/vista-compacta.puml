@@ -1,0 +1,79 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title POCD
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz de usuario" as CMP01
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Coordinador de detección\nasíncrona" as CMP12
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de identidad y\nautorización" as CMP03
+  component "Servicio de archivos" as CMP05
+  component "Servicio de análisis de\nentradas" as CMP07
+  component "Servicio de\ncorrespondencias" as CMP09
+  component "Servicio de configuración\nde detección" as CMP10
+  component "Motor de detección de\ninconsistencias" as CMP13
+  component "Servicio de historial e\ninformes" as CMP14
+  component "Servicio de sugerencias de\nreparación" as CMP16
+  component "Servicio de ejecución de\nreparaciones" as CMP17
+  component "Catálogo de ayuda y\nejemplos" as CMP19
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio de cuentas" as CMP04
+  component "Repositorio de archivos" as CMP06
+  component "Repositorio de modelos y\ncorrespondencias" as CMP08
+  component "Repositorio de\nconfiguraciones" as CMP11
+  component "Repositorio de historial y\nreparaciones" as CMP15
+}
+package "Integración" as capa_13 #EDF4F6 {
+  component "API de aplicación e\nintegración" as CMP02
+  component "Acceso a esquemas MySQL" as CMP18
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Registro de auditoría" as CMP20
+}
+CMP01 --> CMP02
+CMP02 --> CMP03
+CMP02 --> CMP05
+CMP02 --> CMP10
+CMP02 --> CMP12
+CMP02 --> CMP14
+CMP02 --> CMP16
+CMP02 --> CMP17
+CMP02 --> CMP19
+CMP02 --> CMP20
+CMP03 --> CMP04
+CMP05 --> CMP06
+CMP05 --> CMP14
+CMP07 --> CMP05
+CMP07 --> CMP08
+CMP07 --> CMP18
+CMP09 --> CMP08
+CMP10 --> CMP11
+CMP12 --> CMP07
+CMP12 --> CMP09
+CMP12 --> CMP13
+CMP12 --> CMP14
+CMP12 --> CMP20
+CMP13 --> CMP08
+CMP13 --> CMP10
+CMP14 --> CMP15
+CMP16 --> CMP14
+CMP17 --> CMP05
+CMP17 --> CMP14
+CMP17 --> CMP16
+CMP17 --> CMP18
+CMP17 --> CMP20
+@enduml

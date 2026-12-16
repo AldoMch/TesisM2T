@@ -1,0 +1,395 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Awesome Music System::Infra Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Infra Layer::MySQL",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Persistencia::Almacenamiento replicado"
+      ]
+    },
+    {
+      "gt_node": "Awesome Music System::Infra Layer::Prometheus",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Infra Layer::RabbitMQ",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Orquestación::Cola de trabajos"
+      ]
+    },
+    {
+      "gt_node": "Awesome Music System::Infra Layer::Redis",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-auth",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Gestión de cuentas"
+      ]
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-auth::auth1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-auth::auth2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-auth::auth3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-discovery",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-discovery::discovery1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-discovery::discovery2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-discovery::discovery3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-scheduler",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Orquestación::Planificador de tareas"
+      ]
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-scheduler::scheduler1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-scheduler::scheduler2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-scheduler::scheduler3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-web",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Descubrimiento de partituras",
+        "Aplicación::Favoritos y seguimientos",
+        "Aplicación::Generación y carga de partituras",
+        "Aplicación::Listas de popularidad"
+      ]
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-web::web1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-web::web2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Micro Service Layer::service-web::web3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Nginx Cluster",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Spring Cloud Gateway",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Static Resource Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server1",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server2",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server3",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Algoritmos::Clasificación de partituras",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Algoritmos::Entrenamiento de modelos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Algoritmos::Generador de partituras MIDI",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Algoritmos::Recomendaciones personalizadas",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Aplicación::Descubrimiento de partituras",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-web"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Favoritos y seguimientos",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-web"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Generación y carga de partituras",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-web"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Gestión de cuentas",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-auth"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Listas de popularidad",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-web"
+      ]
+    },
+    {
+      "predicted_node": "Orquestación::Cola de trabajos",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Infra Layer::RabbitMQ"
+      ]
+    },
+    {
+      "predicted_node": "Orquestación::Planificador de tareas",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Micro Service Layer::service-scheduler"
+      ]
+    },
+    {
+      "predicted_node": "Persistencia::Almacenamiento replicado",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Infra Layer::MySQL"
+      ]
+    },
+    {
+      "predicted_node": "Presentación::Interfaz web",
+      "grounded": true,
+      "reference_nodes": [
+        "Awesome Music System::Security Critical Zone::Static Resource Server"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Persistencia::Almacenamiento replicado"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Awesome Music System::Infra Layer::MySQL"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Orquestación::Cola de trabajos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Awesome Music System::Infra Layer::RabbitMQ"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Gestión de cuentas"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Awesome Music System::Micro Service Layer::service-auth"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Orquestación::Planificador de tareas"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Awesome Music System::Micro Service Layer::service-scheduler"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Descubrimiento de partituras",
+        "Aplicación::Favoritos y seguimientos",
+        "Aplicación::Generación y carga de partituras",
+        "Aplicación::Listas de popularidad"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Awesome Music System::Micro Service Layer::service-web"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Presentación::Interfaz web"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Awesome Music System::Security Critical Zone::Static Resource Server"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Awesome Music System::Infra Layer",
+    "Awesome Music System::Infra Layer::Prometheus",
+    "Awesome Music System::Infra Layer::Redis",
+    "Awesome Music System::Micro Service Layer",
+    "Awesome Music System::Micro Service Layer::service-auth::auth1",
+    "Awesome Music System::Micro Service Layer::service-auth::auth2",
+    "Awesome Music System::Micro Service Layer::service-auth::auth3",
+    "Awesome Music System::Micro Service Layer::service-discovery",
+    "Awesome Music System::Micro Service Layer::service-discovery::discovery1",
+    "Awesome Music System::Micro Service Layer::service-discovery::discovery2",
+    "Awesome Music System::Micro Service Layer::service-discovery::discovery3",
+    "Awesome Music System::Micro Service Layer::service-scheduler::scheduler1",
+    "Awesome Music System::Micro Service Layer::service-scheduler::scheduler2",
+    "Awesome Music System::Micro Service Layer::service-scheduler::scheduler3",
+    "Awesome Music System::Micro Service Layer::service-web::web1",
+    "Awesome Music System::Micro Service Layer::service-web::web2",
+    "Awesome Music System::Micro Service Layer::service-web::web3",
+    "Awesome Music System::Security Critical Zone",
+    "Awesome Music System::Security Critical Zone::Nginx Cluster",
+    "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx1",
+    "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx2",
+    "Awesome Music System::Security Critical Zone::Nginx Cluster::Nginx3",
+    "Awesome Music System::Security Critical Zone::Spring Cloud Gateway",
+    "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway1",
+    "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway2",
+    "Awesome Music System::Security Critical Zone::Spring Cloud Gateway::gateway3",
+    "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server1",
+    "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server2",
+    "Awesome Music System::Security Critical Zone::Static Resource Server::Static Server3"
+  ],
+  "unmatched_predicted_nodes": [
+    "Algoritmos::Clasificación de partituras",
+    "Algoritmos::Entrenamiento de modelos",
+    "Algoritmos::Generador de partituras MIDI",
+    "Algoritmos::Recomendaciones personalizadas"
+  ],
+  "_provenance": {
+    "fingerprint": "f9a916ee8488dd24fa26dbd7b030e42c47288ab3e61a94b60e9ccc8aa695818a",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

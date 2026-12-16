@@ -124,7 +124,50 @@ def write_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def process_project(project_dir: Path, revalidate: bool = False) -> str:
+def validar_candidato_contextual(candidate: Any, fuentes: list[dict]) -> list[str]:
+    """Exige campos arquitectónicos y compara el catálogo con la entrada congelada."""
+    errors = validate_candidate(candidate)
+    if not isinstance(candidate, dict):
+        return errors
+    if not fuentes or any(not isinstance(r, dict) or
+            not isinstance(r.get('req_id'), str) or not r['req_id'].strip() or
+            not isinstance(r.get('requirement'), str) or not r['requirement'].strip() for r in fuentes):
+        return errors + ['El catálogo fuente debe tener req_id y requirement no vacíos.']
+    ids_fuente = [r['req_id'] for r in fuentes]
+    if len(ids_fuente) != len(set(ids_fuente)):
+        return errors + ['El catálogo fuente contiene IDs duplicados.']
+    esperados = {r['req_id']: r['requirement'] for r in fuentes}
+    requisitos = candidate.get('requirements')
+    if isinstance(requisitos, list):
+        observados = {r['id']: r.get('description') for r in requisitos
+                      if isinstance(r, dict) and isinstance(r.get('id'), str)}
+        faltantes, adicionales = sorted(esperados.keys() - observados.keys()), sorted(observados.keys() - esperados.keys())
+        if faltantes:
+            errors.append('Requisitos omitidos respecto a la entrada: ' + ', '.join(faltantes) + '.')
+        if adicionales:
+            errors.append('Requisitos añadidos respecto a la entrada: ' + ', '.join(adicionales) + '.')
+        for identificador in sorted(esperados.keys() & observados.keys()):
+            if observados[identificador] != esperados[identificador]:
+                errors.append(f'El texto de {identificador} fue modificado respecto a la entrada.')
+    componentes = candidate.get('components')
+    if isinstance(componentes, list):
+        for indice, componente in enumerate(componentes):
+            if not isinstance(componente, dict):
+                continue
+            for campo in ('name', 'layer', 'responsibility'):
+                if not isinstance(componente.get(campo), str) or not componente[campo].strip():
+                    errors.append(f'El componente {indice} debe declarar {campo} como texto no vacío.')
+            if not isinstance(componente.get('tracesTo'), list) or not componente['tracesTo']:
+                errors.append(f'El componente {indice} debe declarar al menos una traza en tracesTo.')
+    conectores = candidate.get('connectors')
+    if isinstance(conectores, list):
+        for indice, conector in enumerate(conectores):
+            if isinstance(conector, dict) and (not isinstance(conector.get('type'), str) or not conector['type'].strip()):
+                errors.append(f'El conector {indice} debe declarar type como texto no vacío.')
+    return errors
+
+
+def process_project(project_dir: Path, revalidate: bool = False, *, ruta_requisitos: Path | None = None) -> str:
     valid_path = project_dir / VALID_NAME
     error_path = project_dir / ERROR_NAME
     if not revalidate and (valid_path.exists() or error_path.exists()):
@@ -146,7 +189,14 @@ def process_project(project_dir: Path, revalidate: bool = False) -> str:
         valid_path.unlink(missing_ok=True)
         return "rechazado; el archivo JSON no se pudo leer"
 
-    errors = validate_candidate(candidate)
+    if ruta_requisitos is None:
+        errors = validate_candidate(candidate)
+    else:
+        try:
+            fuentes = [json.loads(linea) for linea in ruta_requisitos.read_text(encoding='utf-8-sig').splitlines() if linea.strip()]
+            errors = validar_candidato_contextual(candidate, fuentes)
+        except (OSError, UnicodeError, ValueError) as error:
+            errors = [f'No se pudo verificar el catálogo fuente: {error}']
     if errors:
         report = {
             "fase_fallo": "Fase 3 (Validación Determinista)",
@@ -177,6 +227,8 @@ def main() -> int:
         action="store_true",
         help="Vuelve a validar proyectos ya procesados (útil tras cambiar las reglas).",
     )
+    parser.add_argument('--requisitos-root', type=Path,
+                        help='Catálogos congelados de entrada en <raíz>/<lenguaje>/<proyecto>/req_final.jsonl. Activa el contrato contextual.')
     args = parser.parse_args()
 
     root = args.root
@@ -187,7 +239,8 @@ def main() -> int:
             print(f"[{language}] No existe la carpeta; se omite.")
             continue
         for project_dir in sorted(path for path in language_dir.iterdir() if path.is_dir()):
-            print(f"[{language}/{project_dir.name}] {process_project(project_dir, args.revalidar)}")
+            ruta_requisitos = args.requisitos_root / language / project_dir.name / 'req_final.jsonl' if args.requisitos_root else None
+            print(f"[{language}/{project_dir.name}] {process_project(project_dir, args.revalidar, ruta_requisitos=ruta_requisitos)}")
             processed += 1
 
     print(f"Fase 3 terminada. Proyectos revisados: {processed}.")

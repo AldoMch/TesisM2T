@@ -1,0 +1,213 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Interfaz de aplicación" as CMP02
+component "Servicio de administración" as CMP19
+component "Servicio de sincronización" as CMP20
+}
+package "business" as CAPA_2 {
+component "Servicio de cuentas" as CMP03
+component "Servicio de preguntas y respuestas" as CMP05
+component "Servicio de blogs" as CMP06
+component "Servicio de catálogo de modelos" as CMP08
+component "Servicio de compra de modelos" as CMP10
+component "Servicio de ejecución de modelos" as CMP12
+component "Servicio de recomendaciones" as CMP13
+component "Servicio de conjuntos de datos" as CMP15
+component "Servicio de seguimiento" as CMP17
+}
+package "data" as CAPA_3 {
+component "Repositorio de cuentas" as CMP04
+component "Repositorio de publicaciones" as CMP07
+component "Repositorio de modelos" as CMP09
+component "Repositorio de compras" as CMP11
+component "Repositorio de historial de navegación" as CMP14
+component "Repositorio de conjuntos de datos" as CMP16
+component "Repositorio de seguimiento" as CMP18
+}
+package "operations" as CAPA_4 {
+component "Supervisión operativa" as CMP21
+component "Recuperación operativa" as CMP22
+}
+package "presentation" as CAPA_5 {
+component "Interfaz web" as CMP01
+}
+CMP01 --> CMP02 : solicitud de operación
+CMP02 --> CMP03 : operación de cuenta y verificación de identidad
+CMP02 --> CMP05 : operación de preguntas y respuestas
+CMP02 --> CMP06 : operación de artículos y comentarios
+CMP02 --> CMP08 : operación de catálogo
+CMP02 --> CMP10 : compra y descarga de modelos
+CMP02 --> CMP12 : solicitud de ejecución y consulta de resultados
+CMP02 --> CMP13 : registro de navegación y solicitud de recomendaciones
+CMP02 --> CMP15 : operación de conjuntos de datos
+CMP02 --> CMP17 : operación de seguimiento
+CMP02 --> CMP19 : solicitud administrativa confirmada
+CMP03 --> CMP04 : persistencia de cuentas
+CMP03 --> CMP20 : notificación de cambios confirmados en cuentas
+CMP05 --> CMP07 : persistencia de preguntas y respuestas
+CMP05 --> CMP20 : notificación de cambios confirmados en preguntas y respuestas
+CMP06 --> CMP07 : persistencia de artículos y comentarios
+CMP06 --> CMP20 : notificación de cambios confirmados en blogs
+CMP08 --> CMP09 : persistencia de archivos, metadatos y revisión
+CMP08 --> CMP20 : notificación de cambios confirmados en modelos
+CMP10 --> CMP08 : consulta de condiciones de venta y acceso a archivos de compra autorizada
+CMP10 --> CMP11 : registro y consulta de adquisiciones
+CMP10 --> CMP20 : notificación de compras registradas
+CMP12 --> CMP08 : consulta de titularidad y acceso al modelo autorizado
+CMP12 --> CMP10 : consulta de modelos comprados
+CMP12 --> CMP15 : acceso a conjuntos de datos de la plataforma
+CMP13 --> CMP03 : consulta de datos de registro
+CMP13 --> CMP08 : consulta de catálogo para recomendaciones
+CMP13 --> CMP14 : registro y consulta de historial de navegación
+CMP15 --> CMP16 : persistencia y consulta de conjuntos de datos
+CMP15 --> CMP20 : notificación de cambios confirmados en conjuntos de datos
+CMP17 --> CMP03 : consulta de perfiles abreviados
+CMP17 --> CMP18 : persistencia y consulta de relaciones
+CMP17 --> CMP20 : notificación de cambios confirmados en seguimiento
+CMP19 --> CMP03 : verificación de rol, cancelación de cuenta y consulta de listado
+CMP19 --> CMP05 : eliminación administrativa de preguntas y respuestas
+CMP19 --> CMP06 : eliminación administrativa de artículos y comentarios
+CMP19 --> CMP08 : eliminación administrativa de modelos
+CMP19 --> CMP15 : eliminación administrativa de conjuntos de datos
+CMP20 --> CMP01 : actualización de vistas afectadas
+CMP21 --> CMP02 : comprobación de disponibilidad de funciones
+CMP21 --> CMP22 : aviso de fallo detectado
+CMP22 --> CMP02 : restablecimiento y verificación de operaciones
+note right of CMP01
+Responsabilidad declarada: Presentar las operaciones con un diseño minimalista y consistente, accesos directos a operaciones frecuentes y navegación agrupada. Permitir cambiar entre chino e inglés y funcionar en los navegadores modernos compatibles. Preguntar si se guardan los cambios pendientes al salir del editor de preguntas o respuestas, confirmar acciones administrativas, mostrar perfiles abreviados y estados de seguimiento, presentar resultados de ejecución y aplicar las actualizaciones de datos en pantalla.
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R009-A; fuentes del requisito: NFR-005, NFR-006
+Traza declarada: ModelSharePlatform-R009-B; fuentes del requisito: NFR-012
+Traza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004
+Traza declarada: ModelSharePlatform-R013; fuentes del requisito: C-005, C-006
+end note
+note right of CMP02
+Responsabilidad declarada: Exponer contratos extensibles para las operaciones de negocio y dirigir cada petición al módulo responsable. Validar las entradas y aplicar los controles de acceso correspondientes antes de invocar las operaciones protegidas.
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: ModelSharePlatform-R012-A; fuentes del requisito: NFR-014
+end note
+note right of CMP03
+Responsabilidad declarada: Gestionar el registro, el inicio y cierre de sesión, las solicitudes de recuperación de contraseña por correo electrónico y la actualización de información personal por el titular autenticado. Proporcionar identidad, roles, perfiles abreviados y datos de registro para los módulos autorizados. Gestionar el listado y la cancelación de cuentas solicitada por administración.
+Traza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP04
+Responsabilidad declarada: Persistir y consultar los datos de registro, perfil, autenticación y estado de las cuentas mediante operaciones de acceso parametrizadas.
+Traza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP05
+Responsabilidad declarada: Permitir a usuarios autenticados publicar preguntas y respuestas y editar o eliminar las propias. Coordinar la persistencia y procesar las eliminaciones confirmadas solicitadas por administración.
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMP06
+Responsabilidad declarada: Permitir a usuarios autenticados publicar artículos y modificar o eliminar los propios. Validar que los comentarios tengan contenido y respeten la longitud permitida. Permitir la edición al autor del comentario y su eliminación al autor del comentario, al autor del artículo asociado o a un administrador. Persistir las modificaciones y procesar las eliminaciones administrativas confirmadas de artículos y comentarios.
+Traza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMP07
+Responsabilidad declarada: Persistir y consultar preguntas, respuestas, artículos y comentarios con sus asociaciones y autorías mediante operaciones parametrizadas.
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP08
+Responsabilidad declarada: Validar las cargas de usuarios autenticados, incluidos los datos básicos, las instrucciones de uso, los archivos obligatorios, la configuración de venta y el precio. Colocar cargas válidas en revisión y gestionar el listado, la edición y la eliminación de modelos propios. Proporcionar datos de venta y archivos a los módulos autorizados y procesar las eliminaciones administrativas confirmadas.
+Traza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMP09
+Responsabilidad declarada: Persistir y recuperar metadatos, archivos, titularidad, condiciones de venta y estado de revisión de los modelos mediante operaciones parametrizadas para las consultas de datos.
+Traza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP10
+Responsabilidad declarada: Gestionar la compra y el pago de modelos para usuarios autenticados. Registrar la adquisición en la lista del comprador solo tras confirmar el éxito del pago. Verificar la adquisición antes de habilitar la descarga de archivos y proporcionar el listado y la comprobación de compras al servicio de ejecución.
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+end note
+note right of CMP11
+Responsabilidad declarada: Registrar compras exitosas y consultar el listado y las adquisiciones de cada cuenta mediante operaciones parametrizadas.
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP12
+Responsabilidad declarada: Verificar que el modelo seleccionado pertenece al usuario autenticado o figura entre sus compras. Ejecutarlo en línea con el conjunto de datos seleccionado de la plataforma o con el archivo cargado para la ejecución, aplicar controles de aislamiento y devolver el resultado a la interfaz.
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP13
+Responsabilidad declarada: Registrar y recuperar el historial de navegación por cuenta y combinarlo con la información de registro para seleccionar modelos del catálogo y recomendarlos a usuarios autenticados.
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+end note
+note right of CMP14
+Responsabilidad declarada: Almacenar y consultar las interacciones de navegación asociadas a cada cuenta para generar recomendaciones.
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+end note
+note right of CMP15
+Responsabilidad declarada: Gestionar las cargas y descargas de conjuntos de datos gratuitos. Comprobar la existencia del conjunto solicitado y la titularidad antes de permitir ediciones o eliminaciones de usuarios. Proporcionar los conjuntos de la plataforma para ejecución autorizada y procesar las eliminaciones administrativas confirmadas.
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMP16
+Responsabilidad declarada: Persistir nombres, rutas, contenidos, titularidad y disponibilidad para descarga gratuita, y consultar la existencia de los conjuntos mediante operaciones de acceso parametrizadas.
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+Traza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP17
+Responsabilidad declarada: Gestionar altas y bajas de seguimiento, consultar y mantener las listas y combinar el estado de seguimiento con los perfiles abreviados.
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+end note
+note right of CMP18
+Responsabilidad declarada: Persistir y consultar relaciones entre seguidores y usuarios seguidos mediante operaciones parametrizadas.
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP19
+Responsabilidad declarada: Verificar la identidad y el rol del administrador y exigir confirmación vinculada a la acción y al elemento seleccionado. Coordinar la cancelación de cuentas y la eliminación de contenido ilegal con los servicios responsables y devolver el listado o los datos afectados tras confirmar los cambios.
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+end note
+note right of CMP20
+Responsabilidad declarada: Recibir cambios confirmados en el servidor y coordinar con la interfaz web la actualización o recarga de las vistas afectadas dentro de tres segundos desde la confirmación del cambio, incluida la sección de comentarios y las vistas administrativas.
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004
+end note
+note right of CMP21
+Responsabilidad declarada: Comprobar el estado de los módulos y la disponibilidad de las funciones, identificar fallos automáticamente y señalar caídas asociadas a sobrecarga para activar la recuperación.
+Traza declarada: ModelSharePlatform-R011; fuentes del requisito: NFR-011
+Traza declarada: ModelSharePlatform-R012-B; fuentes del requisito: NFR-013
+end note
+note right of CMP22
+Responsabilidad declarada: Activar la recuperación de los módulos afectados según el fallo detectado y verificar el restablecimiento de la plataforma dentro de una hora tras una caída por sobrecarga.
+Traza declarada: ModelSharePlatform-R011; fuentes del requisito: NFR-011
+Traza declarada: ModelSharePlatform-R012-B; fuentes del requisito: NFR-013
+end note
+@enduml

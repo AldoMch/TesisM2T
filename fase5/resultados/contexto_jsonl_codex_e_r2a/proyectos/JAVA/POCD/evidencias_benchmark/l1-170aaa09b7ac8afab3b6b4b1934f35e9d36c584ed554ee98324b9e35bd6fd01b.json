@@ -1,0 +1,462 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Bipartite Matching",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Strict Matching",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::String Similarity",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Type Similarity",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Base Algorithm Layer::Weighted Graph Construction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Build Topology",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Motor de detección de inconsistencias"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class Diagram Modification",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de ejecución de reparaciones"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Motor de detección de inconsistencias"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::DB & Class Diagram Format Conversion",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de entradas"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::DB & Class Diagram Matching",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de correspondencias"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Generate Modification Command",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::Relationship Inconsistency Detection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Motor de detección de inconsistencias"
+      ]
+    },
+    {
+      "gt_node": "Backend::Business Logic Layer::User Input Acquisition",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "integration::API de aplicación e integración"
+      ]
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Class Diagram Parser",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de entradas"
+      ]
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Database Connection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "integration::Acceso a esquemas MySQL"
+      ]
+    },
+    {
+      "gt_node": "Backend::Data Access Layer::Database Parser",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de entradas",
+        "integration::Acceso a esquemas MySQL"
+      ]
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Comparable Entity Construction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Data Type Mapping",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend::Unified Abstraction Layer::Database Relationship Identification",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de análisis de entradas"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Detection Settings",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Servicio de configuración de detección"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Display Modification Results",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Servicio de ejecución de reparaciones"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::File Management",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Servicio de archivos"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::Generate Modification Suggestions",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "business::Servicio de sugerencias de reparación"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::New User Tutorial",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Catálogo de ayuda y ejemplos"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::User Login",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Servicio de identidad y autorización"
+      ]
+    },
+    {
+      "gt_node": "Frontend (User Interface Layer)::User Registration",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "presentation::Interfaz de usuario",
+        "business::Servicio de identidad y autorización"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "application::Coordinador de detección asíncrona",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "business::Catálogo de ayuda y ejemplos",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::New User Tutorial"
+      ]
+    },
+    {
+      "predicted_node": "business::Motor de detección de inconsistencias",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+        "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+        "Backend::Business Logic Layer::Relationship Inconsistency Detection"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de análisis de entradas",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Format Conversion",
+        "Backend::Data Access Layer::Class Diagram Parser",
+        "Backend::Data Access Layer::Database Parser",
+        "Backend::Unified Abstraction Layer::Database Relationship Identification"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de archivos",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::File Management"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de configuración de detección",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::Detection Settings"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de correspondencias",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Matching"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de ejecución de reparaciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::Class Diagram Modification"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de historial e informes",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "business::Servicio de identidad y autorización",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::User Login",
+        "Frontend (User Interface Layer)::User Registration"
+      ]
+    },
+    {
+      "predicted_node": "business::Servicio de sugerencias de reparación",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::Generate Modification Suggestions"
+      ]
+    },
+    {
+      "predicted_node": "data::Repositorio de archivos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "data::Repositorio de configuraciones",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "data::Repositorio de cuentas",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "data::Repositorio de historial y reparaciones",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "data::Repositorio de modelos y correspondencias",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "integration::API de aplicación e integración",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Business Logic Layer::User Input Acquisition"
+      ]
+    },
+    {
+      "predicted_node": "integration::Acceso a esquemas MySQL",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend::Data Access Layer::Database Connection",
+        "Backend::Data Access Layer::Database Parser"
+      ]
+    },
+    {
+      "predicted_node": "presentation::Interfaz de usuario",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend (User Interface Layer)::Detection Settings",
+        "Frontend (User Interface Layer)::Display Modification Results",
+        "Frontend (User Interface Layer)::File Management",
+        "Frontend (User Interface Layer)::New User Tutorial",
+        "Frontend (User Interface Layer)::User Login",
+        "Frontend (User Interface Layer)::User Registration"
+      ]
+    },
+    {
+      "predicted_node": "security::Registro de auditoría",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "Backend::Business Logic Layer::Class Attr vs DB Field Inconsistency Detection",
+        "Backend::Business Logic Layer::Class vs DB Table Inconsistency Detection",
+        "Backend::Business Logic Layer::Relationship Inconsistency Detection"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "business::Motor de detección de inconsistencias"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de ejecución de reparaciones"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend::Business Logic Layer::Class Diagram Modification"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Format Conversion",
+        "Backend::Data Access Layer::Class Diagram Parser",
+        "Backend::Data Access Layer::Database Parser",
+        "Backend::Unified Abstraction Layer::Database Relationship Identification"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "business::Servicio de análisis de entradas"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de correspondencias"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend::Business Logic Layer::DB & Class Diagram Matching"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "integration::API de aplicación e integración"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Backend::Business Logic Layer::User Input Acquisition"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "integration::Acceso a esquemas MySQL"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend::Data Access Layer::Database Connection"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::Detection Settings",
+        "Frontend (User Interface Layer)::Display Modification Results",
+        "Frontend (User Interface Layer)::File Management",
+        "Frontend (User Interface Layer)::User Login",
+        "Frontend (User Interface Layer)::User Registration"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "presentation::Interfaz de usuario"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Servicio de sugerencias de reparación"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::Generate Modification Suggestions"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "business::Catálogo de ayuda y ejemplos"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Frontend (User Interface Layer)::New User Tutorial"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend::Base Algorithm Layer::Bipartite Matching",
+    "Backend::Base Algorithm Layer::Strict Matching",
+    "Backend::Base Algorithm Layer::String Similarity",
+    "Backend::Base Algorithm Layer::Type Similarity",
+    "Backend::Base Algorithm Layer::Weighted Graph Construction",
+    "Backend::Business Logic Layer::Build Topology",
+    "Backend::Business Logic Layer::Generate Modification Command",
+    "Backend::Unified Abstraction Layer::Comparable Entity Construction",
+    "Backend::Unified Abstraction Layer::Data Type Mapping"
+  ],
+  "unmatched_predicted_nodes": [
+    "application::Coordinador de detección asíncrona",
+    "business::Servicio de archivos",
+    "business::Servicio de configuración de detección",
+    "business::Servicio de historial e informes",
+    "business::Servicio de identidad y autorización",
+    "data::Repositorio de archivos",
+    "data::Repositorio de configuraciones",
+    "data::Repositorio de cuentas",
+    "data::Repositorio de historial y reparaciones",
+    "data::Repositorio de modelos y correspondencias",
+    "security::Registro de auditoría"
+  ],
+  "_provenance": {
+    "fingerprint": "3e402b42f475f5882190caa5533cc7d928c9fa7e8ed46a336dd13ba960a1d8a0",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

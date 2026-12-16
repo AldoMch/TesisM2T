@@ -1,0 +1,136 @@
+\section{Evaluación ampliada de la propuesta sobre E-R2A}
+\label{sec:res-codex-e-r2a}
+
+Se seleccionaron los 17 proyectos de E-R2A para aplicar la
+configuración con Codex CLI, modelo \texttt{gpt-6.2-sol} y esfuerzo
+de razonamiento medio. Se conservaron los candidatos y las evidencias
+compatibles de SmartRecipe y ModelSharePlatform y se ejecutó la
+generación para los proyectos restantes. La transformación utilizó
+la vista enriquecida. Cuando el catálogo incluía una lista vacía de
+identificadores de origen, la vista conservó el identificador del
+requisito curado y consignó la ausencia de esa referencia.
+
+El Cuadro~\ref{tab:codex-e-r2a-avance} resume las comprobaciones
+superadas y las evaluaciones completadas respecto del total
+seleccionado. Cada comprobación tiene su propio estado.
+
+
+\begin{table}[htbp]
+\centering\small
+\caption{Resultados por etapa de la evaluación ampliada}
+\label{tab:codex-e-r2a-avance}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Resultado & Proyectos & Total seleccionado \\
+\midrule
+Candidato guardado & 17 & 17 \\
+Validación del modelo & 17 & 17 \\
+Conservación de requisitos & 17 & 17 \\
+Gramática local & 17 & 17 \\
+Fidelidad de transformación & 17 & 17 \\
+Sintaxis con PlantUML & 17 & 17 \\
+Renderizado a SVG & 17 & 17 \\
+Evaluación L1 completada & 17 & 17 \\
+Evaluación L2 completada & 17 & 17 \\
+ReqCov con valor & 17 & 17 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Los 17 proyectos superaron la validación contextual y se renderizaron en SVG. Los candidatos conservaron los identificadores y los textos de los 222 requisitos curados. Este resultado acredita la conservación del catálogo y la fidelidad de la transformación en la ejecución ampliada.
+
+El Cuadro~\ref{tab:codex-e-r2a-relaciones} presenta las métricas por
+proyecto. L1 contrasta la vista enriquecida con el PlantUML de referencia
+del mismo caso. ReqCov examina la representación de los requisitos del
+catálogo. Los promedios asignan el mismo peso a cada proyecto con un
+valor disponible. El guion indica ausencia de puntuación.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Correspondencia de relaciones y cobertura por proyecto}
+\label{tab:codex-e-r2a-relaciones}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Grupo & Proyecto & Precisión & Recuperación & \(F_1\) & ReqCov (\%) \\
+\midrule
+JAVA & AI-DrivenTextAdventureGame & 0,237 & 0,200 & 0,217 & 100,00 \\
+JAVA & AwesomeMusic & 0,370 & 0,500 & 0,426 & 100,00 \\
+JAVA & Campus\_Helper & 0,542 & 0,600 & 0,569 & 100,00 \\
+JAVA & deepcode & 0,000 & 0,000 & 0,000 & 100,00 \\
+JAVA & ModelSharePlatform & 0,184 & 0,500 & 0,269 & 100,00 \\
+JAVA & POCD & 0,062 & 0,500 & 0,111 & 100,00 \\
+JAVA & SmartRecipe & 0,474 & 0,500 & 0,486 & 100,00 \\
+JAVA & TextAnnotationSystem & 0,267 & 0,200 & 0,229 & 100,00 \\
+Python & asp & 0,296 & 0,154 & 0,203 & 100,00 \\
+Python & easylatex & 0,222 & 0,333 & 0,267 & 100,00 \\
+Python & eivas & 0,250 & 0,600 & 0,353 & 100,00 \\
+Python & Indoor\_Fitness\_App & 0,000 & 0,000 & 0,000 & 100,00 \\
+Python & labhire & 0,000 & 0,000 & 0,000 & 100,00 \\
+Python & modelevolution & 0,000 & 0,000 & 0,000 & 100,00 \\
+Python & mytorch & 0,138 & 0,500 & 0,216 & 100,00 \\
+Python & prompthub & 0,333 & 0,200 & 0,250 & 100,00 \\
+Python & retool & 0,600 & 0,400 & 0,480 & 100,00 \\
+\midrule
+ & Media por proyecto & 0,234 & 0,305 & 0,240 & 100,00 \\
+ & Casos con valor & 17 & 17 & 17 & 17 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El Cuadro~\ref{tab:codex-e-r2a-l2} resume las valoraciones de la vista
+respecto del SRS completo. Las medias se expresan en la escala de 1 a 5.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Valoraciones medias por dimensión L2}
+\label{tab:codex-e-r2a-l2}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Dimensión & Media & Casos con valor \\
+\midrule
+Completitud & 2,53 & 17 \\
+Fidelidad al SRS & 3,24 & 17 \\
+Racionalidad arquitectónica & 2,82 & 17 \\
+Trazabilidad & 2,59 & 17 \\
+Legibilidad & 3,06 & 17 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La comparación con la ejecución inicial es descriptiva. Entre ambas
+ejecuciones variaron el modelo generador, las instrucciones, el contexto y
+la representación. Las diferencias observadas corresponden a la
+configuración utilizada en cada caso. La generación directa de
+PlantUML constituye una comparación experimental independiente.
+
+Los promedios del siguiente cuadro utilizan, para cada medida, solo
+los proyectos con puntuación en ambas ejecuciones. Así, los valores
+inicial y ampliado se calculan sobre el mismo grupo de proyectos.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Comparación descriptiva sobre proyectos con medición en ambas ejecuciones}
+\label{tab:codex-e-r2a-comparacion}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Medida & Proyectos & Inicial & Ampliada \\
+\midrule
+\(F_1\) de relaciones & 16 & 0,199 & 0,228 \\
+ReqCov (\%) & 16 & 78,61 & 100,00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El juez marcó como representados los 222 requisitos evaluados mediante
+ReqCov. Esta medida registra evidencia de la responsabilidad principal
+o de la preocupación de calidad de cada requisito en el diagrama. La
+completitud L2, cuya media fue 2,53 de 5, considera además el SRS completo
+y permite identificar omisiones con un alcance más amplio.
+
+En \texttt{labhire}, ReqCov permaneció en 100\,\% y el \(F_1\) de relaciones
+permaneció en cero. La vista ampliada tuvo 17 relaciones comparables y
+ninguna correspondió a las tres dependencias de la vista de referencia.
+En \textit{AwesomeMusic}, el candidato de la nueva ejecución superó la
+validación y obtuvo por primera vez una medición L1, con un \(F_1\) de
+0,426. Este caso integra el promedio de los 17 proyectos de la ampliación
+y queda fuera del promedio pareado de 16 proyectos.

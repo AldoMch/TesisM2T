@@ -1,0 +1,107 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "analysis" as CAPA_1 {
+component "Módulo de algoritmos" as CMP09
+}
+package "application" as CAPA_2 {
+component "Control de solicitudes" as CMP03
+}
+package "business" as CAPA_3 {
+component "Servicio de informes" as CMP04
+component "Servicio de gestión de casos" as CMP05
+component "Servicio de investigación de itinerarios" as CMP06
+component "Servicio de análisis de asociaciones" as CMP07
+component "Servicio de análisis de brotes" as CMP08
+component "Servicio de estadísticas epidemiológicas" as CMP10
+}
+package "data" as CAPA_4 {
+component "Base de datos epidemiológica" as CMP11
+component "Acceso a datos climáticos" as CMP12
+}
+package "presentation" as CAPA_5 {
+component "Interfaz web de investigación epidemiológica" as CMP01
+component "Visualizador geográfico" as CMP02
+}
+CMP01 --> CMP02 : composición de vistas geográficas
+CMP01 --> CMP03 : envío de solicitudes web
+CMP03 --> CMP04 : tramitación de informes
+CMP03 --> CMP05 : consulta y actualización de casos
+CMP03 --> CMP06 : consulta de itinerarios y ubicaciones
+CMP03 --> CMP07 : solicitud de análisis de asociaciones
+CMP03 --> CMP08 : solicitud de análisis de brotes
+CMP03 --> CMP10 : consulta de estadísticas epidemiológicas
+CMP04 --> CMP11 : persistencia de informes e itinerarios
+CMP05 --> CMP11 : lectura y actualización de registros
+CMP06 --> CMP11 : lectura de historial de itinerarios
+CMP07 --> CMP11 : lectura de casos, itinerarios y asociaciones
+CMP08 --> CMP09 : solicitud de cálculo de flujos y agrupamientos
+CMP08 --> CMP11 : lectura de datos para análisis de brotes
+CMP10 --> CMP11 : lectura de casos y paradas para estadísticas
+CMP10 --> CMP12 : consulta de temperatura y humedad
+note right of CMP01
+Responsabilidad declarada: Capturar los datos de los informes y presentar los registros, su estado de completitud, las sugerencias de investigación, los grafos de asociaciones y agrupamientos, las estadísticas y los mensajes de error o gestión.
+Traza declarada: eivas-R001; fuentes del requisito: AD-001, AD-002, AD-003, C-001
+Traza declarada: eivas-R002; fuentes del requisito: DR-001, DR-002, DR-003, DR-004, FR-001
+Traza declarada: eivas-R003; fuentes del requisito: DR-005, FR-004, FR-005, FR-006, FR-007, FR-008
+Traza declarada: eivas-R004; fuentes del requisito: FR-002, FR-003, FR-009
+Traza declarada: eivas-R005; fuentes del requisito: DR-006, FR-010, FR-011
+Traza declarada: eivas-R006; fuentes del requisito: AD-002, DR-008, FR-012, FR-013
+Traza declarada: eivas-R007; fuentes del requisito: DR-007, FR-014, FR-015, FR-016, FR-017, FR-018
+Traza declarada: eivas-R009; fuentes del requisito: NFR-001
+end note
+note right of CMP02
+Responsabilidad declarada: Representar ubicaciones, recorridos de casos, flujos regionales y mapas de calor, y permitir confirmar en el mapa las ubicaciones correspondientes a direcciones ambiguas.
+Traza declarada: eivas-R001; fuentes del requisito: AD-001, AD-002, AD-003, C-001
+Traza declarada: eivas-R004; fuentes del requisito: FR-002, FR-003, FR-009
+Traza declarada: eivas-R006; fuentes del requisito: AD-002, DR-008, FR-012, FR-013
+Traza declarada: eivas-R007; fuentes del requisito: DR-007, FR-014, FR-015, FR-016, FR-017, FR-018
+end note
+note right of CMP03
+Responsabilidad declarada: Aplicar manejo cifrado a las consultas de información personal, limitar la frecuencia de consultas por IP y validar la estructura de las solicitudes antes de derivarlas. Responder de forma controlada ante entradas anómalas o fuera de especificación.
+Traza declarada: eivas-R008; fuentes del requisito: C-004, NFR-004, NFR-005
+Traza declarada: eivas-R009; fuentes del requisito: NFR-001
+end note
+note right of CMP04
+Responsabilidad declarada: Formatear y procesar el envío de los informes de investigación con datos básicos del caso, información de la enfermedad, trayectorias y datos opcionales de casos importados. Guardar los registros y sus itinerarios para su consulta y análisis.
+Traza declarada: eivas-R002; fuentes del requisito: DR-001, DR-002, DR-003, DR-004, FR-001
+end note
+note right of CMP05
+Responsabilidad declarada: Consultar, buscar, ordenar y filtrar registros de casos, aplicar correcciones y adiciones a los registros existentes y devolver su estado de completitud.
+Traza declarada: eivas-R003; fuentes del requisito: DR-005, FR-004, FR-005, FR-006, FR-007, FR-008
+end note
+note right of CMP06
+Responsabilidad declarada: Consultar el historial de itinerarios, sugerir ubicaciones detalladas de actividad cuando falten datos por dificultades de recuerdo, preparar las direcciones ambiguas para su confirmación y proporcionar los recorridos de los casos para su visualización.
+Traza declarada: eivas-R004; fuentes del requisito: FR-002, FR-003, FR-009
+end note
+note right of CMP07
+Responsabilidad declarada: Filtrar los casos asociados mediante umbrales espaciales y temporales y preparar el grafo de relaciones centrado en el caso confirmado.
+Traza declarada: eivas-R005; fuentes del requisito: DR-006, FR-010, FR-011
+end note
+note right of CMP08
+Responsabilidad declarada: Comprobar la suficiencia y consistencia de los datos de casos para el análisis, devolver errores e indicaciones para gestionar los datos problemáticos y solicitar al módulo de algoritmos los resultados de flujo regional y agrupamiento cuando los datos sean suficientes.
+Traza declarada: eivas-R006; fuentes del requisito: AD-002, DR-008, FR-012, FR-013
+end note
+note right of CMP09
+Responsabilidad declarada: Calcular flujos regionales y agrupamientos a partir de los datos de casos e itinerarios recibidos y devolver los resultados necesarios para representar los mapas y grafos.
+Traza declarada: eivas-R001; fuentes del requisito: AD-001, AD-002, AD-003, C-001
+Traza declarada: eivas-R006; fuentes del requisito: AD-002, DR-008, FR-012, FR-013
+end note
+note right of CMP10
+Responsabilidad declarada: Preparar los datos de mapas de calor, tendencias de temperatura y humedad, distribuciones por edad y ocupación y estadísticas de transporte a partir de los datos pertinentes de casos, paradas y clima.
+Traza declarada: eivas-R007; fuentes del requisito: DR-007, FR-014, FR-015, FR-016, FR-017, FR-018
+end note
+note right of CMP11
+Responsabilidad declarada: Persistir los registros de investigación y los datos de casos, itinerarios, paradas y asociaciones. Proporcionar los datos almacenados para gestión, investigación y análisis.
+Traza declarada: eivas-R001; fuentes del requisito: AD-001, AD-002, AD-003, C-001
+Traza declarada: eivas-R002; fuentes del requisito: DR-001, DR-002, DR-003, DR-004, FR-001
+Traza declarada: eivas-R003; fuentes del requisito: DR-005, FR-004, FR-005, FR-006, FR-007, FR-008
+Traza declarada: eivas-R004; fuentes del requisito: FR-002, FR-003, FR-009
+Traza declarada: eivas-R005; fuentes del requisito: DR-006, FR-010, FR-011
+Traza declarada: eivas-R006; fuentes del requisito: AD-002, DR-008, FR-012, FR-013
+Traza declarada: eivas-R007; fuentes del requisito: DR-007, FR-014, FR-015, FR-016, FR-017, FR-018
+end note
+note right of CMP12
+Responsabilidad declarada: Proporcionar los datos pertinentes de temperatura y humedad para calcular y presentar sus tendencias.
+Traza declarada: eivas-R007; fuentes del requisito: DR-007, FR-014, FR-015, FR-016, FR-017, FR-018
+end note
+@enduml

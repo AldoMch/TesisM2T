@@ -1,0 +1,176 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "application" as CAPA_1 {
+component "Coordinador de detección asíncrona" as CMP12
+}
+package "business" as CAPA_2 {
+component "Servicio de identidad y autorización" as CMP03
+component "Servicio de archivos" as CMP05
+component "Servicio de análisis de entradas" as CMP07
+component "Servicio de correspondencias" as CMP09
+component "Servicio de configuración de detección" as CMP10
+component "Motor de detección de inconsistencias" as CMP13
+component "Servicio de historial e informes" as CMP14
+component "Servicio de sugerencias de reparación" as CMP16
+component "Servicio de ejecución de reparaciones" as CMP17
+component "Catálogo de ayuda y ejemplos" as CMP19
+}
+package "data" as CAPA_3 {
+component "Repositorio de cuentas" as CMP04
+component "Repositorio de archivos" as CMP06
+component "Repositorio de modelos y correspondencias" as CMP08
+component "Repositorio de configuraciones" as CMP11
+component "Repositorio de historial y reparaciones" as CMP15
+}
+package "integration" as CAPA_4 {
+component "API de aplicación e integración" as CMP02
+component "Acceso a esquemas MySQL" as CMP18
+}
+package "presentation" as CAPA_5 {
+component "Interfaz de usuario" as CMP01
+}
+package "security" as CAPA_6 {
+component "Registro de auditoría" as CMP20
+}
+CMP01 --> CMP02 : solicitudes_de_usuario
+CMP02 --> CMP03 : registro_autenticacion_y_autorizacion
+CMP02 --> CMP05 : gestion_de_archivos
+CMP02 --> CMP10 : gestion_de_reglas_y_exclusiones
+CMP02 --> CMP12 : solicitud_asincrona_y_consulta_de_estado
+CMP02 --> CMP14 : consulta_de_historial_y_exportacion_de_informes
+CMP02 --> CMP16 : seleccion_de_objetivos_y_consulta_de_sugerencias
+CMP02 --> CMP17 : envio_de_seleccion_o_solicitud_explicita_y_recepcion_de_resultados
+CMP02 --> CMP19 : navegacion_busqueda_y_descarga_de_ejemplos
+CMP02 --> CMP20 : registro_de_operaciones_de_entrada
+CMP03 --> CMP04 : persistencia_de_cuentas
+CMP05 --> CMP06 : persistencia_y_consulta_de_archivos
+CMP05 --> CMP14 : registro_de_modificaciones_de_archivos
+CMP07 --> CMP05 : lectura_de_archivos_para_analisis
+CMP07 --> CMP08 : persistencia_de_modelos_normalizados
+CMP07 --> CMP18 : consulta_de_metadatos_mysql
+CMP09 --> CMP08 : lectura_de_modelos_y_persistencia_de_correspondencias
+CMP10 --> CMP11 : persistencia_y_consulta_de_configuraciones
+CMP12 --> CMP07 : solicitud_de_analisis_de_entradas
+CMP12 --> CMP09 : solicitud_de_establecimiento_de_correspondencias
+CMP12 --> CMP13 : ejecucion_de_deteccion_en_segundo_plano
+CMP12 --> CMP14 : registro_de_resultados_de_deteccion
+CMP12 --> CMP20 : registro_de_ejecuciones_de_deteccion
+CMP13 --> CMP08 : lectura_de_modelos_y_correspondencias
+CMP13 --> CMP10 : consulta_de_reglas_y_exclusiones
+CMP14 --> CMP15 : persistencia_y_consulta_del_historial
+CMP16 --> CMP14 : consulta_de_hallazgos
+CMP17 --> CMP05 : lectura_y_guardado_de_archivos_reparados
+CMP17 --> CMP14 : registro_de_operaciones_y_resultados_de_reparacion
+CMP17 --> CMP16 : consulta_de_sugerencias_seleccionadas
+CMP17 --> CMP18 : aplicacion_de_reparaciones_mysql
+CMP17 --> CMP20 : registro_de_ejecuciones_y_excepciones_de_reparacion
+note right of CMP01
+Responsabilidad declarada: Presentar el registro y el inicio de sesión, las operaciones sobre archivos y su lista actualizada, la configuración de detección, el estado de las tareas asíncronas, los hallazgos, el historial y la exportación. Permitir elegir objetivos, mostrar sugerencias, solicitar reparaciones y consultar sus resultados o excepciones. Facilitar la navegación, búsqueda y descarga de material de ayuda.
+Traza declarada: POCD-R001; fuentes del requisito: AD-002, DR-001, FR-001, FR-002, NFR-008
+Traza declarada: POCD-R002; fuentes del requisito: AD-002, DR-002, FR-003, FR-004, FR-005, FR-006
+Traza declarada: POCD-R005; fuentes del requisito: AD-003, DR-009, FR-017, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023
+Traza declarada: POCD-R006; fuentes del requisito: AD-002, DR-006, DR-007, FR-007, FR-008
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+Traza declarada: POCD-R008-A; fuentes del requisito: DR-010, FR-024, FR-026
+Traza declarada: POCD-R008-B; fuentes del requisito: AD-004, DR-010, FR-025, FR-027
+Traza declarada: POCD-R009; fuentes del requisito: DR-012, FR-011, FR-012
+Traza declarada: POCD-R013; fuentes del requisito: NFR-001, NFR-004
+end note
+note right of CMP02
+Responsabilidad declarada: Exponer contratos abiertos para la integración y extensión por terceros, enrutar solicitudes a módulos desarrollables y desplegables de forma independiente, y verificar el acceso a recursos protegidos. Proteger el tránsito de datos sensibles en los intercambios que gestiona y registrar las operaciones de entrada.
+Traza declarada: POCD-R001; fuentes del requisito: AD-002, DR-001, FR-001, FR-002, NFR-008
+Traza declarada: POCD-R010; fuentes del requisito: NFR-011, NFR-013
+Traza declarada: POCD-R011; fuentes del requisito: NFR-012
+Traza declarada: POCD-R012; fuentes del requisito: DR-013, NFR-007, NFR-009, NFR-010
+end note
+note right of CMP03
+Responsabilidad declarada: Registrar cuentas, autenticar el inicio de sesión y resolver decisiones de acceso a recursos protegidos según los roles de la cuenta.
+Traza declarada: POCD-R001; fuentes del requisito: AD-002, DR-001, FR-001, FR-002, NFR-008
+end note
+note right of CMP04
+Responsabilidad declarada: Persistir y recuperar los datos de cuenta y los roles asignados.
+Traza declarada: POCD-R001; fuentes del requisito: AD-002, DR-001, FR-001, FR-002, NFR-008
+end note
+note right of CMP05
+Responsabilidad declarada: Gestionar la carga, edición de metadatos, eliminación y descarga de archivos de diagramas de clases y bases de datos. Devolver el listado actualizado tras cada cambio y registrar las modificaciones en el historial.
+Traza declarada: POCD-R002; fuentes del requisito: AD-002, DR-002, FR-003, FR-004, FR-005, FR-006
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+end note
+note right of CMP06
+Responsabilidad declarada: Persistir el contenido y los metadatos de los archivos, y mantener el listado disponible para consulta.
+Traza declarada: POCD-R002; fuentes del requisito: AD-002, DR-002, FR-003, FR-004, FR-005, FR-006
+end note
+note right of CMP07
+Responsabilidad declarada: Interpretar diagramas StarUML MDJ y diseños o scripts MySQL, y analizar esquemas MySQL a partir de datos de conexión. Extraer entidades, atributos, claves, disparadores y relaciones según corresponda, normalizar los resultados y almacenarlos para el análisis posterior.
+Traza declarada: POCD-R003; fuentes del requisito: C-003, C-004, C-006, DR-003, DR-004, DR-005, FR-013, FR-014, FR-015
+end note
+note right of CMP08
+Responsabilidad declarada: Persistir y recuperar modelos normalizados y las correspondencias asociadas. Admitir la evolución del modelo de datos para incorporar nuevos tipos y estructuras.
+Traza declarada: POCD-R003; fuentes del requisito: C-003, C-004, C-006, DR-003, DR-004, DR-005, FR-013, FR-014, FR-015
+Traza declarada: POCD-R004; fuentes del requisito: AD-003, DR-008, FR-016
+Traza declarada: POCD-R010; fuentes del requisito: NFR-011, NFR-013
+end note
+note right of CMP09
+Responsabilidad declarada: Establecer y conservar correspondencias de entidades, atributos y relaciones entre los modelos de diagramas de clases y de bases de datos para su uso en la detección.
+Traza declarada: POCD-R004; fuentes del requisito: AD-003, DR-008, FR-016
+end note
+note right of CMP10
+Responsabilidad declarada: Gestionar la selección y personalización de reglas de detección y de exclusiones para clases y tablas, y suministrar la configuración guardada que se aplicará en cada ejecución.
+Traza declarada: POCD-R006; fuentes del requisito: AD-002, DR-006, DR-007, FR-007, FR-008
+end note
+note right of CMP11
+Responsabilidad declarada: Persistir y recuperar la selección y personalización de reglas y las exclusiones de clases y tablas.
+Traza declarada: POCD-R006; fuentes del requisito: AD-002, DR-006, DR-007, FR-007, FR-008
+end note
+note right of CMP12
+Responsabilidad declarada: Aceptar solicitudes de detección y devolver una referencia consultable sin esperar su finalización. Coordinar el análisis de entradas, el establecimiento de correspondencias y la ejecución de la detección en segundo plano. Registrar los resultados, exponer el estado y medir el tiempo total de detección para comprobar el límite de 30 minutos con bases de datos de miles de entidades.
+Traza declarada: POCD-R003; fuentes del requisito: C-003, C-004, C-006, DR-003, DR-004, DR-005, FR-013, FR-014, FR-015
+Traza declarada: POCD-R004; fuentes del requisito: AD-003, DR-008, FR-016
+Traza declarada: POCD-R005; fuentes del requisito: AD-003, DR-009, FR-017, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+Traza declarada: POCD-R012; fuentes del requisito: DR-013, NFR-007, NFR-009, NFR-010
+Traza declarada: POCD-R013; fuentes del requisito: NFR-001, NFR-004
+end note
+note right of CMP13
+Responsabilidad declarada: Comparar los modelos y sus correspondencias según las reglas y exclusiones configuradas. Usar índices de entidades, atributos y relaciones para reducir las búsquedas repetidas. Emitir hallazgos sobre nombres de campos, tipos de datos, correspondencias de atributo a columna y de clase a tabla, multiplicidades y tipos de relación, y relaciones faltantes o sobrantes.
+Traza declarada: POCD-R004; fuentes del requisito: AD-003, DR-008, FR-016
+Traza declarada: POCD-R005; fuentes del requisito: AD-003, DR-009, FR-017, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023
+Traza declarada: POCD-R006; fuentes del requisito: AD-002, DR-006, DR-007, FR-007, FR-008
+Traza declarada: POCD-R013; fuentes del requisito: NFR-001, NFR-004
+end note
+note right of CMP14
+Responsabilidad declarada: Conservar los registros de detección y modificación, suministrar sus detalles para consulta y generar informes de detección exportables.
+Traza declarada: POCD-R005; fuentes del requisito: AD-003, DR-009, FR-017, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+Traza declarada: POCD-R008-B; fuentes del requisito: AD-004, DR-010, FR-025, FR-027
+end note
+note right of CMP15
+Responsabilidad declarada: Persistir los registros de detección y modificación, los hallazgos y las operaciones y resultados de reparación.
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+Traza declarada: POCD-R008-B; fuentes del requisito: AD-004, DR-010, FR-025, FR-027
+end note
+note right of CMP16
+Responsabilidad declarada: Generar sugerencias para diagramas de clases y bases de datos a partir de los hallazgos de detección y de los objetivos elegidos por el usuario. Entregar las sugerencias para su visualización y selección.
+Traza declarada: POCD-R008-A; fuentes del requisito: DR-010, FR-024, FR-026
+end note
+note right of CMP17
+Responsabilidad declarada: Ejecutar reparaciones de diagramas de clases y bases de datos tras la selección del usuario o una solicitud explícita. Ordenar las operaciones según sus dependencias antes de aplicarlas, conservar las operaciones y sus resultados, y comunicar las excepciones de ejecución.
+Traza declarada: POCD-R007; fuentes del requisito: DR-011, FR-009, FR-010
+Traza declarada: POCD-R008-B; fuentes del requisito: AD-004, DR-010, FR-025, FR-027
+Traza declarada: POCD-R012; fuentes del requisito: DR-013, NFR-007, NFR-009, NFR-010
+end note
+note right of CMP18
+Responsabilidad declarada: Consultar metadatos de esquemas MySQL para el análisis a partir de la información de conexión. Aplicar las operaciones de reparación que correspondan cuando el objetivo sea una base de datos conectada y proteger los datos sensibles durante el tránsito.
+Traza declarada: POCD-R003; fuentes del requisito: C-003, C-004, C-006, DR-003, DR-004, DR-005, FR-013, FR-014, FR-015
+Traza declarada: POCD-R008-B; fuentes del requisito: AD-004, DR-010, FR-025, FR-027
+Traza declarada: POCD-R012; fuentes del requisito: DR-013, NFR-007, NFR-009, NFR-010
+end note
+note right of CMP19
+Responsabilidad declarada: Servir manuales y ejemplos de detección para navegación y búsqueda, y entregar archivos de ejemplo de diagramas de clases y bases de datos para descarga.
+Traza declarada: POCD-R009; fuentes del requisito: DR-012, FR-011, FR-012
+end note
+note right of CMP20
+Responsabilidad declarada: Registrar y conservar los eventos de operación y sus resultados para auditorías de seguridad, revisión retrospectiva y monitoreo.
+Traza declarada: POCD-R012; fuentes del requisito: DR-013, NFR-007, NFR-009, NFR-010
+end note
+@enduml

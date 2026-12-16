@@ -1,0 +1,126 @@
+@startuml
+title LabHire — Vista inicial de componentes
+
+package "Servicios de aplicación" {
+  component "Descubrimiento de proyectos" as Descubrimiento
+  component "Gestión de prácticas de investigación" as Practicas
+  component "Perfiles y selección mutua" as Perfiles
+  component "Comunidad" as Comunidad
+  component "Chat y notificaciones" as Comunicaciones
+  component "Revisión y moderación" as Administracion
+}
+
+package "Identidad y seguridad" {
+  component "Cuentas y certificación empresarial" as Identidad
+  component "Control de acceso y auditoría" as Seguridad
+}
+
+Descubrimiento --> Practicas : consulta proyectos publicados
+Descubrimiento --> Seguridad : controla acceso a favoritos
+Practicas --> Perfiles : consulta información autorizada para la selección
+Practicas --> Comunicaciones : inicia chat y comunica eventos de proyectos
+Practicas --> Seguridad : controla operaciones de mentores y estudiantes
+Perfiles --> Seguridad : controla acceso a currículos y datos personales
+Comunidad --> Identidad : consulta certificación para publicar referidos
+Comunidad --> Comunicaciones : comunica eventos de interacción
+Comunidad --> Seguridad : controla y audita operaciones
+Comunicaciones --> Seguridad : controla acceso y cifra datos de chat
+Administracion --> Identidad : consulta solicitudes y registra decisiones
+Administracion --> Comunidad : retira publicaciones y comentarios infractores
+Administracion --> Seguridad : controla y audita operaciones administrativas
+Identidad --> Seguridad : cifra datos y controla intentos de acceso
+
+note right of Descubrimiento
+  Recomienda proyectos de prácticas y permite consultar
+  sus detalles, buscarlos mediante reglas y guardarlos
+  como favoritos.
+  Requisito labhire-R001
+  Origen checked_srs.md, líneas 54, 105, 106, 108, 110, 154, 160,
+  190, 191, 193, 195, 229, 235
+  IDs de origen AD-004, DR-001, DR-007, FR-001, FR-002, FR-004, FR-006
+end note
+
+note right of Practicas
+  Gestiona la publicación y administración de proyectos,
+  las postulaciones y la evaluación mutua. Permite al mentor
+  iniciar el chat con un postulante.
+  Requisito labhire-R002
+  Origen checked_srs.md, líneas 107, 109, 112, 113, 154, 161, 166,
+  192, 194, 197, 198, 229, 236, 241
+  IDs de origen DR-001, DR-008, DR-013, FR-003, FR-005, FR-008, FR-009
+end note
+
+note right of Perfiles
+  Permite completar datos personales, cargar currículos,
+  buscar mentores y guardarlos como favoritos. Muestra
+  currículos y datos de selección mutua según los permisos.
+  Requisito labhire-R004
+  Origen checked_srs.md, líneas 115, 117, 118, 119, 156, 157, 158, 179,
+  200, 202, 203, 204, 231, 232, 233, 249
+  IDs de origen C-006, DR-003, DR-004, DR-005, FR-011, FR-013, FR-014, FR-015
+end note
+
+note right of Comunidad
+  Permite consultar, publicar, editar y eliminar publicaciones,
+  comentar, guardar favoritos y ordenar por popularidad.
+  Distingue publicaciones ordinarias y de referidos de prácticas.
+  Reserva estas últimas a estudiantes con certificación empresarial.
+  Requisitos labhire-R003, labhire-R005, labhire-R007, labhire-R008
+  Origen de labhire-R005 en checked_srs.md, líneas 116, 120, 121,
+  122, 123, 124, 159, 163, 164, 165, 176, 180, 184, 201, 205, 206,
+  207, 208, 209, 234, 238, 239, 240, 246, 250, 254
+  IDs de origen C-003, C-007, C-011, DR-006, DR-010, DR-011,
+  DR-012, FR-012, FR-016, FR-017, FR-018, FR-019, FR-020
+end note
+
+note right of Comunicaciones
+  Gestiona el chat entre mentor y postulante. Genera
+  recordatorios de proyectos e interacciones mediante
+  avisos en el sitio, correo electrónico o un mecanismo
+  equivalente. Conserva los registros de chat y avisos.
+  Requisitos labhire-R002, labhire-R006, labhire-R008
+  Origen de labhire-R006 en checked_srs.md, líneas 53, 111, 162, 196, 237
+  IDs de origen AD-003, DR-009, FR-007
+end note
+
+note right of Administracion
+  Coordina la revisión de identidad y certificación empresarial.
+  Valida campos automáticamente y permite aprobar o rechazar
+  solicitudes, seguir su estado, comunicar observaciones y
+  recibir reenvíos. Gestiona la eliminación de publicaciones
+  y comentarios infractores.
+  Requisito labhire-R007
+  Origen checked_srs.md, líneas 126, 127, 128, 129, 140, 148, 167, 178,
+  211, 212, 213, 214, 220, 228, 242, 248
+  IDs de origen C-005, DR-014, FR-022, FR-023, FR-024, FR-025,
+  NFR-006, NFR-014
+end note
+
+note right of Identidad
+  Gestiona el registro y el inicio de sesión con verificación
+  de correo universitario. Habilita el acceso de administradores
+  mediante cuentas preexistentes. Gestiona la certificación con
+  verificación de correo empresarial y proporciona su estado
+  para autorizar publicaciones de referidos.
+  Requisitos labhire-R003, labhire-R007, labhire-R008
+  Origen de labhire-R003 en checked_srs.md, líneas 51, 52, 114,
+  116, 125, 155, 159, 175, 176, 177, 199, 201, 210, 230, 234,
+  245, 246, 247
+  IDs de origen AD-001, AD-002, C-002, C-003, C-004, DR-002,
+  DR-006, FR-010, FR-012, FR-021
+end note
+
+note right of Seguridad
+  Aplica permisos de acceso y cifra datos de inicio de sesión,
+  registro y chat. Restringe intentos de acceso y operaciones
+  anómalas, mantiene registros de control de riesgos y permite
+  auditar el comportamiento.
+  Requisitos labhire-R004, labhire-R007, labhire-R008
+  Origen de labhire-R008 en checked_srs.md, líneas 119, 137, 138,
+  139, 140, 155, 156, 158, 162, 163, 164, 204, 217, 218, 219,
+  230, 231, 233, 237, 238, 239
+  IDs de origen DR-002, DR-003, DR-005, DR-009, DR-010, DR-011,
+  FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+
+@enduml

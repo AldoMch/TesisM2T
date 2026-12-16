@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "prompt_version": "contrato-contextual-v1",
+  "context": "metadatos",
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "temperature": null,
+  "source_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/deepcode/req_final.jsonl",
+  "source_sha256": "5723257eb0c4f0c47ad3a801483be1a3f0924831c2ee89b250fd618d69bb981b",
+  "requirement_count": 22,
+  "system_sha256": "23c5c11d613ec283e6893fbda6a236bb0556d1796b12c97d11790274345d441e",
+  "user_sha256": "81987e9fa218367a587565537f4d79491229139e466a449fdd5cb161812cd37d",
+  "includes_srs_text": false,
+  "includes_reference_diagram": false,
+  "candidate_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/contexto_jsonl_codex_v1/salidas/JAVA/deepcode/1_respuesta_llm_candidata.txt",
+  "transport": "codex-cli",
+  "auth": "chatgpt",
+  "reasoning_effort": "medium",
+  "output_schema_sha256": "e5b17a7180cac3b928170fd8d44cb3f1ada121d7dd5cbb0542219f1b70c751a4"
+}

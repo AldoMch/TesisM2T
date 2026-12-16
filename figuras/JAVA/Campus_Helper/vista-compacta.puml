@@ -1,0 +1,65 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+left to right direction
+title Campus_Helper
+package "Presentación" as capa_1 #EEF4FA {
+  component "Miniprograma de WeChat" as CMP01
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Entrada y despacho de\nsolicitudes" as CMP02
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Catálogo de productos" as CMP04
+  component "Servicio de pedidos" as CMP05
+  component "Centro personal" as CMP06
+  component "Gestión administrativa de\nproductos" as CMP07
+  component "Gestión administrativa de\npedidos" as CMP08
+  component "Gestión administrativa de\nusuarios" as CMP09
+  component "Auditoría administrativa" as CMP10
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Acceso y persistencia de\ndatos" as CMP11
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Identidad y permisos" as CMP03
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Observabilidad operativa" as CMP12
+  component "Recuperación de servicios" as CMP13
+}
+CMP01 --> CMP02
+CMP02 --> CMP03
+CMP02 --> CMP04
+CMP02 --> CMP05
+CMP02 --> CMP06
+CMP02 --> CMP07
+CMP02 --> CMP08
+CMP02 --> CMP09
+CMP02 --> CMP10
+CMP02 --> CMP12
+CMP03 --> CMP11
+CMP04 --> CMP11
+CMP05 --> CMP11
+CMP06 --> CMP11
+CMP07 --> CMP10
+CMP07 --> CMP11
+CMP08 --> CMP10
+CMP08 --> CMP11
+CMP09 --> CMP10
+CMP09 --> CMP11
+CMP10 --> CMP11
+CMP11 --> CMP12
+CMP13 --> CMP02
+CMP13 --> CMP12
+@enduml

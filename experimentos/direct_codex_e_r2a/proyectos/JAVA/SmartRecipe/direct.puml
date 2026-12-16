@@ -1,0 +1,201 @@
+@startuml
+title SmartRecipe — Vista inicial de componentes
+left to right direction
+
+package "Presentación" {
+  component "Cliente móvil" as Movil
+  note right of Movil
+    Ofrece los flujos de usuario y administración en Android e iOS.
+    Preprocesa y valida las fotos en el dispositivo antes del envío,
+    facilita la carga y consulta de recetas y muestra errores y mapas.
+    Permite extender la disposición de la interfaz.
+    SmartRecipe-R002, SmartRecipe-R009, SmartRecipe-R011
+    SmartRecipe-R012-A, SmartRecipe-R014-C
+  end note
+}
+
+package "Servicios del backend" as Backend {
+  component "Interfaz de servicios" as API
+  note right of API
+    Recibe y valida solicitudes del cliente y las dirige a los servicios.
+    Protege datos personales y fotos frente a divulgación a terceros
+    y permite extender los contratos con el cliente.
+    SmartRecipe-R011, SmartRecipe-R013-A, SmartRecipe-R013-B
+    SmartRecipe-R014-C
+  end note
+
+  component "Identidad y acceso" as Identidad
+  note right of Identidad
+    Registra usuarios y valida cuenta, contraseña, código,
+    identidad seleccionada y permisos. Conserva perfiles,
+    roles y estados de sesión. Autoriza la gestión por lotes
+    de cuentas y rechaza el acceso indebido.
+    SmartRecipe-R001-A, SmartRecipe-R001-B
+  end note
+
+  component "Consulta de recetas" as Recetas
+  note right of Recetas
+    Combina la inferencia con el catálogo para devolver ingredientes
+    y pasos. Explica el rechazo de fotos que no contienen alimentos.
+    Busca por palabras clave, ordena por relevancia e informa
+    cuando no hay coincidencias. Registra consultas y búsquedas.
+    SmartRecipe-R002, SmartRecipe-R003, SmartRecipe-R007
+  end note
+
+  component "Inferencia de alimentos" as Inferencia
+  note right of Inferencia
+    Ejecuta el modelo en el backend e informa el resultado
+    del reconocimiento y si la imagen contiene alimentos.
+    SmartRecipe-R002
+  end note
+
+  component "Análisis nutricional" as Nutricion
+  note right of Nutricion
+    Analiza recetas con los datos nutricionales y las calorías
+    de sus ingredientes. Emite avisos según las reglas de
+    combinación de pares de ingredientes y registra los análisis.
+    SmartRecipe-R004-A, SmartRecipe-R004-B, SmartRecipe-R007
+  end note
+
+  component "Planes y seguimiento alimentario" as Planes
+  note right of Planes
+    Combina recetas, nutrición y perfiles de salud para dar consejos
+    personalizados y fijar objetivos calóricos por comida según las
+    necesidades y condiciones físicas. Registra análisis de salud
+    y seguimientos diarios. Al cierre del ciclo, evalúa la dieta,
+    analiza las calorías y ofrece consejos posteriores.
+    SmartRecipe-R004-C, SmartRecipe-R004-D
+  end note
+
+  component "Envíos y moderación" as Moderacion
+  note right of Moderacion
+    Recibe texto e imágenes de recetas y conserva el estado de revisión.
+    Tramita la aprobación o el rechazo por un administrador,
+    comunica el resultado al autor y entrega a la comunidad
+    el contenido aprobado para publicarlo y distribuirlo.
+    SmartRecipe-R005, SmartRecipe-R013-B
+  end note
+
+  component "Comunidad" as Comunidad
+  note right of Comunidad
+    Publica y distribuye recetas aprobadas, permite explorarlas
+    y conserva los me gusta, comentarios e historial de publicaciones
+    compartidas. Consulta ubicaciones para el contenido pertinente.
+    SmartRecipe-R005, SmartRecipe-R006, SmartRecipe-R007
+    SmartRecipe-R009
+  end note
+
+  component "Recomendaciones" as Recomendaciones
+  note right of Recomendaciones
+    Genera y conserva recomendaciones de recetas o usuarios
+    a partir de características de recomendación, seguimientos
+    e historiales de consultas, búsquedas, análisis y publicaciones.
+    SmartRecipe-R007
+  end note
+
+  component "Administración de contenido y soporte" as Admin
+  note right of Admin
+    Permite a administradores autenticados incorporar recetas al
+    catálogo, cargar conjuntos de datos y atender comentarios
+    de los usuarios.
+    SmartRecipe-R008, SmartRecipe-R013-B
+  end note
+
+  component "Ubicaciones de comercios" as Comercios
+  note right of Comercios
+    Recupera información de comercios y coordenadas para mostrar
+    su ubicación en el mapa desde contenido comunitario o comercial.
+    SmartRecipe-R009
+  end note
+}
+
+package "Datos" {
+  component "Persistencia" as Persistencia
+  note right of Persistencia
+    Conserva cuentas, perfiles, roles, sesiones, recetas, imágenes,
+    revisiones, datos nutricionales, reglas de combinación, perfiles
+    e historiales de salud, planes, registros diarios, interacciones,
+    historiales de actividad, seguimientos, características de
+    recomendación, recomendaciones y datos y coordenadas de comercios.
+    Protege datos personales y fotos, rechaza escrituras inválidas
+    y guarda de forma atómica las cargas de imágenes y recetas.
+    Conserva los datos tras reinicios y admite extender
+    sus representaciones.
+    SmartRecipe-R001-A, SmartRecipe-R001-B, SmartRecipe-R004-A
+    SmartRecipe-R004-B, SmartRecipe-R004-C, SmartRecipe-R004-D
+    SmartRecipe-R005, SmartRecipe-R006, SmartRecipe-R007
+    SmartRecipe-R008, SmartRecipe-R009, SmartRecipe-R012-B
+    SmartRecipe-R013-A, SmartRecipe-R013-B, SmartRecipe-R014-C
+  end note
+
+  component "Caché del backend" as Cache
+  note right of Cache
+    Reutiliza datos consultados en el backend para mejorar
+    el rendimiento del procesamiento.
+    SmartRecipe-R014-A
+  end note
+}
+
+package "Operación" {
+  component "Ejecución y recuperación" as Operacion
+  note right of Operacion
+    Permite desplegar el backend en sistemas operativos de uso
+    común y reiniciar de inmediato los servicios tras fallos
+    ajenos al hardware. Los servicios recuperan sus datos
+    desde la persistencia.
+    SmartRecipe-R012-B, SmartRecipe-R014-B
+  end note
+}
+
+Movil --> API : solicitudes y carga de fotos
+API --> Identidad : autenticación y permisos
+API --> Recetas : reconocimiento y búsqueda
+API --> Nutricion : análisis de recetas
+API --> Planes : planificación y seguimiento diario
+API --> Moderacion : envío y revisión
+API --> Comunidad : navegación e interacciones
+API --> Recomendaciones : consulta de recomendaciones
+API --> Admin : operaciones administrativas
+API --> Comercios : ubicaciones para el mapa
+
+Recetas --> Inferencia : reconocimiento de alimentos
+Recetas --> Cache : consulta de datos del catálogo
+Recetas --> Persistencia : catálogo e historial de consultas
+Identidad --> Persistencia : cuentas, roles y sesiones
+Nutricion --> Persistencia : recetas, calorías, reglas e historial de análisis
+Planes --> Nutricion : análisis nutricional de recetas
+Planes --> Persistencia : perfiles, análisis de salud, planes y registros diarios
+Moderacion --> Persistencia : contenido, imágenes y estado de revisión
+Moderacion --> Comunidad : entrega de recetas aprobadas
+Comunidad --> Persistencia : publicación, historial e interacciones
+Comunidad --> Comercios : ubicaciones asociadas al contenido
+Recomendaciones --> Persistencia : características, historiales, seguimientos y resultados
+Admin --> Persistencia : incorporación de recetas
+Comercios --> Persistencia : información comercial y coordenadas
+Operacion --> Backend : despliegue y reinicio
+
+legend bottom
+  |= Requisito |= Archivo de origen |= Identificadores de origen |= Líneas |
+  | SmartRecipe-R001-A | checked_srs.md | DR-001, DR-002, FR-001, FR-002 | 104, 105, 144, 145 |
+  | SmartRecipe-R001-B | checked_srs.md | FR-002, NFR-007 | 105, 131 |
+  | SmartRecipe-R002 | checked_srs.md | AD-001, AD-002, FR-003 | 10, 40, 59, 60, 106 |
+  | SmartRecipe-R003 | checked_srs.md | AD-001, FR-004 | 59, 107 |
+  | SmartRecipe-R004-A | checked_srs.md | AD-003, DR-012, FR-005 | 10, 61, 108, 155 |
+  | SmartRecipe-R004-B | checked_srs.md | DR-013 | 10, 38, 156 |
+  | SmartRecipe-R004-C | checked_srs.md | AD-003, DR-005, DR-006, DR-007, FR-006, FR-007 | 61, 109, 110, 148, 149, 150 |
+  | SmartRecipe-R004-D | checked_srs.md | FR-008 | 111 |
+  | SmartRecipe-R005 | checked_srs.md | AD-005, DR-003, DR-004, FR-009, FR-013 | 63, 112, 116, 146, 147 |
+  | SmartRecipe-R006 | checked_srs.md | DR-011, FR-010 | 113, 154 |
+  | SmartRecipe-R007 | checked_srs.md | AD-004, DR-008, DR-009, DR-014, FR-011 | 62, 114, 151, 152, 157 |
+  | SmartRecipe-R008 | checked_srs.md | FR-012, FR-014 | 43, 79, 115, 117 |
+  | SmartRecipe-R009 | checked_srs.md | DR-010, FR-015 | 118, 153 |
+  | SmartRecipe-R011 | checked_srs.md | C-002, C-003, NFR-012 | 50, 136, 164, 165 |
+  | SmartRecipe-R012-A | checked_srs.md | NFR-001, NFR-002 | 125, 126 |
+  | SmartRecipe-R012-B | checked_srs.md | NFR-005, NFR-009 | 129, 133 |
+  | SmartRecipe-R013-A | checked_srs.md | NFR-006 | 130 |
+  | SmartRecipe-R013-B | checked_srs.md | NFR-008, NFR-010 | 132, 134 |
+  | SmartRecipe-R014-A | checked_srs.md | NFR-004 | 128 |
+  | SmartRecipe-R014-B | checked_srs.md | NFR-011 | 135 |
+  | SmartRecipe-R014-C | checked_srs.md | NFR-013, NFR-014 | 137, 138 |
+endlegend
+@enduml

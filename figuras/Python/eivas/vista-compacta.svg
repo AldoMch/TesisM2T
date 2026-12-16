@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="567px" preserveAspectRatio="none" style="width:1241px;height:567px;" version="1.1" viewBox="0 0 1241 567" width="1241px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="35" x="609" y="16.0351">eivas</text><!--MD5=[f7e45c6f59d9282b24592c01ee045a5b]
+cluster capa_1--><polygon fill="#EEF4FA" points="295,44.4301,400,44.4301,407,70.8603,509,70.8603,509,275.4301,295,275.4301,295,44.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="295" x2="407" y1="70.8603" y2="70.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="99" x="299" y="62.4653">Presentación</text><!--MD5=[586a17ee7b7f6797b8cddf0989e99279]
+cluster capa_4--><polygon fill="#EFF6F3" points="533,180.4301,618,180.4301,625,206.8603,733,206.8603,733,275.4301,533,275.4301,533,180.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="533" x2="625" y1="206.8603" y2="206.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="79" x="537" y="198.4653">Aplicación</text><!--MD5=[686e640633b1c73172a7b790df97ead8]
+cluster capa_5--><polygon fill="#FFF6E7" points="22,299.4301,90,299.4301,97,325.8603,1218,325.8603,1218,415.4301,22,415.4301,22,299.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="22" x2="97" y1="325.8603" y2="325.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="62" x="26" y="317.4653">Negocio</text><!--MD5=[97cf8fedb58f7b778bacd10541b43a7e]
+cluster capa_8--><polygon fill="#FFF6E7" points="1013,449.9301,1077,449.9301,1084,476.3603,1219,476.3603,1219,544.9301,1013,544.9301,1013,449.9301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="1013" x2="1084" y1="476.3603" y2="476.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="58" x="1017" y="467.9653">Análisis</text><!--MD5=[9e532f35fb5f6ecd6d7028e423ecb574]
+cluster capa_12--><polygon fill="#EDF4F6" points="233,439.4301,282,439.4301,289,465.8603,610,465.8603,610,555.4301,233,555.4301,233,439.4301" style="stroke: #8292A5; stroke-width: 1.5;"/><line style="stroke: #8292A5; stroke-width: 1.5;" x1="233" x2="289" y1="465.8603" y2="465.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="237" y="457.4653">Datos</text><!--MD5=[b7d85dfff09bdb80e3005ce20ca637f6]
+entity CMP01--><rect fill="#FFFFFF" height="81.2904" style="stroke: #77899C; stroke-width: 1.5;" width="127" x="351.5" y="83.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="346.5" y="88.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="346.5" y="154.7206"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="107" x="361.5" y="109.4653">Interfaz web de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="91" x="361.5" y="129.8954">investigación</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="106" x="361.5" y="150.3255">epidemiológica</text><!--MD5=[b8a2519189f85c0fb9f451d7b220aacc]
+entity CMP02--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="182" x="311" y="219.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="306" y="224.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="306" y="249.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="162" x="321" y="245.4653">Visualizador geográfico</text><!--MD5=[2d0d649f6f75ea76f5a2d2ac7156bc11]
+entity CMP03--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="169" x="548.5" y="219.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="543.5" y="224.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="543.5" y="249.8603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="149" x="558.5" y="245.4653">Control de solicitudes</text><!--MD5=[1892b60d19feb0453a9766eb50def7bc]
+entity CMP04--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="161" x="845.5" y="348.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="840.5" y="353.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="840.5" y="379.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="141" x="855.5" y="374.9653">Servicio de informes</text><!--MD5=[0df6b769b2fb1fba3fbc01c790f80c86]
+entity CMP05--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="171" x="650.5" y="338.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="645.5" y="343.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="645.5" y="389.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="151" x="660.5" y="364.4653">Servicio de gestión de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="38" x="660.5" y="384.8954">casos</text><!--MD5=[ef4ba0ac7644294e29aff557b9decdce]
+entity CMP06--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="190" x="436" y="338.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="431" y="343.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="431" y="389.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="170" x="446" y="364.4653">Servicio de investigación</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="91" x="446" y="384.8954">de itinerarios</text><!--MD5=[95e5967608ab79ee19f69df92cbcdbda]
+entity CMP07--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="171" x="240.5" y="338.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="235.5" y="343.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="235.5" y="389.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="151" x="250.5" y="364.4653">Servicio de análisis de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="87" x="250.5" y="384.8954">asociaciones</text><!--MD5=[b548f6e55725c098bdfe48d03a17830f]
+entity CMP08--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="171" x="1030.5" y="338.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="1025.5" y="343.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="1025.5" y="389.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="151" x="1040.5" y="364.4653">Servicio de análisis de</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="44" x="1040.5" y="384.8954">brotes</text><!--MD5=[85721843da2aa301d83ba9a99d353e25]
+entity CMP10--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="178" x="38" y="338.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33" y="343.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="33" y="389.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="158" x="48" y="364.4653">Servicio de estadísticas</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="113" x="48" y="384.8954">epidemiológicas</text><!--MD5=[290ae5b75bc13f53250741c72bd78f77]
+entity CMP09--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="174" x="1029" y="488.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="1024" y="493.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="1024" y="519.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="154" x="1039" y="514.9653">Módulo de algoritmos</text><!--MD5=[edcf4305c74776e78f3833150d6b8deb]
+entity CMP11--><rect fill="#FFFFFF" height="60.8603" style="stroke: #77899C; stroke-width: 1.5;" width="126" x="468" y="478.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="483.4301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="463" y="529.2904"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="96" x="478" y="504.4653">Base de datos</text><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="106" x="478" y="524.8954">epidemiológica</text><!--MD5=[1128bebfad3abd7046929b383ec9a6a2]
+entity CMP12--><rect fill="#FFFFFF" height="40.4301" style="stroke: #77899C; stroke-width: 1.5;" width="195" x="248.5" y="488.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="243.5" y="493.9301"/><rect fill="#FFFFFF" height="5" style="stroke: #77899C; stroke-width: 1.5;" width="10" x="243.5" y="519.3603"/><text fill="#000000" font-family="sans-serif" font-size="15" lengthAdjust="spacingAndGlyphs" textLength="175" x="258.5" y="514.9653">Acceso a datos climáticos</text><!--MD5=[bd25effecb389879dbb60d0eb852d870]
+link CMP01 to CMP02--><path d="M410.45,164.6301 C408.56,181.1401 406.43,199.7701 404.78,214.1901 " fill="none" id="CMP01-&gt;CMP02" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="404.19,219.2901,409.1675,210.7916,404.7469,214.3212,401.2172,209.9006,404.19,219.2901" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[6b7f0fe0b257e95976afa3918cc60df9]
+link CMP01 to CMP03--><path d="M478.87,157.8401 C488.31,162.7301 497.91,167.7001 507,172.4301 C535.46,187.2301 567.49,204.0101 592.13,216.9401 " fill="none" id="CMP01-&gt;CMP03" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="596.64,219.3101,590.5356,211.5812,592.2145,216.9832,586.8125,218.662,596.64,219.3101" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[b1cd5fb9445f4983addaef6cf2abe1ad]
+link CMP03 to CMP04--><path d="M717.65,253.2101 C754.72,260.9701 797.91,273.0501 834,291.4301 C860.85,305.1001 886.8,327.8401 904.26,344.9801 " fill="none" id="CMP03-&gt;CMP04" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="908.07,348.7601,904.5159,339.5749,904.5273,345.2318,898.8705,345.2432,908.07,348.7601" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[96625c328e91ead5470899e54143a699]
+link CMP03 to CMP05--><path d="M648.42,259.5201 C664.34,279.2201 689.49,310.3601 708.76,334.2201 " fill="none" id="CMP03-&gt;CMP05" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="712.05,338.2801,709.5173,328.7625,708.9126,334.387,703.2882,333.7823,712.05,338.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[445b7c81aa07a2594e264b3eb4046cd7]
+link CMP03 to CMP06--><path d="M617.73,259.5201 C601.97,279.2201 577.06,310.3601 557.97,334.2201 " fill="none" id="CMP03-&gt;CMP06" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="554.72,338.2801,563.4718,333.7628,557.8487,334.38,557.2315,328.7569,554.72,338.2801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[a5afabd31b677aa15a8c6d5c11d700ec]
+link CMP03 to CMP07--><path d="M585.87,259.4301 C562.51,268.0901 533.66,277.6801 507,283.4301 C470.77,291.2501 458.42,277.7001 424,291.4301 C399.77,301.0901 376.57,318.6801 358.84,334.5601 " fill="none" id="CMP03-&gt;CMP07" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="354.91,338.1301,364.2566,335.0251,358.6058,334.7625,358.8684,329.1118,354.91,338.1301" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[a142e26e9bf504f4b5974e31efe58c2d]
+link CMP03 to CMP08--><path d="M717.78,246.3601 C814.57,254.0601 966.3,269.1801 1019,291.4301 C1042.7,301.4401 1065.48,318.8601 1083,334.5501 " fill="none" id="CMP03-&gt;CMP08" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="1086.89,338.0801,1082.9126,329.0701,1083.1871,334.7203,1077.5369,334.9948,1086.89,338.0801" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[bca33893446c3fa830657e1c314c6394]
+link CMP03 to CMP10--><path d="M587.8,259.5401 C564.18,268.5801 534.52,278.4601 507,283.4301 C476.59,288.9301 258.17,281.2401 229,291.4301 C203.36,300.3901 178.86,318.3401 160.3,334.6001 " fill="none" id="CMP03-&gt;CMP10" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="156.2,338.2601,165.5898,335.2883,159.9433,334.9454,160.2862,329.299,156.2,338.2601" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[e842b43c84533eb764fe7965eb4f6beb]
+link CMP04 to CMP11--><path d="M897.57,389.0101 C879.87,400.2301 856.3,414.0201 834,423.4301 C756.19,456.2701 661.81,480.2701 599.28,494.1301 " fill="none" id="CMP04-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="594.08,495.2701,603.7291,497.2435,598.9633,494.1961,602.0107,489.4303,594.08,495.2701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[312cc4fdba94ded35ccae8a370e6cffb]
+link CMP05 to CMP11--><path d="M692.02,399.5301 C658.92,421.8201 613.57,452.3501 579.43,475.3301 " fill="none" id="CMP05-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="574.9,478.3701,584.6006,476.6675,579.0492,475.5802,580.1366,470.0288,574.9,478.3701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[2be88aee1a41a7f58467f3520a988524]
+link CMP06 to CMP11--><path d="M531,399.5301 C531,421.1801 531,450.6101 531,473.3401 " fill="none" id="CMP06-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="531,478.3701,535,469.3701,531,473.3701,527,469.3701,531,478.3701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[5f3df1e550f2f1f1d5134ef1409b86cf]
+link CMP07 to CMP11--><path d="M374.67,399.6801 C390.06,408.2101 407.39,416.9401 424,423.4301 C437.66,428.7601 443.28,424.1401 456,431.4301 C474.9,442.2501 492.19,459.1801 505.41,474.3601 " fill="none" id="CMP07-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="508.67,478.1701,505.8499,468.7337,505.416,474.3739,499.7759,473.94,508.67,478.1701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[fa9f14618d6b1ef7245aad77ccd16a41]
+link CMP08 to CMP09--><path d="M1116,399.5301 C1116,424.5701 1116,460.0101 1116,483.4601 " fill="none" id="CMP08-&gt;CMP09" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="1116,488.5701,1120,479.5701,1116,483.5701,1112,479.5701,1116,488.5701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[010ce5abb328cc9bd7a3186110beca10]
+link CMP08 to CMP11--><path d="M1069.61,399.6101 C1054.04,408.4501 1036.24,417.3801 1019,423.4301 C874.74,474.0901 695.44,495.1401 599.38,503.2801 " fill="none" id="CMP08-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="594.3,503.7001,603.6003,506.9411,599.2828,503.2861,602.9379,498.9686,594.3,503.7001" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[8db11a511fff6fbe764cb7fc95a68ad3]
+link CMP10 to CMP11--><path d="M172.68,399.4701 C189.68,408.9301 209.57,418.2801 229,423.4301 C253.4,429.9001 432.91,421.2501 456,431.4301 C476.55,440.4901 494.4,458.0301 507.53,474.0301 " fill="none" id="CMP10-&gt;CMP11" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="510.76,478.0601,508.2485,468.5369,507.6313,474.16,502.0082,473.5428,510.76,478.0601" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[3c85a9504fba2534ea5535032612b342]
+link CMP10 to CMP12--><path d="M173.98,399.5301 C215.16,425.4901 274.09,462.6201 311.18,485.9901 " fill="none" id="CMP10-&gt;CMP12" style="stroke: #596B80; stroke-width: 1.0;"/><polygon fill="#596B80" points="315.59,488.7701,310.1052,480.5899,311.3588,486.1061,305.8427,487.3598,315.59,488.7701" style="stroke: #596B80; stroke-width: 1.0;"/><!--MD5=[4dbc830b1d48e1a58e43b8e58f1657e9]
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title eivas
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web de\ninvestigación\nepidemiológica" as CMP01
+  component "Visualizador geográfico" as CMP02
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Control de solicitudes" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de informes" as CMP04
+  component "Servicio de gestión de\ncasos" as CMP05
+  component "Servicio de investigación\nde itinerarios" as CMP06
+  component "Servicio de análisis de\nasociaciones" as CMP07
+  component "Servicio de análisis de\nbrotes" as CMP08
+  component "Servicio de estadísticas\nepidemiológicas" as CMP10
+}
+package "Análisis" as capa_8 #FFF6E7 {
+  component "Módulo de algoritmos" as CMP09
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Base de datos\nepidemiológica" as CMP11
+  component "Acceso a datos climáticos" as CMP12
+}
+CMP01 - -> CMP02
+CMP01 - -> CMP03
+CMP03 - -> CMP04
+CMP03 - -> CMP05
+CMP03 - -> CMP06
+CMP03 - -> CMP07
+CMP03 - -> CMP08
+CMP03 - -> CMP10
+CMP04 - -> CMP11
+CMP05 - -> CMP11
+CMP06 - -> CMP11
+CMP07 - -> CMP11
+CMP08 - -> CMP09
+CMP08 - -> CMP11
+CMP10 - -> CMP11
+CMP10 - -> CMP12
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 05:22:07 PET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.12.1+1-1-24.04.4-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

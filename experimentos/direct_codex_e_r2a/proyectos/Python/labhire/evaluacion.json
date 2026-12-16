@@ -1,0 +1,483 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_84vlbc0v/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.7808473230006712
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_84vlbc0v/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.0677617809997173,
+    "artifact_sha256": "1ff2fe73eb3f897b28777b23d074a49b8b5b29c29d5d7bf1bd1290df46891ab1",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/labhire/svg/Python_labhire_2026-12-16_02-20-34_537066.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 32,
+      "l1_predicted_node_count": 8,
+      "l1_reference_edge_count": 3,
+      "l1_predicted_edge_count": 14,
+      "l1_node_coverage": 0.5,
+      "l1_gen_precision": 0.875,
+      "l1_edge_precision": 0.0,
+      "l1_edge_recall": 0.0,
+      "l1_edge_f1": 0.0,
+      "l1_boundary_accuracy": 1.0,
+      "l1_matched_group_count": 7,
+      "l1_structural_similarity": 48.4375,
+      "l1_structural_discrepancy": 33,
+      "l1_structural_denominator": 64,
+      "l1_unmatched_reference_node_count": 15,
+      "l1_unmatched_predicted_node_count": 1,
+      "l1_matched_node_count": 7,
+      "l1_layer_disagreement_count": 0,
+      "l1_unmatched_reference_edge_count": 3,
+      "l1_unmatched_predicted_edge_count": 14,
+      "l1_comparable_reference_edge_count": 3,
+      "l1_comparable_predicted_edge_count": 14,
+      "l1_covered_reference_edge_count": 0,
+      "l1_supported_predicted_edge_count": 0,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 0,
+      "l1_reference_grouping_node_count": 8,
+      "l1_reference_container_edge_count": 3,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 2,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 40,
+      "l1_reference_unanchored_edge_count": 3,
+      "l1_reference_included_container_edge_count": 3,
+      "l1_predicted_graph_node_count": 10,
+      "l1_predicted_unanchored_edge_count": 7,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.125
+    },
+    "edge_audit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "reference_edges": [
+        [
+          "Global::Business Logic Layer - Django",
+          "Global::Data Access Layer - PyMySQL"
+        ],
+        [
+          "Global::Data Access Layer - PyMySQL",
+          "Global::Storage Layer - MySQL"
+        ],
+        [
+          "Global::User Interface Layer - WeChat Mini Program / Vue.js",
+          "Global::Business Logic Layer - Django"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Identidad y seguridad::Cuentas y certificación empresarial",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Chat y notificaciones",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Identidad y seguridad::Cuentas y certificación empresarial"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Servicios de aplicación::Chat y notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Descubrimiento de proyectos",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Descubrimiento de proyectos",
+          "Servicios de aplicación::Gestión de prácticas de investigación"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Servicios de aplicación::Chat y notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Servicios de aplicación::Perfiles y selección mutua"
+        ],
+        [
+          "Servicios de aplicación::Perfiles y selección mutua",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Identidad y seguridad::Cuentas y certificación empresarial"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Servicios de aplicación::Comunidad"
+        ]
+      ],
+      "covered_reference_edges": [],
+      "supported_predicted_edges": [],
+      "unmatched_reference_edges": [
+        [
+          "Global::Business Logic Layer - Django",
+          "Global::Data Access Layer - PyMySQL"
+        ],
+        [
+          "Global::Data Access Layer - PyMySQL",
+          "Global::Storage Layer - MySQL"
+        ],
+        [
+          "Global::User Interface Layer - WeChat Mini Program / Vue.js",
+          "Global::Business Logic Layer - Django"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Identidad y seguridad::Cuentas y certificación empresarial",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Chat y notificaciones",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Identidad y seguridad::Cuentas y certificación empresarial"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Servicios de aplicación::Chat y notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Descubrimiento de proyectos",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Descubrimiento de proyectos",
+          "Servicios de aplicación::Gestión de prácticas de investigación"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Servicios de aplicación::Chat y notificaciones"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Servicios de aplicación::Perfiles y selección mutua"
+        ],
+        [
+          "Servicios de aplicación::Perfiles y selección mutua",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Identidad y seguridad::Cuentas y certificación empresarial"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Servicios de aplicación::Comunidad"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [],
+      "reference_witnesses": [],
+      "predicted_witnesses": [],
+      "reference_endpoint_anchors": {
+        "Business Logic Layer - Django::Community Module": [
+          2
+        ],
+        "Business Logic Layer - Django::Community Module::Like/Favorite": [
+          2
+        ],
+        "Business Logic Layer - Django::Community Module::Post/Comment Display": [
+          2
+        ],
+        "Business Logic Layer - Django::Community Module::Publish Post/Comment": [
+          2
+        ],
+        "Business Logic Layer - Django::Management Module": [
+          6
+        ],
+        "Business Logic Layer - Django::Management Module::Admin Info Maintenance": [],
+        "Business Logic Layer - Django::Management Module::Post/Comment Audit": [
+          6
+        ],
+        "Business Logic Layer - Django::Management Module::User Qualification Audit": [
+          6
+        ],
+        "Business Logic Layer - Django::Project Module": [
+          1,
+          3,
+          4
+        ],
+        "Business Logic Layer - Django::Project Module::Favorite Project": [],
+        "Business Logic Layer - Django::Project Module::Project Enrollment": [
+          4
+        ],
+        "Business Logic Layer - Django::Project Module::Project Info View": [
+          3
+        ],
+        "Business Logic Layer - Django::Project Module::Project Management": [
+          4
+        ],
+        "Business Logic Layer - Django::Project Module::Project Message Reminder": [
+          1
+        ],
+        "Business Logic Layer - Django::Project Module::Project Recommendation": [
+          3
+        ],
+        "Business Logic Layer - Django::Project Module::Project Search": [
+          3
+        ],
+        "Business Logic Layer - Django::Project Module::Publish Project": [
+          4
+        ],
+        "Business Logic Layer - Django::Project Module::Teacher-Student Interaction": [
+          1
+        ],
+        "Business Logic Layer - Django::User Module": [
+          0,
+          5
+        ],
+        "Business Logic Layer - Django::User Module::Login/Registration": [
+          0
+        ],
+        "Business Logic Layer - Django::User Module::Personal Info Maintenance": [
+          5
+        ],
+        "Business Logic Layer - Django::User Module::Resume Maintenance": [
+          5
+        ],
+        "Business Logic Layer - Django::User Module::Student/Enterprise Verification": [
+          0
+        ],
+        "Business Logic Layer - Django::User Module::User Search & Favorite": [],
+        "Data Access Layer - PyMySQL::Database Connection": [],
+        "Data Access Layer - PyMySQL::File Data Parsing": [],
+        "Global::Business Logic Layer - Django": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Global::Data Access Layer - PyMySQL": [],
+        "Global::Storage Layer - MySQL": [],
+        "Global::User Interface Layer - WeChat Mini Program / Vue.js": [],
+        "Storage Layer - MySQL::Community Data DB": [],
+        "Storage Layer - MySQL::Other Data DB": [],
+        "Storage Layer - MySQL::Project Data DB": [],
+        "Storage Layer - MySQL::User Info DB": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::File Transfer": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::Message Notification": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::Personal Info": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::Post Information": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::Project Info": [],
+        "User Interface Layer - WeChat Mini Program / Vue.js::Project Registration": []
+      },
+      "predicted_endpoint_anchors": {
+        "Global::Identidad y seguridad": [
+          0
+        ],
+        "Global::Servicios de aplicación": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Identidad y seguridad::Control de acceso y auditoría": [],
+        "Identidad y seguridad::Cuentas y certificación empresarial": [
+          0
+        ],
+        "Servicios de aplicación::Chat y notificaciones": [
+          1
+        ],
+        "Servicios de aplicación::Comunidad": [
+          2
+        ],
+        "Servicios de aplicación::Descubrimiento de proyectos": [
+          3
+        ],
+        "Servicios de aplicación::Gestión de prácticas de investigación": [
+          4
+        ],
+        "Servicios de aplicación::Perfiles y selección mutua": [
+          5
+        ],
+        "Servicios de aplicación::Revisión y moderación": [
+          6
+        ]
+      },
+      "reference_unanchored_edges": [
+        [
+          "Global::Business Logic Layer - Django",
+          "Global::Data Access Layer - PyMySQL"
+        ],
+        [
+          "Global::Data Access Layer - PyMySQL",
+          "Global::Storage Layer - MySQL"
+        ],
+        [
+          "Global::User Interface Layer - WeChat Mini Program / Vue.js",
+          "Global::Business Logic Layer - Django"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Identidad y seguridad::Cuentas y certificación empresarial",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Chat y notificaciones",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Comunidad",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Descubrimiento de proyectos",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Gestión de prácticas de investigación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Perfiles y selección mutua",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ],
+        [
+          "Servicios de aplicación::Revisión y moderación",
+          "Identidad y seguridad::Control de acceso y auditoría"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/labhire/evidencias/l1-c12b3cf72a8fbdc6b250e0d39b5fc3039bc6add1ae0705484955e72fa6a2ae93.json",
+    "alignment_provenance": {
+      "fingerprint": "1a0b8fab9dfd09f62734a422d930eb0d85d23598c0d36d2ef3a2537c1a279bcf",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "900bdc31949fd387c00e654a3d374bbc74c99940dd6c75d550476b03b4bdbd26"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/labhire/evidencias/l2-1feb166043763f8055f0053f3b031b71d285847c09c68e9e29e6e7b38c020bd3.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "Faltan un mecanismo para dar respuesta en 1 segundo (NFR-001), el tratamiento de entradas anómalas (NFR-002), la compatibilidad entre navegadores y dispositivos (NFR-012, NFR-013, C-008 y C-009) y la base de datos que asigna las cuentas administrativas (AD-002 y C-004). Se indican permisos y revisión, pero quedan implícitas las reglas de acceso a currículos (NFR-003), el plazo de 72 horas (C-005), los CAPTCHA gráficos y códigos SMS (NFR-005) y las alertas de auditoría (NFR-006). Los componentes sí abarcan las principales funciones de proyectos, perfiles, comunidad, comunicaciones y administración.",
+      "l2_faithfulness_score": 4,
+      "l2_faithfulness_reasoning": "Las dependencias de Identidad y Comunicaciones hacia Seguridad le delegan el cifrado de credenciales y chat. NFR-004 y DR-009 exigen cifrado, pero dejan abierta la asignación de esa responsabilidad. El resto de la estructura principal está respaldado. Por ejemplo, Comunidad consulta la certificación para publicar referidos (FR-012 y FR-017), y Revisión y moderación retira publicaciones y comentarios infractores (FR-024 y FR-025). El diagrama mantiene abiertas las decisiones sobre productos, protocolos y algoritmos, en consonancia con AD-005.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "La dependencia de Perfiles hacia Seguridad deja sin mostrar cómo se comprueba que el mentor seleccionó al estudiante para su proyecto antes de permitir el acceso al currículo (NFR-003, DR-005 y DR-008). Revisión y moderación anuncia el envío de observaciones, pero carece de una relación con Chat y notificaciones para entregar la retroalimentación de FR-022. La división por responsabilidades facilita ubicar los flujos principales, aunque las dependencias genéricas dejan sin resolver el recorrido de datos para los permisos y los mecanismos para cumplir los objetivos de rendimiento y robustez (NFR-001 y NFR-002).",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores labhire-R001 a labhire-R008 y las líneas de checked_srs.md quedan sin verificar con el extracto proporcionado. Los IDs de origen sí permiten comprobar vínculos como Descubrimiento con FR-001, FR-002, FR-004 y FR-006, y Moderación con FR-024 y FR-025. La trazabilidad se concentra en notas por componente. Las flechas carecen de referencias propias, y la cita de NFR-004 en Seguridad respalda el cifrado requerido, pero deja sin evidencia su delegación desde Identidad y Comunicaciones.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Las notas de Comunidad e Identidad mezclan responsabilidades, identificadores y largas listas de líneas, lo que dificulta seguir el requisito que respalda cada decisión. Flechas con el mismo estilo representan consultas, eventos, controles y acciones de moderación. Por ejemplo, «consulta certificación» y «controla y audita operaciones» requieren interpretaciones distintas. Los dos paquetes y los nombres de los componentes permiten orientarse, aunque Seguridad concentra dependencias de distinto tipo sin distinguirlas visualmente.",
+      "l2_asr_coverage": 0.5,
+      "l2_unsupported_inference_rate": 0.09,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan un mecanismo para dar respuesta en 1 segundo (NFR-001), el tratamiento de entradas anómalas (NFR-002), la compatibilidad entre navegadores y dispositivos (NFR-012, NFR-013, C-008 y C-009) y la base de datos que asigna las cuentas administrativas (AD-002 y C-004). Se indican permisos y revisión, pero quedan implícitas las reglas de acceso a currículos (NFR-003), el plazo de 72 horas (C-005), los CAPTCHA gráficos y códigos SMS (NFR-005) y las alertas de auditoría (NFR-006). Los componentes sí abarcan las principales funciones de proyectos, perfiles, comunidad, comunicaciones y administración.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"Las dependencias de Identidad y Comunicaciones hacia Seguridad le delegan el cifrado de credenciales y chat. NFR-004 y DR-009 exigen cifrado, pero dejan abierta la asignación de esa responsabilidad. El resto de la estructura principal está respaldado. Por ejemplo, Comunidad consulta la certificación para publicar referidos (FR-012 y FR-017), y Revisión y moderación retira publicaciones y comentarios infractores (FR-024 y FR-025). El diagrama mantiene abiertas las decisiones sobre productos, protocolos y algoritmos, en consonancia con AD-005.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La dependencia de Perfiles hacia Seguridad deja sin mostrar cómo se comprueba que el mentor seleccionó al estudiante para su proyecto antes de permitir el acceso al currículo (NFR-003, DR-005 y DR-008). Revisión y moderación anuncia el envío de observaciones, pero carece de una relación con Chat y notificaciones para entregar la retroalimentación de FR-022. La división por responsabilidades facilita ubicar los flujos principales, aunque las dependencias genéricas dejan sin resolver el recorrido de datos para los permisos y los mecanismos para cumplir los objetivos de rendimiento y robustez (NFR-001 y NFR-002).\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores labhire-R001 a labhire-R008 y las líneas de checked_srs.md quedan sin verificar con el extracto proporcionado. Los IDs de origen sí permiten comprobar vínculos como Descubrimiento con FR-001, FR-002, FR-004 y FR-006, y Moderación con FR-024 y FR-025. La trazabilidad se concentra en notas por componente. Las flechas carecen de referencias propias, y la cita de NFR-004 en Seguridad respalda el cifrado requerido, pero deja sin evidencia su delegación desde Identidad y Comunicaciones.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas de Comunidad e Identidad mezclan responsabilidades, identificadores y largas listas de líneas, lo que dificulta seguir el requisito que respalda cada decisión. Flechas con el mismo estilo representan consultas, eventos, controles y acciones de moderación. Por ejemplo, «consulta certificación» y «controla y audita operaciones» requieren interpretaciones distintas. Los dos paquetes y los nombres de los componentes permiten orientarse, aunque Seguridad concentra dependencias de distinto tipo sin distinguirlas visualmente.\"}}, \"metrics\": {\"asr_coverage\": 0.5, \"unsupported_inference_rate\": 0.09}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"Faltan un mecanismo para dar respuesta en 1 segundo (NFR-001), el tratamiento de entradas anómalas (NFR-002), la compatibilidad entre navegadores y dispositivos (NFR-012, NFR-013, C-008 y C-009) y la base de datos que asigna las cuentas administrativas (AD-002 y C-004). Se indican permisos y revisión, pero quedan implícitas las reglas de acceso a currículos (NFR-003), el plazo de 72 horas (C-005), los CAPTCHA gráficos y códigos SMS (NFR-005) y las alertas de auditoría (NFR-006). Los componentes sí abarcan las principales funciones de proyectos, perfiles, comunidad, comunicaciones y administración.\"\n    },\n    \"faithfulness\": {\n      \"score\": 4,\n      \"reasoning\": \"Las dependencias de Identidad y Comunicaciones hacia Seguridad le delegan el cifrado de credenciales y chat. NFR-004 y DR-009 exigen cifrado, pero dejan abierta la asignación de esa responsabilidad. El resto de la estructura principal está respaldado. Por ejemplo, Comunidad consulta la certificación para publicar referidos (FR-012 y FR-017), y Revisión y moderación retira publicaciones y comentarios infractores (FR-024 y FR-025). El diagrama mantiene abiertas las decisiones sobre productos, protocolos y algoritmos, en consonancia con AD-005.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"La dependencia de Perfiles hacia Seguridad deja sin mostrar cómo se comprueba que el mentor seleccionó al estudiante para su proyecto antes de permitir el acceso al currículo (NFR-003, DR-005 y DR-008). Revisión y moderación anuncia el envío de observaciones, pero carece de una relación con Chat y notificaciones para entregar la retroalimentación de FR-022. La división por responsabilidades facilita ubicar los flujos principales, aunque las dependencias genéricas dejan sin resolver el recorrido de datos para los permisos y los mecanismos para cumplir los objetivos de rendimiento y robustez (NFR-001 y NFR-002).\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores labhire-R001 a labhire-R008 y las líneas de checked_srs.md quedan sin verificar con el extracto proporcionado. Los IDs de origen sí permiten comprobar vínculos como Descubrimiento con FR-001, FR-002, FR-004 y FR-006, y Moderación con FR-024 y FR-025. La trazabilidad se concentra en notas por componente. Las flechas carecen de referencias propias, y la cita de NFR-004 en Seguridad respalda el cifrado requerido, pero deja sin evidencia su delegación desde Identidad y Comunicaciones.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las notas de Comunidad e Identidad mezclan responsabilidades, identificadores y largas listas de líneas, lo que dificulta seguir el requisito que respalda cada decisión. Flechas con el mismo estilo representan consultas, eventos, controles y acciones de moderación. Por ejemplo, «consulta certificación» y «controla y audita operaciones» requieren interpretaciones distintas. Los dos paquetes y los nombres de los componentes permiten orientarse, aunque Seguridad concentra dependencias de distinto tipo sin distinguirlas visualmente.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.5,\n    \"unsupported_inference_rate\": 0.09\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan un mecanismo para dar respuesta en 1 segundo (NFR-001), el tratamiento de entradas anómalas (NFR-002), la compatibilidad entre navegadores y dispositivos (NFR-012, NFR-013, C-008 y C-009) y la base de datos que asigna las cuentas administrativas (AD-002 y C-004). Se indican permisos y revisión, pero quedan implícitas las reglas de acceso a currículos (NFR-003), el plazo de 72 horas (C-005), los CAPTCHA gráficos y códigos SMS (NFR-005) y las alertas de auditoría (NFR-006). Los componentes sí abarcan las principales funciones de proyectos, perfiles, comunidad, comunicaciones y administración.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"Las dependencias de Identidad y Comunicaciones hacia Seguridad le delegan el cifrado de credenciales y chat. NFR-004 y DR-009 exigen cifrado, pero dejan abierta la asignación de esa responsabilidad. El resto de la estructura principal está respaldado. Por ejemplo, Comunidad consulta la certificación para publicar referidos (FR-012 y FR-017), y Revisión y moderación retira publicaciones y comentarios infractores (FR-024 y FR-025). El diagrama mantiene abiertas las decisiones sobre productos, protocolos y algoritmos, en consonancia con AD-005.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La dependencia de Perfiles hacia Seguridad deja sin mostrar cómo se comprueba que el mentor seleccionó al estudiante para su proyecto antes de permitir el acceso al currículo (NFR-003, DR-005 y DR-008). Revisión y moderación anuncia el envío de observaciones, pero carece de una relación con Chat y notificaciones para entregar la retroalimentación de FR-022. La división por responsabilidades facilita ubicar los flujos principales, aunque las dependencias genéricas dejan sin resolver el recorrido de datos para los permisos y los mecanismos para cumplir los objetivos de rendimiento y robustez (NFR-001 y NFR-002).\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores labhire-R001 a labhire-R008 y las líneas de checked_srs.md quedan sin verificar con el extracto proporcionado. Los IDs de origen sí permiten comprobar vínculos como Descubrimiento con FR-001, FR-002, FR-004 y FR-006, y Moderación con FR-024 y FR-025. La trazabilidad se concentra en notas por componente. Las flechas carecen de referencias propias, y la cita de NFR-004 en Seguridad respalda el cifrado requerido, pero deja sin evidencia su delegación desde Identidad y Comunicaciones.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas de Comunidad e Identidad mezclan responsabilidades, identificadores y largas listas de líneas, lo que dificulta seguir el requisito que respalda cada decisión. Flechas con el mismo estilo representan consultas, eventos, controles y acciones de moderación. Por ejemplo, «consulta certificación» y «controla y audita operaciones» requieren interpretaciones distintas. Los dos paquetes y los nombres de los componentes permiten orientarse, aunque Seguridad concentra dependencias de distinto tipo sin distinguirlas visualmente.\"}}, \"metrics\": {\"asr_coverage\": 0.5, \"unsupported_inference_rate\": 0.09}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 8,
+      "l2_covered_requirement_count": 8,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"labhire-R001\", \"main_responsibility\": \"Descubrimiento personalizado de proyectos de prácticas de investigación mediante recomendaciones, consulta de detalles, búsqueda por reglas y favoritos.\", \"covered\": 1, \"evidence\": [\"component \\\"Descubrimiento de proyectos\\\" as Descubrimiento\", \"  Recomienda proyectos de prácticas y permite consultar\\n  sus detalles, buscarlos mediante reglas y guardarlos\\n  como favoritos.\"], \"reason\": \"El componente asume la recomendación y las demás funciones de descubrimiento. La vista deja sin especificar el criterio de personalización.\"}, {\"req_id\": \"labhire-R002\", \"main_responsibility\": \"Gestión del ciclo de vida de los proyectos, desde la publicación hasta la evaluación mutua, incluidas las postulaciones y el chat del mentor con postulantes.\", \"covered\": 1, \"evidence\": [\"  Gestiona la publicación y administración de proyectos,\\n  las postulaciones y la evaluación mutua. Permite al mentor\\n  iniciar el chat con un postulante.\"], \"reason\": \"La nota de Gestión de prácticas de investigación asigna al componente las operaciones del ciclo de vida y el inicio del chat por parte del mentor.\"}, {\"req_id\": \"labhire-R003\", \"main_responsibility\": \"Gestión del registro y acceso con verificación universitaria, acceso administrativo mediante cuentas preexistentes y certificación por correo empresarial para autorizar la publicación de referidos.\", \"covered\": 1, \"evidence\": [\"  Gestiona el registro y el inicio de sesión con verificación\\n  de correo universitario. Habilita el acceso de administradores\\n  mediante cuentas preexistentes. Gestiona la certificación con\\n  verificación de correo empresarial y proporciona su estado\\n  para autorizar publicaciones de referidos.\", \"Comunidad --> Identidad : consulta certificación para publicar referidos\"], \"reason\": \"Identidad distingue el registro de usuarios del acceso administrativo con cuentas preexistentes. Comunidad consulta el estado de la certificación empresarial para autorizar los referidos.\"}, {\"req_id\": \"labhire-R004\", \"main_responsibility\": \"Gestión de perfiles y currículos, búsqueda y favoritos de mentores, y consulta autorizada de información durante la selección mutua.\", \"covered\": 1, \"evidence\": [\"  Permite completar datos personales, cargar currículos,\\n  buscar mentores y guardarlos como favoritos. Muestra\\n  currículos y datos de selección mutua según los permisos.\", \"Perfiles --> Seguridad : controla acceso a currículos y datos personales\"], \"reason\": \"Perfiles reúne la gestión de datos personales, currículos y favoritos de mentores, y se vincula con Seguridad para controlar la consulta de información.\"}, {\"req_id\": \"labhire-R005\", \"main_responsibility\": \"Gestión de publicaciones e interacciones comunitarias, con publicación de referidos reservada a estudiantes con certificación empresarial.\", \"covered\": 1, \"evidence\": [\"  Permite consultar, publicar, editar y eliminar publicaciones,\\n  comentar, guardar favoritos y ordenar por popularidad.\\n  Distingue publicaciones ordinarias y de referidos de prácticas.\\n  Reserva estas últimas a estudiantes con certificación empresarial.\"], \"reason\": \"Comunidad asume la gestión de publicaciones, comentarios, favoritos y orden por popularidad, y restringe la publicación de referidos según la certificación empresarial.\"}, {\"req_id\": \"labhire-R006\", \"main_responsibility\": \"Generación de recordatorios por eventos de proyectos e interacciones y conservación de registros de notificaciones y del chat entre mentores y postulantes.\", \"covered\": 1, \"evidence\": [\"  Gestiona el chat entre mentor y postulante. Genera\\n  recordatorios de proyectos e interacciones mediante\\n  avisos en el sitio, correo electrónico o un mecanismo\\n  equivalente. Conserva los registros de chat y avisos.\", \"Practicas --> Comunicaciones : inicia chat y comunica eventos de proyectos\", \"Comunidad --> Comunicaciones : comunica eventos de interacción\"], \"reason\": \"Comunicaciones recibe eventos de Prácticas y Comunidad y tiene asignados el envío de recordatorios y la conservación de los registros de chat y avisos.\"}, {\"req_id\": \"labhire-R007\", \"main_responsibility\": \"Revisión administrativa de identidad y certificación empresarial, con validación, decisión, seguimiento, devolución de observaciones, reenvío y moderación de contenido infractor.\", \"covered\": 1, \"evidence\": [\"  Coordina la revisión de identidad y certificación empresarial.\\n  Valida campos automáticamente y permite aprobar o rechazar\\n  solicitudes, seguir su estado, comunicar observaciones y\\n  recibir reenvíos. Gestiona la eliminación de publicaciones\\n  y comentarios infractores.\", \"Administracion --> Identidad : consulta solicitudes y registra decisiones\", \"Administracion --> Comunidad : retira publicaciones y comentarios infractores\"], \"reason\": \"Revisión y moderación coordina el trámite de certificación, registra decisiones a través de Identidad y gestiona en Comunidad el retiro de publicaciones y comentarios infractores.\"}, {\"req_id\": \"labhire-R008\", \"main_responsibility\": \"Control de permisos, confidencialidad de los datos de acceso y chat, restricción de conductas anómalas y auditoría mediante registros de riesgo.\", \"covered\": 1, \"evidence\": [\"  Aplica permisos de acceso y cifra datos de inicio de sesión,\\n  registro y chat. Restringe intentos de acceso y operaciones\\n  anómalas, mantiene registros de control de riesgos y permite\\n  auditar el comportamiento.\", \"Identidad --> Seguridad : cifra datos y controla intentos de acceso\", \"Comunicaciones --> Seguridad : controla acceso y cifra datos de chat\", \"Comunidad --> Seguridad : controla y audita operaciones\"], \"reason\": \"Seguridad tiene asignados el control de permisos, el cifrado, la restricción de conductas anómalas y la auditoría. Sus relaciones con Identidad, Comunicaciones y Comunidad muestran dónde se aplican esos controles.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"labhire-R001\",\n      \"main_responsibility\": \"Descubrimiento personalizado de proyectos de prácticas de investigación mediante recomendaciones, consulta de detalles, búsqueda por reglas y favoritos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Descubrimiento de proyectos\\\" as Descubrimiento\",\n        \"  Recomienda proyectos de prácticas y permite consultar\\n  sus detalles, buscarlos mediante reglas y guardarlos\\n  como favoritos.\"\n      ],\n      \"reason\": \"El componente asume la recomendación y las demás funciones de descubrimiento. La vista deja sin especificar el criterio de personalización.\"\n    },\n    {\n      \"req_id\": \"labhire-R002\",\n      \"main_responsibility\": \"Gestión del ciclo de vida de los proyectos, desde la publicación hasta la evaluación mutua, incluidas las postulaciones y el chat del mentor con postulantes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Gestiona la publicación y administración de proyectos,\\n  las postulaciones y la evaluación mutua. Permite al mentor\\n  iniciar el chat con un postulante.\"\n      ],\n      \"reason\": \"La nota de Gestión de prácticas de investigación asigna al componente las operaciones del ciclo de vida y el inicio del chat por parte del mentor.\"\n    },\n    {\n      \"req_id\": \"labhire-R003\",\n      \"main_responsibility\": \"Gestión del registro y acceso con verificación universitaria, acceso administrativo mediante cuentas preexistentes y certificación por correo empresarial para autorizar la publicación de referidos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Gestiona el registro y el inicio de sesión con verificación\\n  de correo universitario. Habilita el acceso de administradores\\n  mediante cuentas preexistentes. Gestiona la certificación con\\n  verificación de correo empresarial y proporciona su estado\\n  para autorizar publicaciones de referidos.\",\n        \"Comunidad --> Identidad : consulta certificación para publicar referidos\"\n      ],\n      \"reason\": \"Identidad distingue el registro de usuarios del acceso administrativo con cuentas preexistentes. Comunidad consulta el estado de la certificación empresarial para autorizar los referidos.\"\n    },\n    {\n      \"req_id\": \"labhire-R004\",\n      \"main_responsibility\": \"Gestión de perfiles y currículos, búsqueda y favoritos de mentores, y consulta autorizada de información durante la selección mutua.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Permite completar datos personales, cargar currículos,\\n  buscar mentores y guardarlos como favoritos. Muestra\\n  currículos y datos de selección mutua según los permisos.\",\n        \"Perfiles --> Seguridad : controla acceso a currículos y datos personales\"\n      ],\n      \"reason\": \"Perfiles reúne la gestión de datos personales, currículos y favoritos de mentores, y se vincula con Seguridad para controlar la consulta de información.\"\n    },\n    {\n      \"req_id\": \"labhire-R005\",\n      \"main_responsibility\": \"Gestión de publicaciones e interacciones comunitarias, con publicación de referidos reservada a estudiantes con certificación empresarial.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Permite consultar, publicar, editar y eliminar publicaciones,\\n  comentar, guardar favoritos y ordenar por popularidad.\\n  Distingue publicaciones ordinarias y de referidos de prácticas.\\n  Reserva estas últimas a estudiantes con certificación empresarial.\"\n      ],\n      \"reason\": \"Comunidad asume la gestión de publicaciones, comentarios, favoritos y orden por popularidad, y restringe la publicación de referidos según la certificación empresarial.\"\n    },\n    {\n      \"req_id\": \"labhire-R006\",\n      \"main_responsibility\": \"Generación de recordatorios por eventos de proyectos e interacciones y conservación de registros de notificaciones y del chat entre mentores y postulantes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Gestiona el chat entre mentor y postulante. Genera\\n  recordatorios de proyectos e interacciones mediante\\n  avisos en el sitio, correo electrónico o un mecanismo\\n  equivalente. Conserva los registros de chat y avisos.\",\n        \"Practicas --> Comunicaciones : inicia chat y comunica eventos de proyectos\",\n        \"Comunidad --> Comunicaciones : comunica eventos de interacción\"\n      ],\n      \"reason\": \"Comunicaciones recibe eventos de Prácticas y Comunidad y tiene asignados el envío de recordatorios y la conservación de los registros de chat y avisos.\"\n    },\n    {\n      \"req_id\": \"labhire-R007\",\n      \"main_responsibility\": \"Revisión administrativa de identidad y certificación empresarial, con validación, decisión, seguimiento, devolución de observaciones, reenvío y moderación de contenido infractor.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Coordina la revisión de identidad y certificación empresarial.\\n  Valida campos automáticamente y permite aprobar o rechazar\\n  solicitudes, seguir su estado, comunicar observaciones y\\n  recibir reenvíos. Gestiona la eliminación de publicaciones\\n  y comentarios infractores.\",\n        \"Administracion --> Identidad : consulta solicitudes y registra decisiones\",\n        \"Administracion --> Comunidad : retira publicaciones y comentarios infractores\"\n      ],\n      \"reason\": \"Revisión y moderación coordina el trámite de certificación, registra decisiones a través de Identidad y gestiona en Comunidad el retiro de publicaciones y comentarios infractores.\"\n    },\n    {\n      \"req_id\": \"labhire-R008\",\n      \"main_responsibility\": \"Control de permisos, confidencialidad de los datos de acceso y chat, restricción de conductas anómalas y auditoría mediante registros de riesgo.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"  Aplica permisos de acceso y cifra datos de inicio de sesión,\\n  registro y chat. Restringe intentos de acceso y operaciones\\n  anómalas, mantiene registros de control de riesgos y permite\\n  auditar el comportamiento.\",\n        \"Identidad --> Seguridad : cifra datos y controla intentos de acceso\",\n        \"Comunicaciones --> Seguridad : controla acceso y cifra datos de chat\",\n        \"Comunidad --> Seguridad : controla y audita operaciones\"\n      ],\n      \"reason\": \"Seguridad tiene asignados el control de permisos, el cifrado, la restricción de conductas anómalas y la auditoría. Sus relaciones con Identidad, Comunicaciones y Comunidad muestran dónde se aplican esos controles.\"\n    }\n  ]\n}",
+      "l2_input_signature": "f3561540c43b814699a9ffefcc33f8d874749bce96c15688999c4b7c724c4c08",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

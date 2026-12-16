@@ -1,0 +1,131 @@
+@startuml
+title EasyLaTeX — Vista inicial de componentes
+left to right direction
+skinparam componentStyle rectangle
+
+package "Presentación" {
+  component "Interfaz web" as Web
+}
+
+package "Servicios de aplicación" {
+  component "API web" as API
+  component "Identidad y cuentas" as Identidad
+  component "Proyectos y colaboración" as Proyectos
+  component "Historial de versiones" as Versiones
+  component "Ingesta y reconocimiento" as Reconocimiento
+  component "Generación de LaTeX" as Generacion
+  component "Edición, vista previa y exportación" as Edicion
+}
+
+package "Seguridad" {
+  component "Protección de datos y solicitudes" as Seguridad
+}
+
+package "Persistencia" {
+  component "Acceso a datos" as Datos
+}
+
+Web --> API : HTTP/REST y WebSocket
+API --> Identidad : verificación y gestión de cuentas
+API --> Proyectos : proyectos y colaboración
+API --> Versiones : control de versiones y comentarios
+API --> Reconocimiento : archivos y reconocimiento
+API --> Edicion : edición, renderizado y exportación
+API --> Seguridad : validación de entradas y protección CSRF
+
+Reconocimiento --> Generacion : generación a partir de fórmulas y tablas
+Reconocimiento --> Datos : almacenamiento de rutas y contenido analizado
+Identidad --> Datos : almacenamiento y consulta de cuentas
+Proyectos --> Datos : almacenamiento de grupos, proyectos y recursos compartidos
+Versiones --> Proyectos : verificación de permisos sobre el proyecto
+Versiones --> Datos : almacenamiento y consulta del árbol y los comentarios
+Edicion --> Datos : almacenamiento de espacios de trabajo y tiempos de edición
+Datos --> Seguridad : protección de datos sensibles
+
+note right of Web
+  Ofrece los flujos principales en navegadores modernos,
+  usa WebSocket para la interacción en tiempo real
+  y protege la presentación de contenido frente a XSS.
+  Requisitos: easylatex-R007, easylatex-R009
+  Origen de R007: checked_srs.md, líneas 17, 35, 47, 53, 86, 110, 146
+  IDs de origen: C-001, NFR-005
+end note
+
+note right of API
+  Expone operaciones HTTP/REST para usuarios, proyectos,
+  archivos, colaboración, vista previa, versiones y comentarios.
+  Canaliza la interacción en tiempo real e invoca los servicios internos.
+  Requisitos: easylatex-R007, easylatex-R008, easylatex-R009
+  Origen de R008: checked_srs.md, líneas 50, 53, 120
+  ID de origen: C-011
+end note
+
+note right of Identidad
+  Registra usuarios, autentica y valida credenciales.
+  Informa los fallos de inicio de sesión y gestiona
+  la recuperación de contraseñas y los datos de cuenta.
+  Requisitos: easylatex-R002, easylatex-R008
+  Origen de R002: checked_srs.md, líneas 22, 66, 67, 68, 113, 131, 132, 133
+  IDs de origen: C-004, FR-005, FR-006, FR-007
+end note
+
+note right of Proyectos
+  Permite crear y explorar proyectos y grupos, incorporarse
+  a ellos y gestionar miembros y recursos compartidos.
+  Controla el acceso según los roles de propietario y colaborador.
+  Requisitos: easylatex-R003, easylatex-R008
+  Origen de R003: checked_srs.md, líneas 23, 69, 70, 90, 134, 135, 150
+  IDs de origen: FR-008, FR-009, NFR-009
+end note
+
+note right of Versiones
+  Mantiene el árbol de versiones y permite consultar el historial,
+  crear versiones hijas, editar archivos, restaurar, descargar
+  y comentar versiones.
+  Requisitos: easylatex-R004, easylatex-R008
+  Origen de R004: checked_srs.md, líneas 24, 71, 101, 136
+  IDs de origen: DR-003, FR-010
+end note
+
+note right of Reconocimiento
+  Recibe entradas manuscritas, imágenes, hojas de cálculo y PDF.
+  Analiza automáticamente los archivos compatibles
+  y reconoce fórmulas o tablas para su conversión.
+  Requisitos: easylatex-R001, easylatex-R006, easylatex-R008
+  Origen de R001: checked_srs.md
+  Líneas: 6, 17, 20, 21, 62, 63, 64, 65, 72, 87, 127, 128, 129, 130, 137, 147
+  IDs de origen: FR-001, FR-002, FR-003, FR-004, FR-011, NFR-006
+end note
+
+note right of Generacion
+  Convierte las fórmulas y tablas reconocidas en LaTeX normalizado.
+  Requisitos: easylatex-R001, easylatex-R008
+end note
+
+note right of Edicion
+  Permite editar el LaTeX generado y renderiza la vista previa
+  en tiempo real. Exporta a PDF, código fuente LaTeX, PNG y JPEG
+  y mantiene la compatibilidad con los flujos habituales de LaTeX.
+  Requisitos: easylatex-R005, easylatex-R006, easylatex-R007, easylatex-R008
+  Origen de R005: checked_srs.md, líneas 25, 73, 74, 75, 88, 103, 138, 139, 140, 148
+  IDs de origen: DR-005, FR-012, FR-013, FR-014, NFR-007
+end note
+
+note right of Seguridad
+  Aplica controles de privacidad y cifrado para datos sensibles
+  y protege las solicitudes web frente a entradas maliciosas y CSRF.
+  Requisito: easylatex-R009
+  Origen: checked_srs.md, líneas 89, 91, 121, 149, 151
+  IDs de origen: C-012, NFR-008, NFR-010
+end note
+
+note right of Datos
+  Persiste y recupera usuarios, grupos, proyectos, versiones,
+  rutas de archivos, contenido analizado, espacios de trabajo,
+  tiempos de edición y comentarios conforme al esquema.
+  Protege el acceso a la base de datos frente a inyección SQL.
+  Requisitos: easylatex-R006, easylatex-R008, easylatex-R009
+  Origen de R006: checked_srs.md, líneas 76, 141
+  ID de origen: FR-015
+end note
+@enduml

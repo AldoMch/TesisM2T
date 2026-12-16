@@ -1,0 +1,349 @@
+{
+  "requirements": [
+    {
+      "id": "Campus_Helper-R001",
+      "description": "The system shall support product discovery through popularity-ranked browsing, category browsing, and access to product detail pages for guests and registered users."
+    },
+    {
+      "id": "Campus_Helper-R002",
+      "description": "The system shall allow logged-in users to create orders, modify remarks before delivery or completion, confirm received but incomplete orders, and cancel orders before delivery, validating input and persisting order records and status changes."
+    },
+    {
+      "id": "Campus_Helper-R003",
+      "description": "The system shall provide a personal center where logged-in users can view their favorited products and their own order history."
+    },
+    {
+      "id": "Campus_Helper-R004",
+      "description": "The system shall provide administrator-only product management for overall product status viewing, product detail inspection, search, modification, and deletion."
+    },
+    {
+      "id": "Campus_Helper-R005",
+      "description": "The system shall provide administrator-only order management, including list, detail, and modification operations for orders."
+    },
+    {
+      "id": "Campus_Helper-R006",
+      "description": "The system shall provide administrator-only user management, including list, detail, and modification operations for users."
+    },
+    {
+      "id": "Campus_Helper-R007",
+      "description": "The system shall record administrator backend management operations and support retrieving the operation logs using multiple search conditions."
+    },
+    {
+      "id": "Campus_Helper-R008",
+      "description": "The system shall authenticate users and enforce permissions that distinguish guests, registered users, and administrators, with registered users participating as customers or sellers."
+    },
+    {
+      "id": "Campus_Helper-R009",
+      "description": "The system shall distinguish human and automated activity, identify malicious behavior, validate input parameters on the server side, and provide protection against SQL injection."
+    },
+    {
+      "id": "Campus_Helper-R010",
+      "description": "The system shall protect user privacy and personalized information and ensure data stored in the database is reviewed before or during persistence, with unauthorized access blocked."
+    },
+    {
+      "id": "Campus_Helper-R011",
+      "description": "The system shall respond within 1.5 seconds during normal periods and within 4 seconds during peak periods in at least 95% of cases, and shall return off-peak searches by specific number or name within 3 seconds."
+    },
+    {
+      "id": "Campus_Helper-R012-A",
+      "description": "The system shall detect invalid input, keep unaffected modules available when a module fails, and support service restart, rollback, and emergency updates for fault recovery."
+    },
+    {
+      "id": "Campus_Helper-R012-B",
+      "description": "The system shall collect runtime metrics and logs for fault localization, covering server resources, service response times, request rates, error codes, database activity, middleware, and storage."
+    },
+    {
+      "id": "Campus_Helper-R013",
+      "description": "The system shall maintain decoupled module boundaries and provide extension points for future upgrades."
+    },
+    {
+      "id": "Campus_Helper-R014",
+      "description": "The system shall provide a coherent and discoverable user interaction structure, including a unified visual style, easy-to-find function entry points, and help or navigation mechanisms that support user self-learning and efficient operation."
+    },
+    {
+      "id": "Campus_Helper-R015",
+      "description": "The platform shall provide its services as a WeChat Mini Program and support the specified client environment of Android 5.0 or later with WeChat 8.0 or later."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Miniprograma de WeChat",
+      "layer": "presentation",
+      "responsibility": "Presentar las funciones del catálogo, pedidos, centro personal y administración mediante un estilo visual uniforme, accesos fáciles de encontrar, navegación y ayuda contextual. Operar en Android 5.0 o posterior con WeChat 8.0 o posterior.",
+      "tracesTo": [
+        "Campus_Helper-R001",
+        "Campus_Helper-R002",
+        "Campus_Helper-R003",
+        "Campus_Helper-R004",
+        "Campus_Helper-R005",
+        "Campus_Helper-R006",
+        "Campus_Helper-R014",
+        "Campus_Helper-R015"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Entrada y despacho de solicitudes",
+      "layer": "application",
+      "responsibility": "Validar parámetros en el servidor, distinguir actividad humana y automatizada, detectar comportamiento malicioso y exigir la autorización correspondiente antes de despachar las solicitudes. Mantener contratos y puntos de extensión para el despacho, acotar los tiempos de espera por módulo y contener sus fallos para que las rutas independientes sigan disponibles.",
+      "tracesTo": [
+        "Campus_Helper-R008",
+        "Campus_Helper-R009",
+        "Campus_Helper-R010",
+        "Campus_Helper-R011",
+        "Campus_Helper-R012-A",
+        "Campus_Helper-R013",
+        "Campus_Helper-R015"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Identidad y permisos",
+      "layer": "security",
+      "responsibility": "Autenticar usuarios y resolver permisos para invitados, usuarios registrados que participan como compradores o vendedores y administradores. Comprobar los permisos de administración y establecer la identidad con la que se acota el acceso a datos personales.",
+      "tracesTo": [
+        "Campus_Helper-R004",
+        "Campus_Helper-R005",
+        "Campus_Helper-R006",
+        "Campus_Helper-R008",
+        "Campus_Helper-R010"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Catálogo de productos",
+      "layer": "business",
+      "responsibility": "Servir a invitados y usuarios registrados la exploración de productos por popularidad y categoría y la vista de detalle.",
+      "tracesTo": [
+        "Campus_Helper-R001"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio de pedidos",
+      "layer": "business",
+      "responsibility": "Crear pedidos de usuarios autenticados, validar entradas y estados, permitir modificar observaciones antes de la entrega o finalización, confirmar pedidos recibidos que permanezcan incompletos y cancelar pedidos antes de la entrega. Solicitar la persistencia de cada pedido y de sus cambios de estado de forma consistente.",
+      "tracesTo": [
+        "Campus_Helper-R002",
+        "Campus_Helper-R008",
+        "Campus_Helper-R012-A"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Centro personal",
+      "layer": "business",
+      "responsibility": "Consultar los productos favoritos y el historial de pedidos y limitar ambas consultas al usuario autenticado.",
+      "tracesTo": [
+        "Campus_Helper-R003",
+        "Campus_Helper-R008",
+        "Campus_Helper-R010"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Gestión administrativa de productos",
+      "layer": "business",
+      "responsibility": "Ofrecer a administradores la vista del estado general de los productos, la inspección de detalles, la búsqueda, la modificación y la eliminación. Registrar las operaciones mediante el servicio de auditoría.",
+      "tracesTo": [
+        "Campus_Helper-R004",
+        "Campus_Helper-R007",
+        "Campus_Helper-R011"
+      ]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Gestión administrativa de pedidos",
+      "layer": "business",
+      "responsibility": "Ofrecer a administradores el listado, la consulta de detalle y la modificación de pedidos. Registrar las operaciones mediante el servicio de auditoría.",
+      "tracesTo": [
+        "Campus_Helper-R005",
+        "Campus_Helper-R007"
+      ]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Gestión administrativa de usuarios",
+      "layer": "business",
+      "responsibility": "Ofrecer a administradores el listado, la consulta de detalle y la modificación de usuarios con acceso restringido a su información. Registrar las operaciones mediante el servicio de auditoría.",
+      "tracesTo": [
+        "Campus_Helper-R006",
+        "Campus_Helper-R007",
+        "Campus_Helper-R010"
+      ]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Auditoría administrativa",
+      "layer": "business",
+      "responsibility": "Recibir y conservar registros de las operaciones administrativas del servidor y recuperar los registros mediante consultas que combinan múltiples condiciones de búsqueda.",
+      "tracesTo": [
+        "Campus_Helper-R007"
+      ]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Acceso y persistencia de datos",
+      "layer": "data",
+      "responsibility": "Proporcionar interfaces de acceso y almacenamiento para productos, favoritos, pedidos, usuarios y registros de auditoría. Restringir las lecturas y escrituras al alcance autorizado, revisar los datos antes o durante la persistencia, usar consultas parametrizadas para proteger contra la inyección SQL y optimizar la búsqueda por número o nombre mediante índices adecuados.",
+      "tracesTo": [
+        "Campus_Helper-R001",
+        "Campus_Helper-R002",
+        "Campus_Helper-R003",
+        "Campus_Helper-R004",
+        "Campus_Helper-R005",
+        "Campus_Helper-R006",
+        "Campus_Helper-R007",
+        "Campus_Helper-R008",
+        "Campus_Helper-R009",
+        "Campus_Helper-R010",
+        "Campus_Helper-R011",
+        "Campus_Helper-R013"
+      ]
+    },
+    {
+      "id": "CMP_12",
+      "name": "Observabilidad operativa",
+      "layer": "operations",
+      "responsibility": "Recopilar y correlacionar métricas y registros de recursos del servidor, tiempos de respuesta, tasas de solicitudes, códigos de error, actividad de base de datos, middleware y almacenamiento para localizar fallos. Medir el cumplimiento del 95 % dentro de 1,5 segundos en periodos normales y 4 segundos en periodos de alta demanda, y verificar el límite de 3 segundos para búsquedas por número o nombre fuera de picos.",
+      "tracesTo": [
+        "Campus_Helper-R011",
+        "Campus_Helper-R012-B"
+      ]
+    },
+    {
+      "id": "CMP_13",
+      "name": "Recuperación de servicios",
+      "layer": "operations",
+      "responsibility": "Usar diagnósticos de ejecución para localizar módulos afectados y coordinar su reinicio, reversión o actualización de emergencia, manteniendo disponibles los módulos independientes.",
+      "tracesTo": [
+        "Campus_Helper-R012-A",
+        "Campus_Helper-R012-B",
+        "Campus_Helper-R013"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "service_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_03",
+      "type": "authentication_and_authorization"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_04",
+      "type": "product_discovery_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_05",
+      "type": "authenticated_order_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_06",
+      "type": "authenticated_personal_center_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_07",
+      "type": "authorized_product_management_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_08",
+      "type": "authorized_order_management_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_09",
+      "type": "authorized_user_management_request"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_10",
+      "type": "authorized_audit_search"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_11",
+      "type": "identity_and_permission_lookup"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_11",
+      "type": "product_catalog_query"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_11",
+      "type": "order_persistence"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_11",
+      "type": "user_scoped_favorites_and_order_query"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_11",
+      "type": "product_administration_data_access"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_11",
+      "type": "order_administration_data_access"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_11",
+      "type": "user_administration_data_access"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_10",
+      "type": "admin_operation_recording"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_10",
+      "type": "admin_operation_recording"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_10",
+      "type": "admin_operation_recording"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_11",
+      "type": "audit_log_persistence_and_search"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_12",
+      "type": "request_metrics_and_error_logs"
+    },
+    {
+      "source": "CMP_11",
+      "target": "CMP_12",
+      "type": "database_and_storage_telemetry"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_12",
+      "type": "fault_diagnostics_query"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_02",
+      "type": "module_availability_coordination"
+    }
+  ]
+}

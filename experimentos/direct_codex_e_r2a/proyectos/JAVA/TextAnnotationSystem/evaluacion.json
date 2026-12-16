@@ -1,0 +1,825 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_8tsbqge1/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.9661235799994756
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_8tsbqge1/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.3571857990000353,
+    "artifact_sha256": "d478f484af7318e2f50228df376dd7a8a3870e0c81e0302e87b496d6983f16ab",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/TextAnnotationSystem/svg/JAVA_TextAnnotationSystem_2026-12-16_02-09-28_493312.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 15,
+      "l1_predicted_node_count": 17,
+      "l1_reference_edge_count": 10,
+      "l1_predicted_edge_count": 43,
+      "l1_node_coverage": 0.466667,
+      "l1_gen_precision": 1.0,
+      "l1_edge_precision": 0.441176,
+      "l1_edge_recall": 0.1,
+      "l1_edge_f1": 0.163043,
+      "l1_boundary_accuracy": 0.875,
+      "l1_matched_group_count": 8,
+      "l1_structural_similarity": 58.333333,
+      "l1_structural_discrepancy": 35,
+      "l1_structural_denominator": 84,
+      "l1_unmatched_reference_node_count": 6,
+      "l1_unmatched_predicted_node_count": 0,
+      "l1_matched_node_count": 17,
+      "l1_layer_disagreement_count": 1,
+      "l1_unmatched_reference_edge_count": 9,
+      "l1_unmatched_predicted_edge_count": 19,
+      "l1_comparable_reference_edge_count": 10,
+      "l1_comparable_predicted_edge_count": 34,
+      "l1_covered_reference_edge_count": 1,
+      "l1_supported_predicted_edge_count": 15,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 9,
+      "l1_reference_grouping_node_count": 6,
+      "l1_reference_container_edge_count": 10,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 7,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 21,
+      "l1_reference_unanchored_edge_count": 7,
+      "l1_reference_included_container_edge_count": 10,
+      "l1_predicted_graph_node_count": 24,
+      "l1_predicted_unanchored_edge_count": 0,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.0
+    },
+    "edge_audit": {
+      "precision": 0.4411764705882353,
+      "recall": 0.1,
+      "f1": 0.1630434782608696,
+      "reference_edges": [
+        [
+          "Global::Annotation Models",
+          "Global::Application Layer-Ant\\nDesign / Vue.js"
+        ],
+        [
+          "Global::Annotation Models",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Annotation Models",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Application Layer-Ant\\nDesign / Vue.js",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Business Service Layer-\\nSpring Boot",
+          "Global::Data Storage Layer"
+        ],
+        [
+          "Global::Gateway Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Application Layer-Ant\\nDesign / Vue.js"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Data Storage Layer"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Gateway Layer"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Documentos de proyecto"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Etiquetas de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Tareas de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Documentos de proyecto",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Documentos de proyecto",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Etiquetas de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Anotación::Documentos de proyecto"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+          "Persistencia y acceso a datos::Caché de datos"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Persistencia y acceso a datos::Caché de datos"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+          "Servicios de aplicación::Anotación::Tareas de anotación"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos",
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Integración externa::Interfaces de modelos de terceros"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Business Service Layer-\\nSpring Boot",
+          "Global::Data Storage Layer"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Documentos de proyecto",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Documentos de proyecto",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Etiquetas de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+          "Persistencia y acceso a datos::Caché de datos"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Persistencia y acceso a datos::Caché de datos"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+          "Persistencia y acceso a datos::Almacén de archivos"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+          "Persistencia y acceso a datos::Almacén de registros e índices"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Global::Annotation Models",
+          "Global::Application Layer-Ant\\nDesign / Vue.js"
+        ],
+        [
+          "Global::Annotation Models",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Annotation Models",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Application Layer-Ant\\nDesign / Vue.js",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Gateway Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Application Layer-Ant\\nDesign / Vue.js"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Data Storage Layer"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Gateway Layer"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Documentos de proyecto"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Etiquetas de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Anotación::Tareas de anotación"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información"
+        ],
+        [
+          "Presentación::Cliente web",
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Anotación::Documentos de proyecto"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Tareas de anotación",
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+          "Servicios de aplicación::Anotación::Tareas de anotación"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos",
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Integración externa::Interfaces de modelos de terceros"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [
+        [
+          "Servicios de aplicación::Anotación::Documentos de proyecto",
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Anotación::Configuración de anotación y extracción"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Anotación::Etiquetas de anotación"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Marcas y resultados de anotación",
+          "Servicios de aplicación::Anotación::Tareas de anotación"
+        ],
+        [
+          "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores",
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo"
+        ],
+        [
+          "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo",
+          "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Flujo de extracción de información",
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería"
+        ],
+        [
+          "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería",
+          "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos"
+        ]
+      ],
+      "reference_witnesses": [
+        {
+          "edge_index": 4,
+          "counterpart_index": 10,
+          "source_group": 2,
+          "target_group": 6
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 10,
+          "counterpart_index": 4,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 12,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 5
+        },
+        {
+          "edge_index": 13,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 14,
+          "counterpart_index": 4,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 15,
+          "counterpart_index": 4,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 18,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 19,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 7
+        },
+        {
+          "edge_index": 20,
+          "counterpart_index": 4,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 21,
+          "counterpart_index": 4,
+          "source_group": 2,
+          "target_group": 7
+        },
+        {
+          "edge_index": 23,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 24,
+          "counterpart_index": 4,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 26,
+          "counterpart_index": 4,
+          "source_group": 4,
+          "target_group": 5
+        },
+        {
+          "edge_index": 27,
+          "counterpart_index": 4,
+          "source_group": 4,
+          "target_group": 6
+        },
+        {
+          "edge_index": 32,
+          "counterpart_index": 4,
+          "source_group": 4,
+          "target_group": 5
+        },
+        {
+          "edge_index": 33,
+          "counterpart_index": 4,
+          "source_group": 4,
+          "target_group": 6
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Annotation Models::Entity Model - ChatGPT/\\nLLM": [
+          0
+        ],
+        "Annotation Models::Paragraph Model - Google\\nBERT": [],
+        "Application Layer-Ant\\nDesign / Vue.js::Intelligent Mining": [
+          1
+        ],
+        "Application Layer-Ant\\nDesign / Vue.js::Preset Sharing": [],
+        "Application Layer-Ant\\nDesign / Vue.js::Text Annotation": [
+          1
+        ],
+        "Business Service Layer-\\nSpring Boot::Annotation Service": [
+          2
+        ],
+        "Business Service Layer-\\nSpring Boot::Management Service": [
+          3
+        ],
+        "Business Service Layer-\\nSpring Boot::Mining Service": [
+          4
+        ],
+        "Data Storage Layer::MinIO Object Storage": [
+          5
+        ],
+        "Data Storage Layer::MySQL Structured\\nDatabase": [
+          6
+        ],
+        "Data Storage Layer::Redis Cache": [
+          7
+        ],
+        "Gateway Layer::Nginx Gateway": [],
+        "Global::Annotation Models": [
+          0
+        ],
+        "Global::Application Layer-Ant\\nDesign / Vue.js": [
+          1
+        ],
+        "Global::Business Service Layer-\\nSpring Boot": [
+          2,
+          3,
+          4
+        ],
+        "Global::Data Storage Layer": [
+          5,
+          6,
+          7
+        ],
+        "Global::Gateway Layer": [],
+        "Global::Infrastructure Layer": [],
+        "Infrastructure Layer::Docker Containerization": [],
+        "Infrastructure Layer::RabbitMQ Message Queue": [],
+        "Infrastructure Layer::Tencent Cloud Server": []
+      },
+      "predicted_endpoint_anchors": {
+        "Global::Integración externa": [
+          0
+        ],
+        "Global::Persistencia y acceso a datos": [
+          5,
+          6,
+          7
+        ],
+        "Global::Presentación": [
+          1
+        ],
+        "Global::Servicios de aplicación": [
+          2,
+          3,
+          4
+        ],
+        "Integración externa::Interfaces de modelos de terceros": [
+          0
+        ],
+        "Persistencia y acceso a datos::Almacén de archivos": [
+          5
+        ],
+        "Persistencia y acceso a datos::Almacén de registros e índices": [
+          6
+        ],
+        "Persistencia y acceso a datos::Caché de datos": [
+          7
+        ],
+        "Presentación::Cliente web": [
+          1
+        ],
+        "Servicios de aplicación::Anotación": [
+          2,
+          3
+        ],
+        "Servicios de aplicación::Anotación::Configuración de anotación y extracción": [
+          2
+        ],
+        "Servicios de aplicación::Anotación::Documentos de proyecto": [
+          3
+        ],
+        "Servicios de aplicación::Anotación::Etiquetas de anotación": [
+          2
+        ],
+        "Servicios de aplicación::Anotación::Marcas y resultados de anotación": [
+          2
+        ],
+        "Servicios de aplicación::Anotación::Proyectos y asignación de anotadores": [
+          3
+        ],
+        "Servicios de aplicación::Anotación::Tareas de anotación": [
+          2
+        ],
+        "Servicios de aplicación::Identidad y seguridad": [
+          3
+        ],
+        "Servicios de aplicación::Identidad y seguridad::Cuentas y sesiones": [
+          3
+        ],
+        "Servicios de aplicación::Identidad y seguridad::Roles y contexto de trabajo": [
+          3
+        ],
+        "Servicios de aplicación::Minería de textos": [
+          4
+        ],
+        "Servicios de aplicación::Minería de textos::Conversión asíncrona de documentos": [
+          4
+        ],
+        "Servicios de aplicación::Minería de textos::Extracción con pocos ejemplos": [
+          4
+        ],
+        "Servicios de aplicación::Minería de textos::Flujo de extracción de información": [
+          4
+        ],
+        "Servicios de aplicación::Minería de textos::Ingreso de documentos de minería": [
+          4
+        ]
+      },
+      "reference_unanchored_edges": [
+        [
+          "Global::Annotation Models",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Application Layer-Ant\\nDesign / Vue.js",
+          "Global::Gateway Layer"
+        ],
+        [
+          "Global::Gateway Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Application Layer-Ant\\nDesign / Vue.js"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Business Service Layer-\\nSpring Boot"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Data Storage Layer"
+        ],
+        [
+          "Global::Infrastructure Layer",
+          "Global::Gateway Layer"
+        ]
+      ],
+      "predicted_unanchored_edges": []
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/TextAnnotationSystem/evidencias/l1-9f6a413df54e9cfe817086f2c27a2fbe42c4c9b2afde635b0e3db9cb6a161e24.json",
+    "alignment_provenance": {
+      "fingerprint": "a3483383c6d2a7210bb39b2829c89d140a18ab5fbd7d51d8719145c2af7142f6",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "06fa171d793a822169acc4568f1b70e40db368784507e11f179e5b323a637f77"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/TextAnnotationSystem/evidencias/l2-d36c3b4b99ea07391f88f8e22d90beef41435a86481a4a14e622547646eb63f5.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "Faltan Nginx y la pasarela de seguridad (COM-002, C-003), los mecanismos de Spring Cloud (COM-003), RabbitMQ (COM-004), Docker y Tencent Cloud (C-009, C-010). Los almacenes tienen las responsabilidades previstas, pero omiten MySQL, Minio y Redis (API-004, C-006). La extracción omite la asignación de BERT a párrafos y GPT a entidades (C-007), y Documentos de proyecto carece de un camino hacia la conversión que FR-018 contempla para anotación. Los componentes y sus notas sí cubren los flujos principales de cuentas, proyectos, tareas, marcas, exportación y minería. Para medir los ASR se usaron los diez requisitos de calidad con crédito completo para NFR-001 y NFR-003, medio crédito para NFR-002, NFR-005, NFR-007, NFR-008 y NFR-009 por las tácticas parciales, y cero para NFR-004, NFR-006 y NFR-010 por ausencia de sus mecanismos.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "Projects y Tasks se eligen como consumidores concretos de caché sin que DSR-003 o NFR-003 indiquen qué consultas se cachean. Context recupera de Records el contexto de trabajo, aunque FR-002 exige conservarlo y DR-002 define roles contextuales sin prescribir su persistencia relacional. DIO-003 y FR-022 justifican reutilizar ejemplos anotados, pero no que FewShot consulte directamente a Annotations. La comprobación del rol de anotador se dibuja para todo Annotations, aunque ese mismo componente exporta resultados y FR-016 admite solicitudes de administradores o flujos. Para la tasa se contaron estas cinco inferencias sobre 17 componentes y 43 relaciones. Las flechas de Web se leyeron como dependencias lógicas y la omisión de la ruta por Nginx y la pasarela se evaluó como defecto de frontera.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "Las llamadas de Web terminan en los servicios de aplicación sin mostrar dónde actúan el proxy y la pasarela exigidos por COM-002 y C-003. La dependencia punteada de Intake a Conversion expresa asincronía, pero deja sin representar el paso por la cola de COM-004 y C-008. Situar Conversion dentro de Minería y conectarla únicamente a Intake deja sin ruta visible la conversión de documentos de anotación prevista en FR-018. La división entre anotación y minería, la separación entre contenido e índices de AD-003 y el flujo de resultados anotados hacia FewShot sí asignan responsabilidades coherentes.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores TextAnnotationSystem-R y las referencias a líneas de checked_srs.md no son verificables con el texto entregado. Las notas enumeran requisitos por componente, pero las relaciones quedan sin trazas propias. La nota compartida por Intake y Conversion atribuye FR-017 al conversor aunque ese requisito describe la carga, y la nota del proveedor externo reutiliza API-002, que define funciones del subsistema de minería. Sí son verificables vínculos como FR-011 a FR-013 con Tareas, FR-014 a FR-016 con Marcas y resultados, y FR-022 con FewShot.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Las notas idénticas de Intake y Conversion dificultan distinguir la recepción de documentos de su procesamiento. Las diez flechas desde Web y las numerosas dependencias hacia Records y Context dificultan seguir un flujo de extremo a extremo. La flecha punteada de conversión se distingue de las demás, pero la notación no aclara qué relaciones representan llamadas en ejecución y cuáles dependencias lógicas. Los paquetes de presentación, anotación, minería, persistencia e integración externa facilitan ubicar las responsabilidades principales.",
+      "l2_asr_coverage": 0.45,
+      "l2_unsupported_inference_rate": 0.0833,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan Nginx y la pasarela de seguridad (COM-002, C-003), los mecanismos de Spring Cloud (COM-003), RabbitMQ (COM-004), Docker y Tencent Cloud (C-009, C-010). Los almacenes tienen las responsabilidades previstas, pero omiten MySQL, Minio y Redis (API-004, C-006). La extracción omite la asignación de BERT a párrafos y GPT a entidades (C-007), y Documentos de proyecto carece de un camino hacia la conversión que FR-018 contempla para anotación. Los componentes y sus notas sí cubren los flujos principales de cuentas, proyectos, tareas, marcas, exportación y minería. Para medir los ASR se usaron los diez requisitos de calidad con crédito completo para NFR-001 y NFR-003, medio crédito para NFR-002, NFR-005, NFR-007, NFR-008 y NFR-009 por las tácticas parciales, y cero para NFR-004, NFR-006 y NFR-010 por ausencia de sus mecanismos.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Projects y Tasks se eligen como consumidores concretos de caché sin que DSR-003 o NFR-003 indiquen qué consultas se cachean. Context recupera de Records el contexto de trabajo, aunque FR-002 exige conservarlo y DR-002 define roles contextuales sin prescribir su persistencia relacional. DIO-003 y FR-022 justifican reutilizar ejemplos anotados, pero no que FewShot consulte directamente a Annotations. La comprobación del rol de anotador se dibuja para todo Annotations, aunque ese mismo componente exporta resultados y FR-016 admite solicitudes de administradores o flujos. Para la tasa se contaron estas cinco inferencias sobre 17 componentes y 43 relaciones. Las flechas de Web se leyeron como dependencias lógicas y la omisión de la ruta por Nginx y la pasarela se evaluó como defecto de frontera.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Las llamadas de Web terminan en los servicios de aplicación sin mostrar dónde actúan el proxy y la pasarela exigidos por COM-002 y C-003. La dependencia punteada de Intake a Conversion expresa asincronía, pero deja sin representar el paso por la cola de COM-004 y C-008. Situar Conversion dentro de Minería y conectarla únicamente a Intake deja sin ruta visible la conversión de documentos de anotación prevista en FR-018. La división entre anotación y minería, la separación entre contenido e índices de AD-003 y el flujo de resultados anotados hacia FewShot sí asignan responsabilidades coherentes.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores TextAnnotationSystem-R y las referencias a líneas de checked_srs.md no son verificables con el texto entregado. Las notas enumeran requisitos por componente, pero las relaciones quedan sin trazas propias. La nota compartida por Intake y Conversion atribuye FR-017 al conversor aunque ese requisito describe la carga, y la nota del proveedor externo reutiliza API-002, que define funciones del subsistema de minería. Sí son verificables vínculos como FR-011 a FR-013 con Tareas, FR-014 a FR-016 con Marcas y resultados, y FR-022 con FewShot.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas idénticas de Intake y Conversion dificultan distinguir la recepción de documentos de su procesamiento. Las diez flechas desde Web y las numerosas dependencias hacia Records y Context dificultan seguir un flujo de extremo a extremo. La flecha punteada de conversión se distingue de las demás, pero la notación no aclara qué relaciones representan llamadas en ejecución y cuáles dependencias lógicas. Los paquetes de presentación, anotación, minería, persistencia e integración externa facilitan ubicar las responsabilidades principales.\"}}, \"metrics\": {\"asr_coverage\": 0.45, \"unsupported_inference_rate\": 0.0833}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"Faltan Nginx y la pasarela de seguridad (COM-002, C-003), los mecanismos de Spring Cloud (COM-003), RabbitMQ (COM-004), Docker y Tencent Cloud (C-009, C-010). Los almacenes tienen las responsabilidades previstas, pero omiten MySQL, Minio y Redis (API-004, C-006). La extracción omite la asignación de BERT a párrafos y GPT a entidades (C-007), y Documentos de proyecto carece de un camino hacia la conversión que FR-018 contempla para anotación. Los componentes y sus notas sí cubren los flujos principales de cuentas, proyectos, tareas, marcas, exportación y minería. Para medir los ASR se usaron los diez requisitos de calidad con crédito completo para NFR-001 y NFR-003, medio crédito para NFR-002, NFR-005, NFR-007, NFR-008 y NFR-009 por las tácticas parciales, y cero para NFR-004, NFR-006 y NFR-010 por ausencia de sus mecanismos.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"Projects y Tasks se eligen como consumidores concretos de caché sin que DSR-003 o NFR-003 indiquen qué consultas se cachean. Context recupera de Records el contexto de trabajo, aunque FR-002 exige conservarlo y DR-002 define roles contextuales sin prescribir su persistencia relacional. DIO-003 y FR-022 justifican reutilizar ejemplos anotados, pero no que FewShot consulte directamente a Annotations. La comprobación del rol de anotador se dibuja para todo Annotations, aunque ese mismo componente exporta resultados y FR-016 admite solicitudes de administradores o flujos. Para la tasa se contaron estas cinco inferencias sobre 17 componentes y 43 relaciones. Las flechas de Web se leyeron como dependencias lógicas y la omisión de la ruta por Nginx y la pasarela se evaluó como defecto de frontera.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"Las llamadas de Web terminan en los servicios de aplicación sin mostrar dónde actúan el proxy y la pasarela exigidos por COM-002 y C-003. La dependencia punteada de Intake a Conversion expresa asincronía, pero deja sin representar el paso por la cola de COM-004 y C-008. Situar Conversion dentro de Minería y conectarla únicamente a Intake deja sin ruta visible la conversión de documentos de anotación prevista en FR-018. La división entre anotación y minería, la separación entre contenido e índices de AD-003 y el flujo de resultados anotados hacia FewShot sí asignan responsabilidades coherentes.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores TextAnnotationSystem-R y las referencias a líneas de checked_srs.md no son verificables con el texto entregado. Las notas enumeran requisitos por componente, pero las relaciones quedan sin trazas propias. La nota compartida por Intake y Conversion atribuye FR-017 al conversor aunque ese requisito describe la carga, y la nota del proveedor externo reutiliza API-002, que define funciones del subsistema de minería. Sí son verificables vínculos como FR-011 a FR-013 con Tareas, FR-014 a FR-016 con Marcas y resultados, y FR-022 con FewShot.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las notas idénticas de Intake y Conversion dificultan distinguir la recepción de documentos de su procesamiento. Las diez flechas desde Web y las numerosas dependencias hacia Records y Context dificultan seguir un flujo de extremo a extremo. La flecha punteada de conversión se distingue de las demás, pero la notación no aclara qué relaciones representan llamadas en ejecución y cuáles dependencias lógicas. Los paquetes de presentación, anotación, minería, persistencia e integración externa facilitan ubicar las responsabilidades principales.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.45,\n    \"unsupported_inference_rate\": 0.0833\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan Nginx y la pasarela de seguridad (COM-002, C-003), los mecanismos de Spring Cloud (COM-003), RabbitMQ (COM-004), Docker y Tencent Cloud (C-009, C-010). Los almacenes tienen las responsabilidades previstas, pero omiten MySQL, Minio y Redis (API-004, C-006). La extracción omite la asignación de BERT a párrafos y GPT a entidades (C-007), y Documentos de proyecto carece de un camino hacia la conversión que FR-018 contempla para anotación. Los componentes y sus notas sí cubren los flujos principales de cuentas, proyectos, tareas, marcas, exportación y minería. Para medir los ASR se usaron los diez requisitos de calidad con crédito completo para NFR-001 y NFR-003, medio crédito para NFR-002, NFR-005, NFR-007, NFR-008 y NFR-009 por las tácticas parciales, y cero para NFR-004, NFR-006 y NFR-010 por ausencia de sus mecanismos.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"Projects y Tasks se eligen como consumidores concretos de caché sin que DSR-003 o NFR-003 indiquen qué consultas se cachean. Context recupera de Records el contexto de trabajo, aunque FR-002 exige conservarlo y DR-002 define roles contextuales sin prescribir su persistencia relacional. DIO-003 y FR-022 justifican reutilizar ejemplos anotados, pero no que FewShot consulte directamente a Annotations. La comprobación del rol de anotador se dibuja para todo Annotations, aunque ese mismo componente exporta resultados y FR-016 admite solicitudes de administradores o flujos. Para la tasa se contaron estas cinco inferencias sobre 17 componentes y 43 relaciones. Las flechas de Web se leyeron como dependencias lógicas y la omisión de la ruta por Nginx y la pasarela se evaluó como defecto de frontera.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Las llamadas de Web terminan en los servicios de aplicación sin mostrar dónde actúan el proxy y la pasarela exigidos por COM-002 y C-003. La dependencia punteada de Intake a Conversion expresa asincronía, pero deja sin representar el paso por la cola de COM-004 y C-008. Situar Conversion dentro de Minería y conectarla únicamente a Intake deja sin ruta visible la conversión de documentos de anotación prevista en FR-018. La división entre anotación y minería, la separación entre contenido e índices de AD-003 y el flujo de resultados anotados hacia FewShot sí asignan responsabilidades coherentes.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores TextAnnotationSystem-R y las referencias a líneas de checked_srs.md no son verificables con el texto entregado. Las notas enumeran requisitos por componente, pero las relaciones quedan sin trazas propias. La nota compartida por Intake y Conversion atribuye FR-017 al conversor aunque ese requisito describe la carga, y la nota del proveedor externo reutiliza API-002, que define funciones del subsistema de minería. Sí son verificables vínculos como FR-011 a FR-013 con Tareas, FR-014 a FR-016 con Marcas y resultados, y FR-022 con FewShot.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las notas idénticas de Intake y Conversion dificultan distinguir la recepción de documentos de su procesamiento. Las diez flechas desde Web y las numerosas dependencias hacia Records y Context dificultan seguir un flujo de extremo a extremo. La flecha punteada de conversión se distingue de las demás, pero la notación no aclara qué relaciones representan llamadas en ejecución y cuáles dependencias lógicas. Los paquetes de presentación, anotación, minería, persistencia e integración externa facilitan ubicar las responsabilidades principales.\"}}, \"metrics\": {\"asr_coverage\": 0.45, \"unsupported_inference_rate\": 0.0833}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 0.9333333333333333,
+      "l2_requirement_coverage_percent": 93.33333333333333,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 15,
+      "l2_covered_requirement_count": 14,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"TextAnnotationSystem-R001-A\", \"main_responsibility\": \"Gestionar el registro de cuentas, la autenticación, las sesiones y la consulta de información personal.\", \"covered\": 1, \"evidence\": [\"component \\\"Cuentas y sesiones\\\" as Accounts\", \"Gestiona el registro, la autenticación, el inicio y cierre\\n      de sesión y la consulta de información personal.\"], \"reason\": \"El componente de cuentas y sesiones tiene asignadas las operaciones de identidad, sesión y consulta de perfil.\"}, {\"req_id\": \"TextAnnotationSystem-R001-B\", \"main_responsibility\": \"Gestionar los tres roles y permitir cambios autorizados de rol y tarea conservando el contexto de trabajo.\", \"covered\": 1, \"evidence\": [\"Gestiona los roles de administrador de anotación, anotador\\n      e investigador. Valida los cambios autorizados de rol y tarea\\n      y conserva el contexto correspondiente de cada flujo.\", \"Context --> Records : recupera roles y contexto\"], \"reason\": \"El componente de contexto gestiona los roles, valida los cambios y recupera el contexto del flujo correspondiente.\"}, {\"req_id\": \"TextAnnotationSystem-R002-A\", \"main_responsibility\": \"Permitir que los administradores mantengan ajustes preestablecidos, reglas y plantillas para anotar y extraer párrafos y entidades.\", \"covered\": 1, \"evidence\": [\"Permite a los administradores definir y mantener ajustes\\n      preestablecidos, reglas y plantillas para la anotación\\n      y extracción de párrafos y entidades.\", \"Presets --> Context : verifica rol de administrador\"], \"reason\": \"El componente de configuración tiene asignado el mantenimiento de reglas y plantillas y verifica el rol de administrador.\"}, {\"req_id\": \"TextAnnotationSystem-R002-B\", \"main_responsibility\": \"Permitir que los administradores gestionen proyectos de anotación y los anotadores asignados a cada proyecto.\", \"covered\": 1, \"evidence\": [\"Crea, actualiza, lista y consulta proyectos. Añade, retira\\n      y consulta los anotadores asignados a cada proyecto.\", \"Projects --> Context : verifica rol de administrador\"], \"reason\": \"El componente de proyectos gestiona tanto los proyectos como la pertenencia de sus anotadores y verifica el rol de administrador.\"}, {\"req_id\": \"TextAnnotationSystem-R003-A\", \"main_responsibility\": \"Gestionar documentos por proyecto, conservar sus metadatos y referencias y permitir la descarga de archivos.\", \"covered\": 1, \"evidence\": [\"Carga, elimina, visualiza y consulta documentos por proyecto.\\n      Mantiene metadatos y referencias y permite descargar archivos.\", \"Documents --> Files : guarda y recupera archivos\"], \"reason\": \"El componente de documentos reúne la gestión por proyecto, el mantenimiento de referencias y la recuperación de archivos.\"}, {\"req_id\": \"TextAnnotationSystem-R003-B\", \"main_responsibility\": \"Gestionar etiquetas de anotación y consultar sus asociaciones con tareas o documentos.\", \"covered\": 1, \"evidence\": [\"Crea, edita, elimina y consulta etiquetas. Recupera\\n      las etiquetas asociadas a tareas o documentos.\", \"Tags --> Records : persiste etiquetas y asociaciones\"], \"reason\": \"El componente de etiquetas gestiona las etiquetas y permite recuperar sus asociaciones con tareas y documentos.\"}, {\"req_id\": \"TextAnnotationSystem-R003-C\", \"main_responsibility\": \"Gestionar la asignación, consulta y finalización de tareas de anotación y ofrecer estadísticas por tarea.\", \"covered\": 1, \"evidence\": [\"Permite a los administradores asignar tareas. Ofrece listas,\\n      detalles, consulta de tareas propias y estadísticas por tarea.\\n      Permite a los anotadores marcar sus tareas como completadas.\"], \"reason\": \"El componente de tareas tiene asignados el seguimiento de las tareas desde su asignación hasta su cierre y la consulta de estadísticas.\"}, {\"req_id\": \"TextAnnotationSystem-R004\", \"main_responsibility\": \"Gestionar marcas de anotación, persistir sus resultados y devolverlos o exportarlos para minería.\", \"covered\": 1, \"evidence\": [\"Crea, visualiza, modifica y elimina marcas. Persiste contenido,\\n      observaciones, etiquetas, ubicaciones, desplazamientos, autores\\n      y marcas de tiempo. Devuelve o exporta resultados para minería.\", \"Annotations --> Records : persiste marcas y resultados\"], \"reason\": \"El componente de marcas y resultados reúne la gestión de marcas, su persistencia y la entrega de resultados para minería.\"}, {\"req_id\": \"TextAnnotationSystem-R005-A\", \"main_responsibility\": \"Recibir documentos para minería y convertirlos automáticamente y de forma asíncrona cuando corresponda, conservando las referencias de formato.\", \"covered\": 1, \"evidence\": [\"Recibe documentos y solicita su conversión automática\\n      cuando se necesitan otras representaciones.\", \"Intake ..> Conversion : solicita conversión asíncrona\", \"Procesa tareas de conversión en forma asíncrona y conserva\\n      las referencias a PDF, HTML y TXT cuando realiza conversiones.\"], \"reason\": \"Los componentes de ingreso y conversión representan conjuntamente la recepción, la conversión asíncrona y el registro de referencias de formato.\"}, {\"req_id\": \"TextAnnotationSystem-R005-B\", \"main_responsibility\": \"Seleccionar y ejecutar modelos preestablecidos, comunitarios o de terceros para extraer párrafos, entidades y otra información solicitada.\", \"covered\": 1, \"evidence\": [\"Permite a los investigadores seleccionar modelos preestablecidos,\\n      modelos compartidos por la comunidad o interfaces de terceros.\\n      Ejecuta el flujo seleccionado y devuelve los párrafos localizados,\\n      las entidades reconocidas y otra información clave solicitada.\", \"Extraction --> ThirdParty : invoca la interfaz seleccionada\"], \"reason\": \"El flujo de extracción tiene asignadas la selección y la ejecución del modelo y la devolución de los resultados de minería.\"}, {\"req_id\": \"TextAnnotationSystem-R006\", \"main_responsibility\": \"Proporcionar páginas web para cuentas y perfiles, minería, carga de documentos, resultados, gestión de proyectos y ejecución de tareas.\", \"covered\": 1, \"evidence\": [\"Proporciona páginas de registro, inicio de sesión y perfil,\\n    gestión de proyectos, ejecución de tareas, carga de documentos,\\n    minería y visualización de resultados.\"], \"reason\": \"La vista asigna al cliente web las páginas que dan acceso a los flujos requeridos.\"}, {\"req_id\": \"TextAnnotationSystem-R007-A\", \"main_responsibility\": \"Persistir registros estructurados y contenido documental no estructurado, enlazándolos mediante índices y referencias.\", \"covered\": 1, \"evidence\": [\"Persiste registros estructurados de usuarios, proyectos,\\n    tareas y anotaciones. Mantiene índices y referencias que\\n    vinculan los registros con los archivos almacenados.\", \"Conserva y recupera el contenido no estructurado\\n    de los documentos mediante referencias de archivo.\"], \"reason\": \"El almacén de registros mantiene los índices y referencias que vinculan los registros estructurados con el contenido del almacén de archivos.\"}, {\"req_id\": \"TextAnnotationSystem-R007-B\", \"main_responsibility\": \"Mejorar la capacidad de respuesta mediante llamadas asíncronas del cliente web y el uso de una caché de datos.\", \"covered\": 1, \"evidence\": [\"Invoca los servicios\\n    de forma asíncrona.\", \"component \\\"Caché de datos\\\" as Cache\", \"Projects --> Cache : accede a datos de consulta\", \"Tasks --> Cache : accede a datos de consulta\"], \"reason\": \"La vista asigna las llamadas asíncronas al cliente web y conecta los servicios de proyectos y tareas a la caché para sus consultas.\"}, {\"req_id\": \"TextAnnotationSystem-R007-C\", \"main_responsibility\": \"Facilitar la extensión y el escalado de los servicios y preservar la consistencia del entorno de ejecución y la portabilidad del despliegue.\", \"covered\": 0, \"evidence\": [\"Los servicios deben poder extenderse y escalarse en despliegue.\\n  El entorno de ejecución debe ser consistente y el despliegue, portable.\"], \"reason\": \"La nota enuncia los objetivos. La vista carece de una disposición de despliegue o de responsabilidades arquitectónicas que sustenten el escalado, la consistencia del entorno y la portabilidad.\"}, {\"req_id\": \"TextAnnotationSystem-R010\", \"main_responsibility\": \"Extraer información mediante aprendizaje con pocos ejemplos cuando escasean las anotaciones.\", \"covered\": 1, \"evidence\": [\"Aplica aprendizaje con pocos ejemplos para extraer información\\n      cuando escasean los ejemplos anotados.\", \"Extraction --> FewShot : extrae con pocos ejemplos\", \"FewShot --> Annotations : consulta resultados anotados disponibles\"], \"reason\": \"El flujo de minería integra un componente de aprendizaje con pocos ejemplos que consulta los resultados anotados disponibles.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"TextAnnotationSystem-R001-A\",\n      \"main_responsibility\": \"Gestionar el registro de cuentas, la autenticación, las sesiones y la consulta de información personal.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Cuentas y sesiones\\\" as Accounts\",\n        \"Gestiona el registro, la autenticación, el inicio y cierre\\n      de sesión y la consulta de información personal.\"\n      ],\n      \"reason\": \"El componente de cuentas y sesiones tiene asignadas las operaciones de identidad, sesión y consulta de perfil.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R001-B\",\n      \"main_responsibility\": \"Gestionar los tres roles y permitir cambios autorizados de rol y tarea conservando el contexto de trabajo.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Gestiona los roles de administrador de anotación, anotador\\n      e investigador. Valida los cambios autorizados de rol y tarea\\n      y conserva el contexto correspondiente de cada flujo.\",\n        \"Context --> Records : recupera roles y contexto\"\n      ],\n      \"reason\": \"El componente de contexto gestiona los roles, valida los cambios y recupera el contexto del flujo correspondiente.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R002-A\",\n      \"main_responsibility\": \"Permitir que los administradores mantengan ajustes preestablecidos, reglas y plantillas para anotar y extraer párrafos y entidades.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a los administradores definir y mantener ajustes\\n      preestablecidos, reglas y plantillas para la anotación\\n      y extracción de párrafos y entidades.\",\n        \"Presets --> Context : verifica rol de administrador\"\n      ],\n      \"reason\": \"El componente de configuración tiene asignado el mantenimiento de reglas y plantillas y verifica el rol de administrador.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R002-B\",\n      \"main_responsibility\": \"Permitir que los administradores gestionen proyectos de anotación y los anotadores asignados a cada proyecto.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, actualiza, lista y consulta proyectos. Añade, retira\\n      y consulta los anotadores asignados a cada proyecto.\",\n        \"Projects --> Context : verifica rol de administrador\"\n      ],\n      \"reason\": \"El componente de proyectos gestiona tanto los proyectos como la pertenencia de sus anotadores y verifica el rol de administrador.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R003-A\",\n      \"main_responsibility\": \"Gestionar documentos por proyecto, conservar sus metadatos y referencias y permitir la descarga de archivos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Carga, elimina, visualiza y consulta documentos por proyecto.\\n      Mantiene metadatos y referencias y permite descargar archivos.\",\n        \"Documents --> Files : guarda y recupera archivos\"\n      ],\n      \"reason\": \"El componente de documentos reúne la gestión por proyecto, el mantenimiento de referencias y la recuperación de archivos.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R003-B\",\n      \"main_responsibility\": \"Gestionar etiquetas de anotación y consultar sus asociaciones con tareas o documentos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, edita, elimina y consulta etiquetas. Recupera\\n      las etiquetas asociadas a tareas o documentos.\",\n        \"Tags --> Records : persiste etiquetas y asociaciones\"\n      ],\n      \"reason\": \"El componente de etiquetas gestiona las etiquetas y permite recuperar sus asociaciones con tareas y documentos.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R003-C\",\n      \"main_responsibility\": \"Gestionar la asignación, consulta y finalización de tareas de anotación y ofrecer estadísticas por tarea.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a los administradores asignar tareas. Ofrece listas,\\n      detalles, consulta de tareas propias y estadísticas por tarea.\\n      Permite a los anotadores marcar sus tareas como completadas.\"\n      ],\n      \"reason\": \"El componente de tareas tiene asignados el seguimiento de las tareas desde su asignación hasta su cierre y la consulta de estadísticas.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R004\",\n      \"main_responsibility\": \"Gestionar marcas de anotación, persistir sus resultados y devolverlos o exportarlos para minería.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Crea, visualiza, modifica y elimina marcas. Persiste contenido,\\n      observaciones, etiquetas, ubicaciones, desplazamientos, autores\\n      y marcas de tiempo. Devuelve o exporta resultados para minería.\",\n        \"Annotations --> Records : persiste marcas y resultados\"\n      ],\n      \"reason\": \"El componente de marcas y resultados reúne la gestión de marcas, su persistencia y la entrega de resultados para minería.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R005-A\",\n      \"main_responsibility\": \"Recibir documentos para minería y convertirlos automáticamente y de forma asíncrona cuando corresponda, conservando las referencias de formato.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recibe documentos y solicita su conversión automática\\n      cuando se necesitan otras representaciones.\",\n        \"Intake ..> Conversion : solicita conversión asíncrona\",\n        \"Procesa tareas de conversión en forma asíncrona y conserva\\n      las referencias a PDF, HTML y TXT cuando realiza conversiones.\"\n      ],\n      \"reason\": \"Los componentes de ingreso y conversión representan conjuntamente la recepción, la conversión asíncrona y el registro de referencias de formato.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R005-B\",\n      \"main_responsibility\": \"Seleccionar y ejecutar modelos preestablecidos, comunitarios o de terceros para extraer párrafos, entidades y otra información solicitada.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a los investigadores seleccionar modelos preestablecidos,\\n      modelos compartidos por la comunidad o interfaces de terceros.\\n      Ejecuta el flujo seleccionado y devuelve los párrafos localizados,\\n      las entidades reconocidas y otra información clave solicitada.\",\n        \"Extraction --> ThirdParty : invoca la interfaz seleccionada\"\n      ],\n      \"reason\": \"El flujo de extracción tiene asignadas la selección y la ejecución del modelo y la devolución de los resultados de minería.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R006\",\n      \"main_responsibility\": \"Proporcionar páginas web para cuentas y perfiles, minería, carga de documentos, resultados, gestión de proyectos y ejecución de tareas.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Proporciona páginas de registro, inicio de sesión y perfil,\\n    gestión de proyectos, ejecución de tareas, carga de documentos,\\n    minería y visualización de resultados.\"\n      ],\n      \"reason\": \"La vista asigna al cliente web las páginas que dan acceso a los flujos requeridos.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R007-A\",\n      \"main_responsibility\": \"Persistir registros estructurados y contenido documental no estructurado, enlazándolos mediante índices y referencias.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Persiste registros estructurados de usuarios, proyectos,\\n    tareas y anotaciones. Mantiene índices y referencias que\\n    vinculan los registros con los archivos almacenados.\",\n        \"Conserva y recupera el contenido no estructurado\\n    de los documentos mediante referencias de archivo.\"\n      ],\n      \"reason\": \"El almacén de registros mantiene los índices y referencias que vinculan los registros estructurados con el contenido del almacén de archivos.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R007-B\",\n      \"main_responsibility\": \"Mejorar la capacidad de respuesta mediante llamadas asíncronas del cliente web y el uso de una caché de datos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Invoca los servicios\\n    de forma asíncrona.\",\n        \"component \\\"Caché de datos\\\" as Cache\",\n        \"Projects --> Cache : accede a datos de consulta\",\n        \"Tasks --> Cache : accede a datos de consulta\"\n      ],\n      \"reason\": \"La vista asigna las llamadas asíncronas al cliente web y conecta los servicios de proyectos y tareas a la caché para sus consultas.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R007-C\",\n      \"main_responsibility\": \"Facilitar la extensión y el escalado de los servicios y preservar la consistencia del entorno de ejecución y la portabilidad del despliegue.\",\n      \"covered\": 0,\n      \"evidence\": [\n        \"Los servicios deben poder extenderse y escalarse en despliegue.\\n  El entorno de ejecución debe ser consistente y el despliegue, portable.\"\n      ],\n      \"reason\": \"La nota enuncia los objetivos. La vista carece de una disposición de despliegue o de responsabilidades arquitectónicas que sustenten el escalado, la consistencia del entorno y la portabilidad.\"\n    },\n    {\n      \"req_id\": \"TextAnnotationSystem-R010\",\n      \"main_responsibility\": \"Extraer información mediante aprendizaje con pocos ejemplos cuando escasean las anotaciones.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Aplica aprendizaje con pocos ejemplos para extraer información\\n      cuando escasean los ejemplos anotados.\",\n        \"Extraction --> FewShot : extrae con pocos ejemplos\",\n        \"FewShot --> Annotations : consulta resultados anotados disponibles\"\n      ],\n      \"reason\": \"El flujo de minería integra un componente de aprendizaje con pocos ejemplos que consulta los resultados anotados disponibles.\"\n    }\n  ]\n}",
+      "l2_input_signature": "839eb1381a3dbc6312a9fdb83c330e0e1d32a4f3b9442754c64c1766fa519fa6",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

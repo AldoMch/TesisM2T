@@ -1,0 +1,48 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title prompthub
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Administración" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Cuentas y sesiones" as CMP02
+  component "Perfiles y actividad" as CMP04
+  component "Obras y revisión" as CMP05
+  component "Catálogo de obras" as CMP06
+  component "Recomendaciones" as CMP07
+  component "Favoritos y categorías" as CMP08
+  component "Comentarios y respuestas" as CMP09
+  component "Notificaciones" as CMP10
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Control de acceso web" as CMP01
+  component "Protección de datos\nsensibles" as CMP11
+  component "Verificación de\ndependencias" as CMP12
+}
+CMP01 --> CMP02
+CMP01 --> CMP03
+CMP01 --> CMP06
+CMP02 --> CMP11
+CMP03 --> CMP02
+CMP03 --> CMP05
+CMP03 --> CMP09
+CMP04 --> CMP05
+CMP05 --> CMP10
+CMP06 --> CMP04
+CMP06 --> CMP05
+CMP07 --> CMP04
+CMP07 --> CMP06
+CMP08 --> CMP06
+CMP09 --> CMP10
+@enduml

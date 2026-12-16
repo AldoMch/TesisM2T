@@ -1,0 +1,120 @@
+@startuml
+title Vista inicial de componentes del sistema de gestión de requisitos
+
+skinparam componentStyle rectangle
+
+package "Capa de presentación web" {
+  component "Frontend web" as Frontend
+  note right of Frontend
+    Presenta las operaciones de cuenta, administración de usuarios,
+    proyectos, miembros, líneas base y árbol de requisitos.
+    Permite cargar documentos Word y consultar resultados de
+    análisis y datos de trazabilidad.
+    retool-R001–retool-R009
+  end note
+}
+
+package "Capa de servicios · despliegue local" {
+  component "Pasarela web" as Gateway
+  note right of Gateway
+    Controla el acceso web y dirige las solicitudes a los servicios.
+    Protege las interfaces abiertas y las comunicaciones de red.
+    Detecta entradas ilegales y comportamientos maliciosos.
+    retool-R009, retool-R010
+  end note
+
+  component "Servicio de usuarios" as Users
+  note right of Users
+    Gestiona registro, inicio y cierre de sesión, cambio de
+    contraseña y consulta del perfil. Persiste las cuentas.
+    Permite listar, añadir y eliminar usuarios, restablecer
+    contraseñas y modificar roles y permisos globales.
+    Protege los datos personales y verifica los permisos
+    de las operaciones administrativas.
+    retool-R001, retool-R002, retool-R009, retool-R010
+  end note
+
+  component "Servicio de proyectos" as Projects
+  note right of Projects
+    Crea, modifica, elimina, consulta y lista proyectos.
+    Gestiona las relaciones entre proyectos y miembros.
+    Administra roles y permisos específicos de cada proyecto
+    y los comprueba en las operaciones que los requieren.
+    retool-R003, retool-R009, retool-R010
+  end note
+
+  component "Servicio de requisitos" as Requirements
+  note right of Requirements
+    Crea, edita, mueve, elimina y consulta ítems del árbol,
+    incluida la vista de detalle. Protege el ítem raíz.
+    Crea y consulta líneas base versionadas, archiva los ítems
+    vigentes y congela los ítems incluidos en cada línea base.
+    Recibe documentos Word, solicita su descomposición en ítems
+    y comunica los fallos de carga o análisis.
+    Solicita análisis de requisitos, persiste los resultados
+    estructurados y guarda o expone los demás según corresponda.
+    Almacena y permite consultar código, casos de prueba
+    y personal vinculados mediante trazabilidad hacia adelante.
+    Protege la carga de archivos y las entradas contra inyección.
+    Verifica permisos de desarrolladores y de comandos sensibles.
+    retool-R004, retool-R005, retool-R006, retool-R007,
+    retool-R008, retool-R009, retool-R010
+  end note
+}
+
+package "Capa de procesamiento · despliegue separado" {
+  component "Servicio de algoritmos" as Algorithms
+  note right of Algorithms
+    Descompone documentos Word en ítems, estructura requisitos,
+    identifica requisitos comunes, detecta conflictos y analiza
+    asociaciones. Se despliega por separado por rendimiento.
+    retool-R006, retool-R007, retool-R009
+  end note
+}
+
+package "Capa de persistencia" {
+  database "MongoDB" as MongoDB
+  note right of MongoDB
+    Proporciona almacenamiento CRUD para cuentas, proyectos,
+    membresías, líneas base, ítems, resultados persistidos
+    de análisis y datos de trazabilidad.
+    retool-R001–retool-R005, retool-R007–retool-R009
+  end note
+}
+
+Frontend --> Gateway : solicitudes web
+Gateway --> Users : autenticación, cuentas y administración
+Gateway --> Projects : proyectos y membresías
+Gateway --> Requirements : ítems, líneas base, importación,\nanálisis y trazabilidad
+Projects --> Users : consulta de cuentas de miembros
+Requirements --> Projects : consulta de permisos del proyecto
+Requirements --> Algorithms : descomposición y análisis por red
+Users --> MongoDB : cuentas y permisos globales
+Projects --> MongoDB : proyectos, membresías y permisos por proyecto
+Requirements --> MongoDB : ítems, líneas base, análisis y trazas
+
+legend bottom
+  **Referencias de origen · checked_srs.md**
+  **retool-R001** · DR-001, FR-001, FR-002, FR-003, FR-005, FR-007
+  Líneas 97, 98, 99, 101, 103, 171, 211, 212, 213, 215, 217, 275
+  **retool-R002** · DR-002, FR-004, FR-006, FR-008, FR-009, FR-010
+  Líneas 100, 102, 104, 105, 106, 172, 214, 216, 218, 219, 220, 276
+  **retool-R003** · AD-005, DR-003, DR-004, DR-005, FR-011, FR-012, FR-013, FR-014, FR-015, FR-018, FR-019, FR-020, FR-021, FR-022, FR-023, FR-024
+  Líneas 60, 107–111, 114–120, 173–175, 221–225, 228–234, 277–279
+  **retool-R004** · DR-006, FR-016, FR-017
+  Líneas 112, 113, 176, 226, 227, 280
+  **retool-R005** · DR-007, DR-009, FR-025, FR-026, FR-029, FR-030, FR-031, FR-032, FR-039, FR-040
+  Líneas 121, 122, 125–128, 135, 136, 177, 179, 235, 236, 239–242, 249, 250, 281, 283
+  **retool-R006** · DR-008, FR-027, FR-028
+  Líneas 123, 124, 178, 237, 238, 282
+  **retool-R007** · DR-010, DR-011, DR-012, DR-013, FR-034, FR-035, FR-036, FR-037, FR-038
+  Líneas 130–134, 180–183, 244–248, 284–287
+  **retool-R008** · DR-014, FR-033, FR-041
+  Líneas 129, 137, 184, 243, 251, 288
+  **retool-R009** · AD-001, AD-003, AD-004, C-002, C-004, C-006, C-007, C-008, C-014
+  Líneas 56, 58, 59, 193, 195, 197–199, 205, 292, 294, 296–298, 304
+  **retool-R010** · DR-016, NFR-010, NFR-011, NFR-012, NFR-013, NFR-015, NFR-016
+  Líneas 152–155, 157, 158, 186, 261–264, 266, 267, 290
+endlegend
+
+@enduml

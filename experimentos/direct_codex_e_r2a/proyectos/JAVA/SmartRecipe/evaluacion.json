@@ -1,0 +1,632 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_63fwcbif/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.8312741890003963
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_63fwcbif/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.5783810739994806,
+    "artifact_sha256": "2dde8c62c0ac29888affd2d6aefe61b93bedb7336436e3f0a55071eab2d8a26f",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/SmartRecipe/svg/JAVA_SmartRecipe_2026-12-16_02-06-56_405636.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 14,
+      "l1_predicted_node_count": 15,
+      "l1_reference_edge_count": 4,
+      "l1_predicted_edge_count": 25,
+      "l1_node_coverage": 0.714286,
+      "l1_gen_precision": 0.866667,
+      "l1_edge_precision": 0.347826,
+      "l1_edge_recall": 0.25,
+      "l1_edge_f1": 0.290909,
+      "l1_boundary_accuracy": 1.0,
+      "l1_matched_group_count": 10,
+      "l1_structural_similarity": 63.636364,
+      "l1_structural_discrepancy": 24,
+      "l1_structural_denominator": 66,
+      "l1_unmatched_reference_node_count": 3,
+      "l1_unmatched_predicted_node_count": 3,
+      "l1_matched_node_count": 12,
+      "l1_layer_disagreement_count": 0,
+      "l1_unmatched_reference_edge_count": 3,
+      "l1_unmatched_predicted_edge_count": 15,
+      "l1_comparable_reference_edge_count": 4,
+      "l1_comparable_predicted_edge_count": 23,
+      "l1_covered_reference_edge_count": 1,
+      "l1_supported_predicted_edge_count": 8,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 2,
+      "l1_reference_grouping_node_count": 6,
+      "l1_reference_container_edge_count": 4,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 4,
+      "l1_predicted_container_edge_count": 1,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 20,
+      "l1_reference_unanchored_edge_count": 0,
+      "l1_reference_included_container_edge_count": 4,
+      "l1_predicted_graph_node_count": 19,
+      "l1_predicted_unanchored_edge_count": 12,
+      "l1_predicted_included_container_edge_count": 1,
+      "l1_god_ratio": 0.133333
+    },
+    "edge_audit": {
+      "precision": 0.34782608695652173,
+      "recall": 0.25,
+      "f1": 0.2909090909090909,
+      "reference_edges": [
+        [
+          "Frontend UI::Recipe App",
+          "Global::Business Layer (Spring Boot Framework)"
+        ],
+        [
+          "Global::Business Layer (Spring Boot Framework)",
+          "Global::Data Layer"
+        ],
+        [
+          "Global::Data Layer",
+          "Global::Database"
+        ],
+        [
+          "Global::Database",
+          "Global::Runtime Environment"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Operación::Ejecución y recuperación",
+          "Global::Servicios del backend"
+        ],
+        [
+          "Presentación::Cliente móvil",
+          "Servicios del backend::Interfaz de servicios"
+        ],
+        [
+          "Servicios del backend::Administración de contenido y soporte",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Análisis nutricional",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Comunidad",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Datos::Caché del backend"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Servicios del backend::Inferencia de alimentos"
+        ],
+        [
+          "Servicios del backend::Envíos y moderación",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Envíos y moderación",
+          "Servicios del backend::Comunidad"
+        ],
+        [
+          "Servicios del backend::Identidad y acceso",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Administración de contenido y soporte"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Análisis nutricional"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Comunidad"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Consulta de recetas"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Envíos y moderación"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Identidad y acceso"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Planes y seguimiento alimentario"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Recomendaciones"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Ubicaciones de comercios"
+        ],
+        [
+          "Servicios del backend::Planes y seguimiento alimentario",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Recomendaciones",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Ubicaciones de comercios",
+          "Datos::Persistencia"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Business Layer (Spring Boot Framework)",
+          "Global::Data Layer"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Servicios del backend::Análisis nutricional",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Comunidad",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Envíos y moderación",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Identidad y acceso",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Planes y seguimiento alimentario",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Recomendaciones",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Ubicaciones de comercios",
+          "Datos::Persistencia"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Frontend UI::Recipe App",
+          "Global::Business Layer (Spring Boot Framework)"
+        ],
+        [
+          "Global::Data Layer",
+          "Global::Database"
+        ],
+        [
+          "Global::Database",
+          "Global::Runtime Environment"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Operación::Ejecución y recuperación",
+          "Global::Servicios del backend"
+        ],
+        [
+          "Presentación::Cliente móvil",
+          "Servicios del backend::Interfaz de servicios"
+        ],
+        [
+          "Servicios del backend::Administración de contenido y soporte",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Datos::Caché del backend"
+        ],
+        [
+          "Servicios del backend::Consulta de recetas",
+          "Servicios del backend::Inferencia de alimentos"
+        ],
+        [
+          "Servicios del backend::Envíos y moderación",
+          "Servicios del backend::Comunidad"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Administración de contenido y soporte"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Análisis nutricional"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Comunidad"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Consulta de recetas"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Envíos y moderación"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Identidad y acceso"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Planes y seguimiento alimentario"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Recomendaciones"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Ubicaciones de comercios"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [
+        [
+          "Servicios del backend::Comunidad",
+          "Servicios del backend::Ubicaciones de comercios"
+        ],
+        [
+          "Servicios del backend::Planes y seguimiento alimentario",
+          "Servicios del backend::Análisis nutricional"
+        ]
+      ],
+      "reference_witnesses": [
+        {
+          "edge_index": 1,
+          "counterpart_index": 8,
+          "source_group": 0,
+          "target_group": 6
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 3,
+          "counterpart_index": 1,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 4,
+          "counterpart_index": 1,
+          "source_group": 1,
+          "target_group": 6
+        },
+        {
+          "edge_index": 6,
+          "counterpart_index": 1,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 8,
+          "counterpart_index": 1,
+          "source_group": 0,
+          "target_group": 6
+        },
+        {
+          "edge_index": 10,
+          "counterpart_index": 1,
+          "source_group": 5,
+          "target_group": 6
+        },
+        {
+          "edge_index": 20,
+          "counterpart_index": 1,
+          "source_group": 2,
+          "target_group": 6
+        },
+        {
+          "edge_index": 21,
+          "counterpart_index": 1,
+          "source_group": 4,
+          "target_group": 6
+        },
+        {
+          "edge_index": 22,
+          "counterpart_index": 1,
+          "source_group": 1,
+          "target_group": 6
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Business Layer (Spring Boot Framework)::Modules": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::Admin Audit": [
+          0
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::Community Sharing": [
+          1
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::Health Management": [
+          2
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::Recipe Search": [
+          3
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::Smart Recommendation": [
+          4
+        ],
+        "Business Layer (Spring Boot Framework)::Modules::User Information": [
+          5
+        ],
+        "Data Layer::Data Cleaning": [],
+        "Data Layer::Dataset": [],
+        "Data Layer::Read/Write Database": [
+          6
+        ],
+        "Database::MySQL": [
+          6
+        ],
+        "Database::Redis": [
+          7
+        ],
+        "Frontend UI::Recipe App": [
+          8
+        ],
+        "Global::Business Layer (Spring Boot Framework)": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Global::Data Layer": [
+          6
+        ],
+        "Global::Database": [
+          6,
+          7
+        ],
+        "Global::Frontend UI": [
+          8
+        ],
+        "Global::Runtime Environment": [
+          9
+        ],
+        "Runtime Environment::Flask Service": [
+          9
+        ],
+        "Runtime Environment::Springboot Service": []
+      },
+      "predicted_endpoint_anchors": {
+        "Datos::Caché del backend": [
+          7
+        ],
+        "Datos::Persistencia": [
+          6
+        ],
+        "Global::Datos": [
+          6,
+          7
+        ],
+        "Global::Operación": [],
+        "Global::Presentación": [
+          8
+        ],
+        "Global::Servicios del backend": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        "Operación::Ejecución y recuperación": [],
+        "Presentación::Cliente móvil": [
+          8
+        ],
+        "Servicios del backend::Administración de contenido y soporte": [],
+        "Servicios del backend::Análisis nutricional": [
+          2
+        ],
+        "Servicios del backend::Comunidad": [
+          1
+        ],
+        "Servicios del backend::Consulta de recetas": [
+          3
+        ],
+        "Servicios del backend::Envíos y moderación": [
+          0
+        ],
+        "Servicios del backend::Identidad y acceso": [
+          5
+        ],
+        "Servicios del backend::Inferencia de alimentos": [
+          9
+        ],
+        "Servicios del backend::Interfaz de servicios": [],
+        "Servicios del backend::Planes y seguimiento alimentario": [
+          2
+        ],
+        "Servicios del backend::Recomendaciones": [
+          4
+        ],
+        "Servicios del backend::Ubicaciones de comercios": [
+          1
+        ]
+      },
+      "reference_unanchored_edges": [],
+      "predicted_unanchored_edges": [
+        [
+          "Operación::Ejecución y recuperación",
+          "Global::Servicios del backend"
+        ],
+        [
+          "Presentación::Cliente móvil",
+          "Servicios del backend::Interfaz de servicios"
+        ],
+        [
+          "Servicios del backend::Administración de contenido y soporte",
+          "Datos::Persistencia"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Administración de contenido y soporte"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Análisis nutricional"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Comunidad"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Consulta de recetas"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Envíos y moderación"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Identidad y acceso"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Planes y seguimiento alimentario"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Recomendaciones"
+        ],
+        [
+          "Servicios del backend::Interfaz de servicios",
+          "Servicios del backend::Ubicaciones de comercios"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/SmartRecipe/evidencias/l1-b73ba1d73e608bfe6a70d086bcaee2d8363a2fff89ad84d0de2662b3073d73f6.json",
+    "alignment_provenance": {
+      "fingerprint": "9f9050f90626bb1376a78f6ebb4c9c0a7b8ebe8c4884ad5090f521dff4fffa4c",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "6a5faba67bebb7083f17c54e38970e5f4b53a016574358cbff6d830cb8c5c097"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/JAVA/SmartRecipe/evidencias/l2-b826f2309b2f375376b9b3ad49ea958eadf58ad5c18acf450015faf050dddad1.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "Falta el servicio de datos para empresas de catering (FR-016). Tampoco se representan la interacción Ajax/directa (C-004), las cuatro capas del backend (C-005) ni las tecnologías obligatorias Spring Boot, Flask, MySQL y Redis (C-006 a C-009). El cliente menciona Android e iOS, pero deja implícita la restricción de desarrollar la aplicación para Android (C-001). La rapidez del reconocimiento (NFR-003) y la fluidez de la interfaz (NFR-002) quedan pendientes. Sí están representados los flujos de reconocimiento, búsqueda, nutrición, moderación y recomendación, así como persistencia, caché y recuperación. Para la métrica ASR se tomaron las 14 NFR y las 9 restricciones C como universo explícito de calidad y restricciones arquitectónicas. Se contaron 11 con una asignación reconocible y congruente con el SRS, aunque algunas carecen de un mecanismo detallado. Son NFR-001, NFR-005, NFR-006, NFR-008 a NFR-013, C-002 y C-003.",
+      "l2_faithfulness_score": 3,
+      "l2_faithfulness_reasoning": "El diagrama atribuye al modelo de inferencia la decisión de si la imagen contiene alimentos. FR-003 asigna una comprobación simple al cliente y exige devolver un error ante imágenes inválidas, pero deja abierta la responsabilidad de tomar esa decisión en el servidor. La relación que reserva la caché para consultas del catálogo introduce un uso específico que NFR-004 y C-009 no determinan. Identidad y acceso aplica una descripción común de cuenta, contraseña y código a ambas identidades, lo que deja sin resolver la tensión entre FR-001 y la autenticación administrativa solo por cuenta y contraseña de NFR-007. Persistencia también deja ambiguo si guarda las imágenes o sus referencias, mientras DR-003 especifica URL. La tasa de inferencia cuenta las dos asignaciones específicas sin respaldo entre 15 componentes y 25 relaciones, evaluando las notas como parte de sus componentes.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "Los módulos de negocio dependen directamente de una persistencia genérica, por lo que la vista no permite identificar las capas de servicio y acceso a datos exigidas por C-005. La atomicidad de NFR-010 se atribuye a Persistencia sin mostrar cómo se coordinan la carga de la imagen y el alta de la receta ante un fallo parcial. La relación de Ejecución y recuperación con el paquete Backend no identifica qué servicios se reinician ni cómo se cumple NFR-009. La separación entre reconocimiento y catálogo refleja FR-003, y la dependencia de Moderación a Comunidad hace visible la publicación posterior a la aprobación de FR-009 y FR-013.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "La nota de Consulta de recetas omite SmartRecipe-R003, aunque la leyenda lo vincula correctamente con FR-004. SmartRecipe-R008 respalda el alta de recetas y la gestión de feedback mediante FR-012 y FR-014, pero no justifica por sí mismo la carga de conjuntos de datos, cuyo respaldo está en la interfaz de administrador. Las relaciones carecen de trazas específicas y las referencias a archivo y líneas de checked_srs.md no son verificables con el extracto. Los identificadores SmartRecipe son alias explicados en la leyenda y los identificadores de origen que esta cita sí existen. Por ejemplo, SmartRecipe-R005 permite verificar la revisión previa a la publicación mediante AD-005, FR-009 y FR-013.",
+      "l2_readability_score": 4,
+      "l2_readability_reasoning": "Las nueve dependencias salientes de Interfaz de servicios, las notas extensas y la leyenda de veinte filas dificultan seguir un flujo y verificar su trazabilidad en una sola lectura. La flecha de Ejecución y recuperación hacia el paquete Backend también es menos precisa que las relaciones entre componentes. Los paquetes de presentación, backend, datos y operación permiten localizar responsabilidades, y etiquetas como «entrega de recetas aprobadas» hacen legible el flujo de moderación de FR-009 y FR-013.",
+      "l2_asr_coverage": 0.4783,
+      "l2_unsupported_inference_rate": 0.05,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Falta el servicio de datos para empresas de catering (FR-016). Tampoco se representan la interacción Ajax/directa (C-004), las cuatro capas del backend (C-005) ni las tecnologías obligatorias Spring Boot, Flask, MySQL y Redis (C-006 a C-009). El cliente menciona Android e iOS, pero deja implícita la restricción de desarrollar la aplicación para Android (C-001). La rapidez del reconocimiento (NFR-003) y la fluidez de la interfaz (NFR-002) quedan pendientes. Sí están representados los flujos de reconocimiento, búsqueda, nutrición, moderación y recomendación, así como persistencia, caché y recuperación. Para la métrica ASR se tomaron las 14 NFR y las 9 restricciones C como universo explícito de calidad y restricciones arquitectónicas. Se contaron 11 con una asignación reconocible y congruente con el SRS, aunque algunas carecen de un mecanismo detallado. Son NFR-001, NFR-005, NFR-006, NFR-008 a NFR-013, C-002 y C-003.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"El diagrama atribuye al modelo de inferencia la decisión de si la imagen contiene alimentos. FR-003 asigna una comprobación simple al cliente y exige devolver un error ante imágenes inválidas, pero deja abierta la responsabilidad de tomar esa decisión en el servidor. La relación que reserva la caché para consultas del catálogo introduce un uso específico que NFR-004 y C-009 no determinan. Identidad y acceso aplica una descripción común de cuenta, contraseña y código a ambas identidades, lo que deja sin resolver la tensión entre FR-001 y la autenticación administrativa solo por cuenta y contraseña de NFR-007. Persistencia también deja ambiguo si guarda las imágenes o sus referencias, mientras DR-003 especifica URL. La tasa de inferencia cuenta las dos asignaciones específicas sin respaldo entre 15 componentes y 25 relaciones, evaluando las notas como parte de sus componentes.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Los módulos de negocio dependen directamente de una persistencia genérica, por lo que la vista no permite identificar las capas de servicio y acceso a datos exigidas por C-005. La atomicidad de NFR-010 se atribuye a Persistencia sin mostrar cómo se coordinan la carga de la imagen y el alta de la receta ante un fallo parcial. La relación de Ejecución y recuperación con el paquete Backend no identifica qué servicios se reinician ni cómo se cumple NFR-009. La separación entre reconocimiento y catálogo refleja FR-003, y la dependencia de Moderación a Comunidad hace visible la publicación posterior a la aprobación de FR-009 y FR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"La nota de Consulta de recetas omite SmartRecipe-R003, aunque la leyenda lo vincula correctamente con FR-004. SmartRecipe-R008 respalda el alta de recetas y la gestión de feedback mediante FR-012 y FR-014, pero no justifica por sí mismo la carga de conjuntos de datos, cuyo respaldo está en la interfaz de administrador. Las relaciones carecen de trazas específicas y las referencias a archivo y líneas de checked_srs.md no son verificables con el extracto. Los identificadores SmartRecipe son alias explicados en la leyenda y los identificadores de origen que esta cita sí existen. Por ejemplo, SmartRecipe-R005 permite verificar la revisión previa a la publicación mediante AD-005, FR-009 y FR-013.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"Las nueve dependencias salientes de Interfaz de servicios, las notas extensas y la leyenda de veinte filas dificultan seguir un flujo y verificar su trazabilidad en una sola lectura. La flecha de Ejecución y recuperación hacia el paquete Backend también es menos precisa que las relaciones entre componentes. Los paquetes de presentación, backend, datos y operación permiten localizar responsabilidades, y etiquetas como «entrega de recetas aprobadas» hacen legible el flujo de moderación de FR-009 y FR-013.\"}}, \"metrics\": {\"asr_coverage\": 0.4783, \"unsupported_inference_rate\": 0.05}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"Falta el servicio de datos para empresas de catering (FR-016). Tampoco se representan la interacción Ajax/directa (C-004), las cuatro capas del backend (C-005) ni las tecnologías obligatorias Spring Boot, Flask, MySQL y Redis (C-006 a C-009). El cliente menciona Android e iOS, pero deja implícita la restricción de desarrollar la aplicación para Android (C-001). La rapidez del reconocimiento (NFR-003) y la fluidez de la interfaz (NFR-002) quedan pendientes. Sí están representados los flujos de reconocimiento, búsqueda, nutrición, moderación y recomendación, así como persistencia, caché y recuperación. Para la métrica ASR se tomaron las 14 NFR y las 9 restricciones C como universo explícito de calidad y restricciones arquitectónicas. Se contaron 11 con una asignación reconocible y congruente con el SRS, aunque algunas carecen de un mecanismo detallado. Son NFR-001, NFR-005, NFR-006, NFR-008 a NFR-013, C-002 y C-003.\"\n    },\n    \"faithfulness\": {\n      \"score\": 3,\n      \"reasoning\": \"El diagrama atribuye al modelo de inferencia la decisión de si la imagen contiene alimentos. FR-003 asigna una comprobación simple al cliente y exige devolver un error ante imágenes inválidas, pero deja abierta la responsabilidad de tomar esa decisión en el servidor. La relación que reserva la caché para consultas del catálogo introduce un uso específico que NFR-004 y C-009 no determinan. Identidad y acceso aplica una descripción común de cuenta, contraseña y código a ambas identidades, lo que deja sin resolver la tensión entre FR-001 y la autenticación administrativa solo por cuenta y contraseña de NFR-007. Persistencia también deja ambiguo si guarda las imágenes o sus referencias, mientras DR-003 especifica URL. La tasa de inferencia cuenta las dos asignaciones específicas sin respaldo entre 15 componentes y 25 relaciones, evaluando las notas como parte de sus componentes.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"Los módulos de negocio dependen directamente de una persistencia genérica, por lo que la vista no permite identificar las capas de servicio y acceso a datos exigidas por C-005. La atomicidad de NFR-010 se atribuye a Persistencia sin mostrar cómo se coordinan la carga de la imagen y el alta de la receta ante un fallo parcial. La relación de Ejecución y recuperación con el paquete Backend no identifica qué servicios se reinician ni cómo se cumple NFR-009. La separación entre reconocimiento y catálogo refleja FR-003, y la dependencia de Moderación a Comunidad hace visible la publicación posterior a la aprobación de FR-009 y FR-013.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"La nota de Consulta de recetas omite SmartRecipe-R003, aunque la leyenda lo vincula correctamente con FR-004. SmartRecipe-R008 respalda el alta de recetas y la gestión de feedback mediante FR-012 y FR-014, pero no justifica por sí mismo la carga de conjuntos de datos, cuyo respaldo está en la interfaz de administrador. Las relaciones carecen de trazas específicas y las referencias a archivo y líneas de checked_srs.md no son verificables con el extracto. Los identificadores SmartRecipe son alias explicados en la leyenda y los identificadores de origen que esta cita sí existen. Por ejemplo, SmartRecipe-R005 permite verificar la revisión previa a la publicación mediante AD-005, FR-009 y FR-013.\"\n    },\n    \"readability\": {\n      \"score\": 4,\n      \"reasoning\": \"Las nueve dependencias salientes de Interfaz de servicios, las notas extensas y la leyenda de veinte filas dificultan seguir un flujo y verificar su trazabilidad en una sola lectura. La flecha de Ejecución y recuperación hacia el paquete Backend también es menos precisa que las relaciones entre componentes. Los paquetes de presentación, backend, datos y operación permiten localizar responsabilidades, y etiquetas como «entrega de recetas aprobadas» hacen legible el flujo de moderación de FR-009 y FR-013.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.4783,\n    \"unsupported_inference_rate\": 0.05\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Falta el servicio de datos para empresas de catering (FR-016). Tampoco se representan la interacción Ajax/directa (C-004), las cuatro capas del backend (C-005) ni las tecnologías obligatorias Spring Boot, Flask, MySQL y Redis (C-006 a C-009). El cliente menciona Android e iOS, pero deja implícita la restricción de desarrollar la aplicación para Android (C-001). La rapidez del reconocimiento (NFR-003) y la fluidez de la interfaz (NFR-002) quedan pendientes. Sí están representados los flujos de reconocimiento, búsqueda, nutrición, moderación y recomendación, así como persistencia, caché y recuperación. Para la métrica ASR se tomaron las 14 NFR y las 9 restricciones C como universo explícito de calidad y restricciones arquitectónicas. Se contaron 11 con una asignación reconocible y congruente con el SRS, aunque algunas carecen de un mecanismo detallado. Son NFR-001, NFR-005, NFR-006, NFR-008 a NFR-013, C-002 y C-003.\"}, \"faithfulness\": {\"score\": 3, \"reasoning\": \"El diagrama atribuye al modelo de inferencia la decisión de si la imagen contiene alimentos. FR-003 asigna una comprobación simple al cliente y exige devolver un error ante imágenes inválidas, pero deja abierta la responsabilidad de tomar esa decisión en el servidor. La relación que reserva la caché para consultas del catálogo introduce un uso específico que NFR-004 y C-009 no determinan. Identidad y acceso aplica una descripción común de cuenta, contraseña y código a ambas identidades, lo que deja sin resolver la tensión entre FR-001 y la autenticación administrativa solo por cuenta y contraseña de NFR-007. Persistencia también deja ambiguo si guarda las imágenes o sus referencias, mientras DR-003 especifica URL. La tasa de inferencia cuenta las dos asignaciones específicas sin respaldo entre 15 componentes y 25 relaciones, evaluando las notas como parte de sus componentes.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"Los módulos de negocio dependen directamente de una persistencia genérica, por lo que la vista no permite identificar las capas de servicio y acceso a datos exigidas por C-005. La atomicidad de NFR-010 se atribuye a Persistencia sin mostrar cómo se coordinan la carga de la imagen y el alta de la receta ante un fallo parcial. La relación de Ejecución y recuperación con el paquete Backend no identifica qué servicios se reinician ni cómo se cumple NFR-009. La separación entre reconocimiento y catálogo refleja FR-003, y la dependencia de Moderación a Comunidad hace visible la publicación posterior a la aprobación de FR-009 y FR-013.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"La nota de Consulta de recetas omite SmartRecipe-R003, aunque la leyenda lo vincula correctamente con FR-004. SmartRecipe-R008 respalda el alta de recetas y la gestión de feedback mediante FR-012 y FR-014, pero no justifica por sí mismo la carga de conjuntos de datos, cuyo respaldo está en la interfaz de administrador. Las relaciones carecen de trazas específicas y las referencias a archivo y líneas de checked_srs.md no son verificables con el extracto. Los identificadores SmartRecipe son alias explicados en la leyenda y los identificadores de origen que esta cita sí existen. Por ejemplo, SmartRecipe-R005 permite verificar la revisión previa a la publicación mediante AD-005, FR-009 y FR-013.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"Las nueve dependencias salientes de Interfaz de servicios, las notas extensas y la leyenda de veinte filas dificultan seguir un flujo y verificar su trazabilidad en una sola lectura. La flecha de Ejecución y recuperación hacia el paquete Backend también es menos precisa que las relaciones entre componentes. Los paquetes de presentación, backend, datos y operación permiten localizar responsabilidades, y etiquetas como «entrega de recetas aprobadas» hacen legible el flujo de moderación de FR-009 y FR-013.\"}}, \"metrics\": {\"asr_coverage\": 0.4783, \"unsupported_inference_rate\": 0.05}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 21,
+      "l2_covered_requirement_count": 21,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"SmartRecipe-R001-A\", \"main_responsibility\": \"Registrar usuarios, autenticar a usuarios y administradores, validar sus permisos y conservar perfiles, roles y sesiones.\", \"covered\": 1, \"evidence\": [\"Registra usuarios y valida cuenta, contraseña, código,\\n    identidad seleccionada y permisos. Conserva perfiles,\\n    roles y estados de sesión.\", \"Identidad --> Persistencia : cuentas, roles y sesiones\"], \"reason\": \"Identidad y acceso se encarga del registro, la autenticación y la validación de permisos, y se vincula con Persistencia para conservar los datos de identidad y sesión.\"}, {\"req_id\": \"SmartRecipe-R001-B\", \"main_responsibility\": \"Permitir la gestión por lotes de cuentas a administradores autenticados y rechazar accesos no autorizados.\", \"covered\": 1, \"evidence\": [\"Autoriza la gestión por lotes\\n    de cuentas y rechaza el acceso indebido.\", \"API --> Identidad : autenticación y permisos\"], \"reason\": \"Identidad y acceso autoriza explícitamente la gestión por lotes y rechaza el acceso indebido a través del control de autenticación y permisos.\"}, {\"req_id\": \"SmartRecipe-R002\", \"main_responsibility\": \"Reconocer alimentos a partir de fotos y devolver recetas con ingredientes y pasos, con validación local y respuesta ante imágenes improcedentes.\", \"covered\": 1, \"evidence\": [\"Preprocesa y valida las fotos en el dispositivo antes del envío,\", \"Recetas --> Inferencia : reconocimiento de alimentos\", \"Combina la inferencia con el catálogo para devolver ingredientes\\n    y pasos. Explica el rechazo de fotos que no contienen alimentos.\"], \"reason\": \"El cliente prepara y valida la foto, Inferencia reconoce el alimento en el backend y Consulta de recetas combina el resultado con el catálogo o explica el rechazo.\"}, {\"req_id\": \"SmartRecipe-R003\", \"main_responsibility\": \"Buscar recetas por palabras clave, ordenar los resultados por relevancia e informar cuando no haya coincidencias.\", \"covered\": 1, \"evidence\": [\"Busca por palabras clave, ordena por relevancia e informa\\n    cuando no hay coincidencias.\"], \"reason\": \"Consulta de recetas tiene asignadas la búsqueda, la clasificación y la respuesta sin coincidencias.\"}, {\"req_id\": \"SmartRecipe-R004-A\", \"main_responsibility\": \"Evaluar la nutrición y las calorías de las recetas reconocidas usando datos nutricionales y calorías de ingredientes conservadas.\", \"covered\": 1, \"evidence\": [\"Analiza recetas con los datos nutricionales y las calorías\\n    de sus ingredientes.\", \"Nutricion --> Persistencia : recetas, calorías, reglas e historial de análisis\"], \"reason\": \"Análisis nutricional usa los datos de recetas e ingredientes, y su vínculo con Persistencia identifica las calorías que sustentan el análisis.\"}, {\"req_id\": \"SmartRecipe-R004-B\", \"main_responsibility\": \"Conservar reglas de combinación de pares de ingredientes y aplicarlas para advertir sobre combinaciones en recetas.\", \"covered\": 1, \"evidence\": [\"Emite avisos según las reglas de\\n    combinación de pares de ingredientes\", \"Nutricion --> Persistencia : recetas, calorías, reglas e historial de análisis\"], \"reason\": \"Análisis nutricional emite avisos basados en las reglas por pares y accede a esas reglas mediante Persistencia.\"}, {\"req_id\": \"SmartRecipe-R004-C\", \"main_responsibility\": \"Usar datos de recetas, nutrición y salud para dar consejos personalizados y crear planes con objetivos calóricos por comida.\", \"covered\": 1, \"evidence\": [\"Combina recetas, nutrición y perfiles de salud para dar consejos\\n    personalizados y fijar objetivos calóricos por comida según las\\n    necesidades y condiciones físicas.\", \"Planes --> Persistencia : perfiles, análisis de salud, planes y registros diarios\"], \"reason\": \"Planes y seguimiento alimentario combina los datos para generar consejos y objetivos calóricos, y usa Persistencia para conservar perfiles y análisis de salud.\"}, {\"req_id\": \"SmartRecipe-R004-D\", \"main_responsibility\": \"Registrar el seguimiento diario del plan y usarlo al final del ciclo para evaluar la dieta, analizar calorías y dar consejos posteriores.\", \"covered\": 1, \"evidence\": [\"y seguimientos diarios. Al cierre del ciclo, evalúa la dieta,\\n    analiza las calorías y ofrece consejos posteriores.\", \"Planes --> Persistencia : perfiles, análisis de salud, planes y registros diarios\"], \"reason\": \"El componente de planes reúne el seguimiento diario, su persistencia y la evaluación de cierre del ciclo.\"}, {\"req_id\": \"SmartRecipe-R005\", \"main_responsibility\": \"Gestionar envíos de recetas con texto e imágenes, su revisión administrativa, la comunicación del resultado y la publicación de contenido aprobado.\", \"covered\": 1, \"evidence\": [\"Recibe texto e imágenes de recetas y conserva el estado de revisión.\\n    Tramita la aprobación o el rechazo por un administrador,\\n    comunica el resultado al autor y entrega a la comunidad\\n    el contenido aprobado para publicarlo y distribuirlo.\", \"Moderacion --> Persistencia : contenido, imágenes y estado de revisión\", \"Moderacion --> Comunidad : entrega de recetas aprobadas\"], \"reason\": \"Moderación gestiona los envíos, la revisión y el aviso al autor, y se vincula con Persistencia y Comunidad para conservar y publicar el contenido correspondiente.\"}, {\"req_id\": \"SmartRecipe-R006\", \"main_responsibility\": \"Permitir explorar recetas compartidas, dar me gusta y comentar, y conservar esas interacciones.\", \"covered\": 1, \"evidence\": [\"Publica y distribuye recetas aprobadas, permite explorarlas\\n    y conserva los me gusta, comentarios e historial de publicaciones\\n    compartidas.\", \"Comunidad --> Persistencia : publicación, historial e interacciones\"], \"reason\": \"Comunidad representa la exploración de recetas compartidas y las interacciones, con un vínculo de persistencia para sus registros.\"}, {\"req_id\": \"SmartRecipe-R007\", \"main_responsibility\": \"Generar y conservar recomendaciones de recetas o usuarios a partir de características, historiales de actividad y seguimientos.\", \"covered\": 1, \"evidence\": [\"Genera y conserva recomendaciones de recetas o usuarios\\n    a partir de características de recomendación, seguimientos\\n    e historiales de consultas, búsquedas, análisis y publicaciones.\", \"Recomendaciones --> Persistencia : características, historiales, seguimientos y resultados\"], \"reason\": \"Recomendaciones identifica las fuentes de personalización y se vincula con Persistencia para conservar los insumos y resultados.\"}, {\"req_id\": \"SmartRecipe-R008\", \"main_responsibility\": \"Permitir que administradores autenticados incorporen recetas, carguen conjuntos de datos y atiendan comentarios de usuarios.\", \"covered\": 1, \"evidence\": [\"Permite a administradores autenticados incorporar recetas al\\n    catálogo, cargar conjuntos de datos y atender comentarios\\n    de los usuarios.\"], \"reason\": \"Administración de contenido y soporte tiene asignadas las tres operaciones y especifica que corresponden a administradores autenticados.\"}, {\"req_id\": \"SmartRecipe-R009\", \"main_responsibility\": \"Conservar información y coordenadas de comercios y mostrar su ubicación en un mapa desde contenido comunitario o comercial.\", \"covered\": 1, \"evidence\": [\"Recupera información de comercios y coordenadas para mostrar\\n    su ubicación en el mapa desde contenido comunitario o comercial.\", \"Comercios --> Persistencia : información comercial y coordenadas\"], \"reason\": \"Ubicaciones de comercios recupera los datos persistidos para presentar la ubicación en el mapa desde el contenido pertinente.\"}, {\"req_id\": \"SmartRecipe-R011\", \"main_responsibility\": \"Proporcionar un cliente móvil para Android e iOS que se comunique con los servicios del backend.\", \"covered\": 1, \"evidence\": [\"Ofrece los flujos de usuario y administración en Android e iOS.\", \"Movil --> API : solicitudes y carga de fotos\"], \"reason\": \"El cliente móvil declara soporte para ambas plataformas y muestra su comunicación con la interfaz de servicios.\"}, {\"req_id\": \"SmartRecipe-R012-A\", \"main_responsibility\": \"Facilitar un flujo móvil claro, simple y fluido para cargar fotos y consultar recetas.\", \"covered\": 1, \"evidence\": [\"Preprocesa y valida las fotos en el dispositivo antes del envío,\\n    facilita la carga y consulta de recetas y muestra errores y mapas.\"], \"reason\": \"El cliente móvil tiene asignado el flujo de carga y consulta, con validación previa al envío y presentación de errores.\"}, {\"req_id\": \"SmartRecipe-R012-B\", \"main_responsibility\": \"Reiniciar los servicios de inmediato tras fallos ajenos al hardware y preservar los datos persistentes.\", \"covered\": 1, \"evidence\": [\"común y reiniciar de inmediato los servicios tras fallos\\n    ajenos al hardware. Los servicios recuperan sus datos\\n    desde la persistencia.\", \"Operacion --> Backend : despliegue y reinicio\"], \"reason\": \"Ejecución y recuperación tiene asignado el reinicio del backend y la vista identifica Persistencia como origen de los datos recuperados.\"}, {\"req_id\": \"SmartRecipe-R013-A\", \"main_responsibility\": \"Proteger los datos personales y las fotos cargadas frente a su divulgación a terceros.\", \"covered\": 1, \"evidence\": [\"Protege datos personales y fotos frente a divulgación a terceros\", \"Protege datos personales y fotos, rechaza escrituras inválidas\"], \"reason\": \"La vista asigna la protección de los datos personales y las fotos a la interfaz de servicios y a Persistencia.\"}, {\"req_id\": \"SmartRecipe-R013-B\", \"main_responsibility\": \"Rechazar operaciones y escrituras inválidas y guardar las cargas de imágenes y recetas de forma atómica.\", \"covered\": 1, \"evidence\": [\"Recibe y valida solicitudes del cliente y las dirige a los servicios.\", \"Protege datos personales y fotos, rechaza escrituras inválidas\\n    y guarda de forma atómica las cargas de imágenes y recetas.\"], \"reason\": \"La interfaz valida las solicitudes y Persistencia rechaza escrituras inválidas y guarda las cargas de forma atómica.\"}, {\"req_id\": \"SmartRecipe-R014-A\", \"main_responsibility\": \"Usar una caché en el backend para mejorar el rendimiento del procesamiento.\", \"covered\": 1, \"evidence\": [\"component \\\"Caché del backend\\\" as Cache\", \"Recetas --> Cache : consulta de datos del catálogo\"], \"reason\": \"La caché es un componente explícito que Consulta de recetas utiliza para acceder a datos del catálogo.\"}, {\"req_id\": \"SmartRecipe-R014-B\", \"main_responsibility\": \"Permitir el despliegue del backend en sistemas operativos de uso común.\", \"covered\": 1, \"evidence\": [\"Permite desplegar el backend en sistemas operativos de uso\\n    común\", \"Operacion --> Backend : despliegue y reinicio\"], \"reason\": \"La vista asigna el despliegue en sistemas operativos de uso común a Ejecución y recuperación y vincula ese componente con el backend.\"}, {\"req_id\": \"SmartRecipe-R014-C\", \"main_responsibility\": \"Permitir la modificación y extensión de las representaciones de datos, las interfaces del backend y la disposición de la interfaz móvil.\", \"covered\": 1, \"evidence\": [\"Permite extender la disposición de la interfaz.\", \"y permite extender los contratos con el cliente.\", \"Conserva los datos tras reinicios y admite extender\\n    sus representaciones.\"], \"reason\": \"El cliente móvil, la interfaz de servicios y Persistencia tienen asignadas capacidades de extensión para la disposición visual, los contratos y las representaciones de datos.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"SmartRecipe-R001-A\",\n      \"main_responsibility\": \"Registrar usuarios, autenticar a usuarios y administradores, validar sus permisos y conservar perfiles, roles y sesiones.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Registra usuarios y valida cuenta, contraseña, código,\\n    identidad seleccionada y permisos. Conserva perfiles,\\n    roles y estados de sesión.\",\n        \"Identidad --> Persistencia : cuentas, roles y sesiones\"\n      ],\n      \"reason\": \"Identidad y acceso se encarga del registro, la autenticación y la validación de permisos, y se vincula con Persistencia para conservar los datos de identidad y sesión.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R001-B\",\n      \"main_responsibility\": \"Permitir la gestión por lotes de cuentas a administradores autenticados y rechazar accesos no autorizados.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Autoriza la gestión por lotes\\n    de cuentas y rechaza el acceso indebido.\",\n        \"API --> Identidad : autenticación y permisos\"\n      ],\n      \"reason\": \"Identidad y acceso autoriza explícitamente la gestión por lotes y rechaza el acceso indebido a través del control de autenticación y permisos.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R002\",\n      \"main_responsibility\": \"Reconocer alimentos a partir de fotos y devolver recetas con ingredientes y pasos, con validación local y respuesta ante imágenes improcedentes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Preprocesa y valida las fotos en el dispositivo antes del envío,\",\n        \"Recetas --> Inferencia : reconocimiento de alimentos\",\n        \"Combina la inferencia con el catálogo para devolver ingredientes\\n    y pasos. Explica el rechazo de fotos que no contienen alimentos.\"\n      ],\n      \"reason\": \"El cliente prepara y valida la foto, Inferencia reconoce el alimento en el backend y Consulta de recetas combina el resultado con el catálogo o explica el rechazo.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R003\",\n      \"main_responsibility\": \"Buscar recetas por palabras clave, ordenar los resultados por relevancia e informar cuando no haya coincidencias.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Busca por palabras clave, ordena por relevancia e informa\\n    cuando no hay coincidencias.\"\n      ],\n      \"reason\": \"Consulta de recetas tiene asignadas la búsqueda, la clasificación y la respuesta sin coincidencias.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R004-A\",\n      \"main_responsibility\": \"Evaluar la nutrición y las calorías de las recetas reconocidas usando datos nutricionales y calorías de ingredientes conservadas.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Analiza recetas con los datos nutricionales y las calorías\\n    de sus ingredientes.\",\n        \"Nutricion --> Persistencia : recetas, calorías, reglas e historial de análisis\"\n      ],\n      \"reason\": \"Análisis nutricional usa los datos de recetas e ingredientes, y su vínculo con Persistencia identifica las calorías que sustentan el análisis.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R004-B\",\n      \"main_responsibility\": \"Conservar reglas de combinación de pares de ingredientes y aplicarlas para advertir sobre combinaciones en recetas.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Emite avisos según las reglas de\\n    combinación de pares de ingredientes\",\n        \"Nutricion --> Persistencia : recetas, calorías, reglas e historial de análisis\"\n      ],\n      \"reason\": \"Análisis nutricional emite avisos basados en las reglas por pares y accede a esas reglas mediante Persistencia.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R004-C\",\n      \"main_responsibility\": \"Usar datos de recetas, nutrición y salud para dar consejos personalizados y crear planes con objetivos calóricos por comida.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Combina recetas, nutrición y perfiles de salud para dar consejos\\n    personalizados y fijar objetivos calóricos por comida según las\\n    necesidades y condiciones físicas.\",\n        \"Planes --> Persistencia : perfiles, análisis de salud, planes y registros diarios\"\n      ],\n      \"reason\": \"Planes y seguimiento alimentario combina los datos para generar consejos y objetivos calóricos, y usa Persistencia para conservar perfiles y análisis de salud.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R004-D\",\n      \"main_responsibility\": \"Registrar el seguimiento diario del plan y usarlo al final del ciclo para evaluar la dieta, analizar calorías y dar consejos posteriores.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"y seguimientos diarios. Al cierre del ciclo, evalúa la dieta,\\n    analiza las calorías y ofrece consejos posteriores.\",\n        \"Planes --> Persistencia : perfiles, análisis de salud, planes y registros diarios\"\n      ],\n      \"reason\": \"El componente de planes reúne el seguimiento diario, su persistencia y la evaluación de cierre del ciclo.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R005\",\n      \"main_responsibility\": \"Gestionar envíos de recetas con texto e imágenes, su revisión administrativa, la comunicación del resultado y la publicación de contenido aprobado.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recibe texto e imágenes de recetas y conserva el estado de revisión.\\n    Tramita la aprobación o el rechazo por un administrador,\\n    comunica el resultado al autor y entrega a la comunidad\\n    el contenido aprobado para publicarlo y distribuirlo.\",\n        \"Moderacion --> Persistencia : contenido, imágenes y estado de revisión\",\n        \"Moderacion --> Comunidad : entrega de recetas aprobadas\"\n      ],\n      \"reason\": \"Moderación gestiona los envíos, la revisión y el aviso al autor, y se vincula con Persistencia y Comunidad para conservar y publicar el contenido correspondiente.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R006\",\n      \"main_responsibility\": \"Permitir explorar recetas compartidas, dar me gusta y comentar, y conservar esas interacciones.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Publica y distribuye recetas aprobadas, permite explorarlas\\n    y conserva los me gusta, comentarios e historial de publicaciones\\n    compartidas.\",\n        \"Comunidad --> Persistencia : publicación, historial e interacciones\"\n      ],\n      \"reason\": \"Comunidad representa la exploración de recetas compartidas y las interacciones, con un vínculo de persistencia para sus registros.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R007\",\n      \"main_responsibility\": \"Generar y conservar recomendaciones de recetas o usuarios a partir de características, historiales de actividad y seguimientos.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Genera y conserva recomendaciones de recetas o usuarios\\n    a partir de características de recomendación, seguimientos\\n    e historiales de consultas, búsquedas, análisis y publicaciones.\",\n        \"Recomendaciones --> Persistencia : características, historiales, seguimientos y resultados\"\n      ],\n      \"reason\": \"Recomendaciones identifica las fuentes de personalización y se vincula con Persistencia para conservar los insumos y resultados.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R008\",\n      \"main_responsibility\": \"Permitir que administradores autenticados incorporen recetas, carguen conjuntos de datos y atiendan comentarios de usuarios.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite a administradores autenticados incorporar recetas al\\n    catálogo, cargar conjuntos de datos y atender comentarios\\n    de los usuarios.\"\n      ],\n      \"reason\": \"Administración de contenido y soporte tiene asignadas las tres operaciones y especifica que corresponden a administradores autenticados.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R009\",\n      \"main_responsibility\": \"Conservar información y coordenadas de comercios y mostrar su ubicación en un mapa desde contenido comunitario o comercial.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recupera información de comercios y coordenadas para mostrar\\n    su ubicación en el mapa desde contenido comunitario o comercial.\",\n        \"Comercios --> Persistencia : información comercial y coordenadas\"\n      ],\n      \"reason\": \"Ubicaciones de comercios recupera los datos persistidos para presentar la ubicación en el mapa desde el contenido pertinente.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R011\",\n      \"main_responsibility\": \"Proporcionar un cliente móvil para Android e iOS que se comunique con los servicios del backend.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Ofrece los flujos de usuario y administración en Android e iOS.\",\n        \"Movil --> API : solicitudes y carga de fotos\"\n      ],\n      \"reason\": \"El cliente móvil declara soporte para ambas plataformas y muestra su comunicación con la interfaz de servicios.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R012-A\",\n      \"main_responsibility\": \"Facilitar un flujo móvil claro, simple y fluido para cargar fotos y consultar recetas.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Preprocesa y valida las fotos en el dispositivo antes del envío,\\n    facilita la carga y consulta de recetas y muestra errores y mapas.\"\n      ],\n      \"reason\": \"El cliente móvil tiene asignado el flujo de carga y consulta, con validación previa al envío y presentación de errores.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R012-B\",\n      \"main_responsibility\": \"Reiniciar los servicios de inmediato tras fallos ajenos al hardware y preservar los datos persistentes.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"común y reiniciar de inmediato los servicios tras fallos\\n    ajenos al hardware. Los servicios recuperan sus datos\\n    desde la persistencia.\",\n        \"Operacion --> Backend : despliegue y reinicio\"\n      ],\n      \"reason\": \"Ejecución y recuperación tiene asignado el reinicio del backend y la vista identifica Persistencia como origen de los datos recuperados.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R013-A\",\n      \"main_responsibility\": \"Proteger los datos personales y las fotos cargadas frente a su divulgación a terceros.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Protege datos personales y fotos frente a divulgación a terceros\",\n        \"Protege datos personales y fotos, rechaza escrituras inválidas\"\n      ],\n      \"reason\": \"La vista asigna la protección de los datos personales y las fotos a la interfaz de servicios y a Persistencia.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R013-B\",\n      \"main_responsibility\": \"Rechazar operaciones y escrituras inválidas y guardar las cargas de imágenes y recetas de forma atómica.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Recibe y valida solicitudes del cliente y las dirige a los servicios.\",\n        \"Protege datos personales y fotos, rechaza escrituras inválidas\\n    y guarda de forma atómica las cargas de imágenes y recetas.\"\n      ],\n      \"reason\": \"La interfaz valida las solicitudes y Persistencia rechaza escrituras inválidas y guarda las cargas de forma atómica.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R014-A\",\n      \"main_responsibility\": \"Usar una caché en el backend para mejorar el rendimiento del procesamiento.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Caché del backend\\\" as Cache\",\n        \"Recetas --> Cache : consulta de datos del catálogo\"\n      ],\n      \"reason\": \"La caché es un componente explícito que Consulta de recetas utiliza para acceder a datos del catálogo.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R014-B\",\n      \"main_responsibility\": \"Permitir el despliegue del backend en sistemas operativos de uso común.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite desplegar el backend en sistemas operativos de uso\\n    común\",\n        \"Operacion --> Backend : despliegue y reinicio\"\n      ],\n      \"reason\": \"La vista asigna el despliegue en sistemas operativos de uso común a Ejecución y recuperación y vincula ese componente con el backend.\"\n    },\n    {\n      \"req_id\": \"SmartRecipe-R014-C\",\n      \"main_responsibility\": \"Permitir la modificación y extensión de las representaciones de datos, las interfaces del backend y la disposición de la interfaz móvil.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Permite extender la disposición de la interfaz.\",\n        \"y permite extender los contratos con el cliente.\",\n        \"Conserva los datos tras reinicios y admite extender\\n    sus representaciones.\"\n      ],\n      \"reason\": \"El cliente móvil, la interfaz de servicios y Persistencia tienen asignadas capacidades de extensión para la disposición visual, los contratos y las representaciones de datos.\"\n    }\n  ]\n}",
+      "l2_input_signature": "ce6f13b98f35c9978f61ea904ca0341755804e6ceb21dba6fcbcc3a13786bdd9",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

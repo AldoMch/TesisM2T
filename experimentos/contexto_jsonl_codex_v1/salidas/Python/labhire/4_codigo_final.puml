@@ -1,0 +1,89 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Descubrimiento de Proyectos" as CMP01
+component "Gestión de Proyectos y Postulaciones" as CMP02
+component "Verificación y Certificación" as CMP04
+component "Perfiles y Currículos" as CMP05
+component "Comunidad y Moderación" as CMP06
+component "Chat de Mentores y Postulantes" as CMP07
+component "Notificaciones" as CMP08
+}
+package "security" as CAPA_2 {
+component "Identidad y Autenticación" as CMP03
+component "Control de Acceso" as CMP09
+component "Control de Riesgos y Auditoría" as CMP10
+}
+CMP01 --> CMP02 : consulta de proyectos publicados
+CMP01 --> CMP09 : autorización de operaciones sobre favoritos
+CMP02 --> CMP07 : apertura del chat con el contexto de la postulación
+CMP02 --> CMP08 : notificación de eventos de proyectos y postulaciones
+CMP02 --> CMP09 : autorización de operaciones sobre proyectos y postulaciones
+CMP03 --> CMP10 : evaluación y registro de intentos de inicio de sesión
+CMP04 --> CMP09 : autorización de solicitudes y revisiones administrativas
+CMP05 --> CMP02 : consulta del vínculo de postulación para la selección bilateral
+CMP05 --> CMP09 : autorización de acceso a perfiles y currículos
+CMP06 --> CMP08 : notificación de eventos de interacción comunitaria
+CMP06 --> CMP09 : autorización de operaciones comunitarias, publicación de referidos y moderación
+CMP07 --> CMP08 : notificación de eventos de mensajería
+CMP07 --> CMP09 : autorización de acceso al chat y su historial
+CMP08 --> CMP09 : autorización de acceso a notificaciones internas
+CMP09 --> CMP03 : consulta de identidad y rol autenticados
+CMP09 --> CMP04 : consulta del estado de certificación empresarial
+CMP09 --> CMP10 : evaluación de restricciones y registro de operaciones para auditoría
+note right of CMP01
+Responsabilidad declarada: Ofrecer recomendaciones personalizadas, búsqueda basada en reglas, consulta de detalles y gestión de proyectos favoritos a partir del catálogo de proyectos publicados.
+Traza declarada: labhire-R001; fuentes del requisito: AD-004, DR-001, DR-007, FR-001, FR-002, FR-004, FR-006
+end note
+note right of CMP02
+Responsabilidad declarada: Gestionar la publicación y el mantenimiento del catálogo de proyectos, las postulaciones y las evaluaciones mutuas. Proporcionar el contexto de la postulación para la selección bilateral y el acceso del mentor al chat, y comunicar eventos de proyectos y postulaciones para generar recordatorios.
+Traza declarada: labhire-R001; fuentes del requisito: AD-004, DR-001, DR-007, FR-001, FR-002, FR-004, FR-006
+Traza declarada: labhire-R002; fuentes del requisito: DR-001, DR-008, DR-013, FR-003, FR-005, FR-008, FR-009
+Traza declarada: labhire-R004; fuentes del requisito: C-006, DR-003, DR-004, DR-005, FR-011, FR-013, FR-014, FR-015
+Traza declarada: labhire-R006; fuentes del requisito: AD-003, DR-009, FR-007
+end note
+note right of CMP03
+Responsabilidad declarada: Gestionar el registro y el inicio de sesión de usuarios con verificación del correo universitario, autenticar cuentas administrativas previamente habilitadas y cifrar los datos de registro e inicio de sesión. Aplicar las restricciones de riesgo al inicio de sesión y proporcionar la identidad y el rol autenticados.
+Traza declarada: labhire-R003; fuentes del requisito: AD-001, AD-002, C-002, C-003, C-004, DR-002, DR-006, FR-010, FR-012, FR-021
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+note right of CMP04
+Responsabilidad declarada: Verificar el correo empresarial y gestionar las solicitudes de revisión de identidad y certificación empresarial, con validación automática de campos, aprobación o rechazo manual por administradores autorizados, seguimiento del estado, retroalimentación y reenvío de solicitudes. Proporcionar el estado de certificación empresarial para las decisiones de acceso.
+Traza declarada: labhire-R003; fuentes del requisito: AD-001, AD-002, C-002, C-003, C-004, DR-002, DR-006, FR-010, FR-012, FR-021
+Traza declarada: labhire-R007; fuentes del requisito: C-005, DR-014, FR-022, FR-023, FR-024, FR-025, NFR-006, NFR-014
+end note
+note right of CMP05
+Responsabilidad declarada: Gestionar la cumplimentación de datos personales, la carga de currículos de estudiantes, la búsqueda de mentores y los mentores favoritos. Aplicar permisos a la consulta de currículos y mostrar solo la información autorizada según la postulación en la selección bilateral.
+Traza declarada: labhire-R004; fuentes del requisito: C-006, DR-003, DR-004, DR-005, FR-011, FR-013, FR-014, FR-015
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+note right of CMP06
+Responsabilidad declarada: Mostrar, publicar, modificar y eliminar publicaciones, y gestionar comentarios, favoritos y ordenación por popularidad. Distinguir publicaciones ordinarias de publicaciones de referidos a prácticas y exigir autorización de estudiante con certificación empresarial para publicar estas últimas. Permitir a administradores autorizados eliminar publicaciones y comentarios infractores.
+Traza declarada: labhire-R003; fuentes del requisito: AD-001, AD-002, C-002, C-003, C-004, DR-002, DR-006, FR-010, FR-012, FR-021
+Traza declarada: labhire-R005; fuentes del requisito: C-003, C-007, C-011, DR-006, DR-010, DR-011, DR-012, FR-012, FR-016, FR-017, FR-018, FR-019, FR-020
+Traza declarada: labhire-R007; fuentes del requisito: C-005, DR-014, FR-022, FR-023, FR-024, FR-025, NFR-006, NFR-014
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+note right of CMP07
+Responsabilidad declarada: Gestionar el chat entre mentores y postulantes vinculados por una postulación y conservar el historial cifrado con acceso limitado a los participantes autorizados. Comunicar eventos de mensajería para generar recordatorios.
+Traza declarada: labhire-R002; fuentes del requisito: DR-001, DR-008, DR-013, FR-003, FR-005, FR-008, FR-009
+Traza declarada: labhire-R006; fuentes del requisito: AD-003, DR-009, FR-007
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+note right of CMP08
+Responsabilidad declarada: Generar recordatorios ante eventos de proyectos e interacciones de usuarios, entregarlos mediante notificaciones internas o correo electrónico y conservar los registros de notificaciones.
+Traza declarada: labhire-R006; fuentes del requisito: AD-003, DR-009, FR-007
+end note
+note right of CMP09
+Responsabilidad declarada: Evaluar permisos según la identidad y el rol autenticados, el recurso solicitado y el contexto de la operación. Exigir el rol administrativo para revisión y moderación, y el rol de estudiante y una certificación empresarial aprobada para publicar referidos a prácticas.
+Traza declarada: labhire-R003; fuentes del requisito: AD-001, AD-002, C-002, C-003, C-004, DR-002, DR-006, FR-010, FR-012, FR-021
+Traza declarada: labhire-R004; fuentes del requisito: C-006, DR-003, DR-004, DR-005, FR-011, FR-013, FR-014, FR-015
+Traza declarada: labhire-R005; fuentes del requisito: C-003, C-007, C-011, DR-006, DR-010, DR-011, DR-012, FR-012, FR-016, FR-017, FR-018, FR-019, FR-020
+Traza declarada: labhire-R007; fuentes del requisito: C-005, DR-014, FR-022, FR-023, FR-024, FR-025, NFR-006, NFR-014
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+note right of CMP10
+Responsabilidad declarada: Detectar comportamientos anómalos en intentos de inicio de sesión y operaciones, determinar las restricciones aplicables y conservar registros de control de riesgos y de actividad para auditoría.
+Traza declarada: labhire-R008; fuentes del requisito: DR-002, DR-003, DR-005, DR-009, DR-010, DR-011, FR-015, NFR-003, NFR-004, NFR-005, NFR-006
+end note
+@enduml

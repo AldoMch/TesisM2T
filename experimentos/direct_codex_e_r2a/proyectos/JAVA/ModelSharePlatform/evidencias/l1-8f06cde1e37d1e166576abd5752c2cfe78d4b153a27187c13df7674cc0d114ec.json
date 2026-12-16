@@ -1,0 +1,371 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz web"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Blog Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Dataset Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Almacenamiento de archivos",
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Following Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Model Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Almacenamiento de archivos",
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::Q&A Community Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Database Layer\\n(MySQL)::User Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura::Persistencia de registros"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Cuentas e identidad",
+        "Infraestructura::Correo de recuperación"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Admin Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Administración y moderación"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Artículos de blog",
+        "Aplicación::Comentarios de blog"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Conjuntos de datos"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Seguimiento de usuarios"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Catálogo de modelos",
+        "Aplicación::Compras de modelos",
+        "Aplicación::Ejecución de modelos",
+        "Aplicación::Recomendaciones de modelos",
+        "Infraestructura::Procesamiento de pagos"
+      ]
+    },
+    {
+      "gt_node": "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Aplicación::Preguntas y respuestas"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Aplicación::API de aplicación",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Aplicación::Administración y moderación",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Admin Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Artículos de blog",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Catálogo de modelos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Comentarios de blog",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Compras de modelos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Conjuntos de datos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Cuentas e identidad",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Ejecución de modelos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Preguntas y respuestas",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Protección de operaciones",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Aplicación::Recomendaciones de modelos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Aplicación::Seguimiento de usuarios",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura::Almacenamiento de archivos",
+      "grounded": true,
+      "reference_nodes": [
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Model Data"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura::Correo de recuperación",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura::Persistencia de registros",
+      "grounded": true,
+      "reference_nodes": [
+        "Database Layer\\n(MySQL)::Blog Data",
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Following Data",
+        "Database Layer\\n(MySQL)::Model Data",
+        "Database Layer\\n(MySQL)::Q&A Community Data",
+        "Database Layer\\n(MySQL)::User Data"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura::Procesamiento de pagos",
+      "grounded": true,
+      "reference_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ]
+    },
+    {
+      "predicted_node": "Operación::Detección y recuperación de fallos",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Presentación::Interfaz web",
+      "grounded": true,
+      "reference_nodes": [
+        "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Presentación::Interfaz web"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Browser / Client Layer::Frontend Interface\\n(Bootstrap-Vue)"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Database Layer\\n(MySQL)::Blog Data",
+        "Database Layer\\n(MySQL)::Dataset Data",
+        "Database Layer\\n(MySQL)::Following Data",
+        "Database Layer\\n(MySQL)::Model Data",
+        "Database Layer\\n(MySQL)::Q&A Community Data",
+        "Database Layer\\n(MySQL)::User Data"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Infraestructura::Persistencia de registros"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Cuentas e identidad"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Account Management Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Administración y moderación"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Admin Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Artículos de blog",
+        "Aplicación::Comentarios de blog"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Blog Sharing Module"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Conjuntos de datos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Dataset Management Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Seguimiento de usuarios"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Following Management Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Catálogo de modelos",
+        "Aplicación::Compras de modelos",
+        "Aplicación::Ejecución de modelos",
+        "Aplicación::Recomendaciones de modelos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Model Management Module"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Aplicación::Preguntas y respuestas"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Server Layer\\n(Spring Boot)::Core Modules::Q&A Community Module"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [],
+  "unmatched_predicted_nodes": [
+    "Aplicación::API de aplicación",
+    "Aplicación::Protección de operaciones",
+    "Infraestructura::Almacenamiento de archivos",
+    "Infraestructura::Correo de recuperación",
+    "Infraestructura::Procesamiento de pagos",
+    "Operación::Detección y recuperación de fallos"
+  ],
+  "_provenance": {
+    "fingerprint": "851dac7a422094b6baed5054b72838a963340a2e7c486e88f440d56a8408ed4b",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

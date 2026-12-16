@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "verification_id": "1ce5fa9ddd374c0c87ba2d572aaeec7b",
+  "generated_at": "2026-11-17T14:45:38.697914-05:00",
+  "unit": "carpeta de proyecto; execution_id desconocido (no equivale a número de intentos)",
+  "total_projects": 1,
+  "eligible_projects": 1,
+  "states": {
+    "prior": {
+      "passed": 1
+    },
+    "requirements": {
+      "passed": 1
+    },
+    "grammar": {
+      "passed": 1
+    },
+    "fidelity": {
+      "passed": 1
+    },
+    "syntax": {
+      "passed": 1
+    },
+    "render": {
+      "passed": 1
+    },
+    "reference": {
+      "passed": 1
+    },
+    "l1": {
+      "not_run": 1
+    },
+    "l2": {
+      "not_run": 1
+    }
+  },
+  "descriptive_statistics": {
+    "input_requirements": {
+      "n": 1,
+      "mean": 16,
+      "median": 16,
+      "min": 16,
+      "max": 16
+    },
+    "requirements": {
+      "n": 1,
+      "mean": 16,
+      "median": 16,
+      "min": 16,
+      "max": 16
+    },
+    "components": {
+      "n": 1,
+      "mean": 10,
+      "median": 10,
+      "min": 10,
+      "max": 10
+    },
+    "connectors": {
+      "n": 1,
+      "mean": 14,
+      "median": 14,
+      "min": 14,
+      "max": 14
+    },
+    "coverage": {
+      "n": 1,
+      "mean": 100.0,
+      "median": 100.0,
+      "min": 100.0,
+      "max": 100.0
+    },
+    "reference_elements": {
+      "n": 1,
+      "mean": 38,
+      "median": 38,
+      "min": 38,
+      "max": 38
+    },
+    "reference_relations": {
+      "n": 1,
+      "mean": 12,
+      "median": 12,
+      "min": 12,
+      "max": 12
+    },
+    "components_per_reference_element": {
+      "n": 1,
+      "mean": 0.2631578947368421,
+      "median": 0.2631578947368421,
+      "min": 0.2631578947368421,
+      "max": 0.2631578947368421
+    },
+    "connectors_per_reference_relation": {
+      "n": 1,
+      "mean": 1.1666666666666667,
+      "median": 1.1666666666666667,
+      "min": 1.1666666666666667,
+      "max": 1.1666666666666667
+    }
+  },
+  "renderer": "`/usr/bin/plantuml`",
+  "projects": [
+    {
+      "paths": {
+        "language": "JAVA",
+        "name": "Campus_Helper",
+        "dataset_dir": "R2ABench/Dataset/E-R2A/JAVA/Campus_Helper",
+        "output_dir": "salidas_evaluacion/JAVA/Campus_Helper"
+      },
+      "status": "F3 aceptado",
+      "issues": [],
+      "input_requirement_count": 16,
+      "model": {
+        "requirement_count": 16,
+        "component_count": 10,
+        "connector_count": 14,
+        "covered_requirement_count": 16
+      },
+      "puml": {
+        "errors": [],
+        "component_count": 10,
+        "connector_count": 14
+      },
+      "render": {
+        "status": "ok",
+        "detail": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/validacion_local/proyectos/JAVA/Campus_Helper/evidencias_fase5/2026-11-17_14-45-22_378578/JAVA_Campus_Helper_2026-11-17_14-45-25_821367.svg",
+        "evidence": {
+          "version": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-version"
+            ],
+            "returncode": 0,
+            "stdout": "PlantUML version 1.2020.02 (Sun Mar 01 05:22:07 PET 2020)\n(GPL source distribution)\nJava Runtime: OpenJDK Runtime Environment\nJVM: OpenJDK 64-Bit Server VM\nJava Version: 21.0.12.1+1-1-24.04.4-Ubuntu\nOperating System: Linux\nDefault Encoding: UTF-8\nLanguage: es\nCountry: PE\nMachine: pop-os\nPLANTUML_LIMIT_SIZE: 4096\nProcessors: 8\nMax Memory: 6,257,901,568\nTotal Memory: 398,458,880\nFree Memory: 390,264,808\nUsed Memory: 8,194,072\nThread Active Count: 1\n\nThe environment variable GRAPHVIZ_DOT has not been set\nDot executable is /usr/bin/dot\nDot version: dot - graphviz version 2.43.0 (0)\nInstallation seems OK. File generation OK\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.21926722899979723
+          },
+          "capabilities": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-help"
+            ],
+            "returncode": 0,
+            "stdout": "Usage: java -jar plantuml.jar [options] -gui\n\t(to execute the GUI)\n    or java -jar plantuml.jar [options] [file/dir] [file/dir] [file/dir]\n\t(to process files or directories)\n\nYou can use the following wildcards in files/dirs:\n\t*\tmeans any characters but '/'\n\t?\tone and only one character but '/'\n\t**\tmeans any characters (used to recurse through directories)\n\nwhere options include:\n    -gui\t\tTo run the graphical user interface\n    -tpng\t\tTo generate images using PNG format (default)\n    -tsvg\t\tTo generate images using SVG format\n    -teps\t\tTo generate images using EPS format\n    -tpdf\t\tTo generate images using PDF format\n    -tvdx\t\tTo generate images using VDX format\n    -txmi\t\tTo generate XMI file for class diagram\n    -tscxml\t\tTo generate SCXML file for state diagram\n    -thtml\t\tTo generate HTML file for class diagram\n    -ttxt\t\tTo generate images with ASCII art\n    -tutxt\t\tTo generate images with ASCII art using Unicode characters\n    -tlatex\t\tTo generate images using LaTeX/Tikz format\n    -tlatex:nopreamble\tTo generate images using LaTeX/Tikz format without preamble\n    -o[utput] \"dir\"\tTo generate images in the specified directory\n    -DVAR1=value\tTo set a preprocessing variable as if '!define VAR1 value' were used\n    -Sparam1=value\tTo set a skin parameter as if 'skinparam param1 value' were used\n    -r[ecurse]\t\trecurse through directories\n    -I/path/to/file\tTo include file as if '!include file' were used\n    -I/path/to/*.puml\tTo include files with pattern\n    -charset xxx\tTo use a specific charset (default is UTF-8)\n    -e[x]clude pattern\tTo exclude files that match the provided pattern\n    -metadata\t\tTo retrieve PlantUML sources from PNG images\n    -nometadata\t\tTo NOT export metadata in PNG/SVG generated files\n    -checkmetadata\t\tSkip PNG files that don't need to be regenerated\n    -version\t\tTo display information about PlantUML and Java versions\n    -checkversion\tTo check if a newer version is available for download\n    -v[erbose]\t\tTo have log information\n    -quiet\t\tTo NOT print error message into the console\n    -debugsvek\t\tTo generate intermediate svek files\n    -h[elp]\t\tTo display this help message\n    -testdot\t\tTo test the installation of graphviz\n    -graphvizdot \"exe\"\tTo specify dot executable\n    -p[ipe]\t\tTo use stdin for PlantUML source and stdout for PNG/SVG/EPS generation\n    -encodesprite 4|8|16[z] \"file\"\tTo encode a sprite at gray level (z for compression) from an image\n    -computeurl|-encodeurl\tTo compute the encoded URL of a PlantUML source file\n    -decodeurl\t\tTo retrieve the PlantUML source from an encoded URL\n    -syntax\t\tTo report any syntax error from standard input without generating images\n    -language\t\tTo print the list of PlantUML keywords\n    -checkonly\t\tTo check the syntax of files without generating images\n    -failfast\t\tTo stop processing as soon as a syntax error in diagram occurs\n    -failfast2\t\tTo do a first syntax check before processing files, to fail even faster\n    -pattern\t\tTo print the list of Regular Expression used by PlantUML\n    -duration\t\tTo print the duration of complete diagrams processing\n    -nbthread N\t\tTo use (N) threads for processing\n    -nbthread auto\tTo use 8 threads for processing\n    -timeout N\t\tProcessing timeout in (N) seconds. Defaults to 15 minutes (900 seconds).\n    -author[s]\t\tTo print information about PlantUML authors\n    -overwrite\t\tTo allow to overwrite read only files\n    -printfonts\t\tTo print fonts available on your system\n    -enablestats\tTo enable statistics computation\n    -disablestats\tTo disable statistics computation (default)\n    -htmlstats\t\tTo output general statistics in file plantuml-stats.html\n    -xmlstats\t\tTo output general statistics in file plantuml-stats.xml\n    -realtimestats\tTo generate statistics on the fly rather than at the end\n    -loopstats\t\tTo continuously print statistics about usage\n    -splash\t\tTo display a splash screen with some progress bar\n    -progress\t\tTo display a textual progress bar in console\n    -pipeimageindex N\tTo generate the Nth image with pipe option\n    -stdlib\t\tTo print standard library info\n    -extractstdlib\tTo extract PlantUML Standard Library into stdlib folder\n    -filename \"example.puml\"\tTo override %filename% variable\n    -preproc\t\tTo output preprocessor text of diagrams\n    -cypher\t\tTo cypher texts of diagrams so that you can share them\n\nIf needed, you can setup the environment variable GRAPHVIZ_DOT.\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.12591759799988722
+          },
+          "syntax": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-checkonly",
+              "/tmp/tesis_m2t_1k2y9vpq/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 1.0523434589999852
+          },
+          "render": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-tsvg",
+              "/tmp/tesis_m2t_1k2y9vpq/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 2.366254979000132,
+            "artifact_sha256": "5f670e91df4725a01ac089957c45d922d9c0cd7387a25a4138679cd9837b985e",
+            "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/validacion_local/proyectos/JAVA/Campus_Helper/evidencias_fase5/2026-11-17_14-45-22_378578/JAVA_Campus_Helper_2026-11-17_14-45-25_821367.svg"
+          }
+        }
+      },
+      "reference": {
+        "element_counts": {
+          "rectangle": 27,
+          "component": 0,
+          "database": 1,
+          "package": 8,
+          "node": 2,
+          "interface": 0
+        },
+        "relation_counts": {
+          "-->": 5,
+          "..>": 0,
+          "--": 2,
+          "..": 5
+        }
+      },
+      "dimensions": {
+        "prior": {
+          "status": "passed",
+          "phase2": "not_run (sin acreditación de intento)",
+          "phase3": "passed",
+          "reason": "Modelo revalidado con reglas F3 actuales; F2 histórico no acreditado."
+        },
+        "requirements": {
+          "status": "passed"
+        },
+        "grammar": {
+          "status": "passed",
+          "errors": []
+        },
+        "fidelity": {
+          "status": "passed"
+        },
+        "syntax": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-checkonly",
+            "/tmp/tesis_m2t_1k2y9vpq/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 1.0523434589999852
+        },
+        "render": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-tsvg",
+            "/tmp/tesis_m2t_1k2y9vpq/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 2.366254979000132,
+          "artifact_sha256": "5f670e91df4725a01ac089957c45d922d9c0cd7387a25a4138679cd9837b985e",
+          "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/validacion_local/proyectos/JAVA/Campus_Helper/evidencias_fase5/2026-11-17_14-45-22_378578/JAVA_Campus_Helper_2026-11-17_14-45-25_821367.svg"
+        },
+        "reference": {
+          "status": "passed",
+          "reason": "Archivo legible; no implica correspondencia."
+        },
+        "l1": {
+          "status": "not_run",
+          "reason": "L1 requiere --l1-cache-root o --juez-l1."
+        },
+        "l2": {
+          "status": "not_run",
+          "reason": "L2 requiere --juez-l2 y un juez configurado."
+        }
+      },
+      "fidelity": {
+        "missing_components": [],
+        "unexpected_components": [],
+        "component_name_mismatches": [],
+        "alias_mismatches": [],
+        "alias_collisions": [],
+        "missing_connectors": [],
+        "unexpected_connectors": [],
+        "model_duplicate_connectors": [],
+        "parse_errors": [],
+        "expected_aliases": {
+          "COMP-ADMIN-WEB": "COMPADMINWEB",
+          "COMP-API-GW": "COMPAPIGW",
+          "COMP-AUDIT-SVC": "COMPAUDITSVC",
+          "COMP-AUTH-SVC": "COMPAUTHSVC",
+          "COMP-CACHE": "COMPCACHE",
+          "COMP-DATASTORE": "COMPDATASTORE",
+          "COMP-OBSERVABILITY": "COMPOBSERVABILITY",
+          "COMP-ORDER-SVC": "COMPORDERSVC",
+          "COMP-PROD-SVC": "COMPPRODSVC",
+          "COMP-WMP-CLIENT": "COMPWMPCLIENT"
+        },
+        "status": "passed"
+      },
+      "requirements": {
+        "status": "passed",
+        "missing_requirements": [],
+        "unexpected_requirements": [],
+        "modified_requirements": [],
+        "input_count": 16,
+        "candidate_count": 16,
+        "declared_coverage": {
+          "universe": "R_A = IDs del candidato (contrato actual F3)",
+          "numerator": 16,
+          "denominator": 16,
+          "percent": 100.0,
+          "zero_policy": "undefined (null)"
+        }
+      },
+      "hashes": {
+        "R2ABench/Dataset/E-R2A/JAVA/Campus_Helper/req_final.jsonl": "4ce8344c9d8e7c2de5a66b537172662f3847f640ca1f009b3a14d06d4178d843",
+        "R2ABench/Dataset/E-R2A/JAVA/Campus_Helper/AD/ad.puml": "82b31c5a464b01e451968c74f2bd47c334e8e1295bf959c6667cb6e5e5b07bf2",
+        "salidas_evaluacion/JAVA/Campus_Helper/3_modelo_validado.json": "ef5c3685d3b8d2897b994c967773203a1b4ee4982a3b375771bcb25d83073bb9",
+        "salidas_evaluacion/JAVA/Campus_Helper/4_codigo_final.puml": "1ffcbe8506d313ac548aa9a5aee1691039cd3424ec6f4ed9355e36fae7912695"
+      },
+      "provenance": "unverified: sin manifiesto de intento",
+      "execution_id": null,
+      "puml_content": "@startuml\ncomponent \"Admin Web Console\" as COMPADMINWEB\ncomponent \"API Gateway & Security Filter\" as COMPAPIGW\ncomponent \"Audit Logging Service\" as COMPAUDITSVC\ncomponent \"User & Authentication Service\" as COMPAUTHSVC\ncomponent \"Distributed Cache Cluster\" as COMPCACHE\ncomponent \"Relational Persistence Store\" as COMPDATASTORE\ncomponent \"Observability & Telemetry System\" as COMPOBSERVABILITY\ncomponent \"Order Management Service\" as COMPORDERSVC\ncomponent \"Product Catalog Service\" as COMPPRODSVC\ncomponent \"WeChat Mini Program Client\" as COMPWMPCLIENT\nCOMPADMINWEB --> COMPAPIGW : HTTPS/REST\nCOMPAPIGW --> COMPAUDITSVC : Asynchronous Event/gRPC\nCOMPAPIGW --> COMPAUDITSVC : gRPC\nCOMPAPIGW --> COMPAUTHSVC : gRPC\nCOMPAPIGW --> COMPOBSERVABILITY : OTLP/OpenTelemetry\nCOMPAPIGW --> COMPORDERSVC : gRPC\nCOMPAPIGW --> COMPPRODSVC : gRPC\nCOMPAUDITSVC --> COMPDATASTORE : SQL/TLS\nCOMPAUTHSVC --> COMPDATASTORE : SQL/TLS\nCOMPORDERSVC --> COMPDATASTORE : SQL/TLS\nCOMPORDERSVC --> COMPOBSERVABILITY : OTLP/OpenTelemetry\nCOMPPRODSVC --> COMPCACHE : Redis Protocol\nCOMPPRODSVC --> COMPDATASTORE : SQL/TLS\nCOMPWMPCLIENT --> COMPAPIGW : HTTPS/REST\n@enduml\n"
+    }
+  ],
+  "limitations": [
+    "Hashes identifican contenido, no prueban pertenencia al mismo intento.",
+    "L1 mide correspondencia con una referencia. L2 y ReqCov son juicios sobre el PlantUML y el SRS.",
+    "Cobertura declarada no implica satisfacción de requisitos.",
+    "Fidelidad verifica solo alias, nombres y relaciones dirigidas etiquetadas.",
+    "layer, responsibility, tracesTo y requisitos no se representan en PlantUML."
+  ]
+}

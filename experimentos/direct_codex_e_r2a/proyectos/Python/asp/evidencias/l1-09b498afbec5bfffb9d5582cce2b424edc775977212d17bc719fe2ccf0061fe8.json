@@ -1,0 +1,351 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Client Layer::Client Terminal",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client Layer::Cloud DNS",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Client Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Network / Gateway Layer",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Global::Service / Backend Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de aplicación::Búsqueda y descubrimiento",
+        "Capa de aplicación::Cuentas y perfiles académicos",
+        "Capa de aplicación::Gestión de instituciones",
+        "Capa de aplicación::Gestión de logros académicos",
+        "Capa de aplicación::Integridad académica",
+        "Capa de aplicación::Interacción académica",
+        "Capa de soporte::Identidad y control de acceso",
+        "Capa de soporte::Recuperación semántica y traducción"
+      ]
+    },
+    {
+      "gt_node": "Global::Storage / Database Layer",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de infraestructura::Persistencia híbrida y respaldos"
+      ]
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 01::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 02::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03::LVS - Linux Virtual Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Network / Gateway Layer::Machine 03::Nginx",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Back-office Management",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de aplicación::Cuentas y perfiles académicos",
+        "Capa de aplicación::Gestión de instituciones",
+        "Capa de aplicación::Gestión de logros académicos",
+        "Capa de aplicación::Interacción académica",
+        "Capa de soporte::Identidad y control de acceso"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Django Service Clusters",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service / Backend Layer::Literature Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de aplicación::Búsqueda y descubrimiento",
+        "Capa de aplicación::Gestión de logros académicos",
+        "Capa de soporte::Personalización y diversidad",
+        "Capa de soporte::Recuperación semántica y traducción"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::Socializing Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de aplicación::Interacción académica"
+      ]
+    },
+    {
+      "gt_node": "Service / Backend Layer::User Information Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de aplicación::Cuentas y perfiles académicos",
+        "Capa de soporte::Identidad y control de acceso"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Elasticsearch",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Database Layer::MySQL Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Capa de infraestructura::Persistencia híbrida y respaldos"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Redis Cache",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Capa de aplicación::Búsqueda y descubrimiento",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de aplicación::Cuentas y perfiles académicos",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::User Information Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de aplicación::Gestión de instituciones",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Back-office Management"
+      ]
+    },
+    {
+      "predicted_node": "Capa de aplicación::Gestión de logros académicos",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Back-office Management",
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de aplicación::Integridad académica",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de aplicación::Interacción académica",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Socializing Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de infraestructura::Adquisición y sincronización",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de infraestructura::Persistencia híbrida y respaldos",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Storage / Database Layer",
+        "Storage / Database Layer::MySQL Database"
+      ]
+    },
+    {
+      "predicted_node": "Capa de infraestructura::Procesamiento subyacente",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de infraestructura::Protección criptográfica",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de soporte::Análisis académico",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de soporte::Detección de mala conducta",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Capa de soporte::Identidad y control de acceso",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::User Information Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de soporte::Personalización y diversidad",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Capa de soporte::Recuperación semántica y traducción",
+      "grounded": true,
+      "reference_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ]
+    },
+    {
+      "predicted_node": "Global::Bases de datos públicas",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Capa de aplicación::Gestión de instituciones",
+        "Capa de aplicación::Gestión de logros académicos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Back-office Management"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Capa de aplicación::Búsqueda y descubrimiento",
+        "Capa de soporte::Recuperación semántica y traducción"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Literature Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Capa de aplicación::Interacción académica"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::Socializing Service"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Capa de aplicación::Cuentas y perfiles académicos",
+        "Capa de soporte::Identidad y control de acceso"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service / Backend Layer::User Information Service"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "predicted_nodes": [
+        "Capa de infraestructura::Persistencia híbrida y respaldos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::MySQL Database"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Client Layer::Client Terminal",
+    "Client Layer::Cloud DNS",
+    "Global::Client Layer",
+    "Global::Network / Gateway Layer",
+    "Global::Service / Backend Layer",
+    "Global::Storage / Database Layer",
+    "Network / Gateway Layer::Machine 01",
+    "Network / Gateway Layer::Machine 01::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 01::Nginx",
+    "Network / Gateway Layer::Machine 02",
+    "Network / Gateway Layer::Machine 02::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 02::Nginx",
+    "Network / Gateway Layer::Machine 03",
+    "Network / Gateway Layer::Machine 03::LVS - Linux Virtual Server",
+    "Network / Gateway Layer::Machine 03::Nginx",
+    "Service / Backend Layer::Django Service Clusters",
+    "Storage / Database Layer::Elasticsearch",
+    "Storage / Database Layer::Redis Cache"
+  ],
+  "unmatched_predicted_nodes": [
+    "Capa de aplicación::Integridad académica",
+    "Capa de infraestructura::Adquisición y sincronización",
+    "Capa de infraestructura::Procesamiento subyacente",
+    "Capa de infraestructura::Protección criptográfica",
+    "Capa de soporte::Análisis académico",
+    "Capa de soporte::Detección de mala conducta",
+    "Capa de soporte::Personalización y diversidad",
+    "Global::Bases de datos públicas"
+  ],
+  "_provenance": {
+    "fingerprint": "678eb3ccc22f011f7b124a7086e810cef0295e3ccf119196de802ac5909162f5",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

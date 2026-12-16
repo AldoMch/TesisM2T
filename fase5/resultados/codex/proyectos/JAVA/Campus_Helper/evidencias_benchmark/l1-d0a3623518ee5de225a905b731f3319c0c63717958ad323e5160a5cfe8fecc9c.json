@@ -1,0 +1,400 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Business Layer::Core Services::Admin Mgmt Service",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Help Goods Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Product Catalog Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Order Mgmt Service",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Order Management Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Core Services::Personal Center Service",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::......",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Create Order Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Order Management Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Favorites Module",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Goods Category Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Product Catalog Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Hot Items Module",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Modify User Info Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::User & Authentication Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Order Record Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Order Management Service"
+      ]
+    },
+    {
+      "gt_node": "Business Layer::Functional Modules::Platform Mgmt Module",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Admin Web Console"
+      ]
+    },
+    {
+      "gt_node": "Data Layer::Custom Functions",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Data Backup",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Data Cache",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Distributed Cache Cluster"
+      ]
+    },
+    {
+      "gt_node": "Data Layer::Data Recovery",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Read/Write Database",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Layer::Stored Procedures",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Database::MySQL",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Relational Persistence Store"
+      ]
+    },
+    {
+      "gt_node": "Display Layer::GET Request",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Display Layer::POST Request",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Display Layer::Template Engine Rendering\\n(pages)",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ]
+    },
+    {
+      "gt_node": "Display Layer::wx.request Interaction",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ]
+    },
+    {
+      "gt_node": "Global::Log Recording",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Audit Logging Service"
+      ]
+    },
+    {
+      "gt_node": "Global::Permission Control",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::API Gateway & Security Filter",
+        "Global::User & Authentication Service"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::JavaScript",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::Wxml",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ]
+    },
+    {
+      "gt_node": "Mini-program UI::Wxss",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ]
+    },
+    {
+      "gt_node": "Runtime Environment::MySQL 106.55.224.139\\n2 Cores 4GB",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Runtime Environment::Tencent Cloud\\nLightweight App Server",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::API Gateway & Security Filter",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Permission Control"
+      ]
+    },
+    {
+      "predicted_node": "Global::Admin Web Console",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service",
+        "Business Layer::Functional Modules::Platform Mgmt Module"
+      ]
+    },
+    {
+      "predicted_node": "Global::Audit Logging Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Global::Log Recording"
+      ]
+    },
+    {
+      "predicted_node": "Global::Distributed Cache Cluster",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Layer::Data Cache"
+      ]
+    },
+    {
+      "predicted_node": "Global::Observability & Telemetry System",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Order Management Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Order Mgmt Service",
+        "Business Layer::Functional Modules::Create Order Module",
+        "Business Layer::Functional Modules::Order Record Module"
+      ]
+    },
+    {
+      "predicted_node": "Global::Product Catalog Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Core Services::Help Goods Service",
+        "Business Layer::Functional Modules::Goods Category Module"
+      ]
+    },
+    {
+      "predicted_node": "Global::Relational Persistence Store",
+      "grounded": true,
+      "reference_nodes": [
+        "Database::MySQL"
+      ]
+    },
+    {
+      "predicted_node": "Global::User & Authentication Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Business Layer::Functional Modules::Modify User Info Module",
+        "Global::Permission Control"
+      ]
+    },
+    {
+      "predicted_node": "Global::WeChat Mini Program Client",
+      "grounded": true,
+      "reference_nodes": [
+        "Display Layer::Template Engine Rendering\\n(pages)",
+        "Display Layer::wx.request Interaction",
+        "Mini-program UI::JavaScript",
+        "Mini-program UI::Wxml",
+        "Mini-program UI::Wxss"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Global::API Gateway & Security Filter"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Permission Control"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Admin Mgmt Service",
+        "Business Layer::Functional Modules::Platform Mgmt Module"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "Global::Admin Web Console"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Audit Logging Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Global::Log Recording"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Distributed Cache Cluster"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Layer::Data Cache"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Order Mgmt Service",
+        "Business Layer::Functional Modules::Create Order Module",
+        "Business Layer::Functional Modules::Order Record Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Order Management Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Business Layer::Core Services::Help Goods Service",
+        "Business Layer::Functional Modules::Goods Category Module"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Product Catalog Service"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Relational Persistence Store"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Database::MySQL"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::User & Authentication Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Business Layer::Functional Modules::Modify User Info Module"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Display Layer::Template Engine Rendering\\n(pages)",
+        "Display Layer::wx.request Interaction",
+        "Mini-program UI::JavaScript",
+        "Mini-program UI::Wxml",
+        "Mini-program UI::Wxss"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::WeChat Mini Program Client"
+      ],
+      "match_type": "N:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Business Layer::Core Services::Personal Center Service",
+    "Business Layer::Functional Modules::......",
+    "Business Layer::Functional Modules::Favorites Module",
+    "Business Layer::Functional Modules::Hot Items Module",
+    "Data Layer::Custom Functions",
+    "Data Layer::Data Backup",
+    "Data Layer::Data Recovery",
+    "Data Layer::Read/Write Database",
+    "Data Layer::Stored Procedures",
+    "Display Layer::GET Request",
+    "Display Layer::POST Request",
+    "Runtime Environment::MySQL 106.55.224.139\\n2 Cores 4GB",
+    "Runtime Environment::Tencent Cloud\\nLightweight App Server"
+  ],
+  "unmatched_predicted_nodes": [
+    "Global::Observability & Telemetry System"
+  ],
+  "_provenance": {
+    "fingerprint": "ab05f9c1e3a10673db84eaebd8a8f90dc1c6ed8ae6a3216c86289d4be532215e",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

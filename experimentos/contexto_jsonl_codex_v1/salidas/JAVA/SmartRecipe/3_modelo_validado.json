@@ -1,0 +1,609 @@
+{
+  "requirements": [
+    {
+      "id": "SmartRecipe-R001-A",
+      "description": "The system shall support user registration and user or administrator login using account, password, and verification code, validate the selected identity and permissions, and persist user profiles, role information, and login-state data."
+    },
+    {
+      "id": "SmartRecipe-R001-B",
+      "description": "The system shall allow authenticated administrators to manage user accounts in batches and reject unauthorized access to management functions."
+    },
+    {
+      "id": "SmartRecipe-R002",
+      "description": "The system shall allow logged-in users to submit food photos, preprocess and validate images locally, run backend model inference, and combine the results with recipe data to return recipes including ingredients and cooking steps; non-food images shall be rejected with explanatory feedback."
+    },
+    {
+      "id": "SmartRecipe-R003",
+      "description": "The system shall allow logged-in users to search recipes by keywords, return matching recipes ranked by relevance, and indicate when no matching recipe is found."
+    },
+    {
+      "id": "SmartRecipe-R004-A",
+      "description": "The system shall analyze recognized recipes using recipe and nutrition data to provide nutritional information and calorie assessment, and shall retain ingredient calorie data used in the analysis."
+    },
+    {
+      "id": "SmartRecipe-R004-B",
+      "description": "The system shall store ingredient-pair food-combination restriction rules and use them to provide food-combination warnings for recipes."
+    },
+    {
+      "id": "SmartRecipe-R004-C",
+      "description": "The system shall retain users' health profiles and health-analysis records, combine recipe, nutrition, and personal health data to generate personalized nutrition advice, and create diet plans with calorie targets for each meal based on user needs and physical conditions."
+    },
+    {
+      "id": "SmartRecipe-R004-D",
+      "description": "The system shall record daily diet-plan check-ins and provide an overall diet evaluation, calorie analysis, and subsequent advice based on the check-in records after the plan cycle."
+    },
+    {
+      "id": "SmartRecipe-R005",
+      "description": "The system shall allow logged-in users to submit recipe text and images for administrator approval or rejection, persist the content and review status, publish and distribute approved content to the community, and return the review outcome to the submitter."
+    },
+    {
+      "id": "SmartRecipe-R006",
+      "description": "The system shall allow users to browse shared recipe content, like and comment on it, and persist the resulting interaction records."
+    },
+    {
+      "id": "SmartRecipe-R007",
+      "description": "The system shall retain recommendation features and user query, search, recipe-analysis, and sharing history, and use these records together with user follows to generate and retain recipe or user recommendations."
+    },
+    {
+      "id": "SmartRecipe-R008",
+      "description": "The system shall allow authenticated administrators to add recipes to the recipe database, upload datasets, and handle user feedback."
+    },
+    {
+      "id": "SmartRecipe-R009",
+      "description": "The system shall retain merchant information and geographic coordinates and display merchant locations on a map when users access community sharing or merchant-related content."
+    },
+    {
+      "id": "SmartRecipe-R011",
+      "description": "The system shall provide a mobile client interface that communicates with backend services and is usable on common Android and iOS terminals."
+    },
+    {
+      "id": "SmartRecipe-R012-A",
+      "description": "The mobile interface shall provide clear, simple, and smooth workflows for uploading photos and obtaining recipe information."
+    },
+    {
+      "id": "SmartRecipe-R012-B",
+      "description": "The system shall be immediately restartable after non-hardware faults and preserve persistent data across the restart."
+    },
+    {
+      "id": "SmartRecipe-R013-A",
+      "description": "The system shall protect user personal information and uploaded photos from disclosure to third parties."
+    },
+    {
+      "id": "SmartRecipe-R013-B",
+      "description": "The system shall reject improper operations and invalid data writes, and perform image and recipe uploads atomically so incomplete recipe entries are not created."
+    },
+    {
+      "id": "SmartRecipe-R014-A",
+      "description": "The backend shall cache data to improve processing performance."
+    },
+    {
+      "id": "SmartRecipe-R014-B",
+      "description": "The backend shall be deployable on mainstream operating systems."
+    },
+    {
+      "id": "SmartRecipe-R014-C",
+      "description": "The system shall allow its data representations, backend interfaces, and frontend layout to be modified and extended for future business growth."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Cliente móvil",
+      "layer": "presentation",
+      "responsibility": "Ofrecer una interfaz para Android e iOS con un flujo claro de selección y envío de fotos, consulta de recetas y presentación de ingredientes, pasos y mensajes de rechazo. Mostrar las ubicaciones de comercios en un mapa al consultar contenido comunitario o comercial y mantener la disposición visual desacoplada de las interfaces del backend.",
+      "tracesTo": [
+        "SmartRecipe-R002",
+        "SmartRecipe-R009",
+        "SmartRecipe-R011",
+        "SmartRecipe-R012-A",
+        "SmartRecipe-R014-C"
+      ]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Procesador local de imágenes",
+      "layer": "presentation",
+      "responsibility": "Preprocesar y validar en el dispositivo las fotos destinadas al reconocimiento antes de enviarlas al backend, y comunicar al cliente las causas de rechazo local.",
+      "tracesTo": [
+        "SmartRecipe-R002",
+        "SmartRecipe-R012-A"
+      ]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Interfaz de aplicación del backend",
+      "layer": "application",
+      "responsibility": "Exponer contratos extensibles para el cliente móvil, asociar las solicitudes protegidas con la identidad validada, comprobar la estructura de las entradas y limitar las respuestas a datos autorizados.",
+      "tracesTo": [
+        "SmartRecipe-R001-A",
+        "SmartRecipe-R011",
+        "SmartRecipe-R013-A",
+        "SmartRecipe-R013-B",
+        "SmartRecipe-R014-C"
+      ]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Servicio de identidad y acceso",
+      "layer": "business",
+      "responsibility": "Registrar usuarios, verificar cuenta, contraseña y código en el inicio de sesión, y validar la identidad seleccionada, el estado de sesión y los permisos requeridos para cada operación protegida.",
+      "tracesTo": [
+        "SmartRecipe-R001-A",
+        "SmartRecipe-R001-B",
+        "SmartRecipe-R005",
+        "SmartRecipe-R008",
+        "SmartRecipe-R013-A"
+      ]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Servicio de administración de cuentas",
+      "layer": "business",
+      "responsibility": "Exigir identidad administrativa autenticada antes de ejecutar operaciones por lotes sobre cuentas de usuario y rechazar solicitudes sin los permisos requeridos.",
+      "tracesTo": [
+        "SmartRecipe-R001-B"
+      ]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Repositorio de identidad",
+      "layer": "data",
+      "responsibility": "Persistir perfiles, roles y estados de sesión, restringir el acceso a datos de cuenta y aplicar las modificaciones autorizadas de cuentas.",
+      "tracesTo": [
+        "SmartRecipe-R001-A",
+        "SmartRecipe-R001-B",
+        "SmartRecipe-R013-A"
+      ]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Servicio de reconocimiento de alimentos",
+      "layer": "business",
+      "responsibility": "Atender solicitudes de usuarios autenticados, validar la imagen recibida, ejecutar la inferencia, devolver un motivo de rechazo cuando la imagen no contiene comida y combinar el resultado válido con recetas que incluyan ingredientes y pasos.",
+      "tracesTo": [
+        "SmartRecipe-R002",
+        "SmartRecipe-R007",
+        "SmartRecipe-R013-B"
+      ]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Motor de inferencia de alimentos",
+      "layer": "business",
+      "responsibility": "Ejecutar el modelo en el backend y devolver una clasificación de alimento o un resultado que permita rechazar la imagen como ajena al dominio alimentario.",
+      "tracesTo": [
+        "SmartRecipe-R002"
+      ]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Servicio de búsqueda de recetas",
+      "layer": "business",
+      "responsibility": "Buscar recetas por palabras clave para usuarios autenticados, ordenar las coincidencias por relevancia, informar cuando no existan resultados y registrar la actividad de búsqueda.",
+      "tracesTo": [
+        "SmartRecipe-R003",
+        "SmartRecipe-R007"
+      ]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Repositorio de recetas",
+      "layer": "data",
+      "responsibility": "Persistir el catálogo de recetas con sus ingredientes y pasos, proporcionar consultas de candidatos por palabras clave o por resultado de reconocimiento y aceptar altas administrativas validadas.",
+      "tracesTo": [
+        "SmartRecipe-R002",
+        "SmartRecipe-R003",
+        "SmartRecipe-R004-A",
+        "SmartRecipe-R004-B",
+        "SmartRecipe-R004-C",
+        "SmartRecipe-R008",
+        "SmartRecipe-R014-A"
+      ]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Servicio de análisis nutricional",
+      "layer": "business",
+      "responsibility": "Calcular el aporte nutricional y calórico de las recetas reconocidas, evaluar sus pares de ingredientes según las reglas almacenadas y devolver las advertencias aplicables.",
+      "tracesTo": [
+        "SmartRecipe-R004-A",
+        "SmartRecipe-R004-B",
+        "SmartRecipe-R007"
+      ]
+    },
+    {
+      "id": "CMP_12",
+      "name": "Repositorio de nutrición y restricciones",
+      "layer": "data",
+      "responsibility": "Conservar y consultar los datos nutricionales y calóricos por ingrediente y las reglas de restricción por pares de ingredientes.",
+      "tracesTo": [
+        "SmartRecipe-R004-A",
+        "SmartRecipe-R004-B",
+        "SmartRecipe-R004-C"
+      ]
+    },
+    {
+      "id": "CMP_13",
+      "name": "Servicio de planificación y seguimiento dietético",
+      "layer": "business",
+      "responsibility": "Combinar datos de recetas, nutrición y salud personal para generar consejos y planes con metas calóricas por comida según las necesidades y condiciones del usuario. Registrar el seguimiento diario y, al cerrar el ciclo, usarlo para evaluar la dieta, analizar las calorías y generar consejos posteriores.",
+      "tracesTo": [
+        "SmartRecipe-R004-C",
+        "SmartRecipe-R004-D",
+        "SmartRecipe-R013-A"
+      ]
+    },
+    {
+      "id": "CMP_14",
+      "name": "Repositorio de salud y seguimiento",
+      "layer": "data",
+      "responsibility": "Conservar perfiles de salud, registros de análisis, planes y seguimientos diarios vinculados al usuario, con acceso limitado a las operaciones autorizadas.",
+      "tracesTo": [
+        "SmartRecipe-R004-C",
+        "SmartRecipe-R004-D",
+        "SmartRecipe-R013-A"
+      ]
+    },
+    {
+      "id": "CMP_15",
+      "name": "Servicio de envíos y moderación",
+      "layer": "business",
+      "responsibility": "Validar los envíos de texto e imágenes de usuarios autenticados, gestionar la aprobación o el rechazo por administradores autorizados, comunicar el resultado al autor y habilitar la distribución comunitaria del contenido aprobado.",
+      "tracesTo": [
+        "SmartRecipe-R005",
+        "SmartRecipe-R007",
+        "SmartRecipe-R013-A",
+        "SmartRecipe-R013-B"
+      ]
+    },
+    {
+      "id": "CMP_16",
+      "name": "Servicio de comunidad",
+      "layer": "business",
+      "responsibility": "Distribuir y listar recetas compartidas aprobadas, aceptar y registrar reacciones y comentarios sobre ellas y asociar la información comercial pertinente al contenido comunitario.",
+      "tracesTo": [
+        "SmartRecipe-R005",
+        "SmartRecipe-R006",
+        "SmartRecipe-R009"
+      ]
+    },
+    {
+      "id": "CMP_17",
+      "name": "Repositorio de comunidad",
+      "layer": "data",
+      "responsibility": "Guardar de forma atómica el texto, las imágenes y el estado inicial de revisión de cada envío validado. Persistir las decisiones, permitir el acceso privado al expediente del envío y exponer a la comunidad el contenido aprobado con sus reacciones y comentarios.",
+      "tracesTo": [
+        "SmartRecipe-R005",
+        "SmartRecipe-R006",
+        "SmartRecipe-R013-A",
+        "SmartRecipe-R013-B"
+      ]
+    },
+    {
+      "id": "CMP_18",
+      "name": "Servicio de recomendaciones",
+      "layer": "business",
+      "responsibility": "Generar recomendaciones de recetas o usuarios a partir de características de recomendación, el historial de consultas, búsquedas, análisis y comparticiones, y las relaciones de seguimiento. Guardar las recomendaciones generadas.",
+      "tracesTo": [
+        "SmartRecipe-R007"
+      ]
+    },
+    {
+      "id": "CMP_19",
+      "name": "Repositorio de actividad y recomendaciones",
+      "layer": "data",
+      "responsibility": "Conservar las características de recomendación, los historiales requeridos, las relaciones de seguimiento y las recomendaciones generadas, con acceso restringido a los datos asociados a usuarios.",
+      "tracesTo": [
+        "SmartRecipe-R007",
+        "SmartRecipe-R013-A"
+      ]
+    },
+    {
+      "id": "CMP_20",
+      "name": "Servicio de administración de contenido",
+      "layer": "business",
+      "responsibility": "Verificar los permisos administrativos y gestionar el alta de recetas en el catálogo, la carga de conjuntos de datos y la atención de comentarios de usuarios.",
+      "tracesTo": [
+        "SmartRecipe-R008",
+        "SmartRecipe-R013-B"
+      ]
+    },
+    {
+      "id": "CMP_21",
+      "name": "Repositorio de comercios",
+      "layer": "data",
+      "responsibility": "Conservar la información de los comercios y sus coordenadas geográficas y devolverlas para las vistas comunitarias o comerciales que muestran ubicaciones.",
+      "tracesTo": [
+        "SmartRecipe-R009"
+      ]
+    },
+    {
+      "id": "CMP_22",
+      "name": "Caché del backend",
+      "layer": "data",
+      "responsibility": "Reutilizar datos de lectura frecuente del catálogo para acelerar su procesamiento e invalidar las entradas afectadas por cambios confirmados.",
+      "tracesTo": [
+        "SmartRecipe-R014-A"
+      ]
+    },
+    {
+      "id": "CMP_23",
+      "name": "Adaptador de persistencia",
+      "layer": "data",
+      "responsibility": "Proporcionar almacenamiento duradero, validar escrituras y confirmar de forma atómica las actualizaciones compuestas. Aislar las representaciones persistentes de los contratos de aplicación y limitar el acceso a datos personales y fotografías a operaciones autorizadas.",
+      "tracesTo": [
+        "SmartRecipe-R012-B",
+        "SmartRecipe-R013-A",
+        "SmartRecipe-R013-B",
+        "SmartRecipe-R014-C"
+      ]
+    },
+    {
+      "id": "CMP_24",
+      "name": "Arranque y recuperación del backend",
+      "layer": "operations",
+      "responsibility": "Iniciar el backend en sistemas operativos de uso común mediante una configuración portable y permitir su reinicio inmediato tras fallos no físicos, reabriendo el estado persistente confirmado y reconstruyendo la caché según se consulte el catálogo.",
+      "tracesTo": [
+        "SmartRecipe-R012-B",
+        "SmartRecipe-R014-A",
+        "SmartRecipe-R014-B"
+      ]
+    },
+    {
+      "id": "CMP_25",
+      "name": "Repositorio de operaciones administrativas",
+      "layer": "data",
+      "responsibility": "Guardar los conjuntos de datos cargados y conservar los comentarios de usuarios junto con el estado de su atención administrativa.",
+      "tracesTo": [
+        "SmartRecipe-R008"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "local_image_preprocessing"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_03",
+      "type": "backend_service_request"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_04",
+      "type": "identity_and_permission_validation"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_05",
+      "type": "batch_account_management"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_07",
+      "type": "photo_recognition_request"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_09",
+      "type": "keyword_search_request"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_11",
+      "type": "recipe_analysis_request"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_13",
+      "type": "diet_planning_and_check_in"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_15",
+      "type": "submission_and_review"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_16",
+      "type": "community_browsing_and_interaction"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_18",
+      "type": "recommendation_request"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_20",
+      "type": "content_administration"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_21",
+      "type": "merchant_location_lookup"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_06",
+      "type": "repository"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_04",
+      "type": "administrator_authorization"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_06",
+      "type": "batch_account_update"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_08",
+      "type": "model_inference"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_10",
+      "type": "recognized_recipe_lookup"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_19",
+      "type": "query_history_recording"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_10",
+      "type": "keyword_recipe_lookup"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_19",
+      "type": "search_history_recording"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_22",
+      "type": "catalog_cache_lookup_and_invalidation"
+    },
+    {
+      "source": "CMP_11",
+      "target": "CMP_10",
+      "type": "recipe_ingredient_lookup"
+    },
+    {
+      "source": "CMP_11",
+      "target": "CMP_12",
+      "type": "nutrition_and_restriction_lookup"
+    },
+    {
+      "source": "CMP_11",
+      "target": "CMP_19",
+      "type": "analysis_history_recording"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_10",
+      "type": "diet_recipe_lookup"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_12",
+      "type": "ingredient_nutrition_lookup"
+    },
+    {
+      "source": "CMP_13",
+      "target": "CMP_14",
+      "type": "repository"
+    },
+    {
+      "source": "CMP_15",
+      "target": "CMP_04",
+      "type": "submission_and_review_authorization"
+    },
+    {
+      "source": "CMP_15",
+      "target": "CMP_17",
+      "type": "atomic_submission_and_review_persistence"
+    },
+    {
+      "source": "CMP_15",
+      "target": "CMP_16",
+      "type": "approved_content_distribution"
+    },
+    {
+      "source": "CMP_15",
+      "target": "CMP_19",
+      "type": "sharing_history_recording"
+    },
+    {
+      "source": "CMP_16",
+      "target": "CMP_17",
+      "type": "approved_content_lookup_and_interaction_persistence"
+    },
+    {
+      "source": "CMP_16",
+      "target": "CMP_21",
+      "type": "community_merchant_location_lookup"
+    },
+    {
+      "source": "CMP_18",
+      "target": "CMP_19",
+      "type": "recommendation_inputs_and_results"
+    },
+    {
+      "source": "CMP_20",
+      "target": "CMP_04",
+      "type": "administrator_authorization"
+    },
+    {
+      "source": "CMP_20",
+      "target": "CMP_10",
+      "type": "recipe_creation"
+    },
+    {
+      "source": "CMP_20",
+      "target": "CMP_25",
+      "type": "dataset_and_feedback_persistence"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_10",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_12",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_14",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_17",
+      "target": "CMP_23",
+      "type": "atomic_durable_storage"
+    },
+    {
+      "source": "CMP_19",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_21",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_25",
+      "target": "CMP_23",
+      "type": "durable_storage"
+    },
+    {
+      "source": "CMP_24",
+      "target": "CMP_23",
+      "type": "persistent_state_reopening"
+    },
+    {
+      "source": "CMP_24",
+      "target": "CMP_22",
+      "type": "cache_initialization"
+    },
+    {
+      "source": "CMP_24",
+      "target": "CMP_03",
+      "type": "backend_interface_startup"
+    }
+  ]
+}

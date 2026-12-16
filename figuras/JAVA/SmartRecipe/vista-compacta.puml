@@ -1,0 +1,100 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+left to right direction
+title SmartRecipe
+package "Presentación" as capa_1 #EEF4FA {
+  component "Cliente móvil" as CMP01
+  component "Procesador local de\nimágenes" as CMP02
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Interfaz de aplicación del\nbackend" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de identidad y\nacceso" as CMP04
+  component "Servicio de administración\nde cuentas" as CMP05
+  component "Servicio de reconocimiento\nde alimentos" as CMP07
+  component "Motor de inferencia de\nalimentos" as CMP08
+  component "Servicio de búsqueda de\nrecetas" as CMP09
+  component "Servicio de análisis\nnutricional" as CMP11
+  component "Servicio de planificación\ny seguimiento dietético" as CMP13
+  component "Servicio de envíos y\nmoderación" as CMP15
+  component "Servicio de comunidad" as CMP16
+  component "Servicio de\nrecomendaciones" as CMP18
+  component "Servicio de administración\nde contenido" as CMP20
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio de identidad" as CMP06
+  component "Repositorio de recetas" as CMP10
+  component "Repositorio de nutrición y\nrestricciones" as CMP12
+  component "Repositorio de salud y\nseguimiento" as CMP14
+  component "Repositorio de comunidad" as CMP17
+  component "Repositorio de actividad y\nrecomendaciones" as CMP19
+  component "Repositorio de comercios" as CMP21
+  component "Caché del backend" as CMP22
+  component "Adaptador de persistencia" as CMP23
+  component "Repositorio de operaciones\nadministrativas" as CMP25
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Arranque y recuperación\ndel backend" as CMP24
+}
+CMP01 --> CMP02
+CMP01 --> CMP03
+CMP03 --> CMP04
+CMP03 --> CMP05
+CMP03 --> CMP07
+CMP03 --> CMP09
+CMP03 --> CMP11
+CMP03 --> CMP13
+CMP03 --> CMP15
+CMP03 --> CMP16
+CMP03 --> CMP18
+CMP03 --> CMP20
+CMP03 --> CMP21
+CMP04 --> CMP06
+CMP05 --> CMP04
+CMP05 --> CMP06
+CMP06 --> CMP23
+CMP07 --> CMP08
+CMP07 --> CMP10
+CMP07 --> CMP19
+CMP09 --> CMP10
+CMP09 --> CMP19
+CMP10 --> CMP22
+CMP10 --> CMP23
+CMP11 --> CMP10
+CMP11 --> CMP12
+CMP11 --> CMP19
+CMP12 --> CMP23
+CMP13 --> CMP10
+CMP13 --> CMP12
+CMP13 --> CMP14
+CMP14 --> CMP23
+CMP15 --> CMP04
+CMP15 --> CMP16
+CMP15 --> CMP17
+CMP15 --> CMP19
+CMP16 --> CMP17
+CMP16 --> CMP21
+CMP17 --> CMP23
+CMP18 --> CMP19
+CMP19 --> CMP23
+CMP20 --> CMP04
+CMP20 --> CMP10
+CMP20 --> CMP25
+CMP21 --> CMP23
+CMP24 --> CMP03
+CMP24 --> CMP22
+CMP24 --> CMP23
+CMP25 --> CMP23
+@enduml

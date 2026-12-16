@@ -1,0 +1,135 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Blog & Comments Service" as CMPBLOGSERVICE
+component "Community & Q&A Service" as CMPCOMMUNITYSERVICE
+component "Dataset Management Service" as CMPDATASETSERVICE
+component "Online Model Execution Service" as CMPINFERENCESERVICE
+component "Model Catalog & Review Service" as CMPMODELCATALOGSERVICE
+component "Order & Payment Service" as CMPORDERPAYMENTSERVICE
+component "Recommendation Engine" as CMPRECOMMENDERSERVICE
+component "User & Social Management Service" as CMPUSERSERVICE
+}
+package "cross-cutting" as CAPA_2 {
+component "Fault Monitor & Auto-Recovery System" as CMPFAULTMONITORSERVICE
+}
+package "integration" as CAPA_3 {
+component "Real-time Synchronization Service" as CMPREALTIMESYNCSERVICE
+}
+package "persistence" as CAPA_4 {
+component "Distributed Object Storage" as CMPOBJECTSTORAGE
+component "Relational Data Store" as CMPRELATIONALDATASTORE
+}
+package "presentation" as CAPA_5 {
+component "Single Page Web Application" as CMPFRONTEND
+}
+package "security" as CAPA_6 {
+component "API Gateway & Security Layer" as CMPAPIGATEWAY
+}
+CMPAPIGATEWAY --> CMPBLOGSERVICE : gRPC
+CMPAPIGATEWAY --> CMPCOMMUNITYSERVICE : gRPC
+CMPAPIGATEWAY --> CMPDATASETSERVICE : gRPC
+CMPAPIGATEWAY --> CMPINFERENCESERVICE : gRPC
+CMPAPIGATEWAY --> CMPMODELCATALOGSERVICE : gRPC
+CMPAPIGATEWAY --> CMPORDERPAYMENTSERVICE : gRPC
+CMPAPIGATEWAY --> CMPRECOMMENDERSERVICE : gRPC
+CMPAPIGATEWAY --> CMPUSERSERVICE : gRPC
+CMPBLOGSERVICE --> CMPREALTIMESYNCSERVICE : event-publish
+CMPBLOGSERVICE --> CMPRELATIONALDATASTORE : repository
+CMPCOMMUNITYSERVICE --> CMPREALTIMESYNCSERVICE : event-publish
+CMPCOMMUNITYSERVICE --> CMPRELATIONALDATASTORE : repository
+CMPDATASETSERVICE --> CMPOBJECTSTORAGE : storage-access
+CMPDATASETSERVICE --> CMPRELATIONALDATASTORE : repository
+CMPFAULTMONITORSERVICE --> CMPAPIGATEWAY : health-check
+CMPFAULTMONITORSERVICE --> CMPINFERENCESERVICE : health-check
+CMPFRONTEND --> CMPAPIGATEWAY : REST/HTTPS
+CMPFRONTEND --> CMPREALTIMESYNCSERVICE : WebSocket
+CMPINFERENCESERVICE --> CMPDATASETSERVICE : synchronous-call
+CMPINFERENCESERVICE --> CMPMODELCATALOGSERVICE : synchronous-call
+CMPINFERENCESERVICE --> CMPOBJECTSTORAGE : storage-access
+CMPMODELCATALOGSERVICE --> CMPOBJECTSTORAGE : storage-access
+CMPMODELCATALOGSERVICE --> CMPRELATIONALDATASTORE : repository
+CMPORDERPAYMENTSERVICE --> CMPRELATIONALDATASTORE : repository
+CMPUSERSERVICE --> CMPRELATIONALDATASTORE : repository
+note right of CMPAPIGATEWAY
+Responsabilidad declarada: Enrutar peticiones, gestionar autenticación perimetral, prevenir inyecciones y mitigar ataques maliciosos.
+Traza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: ModelSharePlatform-R012-A; fuentes del requisito: NFR-014
+end note
+note right of CMPBLOGSERVICE
+Responsabilidad declarada: Administrar artículos de blog, control de comentarios (publicación, edición, borrado autorizado) y soporte para actualización de área de comentarios.
+Traza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMPCOMMUNITYSERVICE
+Responsabilidad declarada: Administrar la publicación, edición, eliminación y persistencia de preguntas y respuestas, así como su moderación.
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMPDATASETSERVICE
+Responsabilidad declarada: Gestionar la carga, almacenamiento, descarga de datasets gratuitos, validación de existencia y ciclo de vida de datasets.
+Traza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMPFAULTMONITORSERVICE
+Responsabilidad declarada: Identificar fallos de forma automática, ejecutar mecanismos de recuperación autónomos y garantizar la restauración operativa tras caídas.
+Traza declarada: ModelSharePlatform-R011; fuentes del requisito: NFR-011
+Traza declarada: ModelSharePlatform-R012-B; fuentes del requisito: NFR-013
+end note
+note right of CMPFRONTEND
+Responsabilidad declarada: Proveer una interfaz de usuario minimalista, accesible y multilingüe (Chino/Inglés) compatible con navegadores modernos, con soporte de sincronización y advertencias de navegación.
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R009-A; fuentes del requisito: NFR-005, NFR-006
+Traza declarada: ModelSharePlatform-R009-B; fuentes del requisito: NFR-012
+Traza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004
+Traza declarada: ModelSharePlatform-R013; fuentes del requisito: C-005, C-006
+end note
+note right of CMPINFERENCESERVICE
+Responsabilidad declarada: Orquestar la ejecución en línea de modelos utilizando datasets internos o subidos por el usuario y retornar los resultados.
+Traza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022
+end note
+note right of CMPMODELCATALOGSERVICE
+Responsabilidad declarada: Gestionar la subida, metadatos, flujos de revisión, modificación, eliminación y venta de modelos de aprendizaje automático.
+Traza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+Traza declarada: ModelSharePlatform-R012-A; fuentes del requisito: NFR-014
+end note
+note right of CMPOBJECTSTORAGE
+Responsabilidad declarada: Almacenar y entregar archivos binarios correspondientes a datasets y modelos ejecutables.
+Traza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028
+end note
+note right of CMPORDERPAYMENTSERVICE
+Responsabilidad declarada: Gestionar el flujo de compras, cobros, registro de adquisiciones y autorización para descarga de modelos comprados.
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+end note
+note right of CMPREALTIMESYNCSERVICE
+Responsabilidad declarada: Garantizar la consistencia de datos entre el servidor y la interfaz dentro del umbral de tres segundos mediante mecanismos en tiempo real.
+Traza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004
+end note
+note right of CMPRECOMMENDERSERVICE
+Responsabilidad declarada: Generar recomendaciones personalizadas de modelos basadas en perfiles e historial de navegación.
+Traza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023
+end note
+note right of CMPRELATIONALDATASTORE
+Responsabilidad declarada: Persistir datos transaccionales, perfiles de usuario, metadatos, artículos, comentarios, relaciones sociales y compras.
+Traza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011
+Traza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014
+Traza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017
+Traza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021
+Traza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024
+Traza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+Traza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032
+end note
+note right of CMPUSERSERVICE
+Responsabilidad declarada: Gestionar el registro, autenticación, recuperación de contraseñas, perfiles de usuario, relaciones de seguimiento y baja administrativa de cuentas.
+Traza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005
+Traza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030
+Traza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031
+end note
+@enduml

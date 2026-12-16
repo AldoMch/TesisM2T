@@ -1,0 +1,628 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_r3k583ba/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.8774577710000813
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_r3k583ba/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.527671439000187,
+    "artifact_sha256": "cdf53b84b7a0549c2d8b7334652e718d0072e564c8aab1df9cb82810508c8d11",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/prompthub/svg/Python_prompthub_2026-12-16_02-26-36_673332.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 51,
+      "l1_predicted_node_count": 10,
+      "l1_reference_edge_count": 5,
+      "l1_predicted_edge_count": 19,
+      "l1_node_coverage": 0.745098,
+      "l1_gen_precision": 0.9,
+      "l1_edge_precision": 0.263158,
+      "l1_edge_recall": 0.2,
+      "l1_edge_f1": 0.227273,
+      "l1_boundary_accuracy": 0.333333,
+      "l1_matched_group_count": 9,
+      "l1_structural_similarity": 45.744681,
+      "l1_structural_discrepancy": 51,
+      "l1_structural_denominator": 94,
+      "l1_unmatched_reference_node_count": 26,
+      "l1_unmatched_predicted_node_count": 1,
+      "l1_matched_node_count": 9,
+      "l1_layer_disagreement_count": 6,
+      "l1_unmatched_reference_edge_count": 4,
+      "l1_unmatched_predicted_edge_count": 14,
+      "l1_comparable_reference_edge_count": 5,
+      "l1_comparable_predicted_edge_count": 19,
+      "l1_covered_reference_edge_count": 1,
+      "l1_supported_predicted_edge_count": 5,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 0,
+      "l1_reference_grouping_node_count": 0,
+      "l1_reference_container_edge_count": 0,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 2,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 51,
+      "l1_reference_unanchored_edge_count": 4,
+      "l1_reference_included_container_edge_count": 0,
+      "l1_predicted_graph_node_count": 12,
+      "l1_predicted_unanchored_edge_count": 9,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.1
+    },
+    "edge_audit": {
+      "precision": 0.2631578947368421,
+      "recall": 0.2,
+      "f1": 0.22727272727272727,
+      "reference_edges": [
+        [
+          "Global::Frontend / Client Layer",
+          "Service / Backend Layer::Business Services"
+        ],
+        [
+          "Global::Service / Backend Layer",
+          "Infrastructure::Docker Deployment"
+        ],
+        [
+          "Service / Backend Layer::Business Services",
+          "Service / Backend Layer::Recommendation Algorithms"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::Backend Framework: Django"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::SQLite Database"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Acceso y seguridad::Cuentas y credenciales"
+        ],
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Funcionalidad de dominio::Perfiles y seguimiento"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Acceso y consultas administrativas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Cuentas y credenciales"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Comentarios y respuestas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Favoritos y categorías"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Perfiles y seguimiento"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Recomendaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Catálogo de obras",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Comentarios y respuestas",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Comentarios y respuestas",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Favoritos y categorías",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Gestión y revisión de obras",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Perfiles y seguimiento",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Recomendaciones",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Frontend / Client Layer",
+          "Service / Backend Layer::Business Services"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Acceso y seguridad::Cuentas y credenciales"
+        ],
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Catálogo de obras",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Comentarios y respuestas",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Perfiles y seguimiento",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Global::Service / Backend Layer",
+          "Infrastructure::Docker Deployment"
+        ],
+        [
+          "Service / Backend Layer::Business Services",
+          "Service / Backend Layer::Recommendation Algorithms"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::Backend Framework: Django"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::SQLite Database"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Acceso y seguridad::Acceso y consultas administrativas",
+          "Funcionalidad de dominio::Perfiles y seguimiento"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Acceso y consultas administrativas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Cuentas y credenciales"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Comentarios y respuestas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Favoritos y categorías"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Perfiles y seguimiento"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Recomendaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Comentarios y respuestas",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Favoritos y categorías",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Funcionalidad de dominio::Gestión y revisión de obras",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Funcionalidad de dominio::Recomendaciones",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [],
+      "reference_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 1
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 1
+        },
+        {
+          "edge_index": 1,
+          "counterpart_index": 0,
+          "source_group": 0,
+          "target_group": 5
+        },
+        {
+          "edge_index": 12,
+          "counterpart_index": 0,
+          "source_group": 2,
+          "target_group": 5
+        },
+        {
+          "edge_index": 14,
+          "counterpart_index": 0,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 17,
+          "counterpart_index": 0,
+          "source_group": 7,
+          "target_group": 5
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Frontend / Client Layer::Admin System": [
+          0
+        ],
+        "Frontend / Client Layer::Admin System::Admin Login": [
+          0
+        ],
+        "Frontend / Client Layer::Admin System::Audit / Review Works": [],
+        "Frontend / Client Layer::Admin System::View User List": [
+          0
+        ],
+        "Frontend / Client Layer::Admin System::View Works List": [
+          0
+        ],
+        "Frontend / Client Layer::Collection System": [
+          4
+        ],
+        "Frontend / Client Layer::Collection System::Add Collection": [
+          4
+        ],
+        "Frontend / Client Layer::Collection System::Collection Category": [
+          4
+        ],
+        "Frontend / Client Layer::Collection System::Edit Collection": [
+          4
+        ],
+        "Frontend / Client Layer::Collection System::Query Collection": [
+          4
+        ],
+        "Frontend / Client Layer::Comment System": [
+          3
+        ],
+        "Frontend / Client Layer::Comment System::Comment on Works": [
+          3
+        ],
+        "Frontend / Client Layer::Comment System::Delete Comment": [
+          3
+        ],
+        "Frontend / Client Layer::Comment System::Delete Reply": [
+          3
+        ],
+        "Frontend / Client Layer::Comment System::Reply to Comment": [
+          3
+        ],
+        "Frontend / Client Layer::Display System": [
+          2
+        ],
+        "Frontend / Client Layer::Display System::Query Upload Progress": [],
+        "Frontend / Client Layer::Display System::Query Works": [
+          2
+        ],
+        "Frontend / Client Layer::Display System::Upload Works": [],
+        "Frontend / Client Layer::Display System::View Works": [
+          2
+        ],
+        "Frontend / Client Layer::Notification System": [],
+        "Frontend / Client Layer::Notification System::Audit Notification": [],
+        "Frontend / Client Layer::Notification System::Comment Notification": [],
+        "Frontend / Client Layer::Notification System::Private Message - TBD": [],
+        "Frontend / Client Layer::Notification System::Reply Notification": [],
+        "Frontend / Client Layer::Recommendation System": [
+          8
+        ],
+        "Frontend / Client Layer::Recommendation System::Close Recommendations": [
+          8
+        ],
+        "Frontend / Client Layer::Recommendation System::Hot Recommendations": [
+          8
+        ],
+        "Frontend / Client Layer::Recommendation System::Personalized Recommendations": [
+          8
+        ],
+        "Frontend / Client Layer::User System": [
+          7
+        ],
+        "Frontend / Client Layer::User System::Browse History": [],
+        "Frontend / Client Layer::User System::Follow Others": [
+          7
+        ],
+        "Frontend / Client Layer::User System::User Login": [],
+        "Frontend / Client Layer::User System::View Home Page": [
+          7
+        ],
+        "Global::Frontend / Client Layer": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "Global::Infrastructure": [],
+        "Global::Service / Backend Layer": [
+          1,
+          5,
+          6
+        ],
+        "Infrastructure::Docker Deployment": [],
+        "Service / Backend Layer::Backend Framework: Django": [],
+        "Service / Backend Layer::Business Services": [
+          1,
+          5,
+          6
+        ],
+        "Service / Backend Layer::Business Services::Account Service": [
+          1
+        ],
+        "Service / Backend Layer::Business Services::Audit Service": [
+          5
+        ],
+        "Service / Backend Layer::Business Services::Authentication Service": [
+          1
+        ],
+        "Service / Backend Layer::Business Services::Notification Service": [
+          6
+        ],
+        "Service / Backend Layer::Business Services::Resource Service": [],
+        "Service / Backend Layer::Business Services::Works Service": [],
+        "Service / Backend Layer::Recommendation Algorithms": [],
+        "Service / Backend Layer::Recommendation Algorithms::Content Heat / Popularity Based": [],
+        "Service / Backend Layer::Recommendation Algorithms::Social Relation Based": [],
+        "Service / Backend Layer::Recommendation Algorithms::User Collection / History Based": [],
+        "Service / Backend Layer::SQLite Database": []
+      },
+      "predicted_endpoint_anchors": {
+        "Acceso y seguridad::Acceso y consultas administrativas": [
+          0
+        ],
+        "Acceso y seguridad::Cuentas y credenciales": [
+          1
+        ],
+        "Acceso y seguridad::Seguridad web": [],
+        "Funcionalidad de dominio::Catálogo de obras": [
+          2
+        ],
+        "Funcionalidad de dominio::Comentarios y respuestas": [
+          3
+        ],
+        "Funcionalidad de dominio::Favoritos y categorías": [
+          4
+        ],
+        "Funcionalidad de dominio::Gestión y revisión de obras": [
+          5
+        ],
+        "Funcionalidad de dominio::Notificaciones": [
+          6
+        ],
+        "Funcionalidad de dominio::Perfiles y seguimiento": [
+          7
+        ],
+        "Funcionalidad de dominio::Recomendaciones": [
+          8
+        ],
+        "Global::Acceso y seguridad": [
+          0,
+          1
+        ],
+        "Global::Funcionalidad de dominio": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "reference_unanchored_edges": [
+        [
+          "Global::Service / Backend Layer",
+          "Infrastructure::Docker Deployment"
+        ],
+        [
+          "Service / Backend Layer::Business Services",
+          "Service / Backend Layer::Recommendation Algorithms"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::Backend Framework: Django"
+        ],
+        [
+          "Service / Backend Layer::Recommendation Algorithms",
+          "Service / Backend Layer::SQLite Database"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Acceso y consultas administrativas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Acceso y seguridad::Cuentas y credenciales"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Catálogo de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Comentarios y respuestas"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Favoritos y categorías"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Gestión y revisión de obras"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Notificaciones"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Perfiles y seguimiento"
+        ],
+        [
+          "Acceso y seguridad::Seguridad web",
+          "Funcionalidad de dominio::Recomendaciones"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/prompthub/evidencias/l1-9f4fd08db5228df64fdc09ebfbb87ad88a718127458b9f99b98dfc94988db01d.json",
+    "alignment_provenance": {
+      "fingerprint": "96beda37c6616ec7249ea39bdb1cb2eb663630ba7d38297b566d744d96eb6c78",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "c80c4325c75c3f82b5e09b086e357fe41a7d86669f97c4811a9ee0beb5368b32"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/prompthub/evidencias/l2-d8254b1290640d5436a88a304cdcf4316a281a069798fbd9aac2c05e25271c8b.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 2,
+      "l2_completeness_reasoning": "La vista omite las fronteras entre cliente web, servidor Django, soporte algorítmico y persistencia SQLite, así como el entorno Ubuntu y Docker exigido por C-004 a C-013. Quedan sin representación los objetivos de 0,5 s y el tratamiento diferenciado de carga en streaming de NFR-001 a NFR-003, la recuperación y el respaldo de NFR-004 a NFR-008, el límite de concurrencia de C-003 y el respaldo de logs de NFR-016. En los flujos funcionales faltan el envío de códigos por correo de FR-001 y FR-005, la cola de revisión de FR-027 y FR-028, la eliminación de comentarios y respuestas propios de FR-044 y FR-046 y la actualización del contador de no leídos de FR-050 y FR-051. La vista sí identifica las principales áreas de negocio. Para la métrica ASR se evaluaron 36 requisitos, correspondientes a NFR-001 a NFR-013, NFR-016 a NFR-019, C-003 a C-013 y ocho requisitos funcionales que condicionan la arquitectura. Se asignó un punto a FR-022 y FR-049, y medio punto a NFR-009 a NFR-013, NFR-017, FR-001, FR-005, FR-027, FR-028, FR-048 y FR-050. El resultado es 8 de 36.",
+      "l2_faithfulness_score": 2,
+      "l2_faithfulness_reasoning": "NFR-009 y NFR-010 respaldan controles web y autenticación, pero dejan sin sustento el enrutamiento centralizado que afirman las nueve flechas de Seguridad. FR-018 y FR-019 permiten sesiones administrativas, sin establecer que Administración reutilice el componente Cuentas. FR-020 exige un listado de usuarios, sin asignar su obtención a Perfiles. FR-030 y FR-031 describen consultas a la base de datos y dejan sin justificar que Catálogo deba consultar a Gestión y revisión de obras. FR-047, FR-048, FR-036 y FR-043 sustentan necesidades de recomendación, consulta de favoritos y asociación con una obra, pero no fijan las tres dependencias directas de Recomendaciones, Favoritos y Comentarios hacia Catálogo. La nota de Seguridad también concentra el análisis de dependencias de NFR-011 en el mismo componente que controla las solicitudes, sin evidencia de esa asignación. FR-050 sí respalda las dos relaciones de eventos hacia Notificaciones. La tasa cuenta 15 relaciones sin respaldo suficiente sobre 29 elementos estructurales, incluidos 10 componentes y 19 flechas.",
+      "l2_architectural_rationality_score": 2,
+      "l2_architectural_rationality_reasoning": "Seguridad concentra el despacho de solicitudes, la autenticación, el análisis de dependencias y la revalidación. Esto mezcla controles de ejecución con una actividad de verificación del código y deja indeterminada la responsabilidad sobre el cifrado en cliente y servidor de NFR-012. Catálogo depende de Gestión y revisión de obras sin distinguir la lectura pública de la gestión de obras pendientes. Recomendaciones solo muestra una consulta a Catálogo, por lo que quedan sin resolver el acceso a las señales de DR-012 y la aplicación de la preferencia exigida por FR-048 y FR-049. Sin una frontera de persistencia ni una vista de ejecución, no se puede auditar cómo se limita la concurrencia sobre SQLite según C-003 y C-007 ni cómo opera la recuperación de NFR-006. Los eventos de FR-050 ofrecen una separación razonable entre productores y notificaciones.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores prompthub-R001 a prompthub-R010 no aparecen en el extracto y las referencias a líneas de checked_srs.md no son verificables con la evidencia proporcionada. Las flechas carecen de enlaces explícitos a requisitos, incluidas Seguridad hacia los módulos y Recomendaciones hacia Catálogo. La nota de Notificaciones repite FR-023 a FR-026, que corresponden a moderación, y la de Comentarios cita FR-044 y FR-046 sin describir la eliminación por el autor. Los IDs normalizados FR, DR y NFR citados existen en el SRS y varios enlaces son precisos, como FR-030 y FR-031 para Catálogo y FR-050 para los eventos de notificación.",
+      "l2_readability_score": 3,
+      "l2_readability_reasoning": "Las nueve flechas salientes de Seguridad dominan la vista y dificultan seguir los flujos de revisión y notificación. Las notas extensas repiten referencias de moderación en Comentarios y Notificaciones, lo que dificulta localizar la evidencia específica de cada componente. Los dos paquetes aportan agrupación temática, aunque no permiten distinguir las tres fronteras principales del SRS. Las etiquetas de los componentes son claras y el trazo discontinuo permite reconocer los eventos.",
+      "l2_asr_coverage": 0.2222,
+      "l2_unsupported_inference_rate": 0.5172,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"La vista omite las fronteras entre cliente web, servidor Django, soporte algorítmico y persistencia SQLite, así como el entorno Ubuntu y Docker exigido por C-004 a C-013. Quedan sin representación los objetivos de 0,5 s y el tratamiento diferenciado de carga en streaming de NFR-001 a NFR-003, la recuperación y el respaldo de NFR-004 a NFR-008, el límite de concurrencia de C-003 y el respaldo de logs de NFR-016. En los flujos funcionales faltan el envío de códigos por correo de FR-001 y FR-005, la cola de revisión de FR-027 y FR-028, la eliminación de comentarios y respuestas propios de FR-044 y FR-046 y la actualización del contador de no leídos de FR-050 y FR-051. La vista sí identifica las principales áreas de negocio. Para la métrica ASR se evaluaron 36 requisitos, correspondientes a NFR-001 a NFR-013, NFR-016 a NFR-019, C-003 a C-013 y ocho requisitos funcionales que condicionan la arquitectura. Se asignó un punto a FR-022 y FR-049, y medio punto a NFR-009 a NFR-013, NFR-017, FR-001, FR-005, FR-027, FR-028, FR-048 y FR-050. El resultado es 8 de 36.\"}, \"faithfulness\": {\"score\": 2, \"reasoning\": \"NFR-009 y NFR-010 respaldan controles web y autenticación, pero dejan sin sustento el enrutamiento centralizado que afirman las nueve flechas de Seguridad. FR-018 y FR-019 permiten sesiones administrativas, sin establecer que Administración reutilice el componente Cuentas. FR-020 exige un listado de usuarios, sin asignar su obtención a Perfiles. FR-030 y FR-031 describen consultas a la base de datos y dejan sin justificar que Catálogo deba consultar a Gestión y revisión de obras. FR-047, FR-048, FR-036 y FR-043 sustentan necesidades de recomendación, consulta de favoritos y asociación con una obra, pero no fijan las tres dependencias directas de Recomendaciones, Favoritos y Comentarios hacia Catálogo. La nota de Seguridad también concentra el análisis de dependencias de NFR-011 en el mismo componente que controla las solicitudes, sin evidencia de esa asignación. FR-050 sí respalda las dos relaciones de eventos hacia Notificaciones. La tasa cuenta 15 relaciones sin respaldo suficiente sobre 29 elementos estructurales, incluidos 10 componentes y 19 flechas.\"}, \"architectural_rationality\": {\"score\": 2, \"reasoning\": \"Seguridad concentra el despacho de solicitudes, la autenticación, el análisis de dependencias y la revalidación. Esto mezcla controles de ejecución con una actividad de verificación del código y deja indeterminada la responsabilidad sobre el cifrado en cliente y servidor de NFR-012. Catálogo depende de Gestión y revisión de obras sin distinguir la lectura pública de la gestión de obras pendientes. Recomendaciones solo muestra una consulta a Catálogo, por lo que quedan sin resolver el acceso a las señales de DR-012 y la aplicación de la preferencia exigida por FR-048 y FR-049. Sin una frontera de persistencia ni una vista de ejecución, no se puede auditar cómo se limita la concurrencia sobre SQLite según C-003 y C-007 ni cómo opera la recuperación de NFR-006. Los eventos de FR-050 ofrecen una separación razonable entre productores y notificaciones.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores prompthub-R001 a prompthub-R010 no aparecen en el extracto y las referencias a líneas de checked_srs.md no son verificables con la evidencia proporcionada. Las flechas carecen de enlaces explícitos a requisitos, incluidas Seguridad hacia los módulos y Recomendaciones hacia Catálogo. La nota de Notificaciones repite FR-023 a FR-026, que corresponden a moderación, y la de Comentarios cita FR-044 y FR-046 sin describir la eliminación por el autor. Los IDs normalizados FR, DR y NFR citados existen en el SRS y varios enlaces son precisos, como FR-030 y FR-031 para Catálogo y FR-050 para los eventos de notificación.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las nueve flechas salientes de Seguridad dominan la vista y dificultan seguir los flujos de revisión y notificación. Las notas extensas repiten referencias de moderación en Comentarios y Notificaciones, lo que dificulta localizar la evidencia específica de cada componente. Los dos paquetes aportan agrupación temática, aunque no permiten distinguir las tres fronteras principales del SRS. Las etiquetas de los componentes son claras y el trazo discontinuo permite reconocer los eventos.\"}}, \"metrics\": {\"asr_coverage\": 0.2222, \"unsupported_inference_rate\": 0.5172}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 2,\n      \"reasoning\": \"La vista omite las fronteras entre cliente web, servidor Django, soporte algorítmico y persistencia SQLite, así como el entorno Ubuntu y Docker exigido por C-004 a C-013. Quedan sin representación los objetivos de 0,5 s y el tratamiento diferenciado de carga en streaming de NFR-001 a NFR-003, la recuperación y el respaldo de NFR-004 a NFR-008, el límite de concurrencia de C-003 y el respaldo de logs de NFR-016. En los flujos funcionales faltan el envío de códigos por correo de FR-001 y FR-005, la cola de revisión de FR-027 y FR-028, la eliminación de comentarios y respuestas propios de FR-044 y FR-046 y la actualización del contador de no leídos de FR-050 y FR-051. La vista sí identifica las principales áreas de negocio. Para la métrica ASR se evaluaron 36 requisitos, correspondientes a NFR-001 a NFR-013, NFR-016 a NFR-019, C-003 a C-013 y ocho requisitos funcionales que condicionan la arquitectura. Se asignó un punto a FR-022 y FR-049, y medio punto a NFR-009 a NFR-013, NFR-017, FR-001, FR-005, FR-027, FR-028, FR-048 y FR-050. El resultado es 8 de 36.\"\n    },\n    \"faithfulness\": {\n      \"score\": 2,\n      \"reasoning\": \"NFR-009 y NFR-010 respaldan controles web y autenticación, pero dejan sin sustento el enrutamiento centralizado que afirman las nueve flechas de Seguridad. FR-018 y FR-019 permiten sesiones administrativas, sin establecer que Administración reutilice el componente Cuentas. FR-020 exige un listado de usuarios, sin asignar su obtención a Perfiles. FR-030 y FR-031 describen consultas a la base de datos y dejan sin justificar que Catálogo deba consultar a Gestión y revisión de obras. FR-047, FR-048, FR-036 y FR-043 sustentan necesidades de recomendación, consulta de favoritos y asociación con una obra, pero no fijan las tres dependencias directas de Recomendaciones, Favoritos y Comentarios hacia Catálogo. La nota de Seguridad también concentra el análisis de dependencias de NFR-011 en el mismo componente que controla las solicitudes, sin evidencia de esa asignación. FR-050 sí respalda las dos relaciones de eventos hacia Notificaciones. La tasa cuenta 15 relaciones sin respaldo suficiente sobre 29 elementos estructurales, incluidos 10 componentes y 19 flechas.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 2,\n      \"reasoning\": \"Seguridad concentra el despacho de solicitudes, la autenticación, el análisis de dependencias y la revalidación. Esto mezcla controles de ejecución con una actividad de verificación del código y deja indeterminada la responsabilidad sobre el cifrado en cliente y servidor de NFR-012. Catálogo depende de Gestión y revisión de obras sin distinguir la lectura pública de la gestión de obras pendientes. Recomendaciones solo muestra una consulta a Catálogo, por lo que quedan sin resolver el acceso a las señales de DR-012 y la aplicación de la preferencia exigida por FR-048 y FR-049. Sin una frontera de persistencia ni una vista de ejecución, no se puede auditar cómo se limita la concurrencia sobre SQLite según C-003 y C-007 ni cómo opera la recuperación de NFR-006. Los eventos de FR-050 ofrecen una separación razonable entre productores y notificaciones.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores prompthub-R001 a prompthub-R010 no aparecen en el extracto y las referencias a líneas de checked_srs.md no son verificables con la evidencia proporcionada. Las flechas carecen de enlaces explícitos a requisitos, incluidas Seguridad hacia los módulos y Recomendaciones hacia Catálogo. La nota de Notificaciones repite FR-023 a FR-026, que corresponden a moderación, y la de Comentarios cita FR-044 y FR-046 sin describir la eliminación por el autor. Los IDs normalizados FR, DR y NFR citados existen en el SRS y varios enlaces son precisos, como FR-030 y FR-031 para Catálogo y FR-050 para los eventos de notificación.\"\n    },\n    \"readability\": {\n      \"score\": 3,\n      \"reasoning\": \"Las nueve flechas salientes de Seguridad dominan la vista y dificultan seguir los flujos de revisión y notificación. Las notas extensas repiten referencias de moderación en Comentarios y Notificaciones, lo que dificulta localizar la evidencia específica de cada componente. Los dos paquetes aportan agrupación temática, aunque no permiten distinguir las tres fronteras principales del SRS. Las etiquetas de los componentes son claras y el trazo discontinuo permite reconocer los eventos.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.2222,\n    \"unsupported_inference_rate\": 0.5172\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 2, \"reasoning\": \"La vista omite las fronteras entre cliente web, servidor Django, soporte algorítmico y persistencia SQLite, así como el entorno Ubuntu y Docker exigido por C-004 a C-013. Quedan sin representación los objetivos de 0,5 s y el tratamiento diferenciado de carga en streaming de NFR-001 a NFR-003, la recuperación y el respaldo de NFR-004 a NFR-008, el límite de concurrencia de C-003 y el respaldo de logs de NFR-016. En los flujos funcionales faltan el envío de códigos por correo de FR-001 y FR-005, la cola de revisión de FR-027 y FR-028, la eliminación de comentarios y respuestas propios de FR-044 y FR-046 y la actualización del contador de no leídos de FR-050 y FR-051. La vista sí identifica las principales áreas de negocio. Para la métrica ASR se evaluaron 36 requisitos, correspondientes a NFR-001 a NFR-013, NFR-016 a NFR-019, C-003 a C-013 y ocho requisitos funcionales que condicionan la arquitectura. Se asignó un punto a FR-022 y FR-049, y medio punto a NFR-009 a NFR-013, NFR-017, FR-001, FR-005, FR-027, FR-028, FR-048 y FR-050. El resultado es 8 de 36.\"}, \"faithfulness\": {\"score\": 2, \"reasoning\": \"NFR-009 y NFR-010 respaldan controles web y autenticación, pero dejan sin sustento el enrutamiento centralizado que afirman las nueve flechas de Seguridad. FR-018 y FR-019 permiten sesiones administrativas, sin establecer que Administración reutilice el componente Cuentas. FR-020 exige un listado de usuarios, sin asignar su obtención a Perfiles. FR-030 y FR-031 describen consultas a la base de datos y dejan sin justificar que Catálogo deba consultar a Gestión y revisión de obras. FR-047, FR-048, FR-036 y FR-043 sustentan necesidades de recomendación, consulta de favoritos y asociación con una obra, pero no fijan las tres dependencias directas de Recomendaciones, Favoritos y Comentarios hacia Catálogo. La nota de Seguridad también concentra el análisis de dependencias de NFR-011 en el mismo componente que controla las solicitudes, sin evidencia de esa asignación. FR-050 sí respalda las dos relaciones de eventos hacia Notificaciones. La tasa cuenta 15 relaciones sin respaldo suficiente sobre 29 elementos estructurales, incluidos 10 componentes y 19 flechas.\"}, \"architectural_rationality\": {\"score\": 2, \"reasoning\": \"Seguridad concentra el despacho de solicitudes, la autenticación, el análisis de dependencias y la revalidación. Esto mezcla controles de ejecución con una actividad de verificación del código y deja indeterminada la responsabilidad sobre el cifrado en cliente y servidor de NFR-012. Catálogo depende de Gestión y revisión de obras sin distinguir la lectura pública de la gestión de obras pendientes. Recomendaciones solo muestra una consulta a Catálogo, por lo que quedan sin resolver el acceso a las señales de DR-012 y la aplicación de la preferencia exigida por FR-048 y FR-049. Sin una frontera de persistencia ni una vista de ejecución, no se puede auditar cómo se limita la concurrencia sobre SQLite según C-003 y C-007 ni cómo opera la recuperación de NFR-006. Los eventos de FR-050 ofrecen una separación razonable entre productores y notificaciones.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores prompthub-R001 a prompthub-R010 no aparecen en el extracto y las referencias a líneas de checked_srs.md no son verificables con la evidencia proporcionada. Las flechas carecen de enlaces explícitos a requisitos, incluidas Seguridad hacia los módulos y Recomendaciones hacia Catálogo. La nota de Notificaciones repite FR-023 a FR-026, que corresponden a moderación, y la de Comentarios cita FR-044 y FR-046 sin describir la eliminación por el autor. Los IDs normalizados FR, DR y NFR citados existen en el SRS y varios enlaces son precisos, como FR-030 y FR-031 para Catálogo y FR-050 para los eventos de notificación.\"}, \"readability\": {\"score\": 3, \"reasoning\": \"Las nueve flechas salientes de Seguridad dominan la vista y dificultan seguir los flujos de revisión y notificación. Las notas extensas repiten referencias de moderación en Comentarios y Notificaciones, lo que dificulta localizar la evidencia específica de cada componente. Los dos paquetes aportan agrupación temática, aunque no permiten distinguir las tres fronteras principales del SRS. Las etiquetas de los componentes son claras y el trazo discontinuo permite reconocer los eventos.\"}}, \"metrics\": {\"asr_coverage\": 0.2222, \"unsupported_inference_rate\": 0.5172}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 10,
+      "l2_covered_requirement_count": 10,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"prompthub-R001\", \"main_responsibility\": \"Gestión del ciclo de vida de cuentas y credenciales, con validación y transiciones de estado.\", \"covered\": 1, \"evidence\": [\"note right of Cuentas\\n  Gestiona el registro, el inicio y cierre de sesión, y el cambio\\n  y la recuperación de contraseñas. Valida las operaciones y\\n  controla las transiciones de estado de las credenciales.\"], \"reason\": \"El componente Cuentas reúne el registro, la gestión de sesiones y el mantenimiento de contraseñas, y se encarga de sus validaciones y cambios de estado.\"}, {\"req_id\": \"prompthub-R002\", \"main_responsibility\": \"Gestión de sesiones administrativas y consulta autenticada de listados de usuarios y obras.\", \"covered\": 1, \"evidence\": [\"note right of Administracion\\n  Gestiona el inicio y cierre de sesión de administradores.\\n  Permite a los administradores autenticados consultar los\\n  listados de usuarios y obras.\"], \"reason\": \"El componente Administración se encarga de las sesiones y restringe la consulta de ambos listados a administradores autenticados.\"}, {\"req_id\": \"prompthub-R003\", \"main_responsibility\": \"Gestión de perfiles y relaciones de seguimiento, con acceso a obras subidas e historial de navegación y mantenimiento de avatar y nombre de usuario.\", \"covered\": 1, \"evidence\": [\"note right of Perfiles\\n  Presenta los perfiles, las obras subidas y el historial de\\n  navegación. Gestiona las relaciones de seguimiento y permite\\n  actualizar el avatar y el nombre de usuario.\"], \"reason\": \"El componente Perfiles reúne las vistas del usuario, las relaciones de seguimiento y la actualización de los datos del perfil.\"}, {\"req_id\": \"prompthub-R004\", \"main_responsibility\": \"Gestión del ciclo de vida de las obras subidas y de su revisión administrativa.\", \"covered\": 1, \"evidence\": [\"note right of Obras\\n  Gestiona el envío, la edición y la eliminación de obras.\\n  Permite consultar el progreso de revisión y a los administradores\\n  aprobar o rechazar las obras subidas.\"], \"reason\": \"El componente Obras se encarga de las operaciones sobre las obras subidas, la consulta del progreso y las decisiones de revisión.\"}, {\"req_id\": \"prompthub-R005\", \"main_responsibility\": \"Exploración, búsqueda, ordenación, filtrado y consulta de detalles de obras para visitantes y usuarios.\", \"covered\": 1, \"evidence\": [\"note right of Catalogo\\n  Permite a visitantes y usuarios explorar obras, buscarlas por\\n  palabra clave o etiqueta, ordenar y filtrar los resultados\\n  y consultar el detalle de una obra.\"], \"reason\": \"El Catálogo asume la exploración y recuperación de obras y sus detalles para ambos tipos de público.\"}, {\"req_id\": \"prompthub-R006\", \"main_responsibility\": \"Recomendación de obras populares y personalizadas, con opción de desactivar la personalización.\", \"covered\": 1, \"evidence\": [\"note right of Recomendaciones\\n  Ofrece recomendaciones de obras populares y recomendaciones\\n  personalizadas. Permite al usuario desactivar la personalización.\"], \"reason\": \"El componente Recomendaciones ofrece ambas modalidades y permite al usuario desactivar la personalización.\"}, {\"req_id\": \"prompthub-R007\", \"main_responsibility\": \"Gestión de favoritos y categorías con control de visibilidad y consulta de favoritos visibles de otros usuarios.\", \"covered\": 1, \"evidence\": [\"note right of Favoritos\\n  Permite añadir, ver, consultar y quitar favoritos. Permite crear\\n  categorías públicas o privadas, eliminarlas, renombrarlas y cambiar\\n  su visibilidad, así como ver los favoritos visibles de otros usuarios.\"], \"reason\": \"El componente Favoritos reúne la gestión de favoritos y categorías, incluidos los controles de visibilidad y la consulta de favoritos ajenos visibles.\"}, {\"req_id\": \"prompthub-R008\", \"main_responsibility\": \"Publicación y moderación de comentarios y respuestas, con creación de notificaciones a partir de eventos de interacción o revisión.\", \"covered\": 1, \"evidence\": [\"note right of Comentarios\\n  Permite a los usuarios publicar comentarios y respuestas, y a los\\n  administradores consultarlos y eliminarlos.\", \"Comentarios ..> Notificaciones : emite eventos de comentario o respuesta\", \"Obras ..> Notificaciones : emite eventos de cambio en el progreso de revisión\", \"Crea notificaciones al recibir eventos de comentarios, respuestas\\n  o cambios en el progreso de revisión.\"], \"reason\": \"Comentarios se encarga de la publicación y la moderación. Notificaciones crea avisos a partir de los eventos de Comentarios y Obras.\"}, {\"req_id\": \"prompthub-R009\", \"main_responsibility\": \"Consulta de notificaciones no leídas, marcado como leídas y eliminación desde la interfaz.\", \"covered\": 1, \"evidence\": [\"component \\\"Notificaciones\\\" as Notificaciones\", \"En la interfaz de notificaciones\\n  permite consultar las no leídas, marcarlas como leídas y eliminarlas.\"], \"reason\": \"La anotación de Notificaciones asigna al componente la consulta, el cambio de estado y la eliminación desde la interfaz.\"}, {\"req_id\": \"prompthub-R010\", \"main_responsibility\": \"Protección de solicitudes y datos sensibles mediante autenticación, controles contra abusos, revisión de dependencias, cifrado y revalidación.\", \"covered\": 1, \"evidence\": [\"Seguridad --> Cuentas : valida la autenticación cuando se requiere\", \"note right of Seguridad\\n  Protege las solicitudes web, exige autenticación cuando corresponde\\n  y aplica controles contra abusos en el servidor. Verifica las\\n  dependencias en busca de vulnerabilidades y protege los datos\\n  sensibles de usuarios mediante cifrado y revalidación.\"], \"reason\": \"Seguridad tiene asignados los controles sobre solicitudes, dependencias y datos sensibles, y su relación con Cuentas representa la validación de autenticación.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"prompthub-R001\",\n      \"main_responsibility\": \"Gestión del ciclo de vida de cuentas y credenciales, con validación y transiciones de estado.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Cuentas\\n  Gestiona el registro, el inicio y cierre de sesión, y el cambio\\n  y la recuperación de contraseñas. Valida las operaciones y\\n  controla las transiciones de estado de las credenciales.\"\n      ],\n      \"reason\": \"El componente Cuentas reúne el registro, la gestión de sesiones y el mantenimiento de contraseñas, y se encarga de sus validaciones y cambios de estado.\"\n    },\n    {\n      \"req_id\": \"prompthub-R002\",\n      \"main_responsibility\": \"Gestión de sesiones administrativas y consulta autenticada de listados de usuarios y obras.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Administracion\\n  Gestiona el inicio y cierre de sesión de administradores.\\n  Permite a los administradores autenticados consultar los\\n  listados de usuarios y obras.\"\n      ],\n      \"reason\": \"El componente Administración se encarga de las sesiones y restringe la consulta de ambos listados a administradores autenticados.\"\n    },\n    {\n      \"req_id\": \"prompthub-R003\",\n      \"main_responsibility\": \"Gestión de perfiles y relaciones de seguimiento, con acceso a obras subidas e historial de navegación y mantenimiento de avatar y nombre de usuario.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Perfiles\\n  Presenta los perfiles, las obras subidas y el historial de\\n  navegación. Gestiona las relaciones de seguimiento y permite\\n  actualizar el avatar y el nombre de usuario.\"\n      ],\n      \"reason\": \"El componente Perfiles reúne las vistas del usuario, las relaciones de seguimiento y la actualización de los datos del perfil.\"\n    },\n    {\n      \"req_id\": \"prompthub-R004\",\n      \"main_responsibility\": \"Gestión del ciclo de vida de las obras subidas y de su revisión administrativa.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Obras\\n  Gestiona el envío, la edición y la eliminación de obras.\\n  Permite consultar el progreso de revisión y a los administradores\\n  aprobar o rechazar las obras subidas.\"\n      ],\n      \"reason\": \"El componente Obras se encarga de las operaciones sobre las obras subidas, la consulta del progreso y las decisiones de revisión.\"\n    },\n    {\n      \"req_id\": \"prompthub-R005\",\n      \"main_responsibility\": \"Exploración, búsqueda, ordenación, filtrado y consulta de detalles de obras para visitantes y usuarios.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Catalogo\\n  Permite a visitantes y usuarios explorar obras, buscarlas por\\n  palabra clave o etiqueta, ordenar y filtrar los resultados\\n  y consultar el detalle de una obra.\"\n      ],\n      \"reason\": \"El Catálogo asume la exploración y recuperación de obras y sus detalles para ambos tipos de público.\"\n    },\n    {\n      \"req_id\": \"prompthub-R006\",\n      \"main_responsibility\": \"Recomendación de obras populares y personalizadas, con opción de desactivar la personalización.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Recomendaciones\\n  Ofrece recomendaciones de obras populares y recomendaciones\\n  personalizadas. Permite al usuario desactivar la personalización.\"\n      ],\n      \"reason\": \"El componente Recomendaciones ofrece ambas modalidades y permite al usuario desactivar la personalización.\"\n    },\n    {\n      \"req_id\": \"prompthub-R007\",\n      \"main_responsibility\": \"Gestión de favoritos y categorías con control de visibilidad y consulta de favoritos visibles de otros usuarios.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Favoritos\\n  Permite añadir, ver, consultar y quitar favoritos. Permite crear\\n  categorías públicas o privadas, eliminarlas, renombrarlas y cambiar\\n  su visibilidad, así como ver los favoritos visibles de otros usuarios.\"\n      ],\n      \"reason\": \"El componente Favoritos reúne la gestión de favoritos y categorías, incluidos los controles de visibilidad y la consulta de favoritos ajenos visibles.\"\n    },\n    {\n      \"req_id\": \"prompthub-R008\",\n      \"main_responsibility\": \"Publicación y moderación de comentarios y respuestas, con creación de notificaciones a partir de eventos de interacción o revisión.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"note right of Comentarios\\n  Permite a los usuarios publicar comentarios y respuestas, y a los\\n  administradores consultarlos y eliminarlos.\",\n        \"Comentarios ..> Notificaciones : emite eventos de comentario o respuesta\",\n        \"Obras ..> Notificaciones : emite eventos de cambio en el progreso de revisión\",\n        \"Crea notificaciones al recibir eventos de comentarios, respuestas\\n  o cambios en el progreso de revisión.\"\n      ],\n      \"reason\": \"Comentarios se encarga de la publicación y la moderación. Notificaciones crea avisos a partir de los eventos de Comentarios y Obras.\"\n    },\n    {\n      \"req_id\": \"prompthub-R009\",\n      \"main_responsibility\": \"Consulta de notificaciones no leídas, marcado como leídas y eliminación desde la interfaz.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Notificaciones\\\" as Notificaciones\",\n        \"En la interfaz de notificaciones\\n  permite consultar las no leídas, marcarlas como leídas y eliminarlas.\"\n      ],\n      \"reason\": \"La anotación de Notificaciones asigna al componente la consulta, el cambio de estado y la eliminación desde la interfaz.\"\n    },\n    {\n      \"req_id\": \"prompthub-R010\",\n      \"main_responsibility\": \"Protección de solicitudes y datos sensibles mediante autenticación, controles contra abusos, revisión de dependencias, cifrado y revalidación.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Seguridad --> Cuentas : valida la autenticación cuando se requiere\",\n        \"note right of Seguridad\\n  Protege las solicitudes web, exige autenticación cuando corresponde\\n  y aplica controles contra abusos en el servidor. Verifica las\\n  dependencias en busca de vulnerabilidades y protege los datos\\n  sensibles de usuarios mediante cifrado y revalidación.\"\n      ],\n      \"reason\": \"Seguridad tiene asignados los controles sobre solicitudes, dependencias y datos sensibles, y su relación con Cuentas representa la validación de autenticación.\"\n    }\n  ]\n}",
+      "l2_input_signature": "46356ad773efa15aa0006d0a59196d78d53f1537f8119517319f54f87bf42447",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}

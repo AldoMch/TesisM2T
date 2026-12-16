@@ -1,0 +1,53 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title eivas
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web de\ninvestigación\nepidemiológica" as CMP01
+  component "Visualizador geográfico" as CMP02
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Control de solicitudes" as CMP03
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de informes" as CMP04
+  component "Servicio de gestión de\ncasos" as CMP05
+  component "Servicio de investigación\nde itinerarios" as CMP06
+  component "Servicio de análisis de\nasociaciones" as CMP07
+  component "Servicio de análisis de\nbrotes" as CMP08
+  component "Servicio de estadísticas\nepidemiológicas" as CMP10
+}
+package "Análisis" as capa_8 #FFF6E7 {
+  component "Módulo de algoritmos" as CMP09
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Base de datos\nepidemiológica" as CMP11
+  component "Acceso a datos climáticos" as CMP12
+}
+CMP01 --> CMP02
+CMP01 --> CMP03
+CMP03 --> CMP04
+CMP03 --> CMP05
+CMP03 --> CMP06
+CMP03 --> CMP07
+CMP03 --> CMP08
+CMP03 --> CMP10
+CMP04 --> CMP11
+CMP05 --> CMP11
+CMP06 --> CMP11
+CMP07 --> CMP11
+CMP08 --> CMP09
+CMP08 --> CMP11
+CMP10 --> CMP11
+CMP10 --> CMP12
+@enduml

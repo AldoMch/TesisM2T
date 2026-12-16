@@ -1,0 +1,218 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Backend Layer::Flask: Backend Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Backend Layer::Netron: Model Conversion & Parsing",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Algorithm Support & Model Processing Module"
+      ]
+    },
+    {
+      "gt_node": "Backend Layer::SQLAlchemy: ORM Framework",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Data Presentation Layer::Netron: Graph Representation Language",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Evolution & Topology Graph Service"
+      ]
+    },
+    {
+      "gt_node": "Data Presentation Layer::RESTful API Design",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::API Gateway & Security Enforcer"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::Netron: Node Drawing Features",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Evolution & Topology Graph Service",
+        "Global::Web Front-End Module"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::React Framework",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Web Front-End Module"
+      ]
+    },
+    {
+      "gt_node": "Frontend Layer::React-Router: Page Navigation",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Database Layer::MySQL: Relational Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::MySQL Database"
+      ]
+    },
+    {
+      "gt_node": "Storage / Database Layer::Neo4j: Graph Database",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Global::Neo4j Graph Database"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Global::API Gateway & Security Enforcer",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Presentation Layer::RESTful API Design"
+      ]
+    },
+    {
+      "predicted_node": "Global::Algorithm Support & Model Processing Module",
+      "grounded": true,
+      "reference_nodes": [
+        "Backend Layer::Netron: Model Conversion & Parsing"
+      ]
+    },
+    {
+      "predicted_node": "Global::Encrypted Model Artifact Storage",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Evolution & Topology Graph Service",
+      "grounded": true,
+      "reference_nodes": [
+        "Data Presentation Layer::Netron: Graph Representation Language"
+      ]
+    },
+    {
+      "predicted_node": "Global::Model Management Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::MySQL Database",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Database Layer::MySQL: Relational Database"
+      ]
+    },
+    {
+      "predicted_node": "Global::Neo4j Graph Database",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ]
+    },
+    {
+      "predicted_node": "Global::User & Identity Management Service",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Global::Web Front-End Module",
+      "grounded": true,
+      "reference_nodes": [
+        "Frontend Layer::Netron: Node Drawing Features",
+        "Frontend Layer::React Framework"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Global::Algorithm Support & Model Processing Module"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Backend Layer::Netron: Model Conversion & Parsing"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Evolution & Topology Graph Service"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Presentation Layer::Netron: Graph Representation Language"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::API Gateway & Security Enforcer"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Data Presentation Layer::RESTful API Design"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "gt_nodes": [
+        "Frontend Layer::Netron: Node Drawing Features",
+        "Frontend Layer::React Framework"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Global::Web Front-End Module"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::MySQL Database"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::MySQL: Relational Database"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Global::Neo4j Graph Database"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Storage / Database Layer::Neo4j: Graph Database"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Backend Layer::Flask: Backend Framework",
+    "Backend Layer::SQLAlchemy: ORM Framework",
+    "Frontend Layer::React-Router: Page Navigation"
+  ],
+  "unmatched_predicted_nodes": [
+    "Global::Encrypted Model Artifact Storage",
+    "Global::Model Management Service",
+    "Global::User & Identity Management Service"
+  ],
+  "_provenance": {
+    "fingerprint": "4065a4ba398d8a55686048c8f0111851cb5459ba2b450b4cc73c6b52a61f724c",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

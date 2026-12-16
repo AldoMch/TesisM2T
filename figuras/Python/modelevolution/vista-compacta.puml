@@ -1,0 +1,51 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title modelevolution
+package "Presentación" as capa_1 #EEF4FA {
+  component "Interfaz web" as CMP01
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Servicio de cuentas y\npermisos" as CMP02
+  component "Servicio de modelos" as CMP04
+  component "Servicio de evolución de\nmodelos" as CMP05
+}
+package "Algoritmos" as capa_7 #FFF6E7 {
+  component "Módulo de soporte\nalgorítmico" as CMP06
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Repositorio de cuentas y\nmodelos en MySQL" as CMP07
+  component "Repositorio de evolución\nen Neo4j" as CMP08
+}
+package "Seguridad" as capa_16 #F4EEFA {
+  component "Autenticación y control de\nacceso" as CMP03
+  component "Protección de datos en\ntránsito" as CMP09
+}
+CMP01 --> CMP02
+CMP01 --> CMP03
+CMP01 --> CMP04
+CMP01 --> CMP05
+CMP01 --> CMP09
+CMP02 --> CMP03
+CMP02 --> CMP07
+CMP02 --> CMP09
+CMP03 --> CMP07
+CMP03 --> CMP09
+CMP04 --> CMP03
+CMP04 --> CMP07
+CMP04 --> CMP09
+CMP05 --> CMP03
+CMP05 --> CMP06
+CMP05 --> CMP08
+CMP05 --> CMP09
+@enduml

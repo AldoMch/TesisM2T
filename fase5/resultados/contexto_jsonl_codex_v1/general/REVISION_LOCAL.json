@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "verification_id": "c8bd8d552bd6427daeb7655f7afdc1d8",
+  "generated_at": "2026-11-24T07:02:31.103975-05:00",
+  "unit": "carpeta de proyecto; execution_id desconocido (no equivale a número de intentos)",
+  "total_projects": 2,
+  "eligible_projects": 2,
+  "states": {
+    "prior": {
+      "passed": 2
+    },
+    "requirements": {
+      "passed": 2
+    },
+    "grammar": {
+      "passed": 2
+    },
+    "fidelity": {
+      "passed": 2
+    },
+    "syntax": {
+      "passed": 2
+    },
+    "render": {
+      "passed": 2
+    },
+    "reference": {
+      "passed": 2
+    },
+    "l1": {
+      "not_run": 2
+    },
+    "l2": {
+      "not_run": 2
+    }
+  },
+  "descriptive_statistics": {
+    "input_requirements": {
+      "n": 2,
+      "mean": 20.5,
+      "median": 20.5,
+      "min": 20,
+      "max": 21
+    },
+    "requirements": {
+      "n": 2,
+      "mean": 20.5,
+      "median": 20.5,
+      "min": 20,
+      "max": 21
+    },
+    "components": {
+      "n": 2,
+      "mean": 23.5,
+      "median": 23.5,
+      "min": 22,
+      "max": 25
+    },
+    "connectors": {
+      "n": 2,
+      "mean": 45.5,
+      "median": 45.5,
+      "min": 42,
+      "max": 49
+    },
+    "coverage": {
+      "n": 2,
+      "mean": 100.0,
+      "median": 100.0,
+      "min": 100.0,
+      "max": 100.0
+    },
+    "reference_elements": {
+      "n": 2,
+      "mean": 19,
+      "median": 19.0,
+      "min": 18,
+      "max": 20
+    },
+    "reference_relations": {
+      "n": 2,
+      "mean": 3,
+      "median": 3.0,
+      "min": 2,
+      "max": 4
+    },
+    "components_per_reference_element": {
+      "n": 2,
+      "mean": 1.2361111111111112,
+      "median": 1.2361111111111112,
+      "min": 1.2222222222222223,
+      "max": 1.25
+    },
+    "connectors_per_reference_relation": {
+      "n": 2,
+      "mean": 16.625,
+      "median": 16.625,
+      "min": 12.25,
+      "max": 21.0
+    }
+  },
+  "renderer": "`/usr/bin/plantuml`",
+  "projects": [
+    {
+      "paths": {
+        "language": "JAVA",
+        "name": "ModelSharePlatform",
+        "dataset_dir": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform",
+        "output_dir": "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/ModelSharePlatform"
+      },
+      "status": "F3 aceptado",
+      "issues": [],
+      "input_requirement_count": 20,
+      "model": {
+        "requirement_count": 20,
+        "component_count": 22,
+        "connector_count": 42,
+        "covered_requirement_count": 20
+      },
+      "puml": {
+        "errors": [],
+        "component_count": 22,
+        "connector_count": 42
+      },
+      "render": {
+        "status": "ok",
+        "detail": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/ModelSharePlatform/evidencias_fase5/JAVA_ModelSharePlatform_2026-11-24_07-02-31_103366.svg",
+        "evidence": {
+          "version": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-version"
+            ],
+            "returncode": 0,
+            "stdout": "PlantUML version 1.2020.02 (Sun Mar 01 05:22:07 PET 2020)\n(GPL source distribution)\nJava Runtime: OpenJDK Runtime Environment\nJVM: OpenJDK 64-Bit Server VM\nJava Version: 21.0.12.1+1-1-24.04.4-Ubuntu\nOperating System: Linux\nDefault Encoding: UTF-8\nLanguage: en\nCountry: null\nMachine: pop-os\nPLANTUML_LIMIT_SIZE: 4096\nProcessors: 8\nMax Memory: 6,257,901,568\nTotal Memory: 398,458,880\nFree Memory: 390,249,888\nUsed Memory: 8,208,992\nThread Active Count: 1\n\nThe environment variable GRAPHVIZ_DOT has not been set\nDot executable is /usr/bin/dot\nDot version: dot - graphviz version 2.43.0 (0)\nInstallation seems OK. File generation OK\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.2030164749994583
+          },
+          "capabilities": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-help"
+            ],
+            "returncode": 0,
+            "stdout": "Usage: java -jar plantuml.jar [options] -gui\n\t(to execute the GUI)\n    or java -jar plantuml.jar [options] [file/dir] [file/dir] [file/dir]\n\t(to process files or directories)\n\nYou can use the following wildcards in files/dirs:\n\t*\tmeans any characters but '/'\n\t?\tone and only one character but '/'\n\t**\tmeans any characters (used to recurse through directories)\n\nwhere options include:\n    -gui\t\tTo run the graphical user interface\n    -tpng\t\tTo generate images using PNG format (default)\n    -tsvg\t\tTo generate images using SVG format\n    -teps\t\tTo generate images using EPS format\n    -tpdf\t\tTo generate images using PDF format\n    -tvdx\t\tTo generate images using VDX format\n    -txmi\t\tTo generate XMI file for class diagram\n    -tscxml\t\tTo generate SCXML file for state diagram\n    -thtml\t\tTo generate HTML file for class diagram\n    -ttxt\t\tTo generate images with ASCII art\n    -tutxt\t\tTo generate images with ASCII art using Unicode characters\n    -tlatex\t\tTo generate images using LaTeX/Tikz format\n    -tlatex:nopreamble\tTo generate images using LaTeX/Tikz format without preamble\n    -o[utput] \"dir\"\tTo generate images in the specified directory\n    -DVAR1=value\tTo set a preprocessing variable as if '!define VAR1 value' were used\n    -Sparam1=value\tTo set a skin parameter as if 'skinparam param1 value' were used\n    -r[ecurse]\t\trecurse through directories\n    -I/path/to/file\tTo include file as if '!include file' were used\n    -I/path/to/*.puml\tTo include files with pattern\n    -charset xxx\tTo use a specific charset (default is UTF-8)\n    -e[x]clude pattern\tTo exclude files that match the provided pattern\n    -metadata\t\tTo retrieve PlantUML sources from PNG images\n    -nometadata\t\tTo NOT export metadata in PNG/SVG generated files\n    -checkmetadata\t\tSkip PNG files that don't need to be regenerated\n    -version\t\tTo display information about PlantUML and Java versions\n    -checkversion\tTo check if a newer version is available for download\n    -v[erbose]\t\tTo have log information\n    -quiet\t\tTo NOT print error message into the console\n    -debugsvek\t\tTo generate intermediate svek files\n    -h[elp]\t\tTo display this help message\n    -testdot\t\tTo test the installation of graphviz\n    -graphvizdot \"exe\"\tTo specify dot executable\n    -p[ipe]\t\tTo use stdin for PlantUML source and stdout for PNG/SVG/EPS generation\n    -encodesprite 4|8|16[z] \"file\"\tTo encode a sprite at gray level (z for compression) from an image\n    -computeurl|-encodeurl\tTo compute the encoded URL of a PlantUML source file\n    -decodeurl\t\tTo retrieve the PlantUML source from an encoded URL\n    -syntax\t\tTo report any syntax error from standard input without generating images\n    -language\t\tTo print the list of PlantUML keywords\n    -checkonly\t\tTo check the syntax of files without generating images\n    -failfast\t\tTo stop processing as soon as a syntax error in diagram occurs\n    -failfast2\t\tTo do a first syntax check before processing files, to fail even faster\n    -pattern\t\tTo print the list of Regular Expression used by PlantUML\n    -duration\t\tTo print the duration of complete diagrams processing\n    -nbthread N\t\tTo use (N) threads for processing\n    -nbthread auto\tTo use 8 threads for processing\n    -timeout N\t\tProcessing timeout in (N) seconds. Defaults to 15 minutes (900 seconds).\n    -author[s]\t\tTo print information about PlantUML authors\n    -overwrite\t\tTo allow to overwrite read only files\n    -printfonts\t\tTo print fonts available on your system\n    -enablestats\tTo enable statistics computation\n    -disablestats\tTo disable statistics computation (default)\n    -htmlstats\t\tTo output general statistics in file plantuml-stats.html\n    -xmlstats\t\tTo output general statistics in file plantuml-stats.xml\n    -realtimestats\tTo generate statistics on the fly rather than at the end\n    -loopstats\t\tTo continuously print statistics about usage\n    -splash\t\tTo display a splash screen with some progress bar\n    -progress\t\tTo display a textual progress bar in console\n    -pipeimageindex N\tTo generate the Nth image with pipe option\n    -stdlib\t\tTo print standard library info\n    -extractstdlib\tTo extract PlantUML Standard Library into stdlib folder\n    -filename \"example.puml\"\tTo override %filename% variable\n    -preproc\t\tTo output preprocessor text of diagrams\n    -cypher\t\tTo cypher texts of diagrams so that you can share them\n\nIf needed, you can setup the environment variable GRAPHVIZ_DOT.\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.13607215900083247
+          },
+          "syntax": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-checkonly",
+              "/tmp/tesis_m2t_px2powm9/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 1.110604454001077
+          },
+          "render": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-tsvg",
+              "/tmp/tesis_m2t_px2powm9/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 2.1794356499995047,
+            "artifact_sha256": "30238f23eb0757bc21290191bbadc36461a5677d567d57d5bda7ea004fa58399",
+            "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/ModelSharePlatform/evidencias_fase5/JAVA_ModelSharePlatform_2026-11-24_07-02-31_103366.svg"
+          }
+        }
+      },
+      "reference": {
+        "element_counts": {
+          "rectangle": 8,
+          "component": 0,
+          "database": 6,
+          "package": 4,
+          "node": 0,
+          "interface": 0
+        },
+        "relation_counts": {
+          "-->": 2,
+          "..>": 0,
+          "--": 0,
+          "..": 0
+        }
+      },
+      "dimensions": {
+        "prior": {
+          "status": "passed",
+          "phase2": "not_run (sin acreditación de intento)",
+          "phase3": "passed",
+          "reason": "Modelo revalidado con reglas F3 actuales; F2 histórico no acreditado."
+        },
+        "requirements": {
+          "status": "passed"
+        },
+        "grammar": {
+          "status": "passed",
+          "errors": [],
+          "format": "enriquecido"
+        },
+        "fidelity": {
+          "status": "passed"
+        },
+        "syntax": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-checkonly",
+            "/tmp/tesis_m2t_px2powm9/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 1.110604454001077
+        },
+        "render": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-tsvg",
+            "/tmp/tesis_m2t_px2powm9/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 2.1794356499995047,
+          "artifact_sha256": "30238f23eb0757bc21290191bbadc36461a5677d567d57d5bda7ea004fa58399",
+          "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/ModelSharePlatform/evidencias_fase5/JAVA_ModelSharePlatform_2026-11-24_07-02-31_103366.svg"
+        },
+        "reference": {
+          "status": "passed",
+          "reason": "Archivo legible; no implica correspondencia."
+        },
+        "l1": {
+          "status": "not_run",
+          "reason": "L1 requiere --l1-cache-root o --juez-l1."
+        },
+        "l2": {
+          "status": "not_run",
+          "reason": "L2 requiere --juez-l2 y un juez configurado."
+        }
+      },
+      "fidelity": {
+        "missing_components": [],
+        "unexpected_components": [],
+        "component_name_mismatches": [],
+        "alias_mismatches": [],
+        "alias_collisions": [],
+        "missing_connectors": [],
+        "unexpected_connectors": [],
+        "model_duplicate_connectors": [],
+        "parse_errors": [],
+        "expected_aliases": {
+          "CMP_01": "CMP01",
+          "CMP_02": "CMP02",
+          "CMP_03": "CMP03",
+          "CMP_04": "CMP04",
+          "CMP_05": "CMP05",
+          "CMP_06": "CMP06",
+          "CMP_07": "CMP07",
+          "CMP_08": "CMP08",
+          "CMP_09": "CMP09",
+          "CMP_10": "CMP10",
+          "CMP_11": "CMP11",
+          "CMP_12": "CMP12",
+          "CMP_13": "CMP13",
+          "CMP_14": "CMP14",
+          "CMP_15": "CMP15",
+          "CMP_16": "CMP16",
+          "CMP_17": "CMP17",
+          "CMP_18": "CMP18",
+          "CMP_19": "CMP19",
+          "CMP_20": "CMP20",
+          "CMP_21": "CMP21",
+          "CMP_22": "CMP22"
+        },
+        "status": "passed",
+        "annotations": {
+          "layers_match": true,
+          "component_layers_match": true,
+          "responsibilities_and_traces_match": true,
+          "source_errors": [],
+          "status": "passed"
+        }
+      },
+      "requirements": {
+        "status": "passed",
+        "missing_requirements": [],
+        "unexpected_requirements": [],
+        "modified_requirements": [],
+        "input_count": 20,
+        "candidate_count": 20,
+        "declared_coverage": {
+          "universe": "R_A = IDs del candidato (contrato actual F3)",
+          "numerator": 20,
+          "denominator": 20,
+          "percent": 100.0,
+          "zero_policy": "undefined (null)"
+        }
+      },
+      "hashes": {
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/req_final.jsonl": "c0bb58a6545f5e24887ae0ac2bae2171e090bb80ad1e98a55af6ebd86720ba30",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/AD/ad.puml": "db329440b3ea30f3983dbb1cf2b323dfb5cfc38dfa36a86022c3aba47d049516",
+        "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/ModelSharePlatform/3_modelo_validado.json": "0794a7a5388442e21347f6966e5457ede8309115fb9ab8cde547c9f4878bed93",
+        "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/ModelSharePlatform/4_codigo_final.puml": "650ae3919209182cc6fa5319d538f92dc139cfcf9e735119408a6264cc3fc85f",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/ModelSharePlatform/checked_srs.md": "0c6a6e2dbcff30f79d16e044e93ae4538868d814d56a992c72144a80d2c78333"
+      },
+      "provenance": "unverified: sin manifiesto de intento",
+      "execution_id": null,
+      "puml_content": "@startuml\n' formato: m2t-enriquecido-v1\npackage \"application\" as CAPA_1 {\ncomponent \"Interfaz de aplicación\" as CMP02\ncomponent \"Servicio de administración\" as CMP19\ncomponent \"Servicio de sincronización\" as CMP20\n}\npackage \"business\" as CAPA_2 {\ncomponent \"Servicio de cuentas\" as CMP03\ncomponent \"Servicio de preguntas y respuestas\" as CMP05\ncomponent \"Servicio de blogs\" as CMP06\ncomponent \"Servicio de catálogo de modelos\" as CMP08\ncomponent \"Servicio de compra de modelos\" as CMP10\ncomponent \"Servicio de ejecución de modelos\" as CMP12\ncomponent \"Servicio de recomendaciones\" as CMP13\ncomponent \"Servicio de conjuntos de datos\" as CMP15\ncomponent \"Servicio de seguimiento\" as CMP17\n}\npackage \"data\" as CAPA_3 {\ncomponent \"Repositorio de cuentas\" as CMP04\ncomponent \"Repositorio de publicaciones\" as CMP07\ncomponent \"Repositorio de modelos\" as CMP09\ncomponent \"Repositorio de compras\" as CMP11\ncomponent \"Repositorio de historial de navegación\" as CMP14\ncomponent \"Repositorio de conjuntos de datos\" as CMP16\ncomponent \"Repositorio de seguimiento\" as CMP18\n}\npackage \"operations\" as CAPA_4 {\ncomponent \"Supervisión operativa\" as CMP21\ncomponent \"Recuperación operativa\" as CMP22\n}\npackage \"presentation\" as CAPA_5 {\ncomponent \"Interfaz web\" as CMP01\n}\nCMP01 --> CMP02 : solicitud de operación\nCMP02 --> CMP03 : operación de cuenta y verificación de identidad\nCMP02 --> CMP05 : operación de preguntas y respuestas\nCMP02 --> CMP06 : operación de artículos y comentarios\nCMP02 --> CMP08 : operación de catálogo\nCMP02 --> CMP10 : compra y descarga de modelos\nCMP02 --> CMP12 : solicitud de ejecución y consulta de resultados\nCMP02 --> CMP13 : registro de navegación y solicitud de recomendaciones\nCMP02 --> CMP15 : operación de conjuntos de datos\nCMP02 --> CMP17 : operación de seguimiento\nCMP02 --> CMP19 : solicitud administrativa confirmada\nCMP03 --> CMP04 : persistencia de cuentas\nCMP03 --> CMP20 : notificación de cambios confirmados en cuentas\nCMP05 --> CMP07 : persistencia de preguntas y respuestas\nCMP05 --> CMP20 : notificación de cambios confirmados en preguntas y respuestas\nCMP06 --> CMP07 : persistencia de artículos y comentarios\nCMP06 --> CMP20 : notificación de cambios confirmados en blogs\nCMP08 --> CMP09 : persistencia de archivos, metadatos y revisión\nCMP08 --> CMP20 : notificación de cambios confirmados en modelos\nCMP10 --> CMP08 : consulta de condiciones de venta y acceso a archivos de compra autorizada\nCMP10 --> CMP11 : registro y consulta de adquisiciones\nCMP10 --> CMP20 : notificación de compras registradas\nCMP12 --> CMP08 : consulta de titularidad y acceso al modelo autorizado\nCMP12 --> CMP10 : consulta de modelos comprados\nCMP12 --> CMP15 : acceso a conjuntos de datos de la plataforma\nCMP13 --> CMP03 : consulta de datos de registro\nCMP13 --> CMP08 : consulta de catálogo para recomendaciones\nCMP13 --> CMP14 : registro y consulta de historial de navegación\nCMP15 --> CMP16 : persistencia y consulta de conjuntos de datos\nCMP15 --> CMP20 : notificación de cambios confirmados en conjuntos de datos\nCMP17 --> CMP03 : consulta de perfiles abreviados\nCMP17 --> CMP18 : persistencia y consulta de relaciones\nCMP17 --> CMP20 : notificación de cambios confirmados en seguimiento\nCMP19 --> CMP03 : verificación de rol, cancelación de cuenta y consulta de listado\nCMP19 --> CMP05 : eliminación administrativa de preguntas y respuestas\nCMP19 --> CMP06 : eliminación administrativa de artículos y comentarios\nCMP19 --> CMP08 : eliminación administrativa de modelos\nCMP19 --> CMP15 : eliminación administrativa de conjuntos de datos\nCMP20 --> CMP01 : actualización de vistas afectadas\nCMP21 --> CMP02 : comprobación de disponibilidad de funciones\nCMP21 --> CMP22 : aviso de fallo detectado\nCMP22 --> CMP02 : restablecimiento y verificación de operaciones\nnote right of CMP01\nResponsabilidad declarada: Presentar las operaciones con un diseño minimalista y consistente, accesos directos a operaciones frecuentes y navegación agrupada. Permitir cambiar entre chino e inglés y funcionar en los navegadores modernos compatibles. Preguntar si se guardan los cambios pendientes al salir del editor de preguntas o respuestas, confirmar acciones administrativas, mostrar perfiles abreviados y estados de seguimiento, presentar resultados de ejecución y aplicar las actualizaciones de datos en pantalla.\nTraza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011\nTraza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030\nTraza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nTraza declarada: ModelSharePlatform-R009-A; fuentes del requisito: NFR-005, NFR-006\nTraza declarada: ModelSharePlatform-R009-B; fuentes del requisito: NFR-012\nTraza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004\nTraza declarada: ModelSharePlatform-R013; fuentes del requisito: C-005, C-006\nend note\nnote right of CMP02\nResponsabilidad declarada: Exponer contratos extensibles para las operaciones de negocio y dirigir cada petición al módulo responsable. Validar las entradas y aplicar los controles de acceso correspondientes antes de invocar las operaciones protegidas.\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nTraza declarada: ModelSharePlatform-R012-A; fuentes del requisito: NFR-014\nend note\nnote right of CMP03\nResponsabilidad declarada: Gestionar el registro, el inicio y cierre de sesión, las solicitudes de recuperación de contraseña por correo electrónico y la actualización de información personal por el titular autenticado. Proporcionar identidad, roles, perfiles abreviados y datos de registro para los módulos autorizados. Gestionar el listado y la cancelación de cuentas solicitada por administración.\nTraza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005\nTraza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023\nTraza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030\nTraza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP04\nResponsabilidad declarada: Persistir y consultar los datos de registro, perfil, autenticación y estado de las cuentas mediante operaciones de acceso parametrizadas.\nTraza declarada: ModelSharePlatform-R001; fuentes del requisito: AD-001, DR-001, FR-001, FR-002, FR-003, FR-004, FR-005\nTraza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023\nTraza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP05\nResponsabilidad declarada: Permitir a usuarios autenticados publicar preguntas y respuestas y editar o eliminar las propias. Coordinar la persistencia y procesar las eliminaciones confirmadas solicitadas por administración.\nTraza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nend note\nnote right of CMP06\nResponsabilidad declarada: Permitir a usuarios autenticados publicar artículos y modificar o eliminar los propios. Validar que los comentarios tengan contenido y respeten la longitud permitida. Permitir la edición al autor del comentario y su eliminación al autor del comentario, al autor del artículo asociado o a un administrador. Persistir las modificaciones y procesar las eliminaciones administrativas confirmadas de artículos y comentarios.\nTraza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014\nTraza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nend note\nnote right of CMP07\nResponsabilidad declarada: Persistir y consultar preguntas, respuestas, artículos y comentarios con sus asociaciones y autorías mediante operaciones parametrizadas.\nTraza declarada: ModelSharePlatform-R002; fuentes del requisito: DR-002, DR-003, FR-006, FR-007, FR-008, FR-009, FR-010, FR-011\nTraza declarada: ModelSharePlatform-R003-A; fuentes del requisito: DR-004, FR-012, FR-013, FR-014\nTraza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP08\nResponsabilidad declarada: Validar las cargas de usuarios autenticados, incluidos los datos básicos, las instrucciones de uso, los archivos obligatorios, la configuración de venta y el precio. Colocar cargas válidas en revisión y gestionar el listado, la edición y la eliminación de modelos propios. Proporcionar datos de venta y archivos a los módulos autorizados y procesar las eliminaciones administrativas confirmadas.\nTraza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021\nTraza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nend note\nnote right of CMP09\nResponsabilidad declarada: Persistir y recuperar metadatos, archivos, titularidad, condiciones de venta y estado de revisión de los modelos mediante operaciones parametrizadas para las consultas de datos.\nTraza declarada: ModelSharePlatform-R004-A; fuentes del requisito: DR-006, FR-018, FR-020, FR-021\nTraza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP10\nResponsabilidad declarada: Gestionar la compra y el pago de modelos para usuarios autenticados. Registrar la adquisición en la lista del comprador solo tras confirmar el éxito del pago. Verificar la adquisición antes de habilitar la descarga de archivos y proporcionar el listado y la comprobación de compras al servicio de ejecución.\nTraza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nend note\nnote right of CMP11\nResponsabilidad declarada: Registrar compras exitosas y consultar el listado y las adquisiciones de cada cuenta mediante operaciones parametrizadas.\nTraza declarada: ModelSharePlatform-R004-B; fuentes del requisito: AD-001, DR-006, FR-019, FR-024\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP12\nResponsabilidad declarada: Verificar que el modelo seleccionado pertenece al usuario autenticado o figura entre sus compras. Ejecutarlo en línea con el conjunto de datos seleccionado de la plataforma o con el archivo cargado para la ejecución, aplicar controles de aislamiento y devolver el resultado a la interfaz.\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP13\nResponsabilidad declarada: Registrar y recuperar el historial de navegación por cuenta y combinarlo con la información de registro para seleccionar modelos del catálogo y recomendarlos a usuarios autenticados.\nTraza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023\nend note\nnote right of CMP14\nResponsabilidad declarada: Almacenar y consultar las interacciones de navegación asociadas a cada cuenta para generar recomendaciones.\nTraza declarada: ModelSharePlatform-R004-D; fuentes del requisito: AD-003, DR-009, FR-023\nend note\nnote right of CMP15\nResponsabilidad declarada: Gestionar las cargas y descargas de conjuntos de datos gratuitos. Comprobar la existencia del conjunto solicitado y la titularidad antes de permitir ediciones o eliminaciones de usuarios. Proporcionar los conjuntos de la plataforma para ejecución autorizada y procesar las eliminaciones administrativas confirmadas.\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nend note\nnote right of CMP16\nResponsabilidad declarada: Persistir nombres, rutas, contenidos, titularidad y disponibilidad para descarga gratuita, y consultar la existencia de los conjuntos mediante operaciones de acceso parametrizadas.\nTraza declarada: ModelSharePlatform-R004-C; fuentes del requisito: AD-001, DR-006, FR-022\nTraza declarada: ModelSharePlatform-R005; fuentes del requisito: AD-004, DR-007, FR-025, FR-026, FR-027, FR-028\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP17\nResponsabilidad declarada: Gestionar altas y bajas de seguimiento, consultar y mantener las listas y combinar el estado de seguimiento con los perfiles abreviados.\nTraza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030\nend note\nnote right of CMP18\nResponsabilidad declarada: Persistir y consultar relaciones entre seguidores y usuarios seguidos mediante operaciones parametrizadas.\nTraza declarada: ModelSharePlatform-R006; fuentes del requisito: DR-008, FR-029, FR-030\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP19\nResponsabilidad declarada: Verificar la identidad y el rol del administrador y exigir confirmación vinculada a la acción y al elemento seleccionado. Coordinar la cancelación de cuentas y la eliminación de contenido ilegal con los servicios responsables y devolver el listado o los datos afectados tras confirmar los cambios.\nTraza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nTraza declarada: ModelSharePlatform-R008; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP20\nResponsabilidad declarada: Recibir cambios confirmados en el servidor y coordinar con la interfaz web la actualización o recarga de las vistas afectadas dentro de tres segundos desde la confirmación del cambio, incluida la sección de comentarios y las vistas administrativas.\nTraza declarada: ModelSharePlatform-R003-B; fuentes del requisito: DR-005, FR-015, FR-016, FR-017\nTraza declarada: ModelSharePlatform-R007-A; fuentes del requisito: AD-002, DR-010, FR-031\nTraza declarada: ModelSharePlatform-R007-B; fuentes del requisito: AD-002, DR-010, FR-032\nTraza declarada: ModelSharePlatform-R010; fuentes del requisito: NFR-004\nend note\nnote right of CMP21\nResponsabilidad declarada: Comprobar el estado de los módulos y la disponibilidad de las funciones, identificar fallos automáticamente y señalar caídas asociadas a sobrecarga para activar la recuperación.\nTraza declarada: ModelSharePlatform-R011; fuentes del requisito: NFR-011\nTraza declarada: ModelSharePlatform-R012-B; fuentes del requisito: NFR-013\nend note\nnote right of CMP22\nResponsabilidad declarada: Activar la recuperación de los módulos afectados según el fallo detectado y verificar el restablecimiento de la plataforma dentro de una hora tras una caída por sobrecarga.\nTraza declarada: ModelSharePlatform-R011; fuentes del requisito: NFR-011\nTraza declarada: ModelSharePlatform-R012-B; fuentes del requisito: NFR-013\nend note\n@enduml\n",
+      "projection_format": "enriquecido"
+    },
+    {
+      "paths": {
+        "language": "JAVA",
+        "name": "SmartRecipe",
+        "dataset_dir": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe",
+        "output_dir": "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/SmartRecipe"
+      },
+      "status": "F3 aceptado",
+      "issues": [],
+      "input_requirement_count": 21,
+      "model": {
+        "requirement_count": 21,
+        "component_count": 25,
+        "connector_count": 49,
+        "covered_requirement_count": 21
+      },
+      "puml": {
+        "errors": [],
+        "component_count": 25,
+        "connector_count": 49
+      },
+      "render": {
+        "status": "ok",
+        "detail": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/SmartRecipe/evidencias_fase5/JAVA_SmartRecipe_2026-11-24_07-02-31_088420.svg",
+        "evidence": {
+          "version": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-version"
+            ],
+            "returncode": 0,
+            "stdout": "PlantUML version 1.2020.02 (Sun Mar 01 05:22:07 PET 2020)\n(GPL source distribution)\nJava Runtime: OpenJDK Runtime Environment\nJVM: OpenJDK 64-Bit Server VM\nJava Version: 21.0.12.1+1-1-24.04.4-Ubuntu\nOperating System: Linux\nDefault Encoding: UTF-8\nLanguage: en\nCountry: null\nMachine: pop-os\nPLANTUML_LIMIT_SIZE: 4096\nProcessors: 8\nMax Memory: 6,257,901,568\nTotal Memory: 398,458,880\nFree Memory: 390,249,888\nUsed Memory: 8,208,992\nThread Active Count: 1\n\nThe environment variable GRAPHVIZ_DOT has not been set\nDot executable is /usr/bin/dot\nDot version: dot - graphviz version 2.43.0 (0)\nInstallation seems OK. File generation OK\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.2030164749994583
+          },
+          "capabilities": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-help"
+            ],
+            "returncode": 0,
+            "stdout": "Usage: java -jar plantuml.jar [options] -gui\n\t(to execute the GUI)\n    or java -jar plantuml.jar [options] [file/dir] [file/dir] [file/dir]\n\t(to process files or directories)\n\nYou can use the following wildcards in files/dirs:\n\t*\tmeans any characters but '/'\n\t?\tone and only one character but '/'\n\t**\tmeans any characters (used to recurse through directories)\n\nwhere options include:\n    -gui\t\tTo run the graphical user interface\n    -tpng\t\tTo generate images using PNG format (default)\n    -tsvg\t\tTo generate images using SVG format\n    -teps\t\tTo generate images using EPS format\n    -tpdf\t\tTo generate images using PDF format\n    -tvdx\t\tTo generate images using VDX format\n    -txmi\t\tTo generate XMI file for class diagram\n    -tscxml\t\tTo generate SCXML file for state diagram\n    -thtml\t\tTo generate HTML file for class diagram\n    -ttxt\t\tTo generate images with ASCII art\n    -tutxt\t\tTo generate images with ASCII art using Unicode characters\n    -tlatex\t\tTo generate images using LaTeX/Tikz format\n    -tlatex:nopreamble\tTo generate images using LaTeX/Tikz format without preamble\n    -o[utput] \"dir\"\tTo generate images in the specified directory\n    -DVAR1=value\tTo set a preprocessing variable as if '!define VAR1 value' were used\n    -Sparam1=value\tTo set a skin parameter as if 'skinparam param1 value' were used\n    -r[ecurse]\t\trecurse through directories\n    -I/path/to/file\tTo include file as if '!include file' were used\n    -I/path/to/*.puml\tTo include files with pattern\n    -charset xxx\tTo use a specific charset (default is UTF-8)\n    -e[x]clude pattern\tTo exclude files that match the provided pattern\n    -metadata\t\tTo retrieve PlantUML sources from PNG images\n    -nometadata\t\tTo NOT export metadata in PNG/SVG generated files\n    -checkmetadata\t\tSkip PNG files that don't need to be regenerated\n    -version\t\tTo display information about PlantUML and Java versions\n    -checkversion\tTo check if a newer version is available for download\n    -v[erbose]\t\tTo have log information\n    -quiet\t\tTo NOT print error message into the console\n    -debugsvek\t\tTo generate intermediate svek files\n    -h[elp]\t\tTo display this help message\n    -testdot\t\tTo test the installation of graphviz\n    -graphvizdot \"exe\"\tTo specify dot executable\n    -p[ipe]\t\tTo use stdin for PlantUML source and stdout for PNG/SVG/EPS generation\n    -encodesprite 4|8|16[z] \"file\"\tTo encode a sprite at gray level (z for compression) from an image\n    -computeurl|-encodeurl\tTo compute the encoded URL of a PlantUML source file\n    -decodeurl\t\tTo retrieve the PlantUML source from an encoded URL\n    -syntax\t\tTo report any syntax error from standard input without generating images\n    -language\t\tTo print the list of PlantUML keywords\n    -checkonly\t\tTo check the syntax of files without generating images\n    -failfast\t\tTo stop processing as soon as a syntax error in diagram occurs\n    -failfast2\t\tTo do a first syntax check before processing files, to fail even faster\n    -pattern\t\tTo print the list of Regular Expression used by PlantUML\n    -duration\t\tTo print the duration of complete diagrams processing\n    -nbthread N\t\tTo use (N) threads for processing\n    -nbthread auto\tTo use 8 threads for processing\n    -timeout N\t\tProcessing timeout in (N) seconds. Defaults to 15 minutes (900 seconds).\n    -author[s]\t\tTo print information about PlantUML authors\n    -overwrite\t\tTo allow to overwrite read only files\n    -printfonts\t\tTo print fonts available on your system\n    -enablestats\tTo enable statistics computation\n    -disablestats\tTo disable statistics computation (default)\n    -htmlstats\t\tTo output general statistics in file plantuml-stats.html\n    -xmlstats\t\tTo output general statistics in file plantuml-stats.xml\n    -realtimestats\tTo generate statistics on the fly rather than at the end\n    -loopstats\t\tTo continuously print statistics about usage\n    -splash\t\tTo display a splash screen with some progress bar\n    -progress\t\tTo display a textual progress bar in console\n    -pipeimageindex N\tTo generate the Nth image with pipe option\n    -stdlib\t\tTo print standard library info\n    -extractstdlib\tTo extract PlantUML Standard Library into stdlib folder\n    -filename \"example.puml\"\tTo override %filename% variable\n    -preproc\t\tTo output preprocessor text of diagrams\n    -cypher\t\tTo cypher texts of diagrams so that you can share them\n\nIf needed, you can setup the environment variable GRAPHVIZ_DOT.\n",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 0.13607215900083247
+          },
+          "syntax": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-checkonly",
+              "/tmp/tesis_m2t_cvfjtytz/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 1.0455411900002218
+          },
+          "render": {
+            "command": [
+              "/usr/bin/plantuml",
+              "-charset",
+              "UTF-8",
+              "-tsvg",
+              "/tmp/tesis_m2t_cvfjtytz/candidate.puml"
+            ],
+            "returncode": 0,
+            "stdout": "",
+            "stderr": "",
+            "timeout_seconds": 120,
+            "timed_out": false,
+            "environment_overrides": {
+              "DISPLAY": ""
+            },
+            "status": "passed",
+            "cause": null,
+            "duration_seconds": 2.2293267200002447,
+            "artifact_sha256": "da01d4a6bca283c4337a42f03ec2c17b1b4ce7487b2cd6ed74f7f017130ab48c",
+            "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/SmartRecipe/evidencias_fase5/JAVA_SmartRecipe_2026-11-24_07-02-31_088420.svg"
+          }
+        }
+      },
+      "reference": {
+        "element_counts": {
+          "rectangle": 12,
+          "component": 0,
+          "database": 2,
+          "package": 6,
+          "node": 0,
+          "interface": 0
+        },
+        "relation_counts": {
+          "-->": 4,
+          "..>": 0,
+          "--": 0,
+          "..": 0
+        }
+      },
+      "dimensions": {
+        "prior": {
+          "status": "passed",
+          "phase2": "not_run (sin acreditación de intento)",
+          "phase3": "passed",
+          "reason": "Modelo revalidado con reglas F3 actuales; F2 histórico no acreditado."
+        },
+        "requirements": {
+          "status": "passed"
+        },
+        "grammar": {
+          "status": "passed",
+          "errors": [],
+          "format": "enriquecido"
+        },
+        "fidelity": {
+          "status": "passed"
+        },
+        "syntax": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-checkonly",
+            "/tmp/tesis_m2t_cvfjtytz/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 1.0455411900002218
+        },
+        "render": {
+          "command": [
+            "/usr/bin/plantuml",
+            "-charset",
+            "UTF-8",
+            "-tsvg",
+            "/tmp/tesis_m2t_cvfjtytz/candidate.puml"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout_seconds": 120,
+          "timed_out": false,
+          "environment_overrides": {
+            "DISPLAY": ""
+          },
+          "status": "passed",
+          "cause": null,
+          "duration_seconds": 2.2293267200002447,
+          "artifact_sha256": "da01d4a6bca283c4337a42f03ec2c17b1b4ce7487b2cd6ed74f7f017130ab48c",
+          "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/contexto_jsonl_codex_v1/proyectos/JAVA/SmartRecipe/evidencias_fase5/JAVA_SmartRecipe_2026-11-24_07-02-31_088420.svg"
+        },
+        "reference": {
+          "status": "passed",
+          "reason": "Archivo legible; no implica correspondencia."
+        },
+        "l1": {
+          "status": "not_run",
+          "reason": "L1 requiere --l1-cache-root o --juez-l1."
+        },
+        "l2": {
+          "status": "not_run",
+          "reason": "L2 requiere --juez-l2 y un juez configurado."
+        }
+      },
+      "fidelity": {
+        "missing_components": [],
+        "unexpected_components": [],
+        "component_name_mismatches": [],
+        "alias_mismatches": [],
+        "alias_collisions": [],
+        "missing_connectors": [],
+        "unexpected_connectors": [],
+        "model_duplicate_connectors": [],
+        "parse_errors": [],
+        "expected_aliases": {
+          "CMP_01": "CMP01",
+          "CMP_02": "CMP02",
+          "CMP_03": "CMP03",
+          "CMP_04": "CMP04",
+          "CMP_05": "CMP05",
+          "CMP_06": "CMP06",
+          "CMP_07": "CMP07",
+          "CMP_08": "CMP08",
+          "CMP_09": "CMP09",
+          "CMP_10": "CMP10",
+          "CMP_11": "CMP11",
+          "CMP_12": "CMP12",
+          "CMP_13": "CMP13",
+          "CMP_14": "CMP14",
+          "CMP_15": "CMP15",
+          "CMP_16": "CMP16",
+          "CMP_17": "CMP17",
+          "CMP_18": "CMP18",
+          "CMP_19": "CMP19",
+          "CMP_20": "CMP20",
+          "CMP_21": "CMP21",
+          "CMP_22": "CMP22",
+          "CMP_23": "CMP23",
+          "CMP_24": "CMP24",
+          "CMP_25": "CMP25"
+        },
+        "status": "passed",
+        "annotations": {
+          "layers_match": true,
+          "component_layers_match": true,
+          "responsibilities_and_traces_match": true,
+          "source_errors": [],
+          "status": "passed"
+        }
+      },
+      "requirements": {
+        "status": "passed",
+        "missing_requirements": [],
+        "unexpected_requirements": [],
+        "modified_requirements": [],
+        "input_count": 21,
+        "candidate_count": 21,
+        "declared_coverage": {
+          "universe": "R_A = IDs del candidato (contrato actual F3)",
+          "numerator": 21,
+          "denominator": 21,
+          "percent": 100.0,
+          "zero_policy": "undefined (null)"
+        }
+      },
+      "hashes": {
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/req_final.jsonl": "2331c1a50df7fcff5bb0ce5ef91a90176e94cc194efd72e65b81df45e2e917a7",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/AD/ad.puml": "3737f70c5575977b2b5f16fd78d123b66ab2ad4cce932edffd9a140f90a0519d",
+        "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/SmartRecipe/3_modelo_validado.json": "c8ea735d09b5e0df450da1cc8c03fb2784f822bd9ef84f76e6d56ac0d7becc07",
+        "experimentos/contexto_jsonl_codex_v1/salidas/JAVA/SmartRecipe/4_codigo_final.puml": "0ca374b47453932fbf8ded92c54f970632e51d9aedffdce3d4681c1aab53a64a",
+        "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/checked_srs.md": "08865ef07fc09fdcd93691d95b0bb8c9f413377d6175b2808cf28eb59b8df9ed"
+      },
+      "provenance": "unverified: sin manifiesto de intento",
+      "execution_id": null,
+      "puml_content": "@startuml\n' formato: m2t-enriquecido-v1\npackage \"application\" as CAPA_1 {\ncomponent \"Interfaz de aplicación del backend\" as CMP03\n}\npackage \"business\" as CAPA_2 {\ncomponent \"Servicio de identidad y acceso\" as CMP04\ncomponent \"Servicio de administración de cuentas\" as CMP05\ncomponent \"Servicio de reconocimiento de alimentos\" as CMP07\ncomponent \"Motor de inferencia de alimentos\" as CMP08\ncomponent \"Servicio de búsqueda de recetas\" as CMP09\ncomponent \"Servicio de análisis nutricional\" as CMP11\ncomponent \"Servicio de planificación y seguimiento dietético\" as CMP13\ncomponent \"Servicio de envíos y moderación\" as CMP15\ncomponent \"Servicio de comunidad\" as CMP16\ncomponent \"Servicio de recomendaciones\" as CMP18\ncomponent \"Servicio de administración de contenido\" as CMP20\n}\npackage \"data\" as CAPA_3 {\ncomponent \"Repositorio de identidad\" as CMP06\ncomponent \"Repositorio de recetas\" as CMP10\ncomponent \"Repositorio de nutrición y restricciones\" as CMP12\ncomponent \"Repositorio de salud y seguimiento\" as CMP14\ncomponent \"Repositorio de comunidad\" as CMP17\ncomponent \"Repositorio de actividad y recomendaciones\" as CMP19\ncomponent \"Repositorio de comercios\" as CMP21\ncomponent \"Caché del backend\" as CMP22\ncomponent \"Adaptador de persistencia\" as CMP23\ncomponent \"Repositorio de operaciones administrativas\" as CMP25\n}\npackage \"operations\" as CAPA_4 {\ncomponent \"Arranque y recuperación del backend\" as CMP24\n}\npackage \"presentation\" as CAPA_5 {\ncomponent \"Cliente móvil\" as CMP01\ncomponent \"Procesador local de imágenes\" as CMP02\n}\nCMP01 --> CMP02 : local_image_preprocessing\nCMP01 --> CMP03 : backend_service_request\nCMP03 --> CMP04 : identity_and_permission_validation\nCMP03 --> CMP05 : batch_account_management\nCMP03 --> CMP07 : photo_recognition_request\nCMP03 --> CMP09 : keyword_search_request\nCMP03 --> CMP11 : recipe_analysis_request\nCMP03 --> CMP13 : diet_planning_and_check_in\nCMP03 --> CMP15 : submission_and_review\nCMP03 --> CMP16 : community_browsing_and_interaction\nCMP03 --> CMP18 : recommendation_request\nCMP03 --> CMP20 : content_administration\nCMP03 --> CMP21 : merchant_location_lookup\nCMP04 --> CMP06 : repository\nCMP05 --> CMP04 : administrator_authorization\nCMP05 --> CMP06 : batch_account_update\nCMP06 --> CMP23 : durable_storage\nCMP07 --> CMP08 : model_inference\nCMP07 --> CMP10 : recognized_recipe_lookup\nCMP07 --> CMP19 : query_history_recording\nCMP09 --> CMP10 : keyword_recipe_lookup\nCMP09 --> CMP19 : search_history_recording\nCMP10 --> CMP22 : catalog_cache_lookup_and_invalidation\nCMP10 --> CMP23 : durable_storage\nCMP11 --> CMP10 : recipe_ingredient_lookup\nCMP11 --> CMP12 : nutrition_and_restriction_lookup\nCMP11 --> CMP19 : analysis_history_recording\nCMP12 --> CMP23 : durable_storage\nCMP13 --> CMP10 : diet_recipe_lookup\nCMP13 --> CMP12 : ingredient_nutrition_lookup\nCMP13 --> CMP14 : repository\nCMP14 --> CMP23 : durable_storage\nCMP15 --> CMP04 : submission_and_review_authorization\nCMP15 --> CMP16 : approved_content_distribution\nCMP15 --> CMP17 : atomic_submission_and_review_persistence\nCMP15 --> CMP19 : sharing_history_recording\nCMP16 --> CMP17 : approved_content_lookup_and_interaction_persistence\nCMP16 --> CMP21 : community_merchant_location_lookup\nCMP17 --> CMP23 : atomic_durable_storage\nCMP18 --> CMP19 : recommendation_inputs_and_results\nCMP19 --> CMP23 : durable_storage\nCMP20 --> CMP04 : administrator_authorization\nCMP20 --> CMP10 : recipe_creation\nCMP20 --> CMP25 : dataset_and_feedback_persistence\nCMP21 --> CMP23 : durable_storage\nCMP24 --> CMP03 : backend_interface_startup\nCMP24 --> CMP22 : cache_initialization\nCMP24 --> CMP23 : persistent_state_reopening\nCMP25 --> CMP23 : durable_storage\nnote right of CMP01\nResponsabilidad declarada: Ofrecer una interfaz para Android e iOS con un flujo claro de selección y envío de fotos, consulta de recetas y presentación de ingredientes, pasos y mensajes de rechazo. Mostrar las ubicaciones de comercios en un mapa al consultar contenido comunitario o comercial y mantener la disposición visual desacoplada de las interfaces del backend.\nTraza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003\nTraza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015\nTraza declarada: SmartRecipe-R011; fuentes del requisito: C-002, C-003, NFR-012\nTraza declarada: SmartRecipe-R012-A; fuentes del requisito: NFR-001, NFR-002\nTraza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014\nend note\nnote right of CMP02\nResponsabilidad declarada: Preprocesar y validar en el dispositivo las fotos destinadas al reconocimiento antes de enviarlas al backend, y comunicar al cliente las causas de rechazo local.\nTraza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003\nTraza declarada: SmartRecipe-R012-A; fuentes del requisito: NFR-001, NFR-002\nend note\nnote right of CMP03\nResponsabilidad declarada: Exponer contratos extensibles para el cliente móvil, asociar las solicitudes protegidas con la identidad validada, comprobar la estructura de las entradas y limitar las respuestas a datos autorizados.\nTraza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002\nTraza declarada: SmartRecipe-R011; fuentes del requisito: C-002, C-003, NFR-012\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nTraza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014\nend note\nnote right of CMP04\nResponsabilidad declarada: Registrar usuarios, verificar cuenta, contraseña y código en el inicio de sesión, y validar la identidad seleccionada, el estado de sesión y los permisos requeridos para cada operación protegida.\nTraza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002\nTraza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007\nTraza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013\nTraza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nend note\nnote right of CMP05\nResponsabilidad declarada: Exigir identidad administrativa autenticada antes de ejecutar operaciones por lotes sobre cuentas de usuario y rechazar solicitudes sin los permisos requeridos.\nTraza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007\nend note\nnote right of CMP06\nResponsabilidad declarada: Persistir perfiles, roles y estados de sesión, restringir el acceso a datos de cuenta y aplicar las modificaciones autorizadas de cuentas.\nTraza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002\nTraza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nend note\nnote right of CMP07\nResponsabilidad declarada: Atender solicitudes de usuarios autenticados, validar la imagen recibida, ejecutar la inferencia, devolver un motivo de rechazo cuando la imagen no contiene comida y combinar el resultado válido con recetas que incluyan ingredientes y pasos.\nTraza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nend note\nnote right of CMP08\nResponsabilidad declarada: Ejecutar el modelo en el backend y devolver una clasificación de alimento o un resultado que permita rechazar la imagen como ajena al dominio alimentario.\nTraza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003\nend note\nnote right of CMP09\nResponsabilidad declarada: Buscar recetas por palabras clave para usuarios autenticados, ordenar las coincidencias por relevancia, informar cuando no existan resultados y registrar la actividad de búsqueda.\nTraza declarada: SmartRecipe-R003; fuentes del requisito: AD-001, FR-004\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nend note\nnote right of CMP10\nResponsabilidad declarada: Persistir el catálogo de recetas con sus ingredientes y pasos, proporcionar consultas de candidatos por palabras clave o por resultado de reconocimiento y aceptar altas administrativas validadas.\nTraza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003\nTraza declarada: SmartRecipe-R003; fuentes del requisito: AD-001, FR-004\nTraza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005\nTraza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013\nTraza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007\nTraza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014\nTraza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004\nend note\nnote right of CMP11\nResponsabilidad declarada: Calcular el aporte nutricional y calórico de las recetas reconocidas, evaluar sus pares de ingredientes según las reglas almacenadas y devolver las advertencias aplicables.\nTraza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005\nTraza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nend note\nnote right of CMP12\nResponsabilidad declarada: Conservar y consultar los datos nutricionales y calóricos por ingrediente y las reglas de restricción por pares de ingredientes.\nTraza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005\nTraza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013\nTraza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007\nend note\nnote right of CMP13\nResponsabilidad declarada: Combinar datos de recetas, nutrición y salud personal para generar consejos y planes con metas calóricas por comida según las necesidades y condiciones del usuario. Registrar el seguimiento diario y, al cerrar el ciclo, usarlo para evaluar la dieta, analizar las calorías y generar consejos posteriores.\nTraza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007\nTraza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nend note\nnote right of CMP14\nResponsabilidad declarada: Conservar perfiles de salud, registros de análisis, planes y seguimientos diarios vinculados al usuario, con acceso limitado a las operaciones autorizadas.\nTraza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007\nTraza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nend note\nnote right of CMP15\nResponsabilidad declarada: Validar los envíos de texto e imágenes de usuarios autenticados, gestionar la aprobación o el rechazo por administradores autorizados, comunicar el resultado al autor y habilitar la distribución comunitaria del contenido aprobado.\nTraza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nend note\nnote right of CMP16\nResponsabilidad declarada: Distribuir y listar recetas compartidas aprobadas, aceptar y registrar reacciones y comentarios sobre ellas y asociar la información comercial pertinente al contenido comunitario.\nTraza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013\nTraza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010\nTraza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015\nend note\nnote right of CMP17\nResponsabilidad declarada: Guardar de forma atómica el texto, las imágenes y el estado inicial de revisión de cada envío validado. Persistir las decisiones, permitir el acceso privado al expediente del envío y exponer a la comunidad el contenido aprobado con sus reacciones y comentarios.\nTraza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013\nTraza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nend note\nnote right of CMP18\nResponsabilidad declarada: Generar recomendaciones de recetas o usuarios a partir de características de recomendación, el historial de consultas, búsquedas, análisis y comparticiones, y las relaciones de seguimiento. Guardar las recomendaciones generadas.\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nend note\nnote right of CMP19\nResponsabilidad declarada: Conservar las características de recomendación, los historiales requeridos, las relaciones de seguimiento y las recomendaciones generadas, con acceso restringido a los datos asociados a usuarios.\nTraza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nend note\nnote right of CMP20\nResponsabilidad declarada: Verificar los permisos administrativos y gestionar el alta de recetas en el catálogo, la carga de conjuntos de datos y la atención de comentarios de usuarios.\nTraza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nend note\nnote right of CMP21\nResponsabilidad declarada: Conservar la información de los comercios y sus coordenadas geográficas y devolverlas para las vistas comunitarias o comerciales que muestran ubicaciones.\nTraza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015\nend note\nnote right of CMP22\nResponsabilidad declarada: Reutilizar datos de lectura frecuente del catálogo para acelerar su procesamiento e invalidar las entradas afectadas por cambios confirmados.\nTraza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004\nend note\nnote right of CMP23\nResponsabilidad declarada: Proporcionar almacenamiento duradero, validar escrituras y confirmar de forma atómica las actualizaciones compuestas. Aislar las representaciones persistentes de los contratos de aplicación y limitar el acceso a datos personales y fotografías a operaciones autorizadas.\nTraza declarada: SmartRecipe-R012-B; fuentes del requisito: NFR-005, NFR-009\nTraza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006\nTraza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010\nTraza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014\nend note\nnote right of CMP24\nResponsabilidad declarada: Iniciar el backend en sistemas operativos de uso común mediante una configuración portable y permitir su reinicio inmediato tras fallos no físicos, reabriendo el estado persistente confirmado y reconstruyendo la caché según se consulte el catálogo.\nTraza declarada: SmartRecipe-R012-B; fuentes del requisito: NFR-005, NFR-009\nTraza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004\nTraza declarada: SmartRecipe-R014-B; fuentes del requisito: NFR-011\nend note\nnote right of CMP25\nResponsabilidad declarada: Guardar los conjuntos de datos cargados y conservar los comentarios de usuarios junto con el estado de su atención administrativa.\nTraza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014\nend note\n@enduml\n",
+      "projection_format": "enriquecido"
+    }
+  ],
+  "limitations": [
+    "Hashes identifican contenido, no prueban pertenencia al mismo intento.",
+    "L1 mide correspondencia con una referencia. L2 y ReqCov son juicios sobre el PlantUML y el SRS.",
+    "Cobertura declarada no implica satisfacción de requisitos.",
+    "La fidelidad de la proyección no demuestra la satisfacción de requisitos.",
+    "El formato plano omite capas, responsabilidades y trazas. El enriquecido comprueba su transcripción y la existencia de los IDs del SRS, no su corrección semántica."
+  ]
+}

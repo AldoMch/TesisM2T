@@ -1,0 +1,233 @@
+@startuml
+title Vista inicial de componentes del sistema de anotación de textos
+left to right direction
+skinparam componentStyle uml2
+
+package "Presentación" {
+  component "Cliente web" as Web
+  note right of Web
+    Proporciona páginas de registro, inicio de sesión y perfil,
+    gestión de proyectos, ejecución de tareas, carga de documentos,
+    minería y visualización de resultados. Invoca los servicios
+    de forma asíncrona.
+    TextAnnotationSystem-R006
+    checked_srs.md | FR-023, NFR-007, UI-001, UI-002, UI-003, UI-004
+    Líneas 30, 59, 60, 61, 62, 117, 129
+    TextAnnotationSystem-R007-B
+    checked_srs.md | COM-001, DSR-003, NFR-003
+    Líneas 78, 125, 166
+  end note
+}
+
+package "Servicios de aplicación" as Services {
+  package "Identidad y seguridad" {
+    component "Cuentas y sesiones" as Accounts
+    note right of Accounts
+      Gestiona el registro, la autenticación, el inicio y cierre
+      de sesión y la consulta de información personal.
+      TextAnnotationSystem-R001-A
+      checked_srs.md | FR-003, FR-004 | Líneas 97, 98
+    end note
+
+    component "Roles y contexto de trabajo" as Context
+    note right of Context
+      Gestiona los roles de administrador de anotación, anotador
+      e investigador. Valida los cambios autorizados de rol y tarea
+      y conserva el contexto correspondiente de cada flujo.
+      TextAnnotationSystem-R001-B
+      checked_srs.md | DR-002, FR-001, FR-002, NFR-005
+      Líneas 95, 96, 127, 141
+    end note
+  }
+
+  package "Anotación" {
+    component "Configuración de anotación y extracción" as Presets
+    note right of Presets
+      Permite a los administradores definir y mantener ajustes
+      preestablecidos, reglas y plantillas para la anotación
+      y extracción de párrafos y entidades.
+      TextAnnotationSystem-R002-A
+      checked_srs.md | DR-010, FR-005, NFR-001 | Líneas 99, 123, 149
+    end note
+
+    component "Proyectos y asignación de anotadores" as Projects
+    note right of Projects
+      Crea, actualiza, lista y consulta proyectos. Añade, retira
+      y consulta los anotadores asignados a cada proyecto.
+      TextAnnotationSystem-R002-B
+      checked_srs.md | DR-003, DR-006, FR-006, FR-007
+      Líneas 100, 101, 142, 145
+    end note
+
+    component "Documentos de proyecto" as Documents
+    note right of Documents
+      Carga, elimina, visualiza y consulta documentos por proyecto.
+      Mantiene metadatos y referencias y permite descargar archivos.
+      TextAnnotationSystem-R003-A
+      checked_srs.md | DIF-003, DR-004, DR-005, FR-008, FR-009
+      Líneas 89, 102, 103, 143, 144
+    end note
+
+    component "Etiquetas de anotación" as Tags
+    note right of Tags
+      Crea, edita, elimina y consulta etiquetas. Recupera
+      las etiquetas asociadas a tareas o documentos.
+      TextAnnotationSystem-R003-B
+      checked_srs.md | DR-007, FR-010 | Líneas 104, 146
+    end note
+
+    component "Tareas de anotación" as Tasks
+    note right of Tasks
+      Permite a los administradores asignar tareas. Ofrece listas,
+      detalles, consulta de tareas propias y estadísticas por tarea.
+      Permite a los anotadores marcar sus tareas como completadas.
+      TextAnnotationSystem-R003-C
+      checked_srs.md | DR-008, FR-011, FR-012, FR-013
+      Líneas 105, 106, 107, 147
+    end note
+
+    component "Marcas y resultados de anotación" as Annotations
+    note right of Annotations
+      Crea, visualiza, modifica y elimina marcas. Persiste contenido,
+      observaciones, etiquetas, ubicaciones, desplazamientos, autores
+      y marcas de tiempo. Devuelve o exporta resultados para minería.
+      TextAnnotationSystem-R004
+      checked_srs.md | AD-001, DIO-003, DR-009, FR-014, FR-015, FR-016
+      Líneas 48, 108, 109, 110, 148, 157
+    end note
+  }
+
+  package "Minería de textos" {
+    component "Ingreso de documentos de minería" as Intake
+    note right of Intake
+      Recibe documentos y solicita su conversión automática
+      cuando se necesitan otras representaciones.
+      TextAnnotationSystem-R005-A
+      checked_srs.md | DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+      Líneas 87, 111, 112, 131, 155, 156
+    end note
+
+    component "Conversión asíncrona de documentos" as Conversion
+    note right of Conversion
+      Procesa tareas de conversión en forma asíncrona y conserva
+      las referencias a PDF, HTML y TXT cuando realiza conversiones.
+      TextAnnotationSystem-R005-A
+      checked_srs.md | DIF-001, DIO-001, DIO-002, FR-017, FR-018, NFR-009
+      Líneas 87, 111, 112, 131, 155, 156
+    end note
+
+    component "Flujo de extracción de información" as Extraction
+    note right of Extraction
+      Permite a los investigadores seleccionar modelos preestablecidos,
+      modelos compartidos por la comunidad o interfaces de terceros.
+      Ejecuta el flujo seleccionado y devuelve los párrafos localizados,
+      las entidades reconocidas y otra información clave solicitada.
+      TextAnnotationSystem-R005-B
+      checked_srs.md | API-002, API-003, DIO-004, FR-019, FR-020, FR-021
+      Líneas 70, 71, 113, 114, 115, 158
+    end note
+
+    component "Extracción con pocos ejemplos" as FewShot
+    note right of FewShot
+      Aplica aprendizaje con pocos ejemplos para extraer información
+      cuando escasean los ejemplos anotados.
+      TextAnnotationSystem-R010
+      checked_srs.md | FR-022 | Línea 116
+    end note
+  }
+}
+
+note bottom of Services
+  Los servicios deben poder extenderse y escalarse en despliegue.
+  El entorno de ejecución debe ser consistente y el despliegue, portable.
+  TextAnnotationSystem-R007-C
+  checked_srs.md | NFR-004, NFR-006 | Líneas 126, 128
+end note
+
+package "Persistencia y acceso a datos" {
+  component "Almacén de registros e índices" as Records
+  note right of Records
+    Persiste registros estructurados de usuarios, proyectos,
+    tareas y anotaciones. Mantiene índices y referencias que
+    vinculan los registros con los archivos almacenados.
+    TextAnnotationSystem-R007-A
+    checked_srs.md | AD-003, DIF-003, DSR-001, DSR-002
+    Líneas 29, 50, 89, 164, 165
+  end note
+
+  component "Almacén de archivos" as Files
+  note right of Files
+    Conserva y recupera el contenido no estructurado
+    de los documentos mediante referencias de archivo.
+    TextAnnotationSystem-R007-A
+    checked_srs.md | AD-003, DIF-003, DSR-001, DSR-002
+    Líneas 29, 50, 89, 164, 165
+  end note
+
+  component "Caché de datos" as Cache
+  note right of Cache
+    Almacena temporalmente datos de consulta para reducir
+    el tiempo de respuesta de los servicios.
+    TextAnnotationSystem-R007-B
+    checked_srs.md | COM-001, DSR-003, NFR-003 | Líneas 78, 125, 166
+  end note
+}
+
+package "Integración externa" {
+  component "Interfaces de modelos de terceros" as ThirdParty <<externo>>
+  note right of ThirdParty
+    Exponen modelos de terceros que el flujo de minería
+    puede invocar cuando se selecciona su interfaz.
+    TextAnnotationSystem-R005-B
+    checked_srs.md | API-002, API-003, DIO-004, FR-019, FR-020, FR-021
+    Líneas 70, 71, 113, 114, 115, 158
+  end note
+}
+
+Web --> Accounts : registro, sesión y perfil
+Web --> Context : cambio de rol o tarea
+Web --> Presets : gestión de ajustes
+Web --> Projects : gestión de proyectos
+Web --> Documents : carga y consulta
+Web --> Tags : gestión y consulta
+Web --> Tasks : asignación y ejecución
+Web --> Annotations : edición y resultados
+Web --> Intake : carga para minería
+Web --> Extraction : selección de modelo y resultados
+
+Context --> Accounts : comprueba identidad y sesión
+Context --> Tasks : recupera el contexto de tarea
+Presets --> Context : verifica rol de administrador
+Projects --> Context : verifica rol de administrador
+Annotations --> Context : verifica rol de anotador
+Extraction --> Context : verifica rol de investigador
+Documents --> Projects : identifica el proyecto
+Tasks --> Projects : consulta los anotadores asignados
+Annotations --> Tasks : consulta la tarea asignada
+Annotations --> Tags : consulta etiquetas
+Annotations --> Documents : identifica el documento
+Annotations --> Presets : consulta reglas y plantillas
+
+Intake ..> Conversion : solicita conversión asíncrona
+Extraction --> Intake : consulta documentos de entrada
+Extraction --> Presets : consulta ajustes de extracción
+Extraction --> ThirdParty : invoca la interfaz seleccionada
+Extraction --> FewShot : extrae con pocos ejemplos
+FewShot --> Annotations : consulta resultados anotados disponibles
+
+Accounts --> Records : persiste cuentas
+Context --> Records : recupera roles y contexto
+Presets --> Records : persiste ajustes
+Projects --> Records : persiste proyectos y asignaciones
+Documents --> Records : persiste metadatos y referencias
+Documents --> Files : guarda y recupera archivos
+Tags --> Records : persiste etiquetas y asociaciones
+Tasks --> Records : persiste tareas y consulta estadísticas
+Annotations --> Records : persiste marcas y resultados
+Intake --> Records : registra referencias de entrada
+Intake --> Files : guarda y recupera documentos
+Conversion --> Files : lee originales y guarda conversiones
+Conversion --> Records : registra referencias de conversión
+Projects --> Cache : accede a datos de consulta
+Tasks --> Cache : accede a datos de consulta
+@enduml

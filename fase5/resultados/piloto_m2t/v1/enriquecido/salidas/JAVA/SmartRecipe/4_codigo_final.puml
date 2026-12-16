@@ -1,0 +1,122 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Food Image Recognition Service" as CMPAIRECOGNITIONSERVICE
+component "User and Authentication Service" as CMPAUTHSERVICE
+component "Community and Merchant Service" as CMPCOMMUNITYMERCHANTSERVICE
+component "Nutrition and Diet Management Service" as CMPNUTRITIONDIETSERVICE
+component "Recipe Management & Search Service" as CMPRECIPESERVICE
+component "Personalized Recommendation Service" as CMPRECOMMENDATIONSERVICE
+}
+package "data" as CAPA_2 {
+component "Secure Media Storage" as CMPOBJECTSTORAGE
+component "Relational/Persistent Database" as CMPPRIMARYDATABASE
+}
+package "entrypoint" as CAPA_3 {
+component "API Gateway & Security Filter" as CMPAPIGATEWAY
+}
+package "infrastructure" as CAPA_4 {
+component "Distributed Cache Manager" as CMPCACHEMANAGER
+}
+package "presentation" as CAPA_5 {
+component "Mobile Client Application" as CMPMOBILEAPP
+}
+CMPAPIGATEWAY --> CMPAUTHSERVICE : rpc/http
+CMPAPIGATEWAY --> CMPCOMMUNITYMERCHANTSERVICE : rpc/http
+CMPAPIGATEWAY --> CMPNUTRITIONDIETSERVICE : rpc/http
+CMPAPIGATEWAY --> CMPRECIPESERVICE : rpc/http
+CMPAPIGATEWAY --> CMPRECOMMENDATIONSERVICE : rpc/http
+CMPAUTHSERVICE --> CMPCACHEMANAGER : cache-access
+CMPAUTHSERVICE --> CMPPRIMARYDATABASE : database-access
+CMPCOMMUNITYMERCHANTSERVICE --> CMPPRIMARYDATABASE : database-access
+CMPMOBILEAPP --> CMPAPIGATEWAY : https/rest
+CMPNUTRITIONDIETSERVICE --> CMPPRIMARYDATABASE : database-access
+CMPRECIPESERVICE --> CMPAIRECOGNITIONSERVICE : internal-call
+CMPRECIPESERVICE --> CMPCACHEMANAGER : cache-access
+CMPRECIPESERVICE --> CMPNUTRITIONDIETSERVICE : internal-call
+CMPRECIPESERVICE --> CMPOBJECTSTORAGE : file-storage
+CMPRECIPESERVICE --> CMPPRIMARYDATABASE : database-access
+CMPRECOMMENDATIONSERVICE --> CMPPRIMARYDATABASE : database-access
+CMPRECOMMENDATIONSERVICE --> CMPRECIPESERVICE : query
+note right of CMPAIRECOGNITIONSERVICE
+Responsabilidad declarada: Runs AI model inference on submitted food photos, classifies dish categories, detects non-food images, and returns recognition results with feedback.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+end note
+note right of CMPAPIGATEWAY
+Responsabilidad declarada: Routes API requests, validates authentication tokens and RBAC permissions, enforces access control, and sanitizes incoming payloads.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+Traza declarada: SmartRecipe-R014-B; fuentes del requisito: NFR-011
+Traza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014
+end note
+note right of CMPAUTHSERVICE
+Responsabilidad declarada: Manages user registration, credential verification, captcha/verification codes, profile/role management, and batch account administration.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R001-B; fuentes del requisito: FR-002, NFR-007
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+end note
+note right of CMPCACHEMANAGER
+Responsabilidad declarada: Caches session states, frequent queries, and recipe data to enhance backend performance.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R014-A; fuentes del requisito: NFR-004
+end note
+note right of CMPCOMMUNITYMERCHANTSERVICE
+Responsabilidad declarada: Manages community posts, likes, comments, user follows, merchant directory with geolocation coordinates, and feedback handling.
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015
+end note
+note right of CMPMOBILEAPP
+Responsabilidad declarada: Provides Android/iOS user interface, handles local image preprocessing/validation, user workflows for uploading food photos, browsing, and interaction.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R011; fuentes del requisito: C-002, C-003, NFR-012
+Traza declarada: SmartRecipe-R012-A; fuentes del requisito: NFR-001, NFR-002
+Traza declarada: SmartRecipe-R014-C; fuentes del requisito: NFR-013, NFR-014
+end note
+note right of CMPNUTRITIONDIETSERVICE
+Responsabilidad declarada: Computes nutritional content, checks ingredient compatibility rules, manages user health profiles, creates diet plans, and analyzes check-in evaluations.
+Traza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005
+Traza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+Traza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008
+end note
+note right of CMPOBJECTSTORAGE
+Responsabilidad declarada: Stores food photos, recipe media, and uploaded datasets securely with access control policies.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMPPRIMARYDATABASE
+Responsabilidad declarada: Persists transactional data including accounts, recipes, reviews, nutrition rules, health profiles, check-ins, and geo-data across restarts.
+Traza declarada: SmartRecipe-R001-A; fuentes del requisito: DR-001, DR-002, FR-001, FR-002
+Traza declarada: SmartRecipe-R004-A; fuentes del requisito: AD-003, DR-012, FR-005
+Traza declarada: SmartRecipe-R004-B; fuentes del requisito: DR-013
+Traza declarada: SmartRecipe-R004-C; fuentes del requisito: AD-003, DR-005, DR-006, DR-007, FR-006, FR-007
+Traza declarada: SmartRecipe-R004-D; fuentes del requisito: FR-008
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R006; fuentes del requisito: DR-011, FR-010
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R009; fuentes del requisito: DR-010, FR-015
+Traza declarada: SmartRecipe-R012-B; fuentes del requisito: NFR-005, NFR-009
+Traza declarada: SmartRecipe-R013-A; fuentes del requisito: NFR-006
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMPRECIPESERVICE
+Responsabilidad declarada: Manages recipe data, performs keyword-based search with relevance ranking, and handles atomic recipe submission and moderation workflows.
+Traza declarada: SmartRecipe-R002; fuentes del requisito: AD-001, AD-002, FR-003
+Traza declarada: SmartRecipe-R003; fuentes del requisito: AD-001, FR-004
+Traza declarada: SmartRecipe-R005; fuentes del requisito: AD-005, DR-003, DR-004, FR-009, FR-013
+Traza declarada: SmartRecipe-R008; fuentes del requisito: FR-012, FR-014
+Traza declarada: SmartRecipe-R013-B; fuentes del requisito: NFR-008, NFR-010
+end note
+note right of CMPRECOMMENDATIONSERVICE
+Responsabilidad declarada: Analyzes user query, search, recipe analysis, and social history to generate and maintain personalized recipe and user recommendations.
+Traza declarada: SmartRecipe-R007; fuentes del requisito: AD-004, DR-008, DR-009, DR-014, FR-011
+end note
+@enduml

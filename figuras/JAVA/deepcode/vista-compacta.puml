@@ -1,0 +1,94 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam ArrowColor #596B80
+skinparam componentBackgroundColor #FFFFFF
+skinparam componentBorderColor #77899C
+skinparam packageBorderColor #8292A5
+skinparam packageFontStyle bold
+skinparam nodesep 24
+skinparam ranksep 28
+title deepcode
+package "Presentación" as capa_1 #EEF4FA {
+  component "Cliente web" as CMP01
+}
+package "Aplicación" as capa_4 #EFF6F3 {
+  component "Interfaz de aplicación" as CMP02
+  component "Cola acotada de evaluación" as CMP06
+}
+package "Negocio" as capa_5 #FFF6E7 {
+  component "Cuentas y permisos" as CMP03
+  component "Catálogo y revisión de\nproblemas" as CMP04
+  component "Gestión de envíos" as CMP05
+  component "Servicio de evaluación" as CMP07
+  component "Servicio del foro" as CMP09
+  component "Recomendación de problemas" as CMP10
+  component "Análisis y explicación de\ncódigo" as CMP11
+  component "Asistencia para revisión\nadministrativa" as CMP12
+  component "Respuestas de IA en el\nforo" as CMP13
+}
+package "Datos" as capa_12 #EDF4F6 {
+  component "Persistencia transaccional" as CMP15
+  component "Almacenamiento de archivos" as CMP16
+  component "Caché de aplicación" as CMP17
+}
+package "Integración" as capa_13 #EDF4F6 {
+  component "Integración con el\nservicio LLM" as CMP14
+  component "Entrega de correo" as CMP18
+}
+package "Infraestructura" as capa_15 #F9F0EC {
+  component "Entorno aislado de\nejecución" as CMP08
+}
+package "Operaciones" as capa_17 #F9F0EC {
+  component "Monitoreo y alertas" as CMP19
+  component "Respaldo de base de datos" as CMP20
+  component "Construcción y despliegue" as CMP21
+}
+CMP01 --> CMP02
+CMP02 --> CMP03
+CMP02 --> CMP04
+CMP02 --> CMP05
+CMP02 --> CMP09
+CMP02 --> CMP10
+CMP02 --> CMP11
+CMP02 --> CMP12
+CMP03 --> CMP15
+CMP04 --> CMP03
+CMP04 --> CMP15
+CMP04 --> CMP16
+CMP04 --> CMP17
+CMP04 --> CMP18
+CMP05 --> CMP04
+CMP05 --> CMP06
+CMP05 --> CMP15
+CMP06 --> CMP07
+CMP07 --> CMP05
+CMP07 --> CMP08
+CMP07 --> CMP16
+CMP09 --> CMP03
+CMP09 --> CMP13
+CMP09 --> CMP15
+CMP10 --> CMP04
+CMP10 --> CMP05
+CMP10 --> CMP14
+CMP11 --> CMP04
+CMP11 --> CMP05
+CMP11 --> CMP14
+CMP11 --> CMP15
+CMP12 --> CMP03
+CMP12 --> CMP04
+CMP12 --> CMP14
+CMP13 --> CMP09
+CMP13 --> CMP14
+CMP13 --> CMP15
+CMP19 --> CMP02
+CMP19 --> CMP15
+CMP19 --> CMP21
+CMP20 --> CMP15
+CMP21 --> CMP01
+CMP21 --> CMP02
+CMP21 --> CMP07
+@enduml

@@ -1,9 +1,9 @@
 import os
 import json
+import argparse
 
-def ejecutar_fase_2_batch():
+def ejecutar_fase_2_batch(base_salidas="salidas_evaluacion"):
     #Materializa los JSON de la fase 1
-    base_salidas = "salidas_evaluacion"
     
     print("Iniciando Fase 2: Análisis Sintáctico y Materialización...\n")
     
@@ -66,5 +66,8 @@ def ejecutar_fase_2_batch():
                 print("   Fallo: Error de sintaxis JSON. Flujo abortado para este proyecto.")
 
 if __name__ == "__main__":
-    ejecutar_fase_2_batch()
+    parser = argparse.ArgumentParser(description="Materializa las respuestas candidatas de la carpeta indicada.")
+    parser.add_argument('--root', default='salidas_evaluacion', help='Carpeta de salidas de Fase 1.')
+    args = parser.parse_args()
+    ejecutar_fase_2_batch(args.root)
     print("\nProcesamiento de Fase 2 completado.")

@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "verification_id": "8c05495f99c342b18b3cb1914236210e",
+  "generated_at": "2026-11-18T12:30:38.072326-05:00",
+  "unit": "carpeta de proyecto; execution_id desconocido (no equivale a número de intentos)",
+  "total_projects": 1,
+  "eligible_projects": 1,
+  "states": {
+    "prior": {
+      "passed": 1
+    },
+    "requirements": {
+      "passed": 1
+    },
+    "grammar": {
+      "passed": 1
+    },
+    "fidelity": {
+      "passed": 1
+    },
+    "syntax": {
+      "not_run": 1
+    },
+    "render": {
+      "not_run": 1
+    },
+    "reference": {
+      "passed": 1
+    },
+    "l1": {
+      "failed": 1
+    },
+    "l2": {
+      "failed": 1
+    }
+  },
+  "descriptive_statistics": {
+    "input_requirements": {
+      "n": 1,
+      "mean": 21,
+      "median": 21,
+      "min": 21,
+      "max": 21
+    },
+    "requirements": {
+      "n": 1,
+      "mean": 21,
+      "median": 21,
+      "min": 21,
+      "max": 21
+    },
+    "components": {
+      "n": 1,
+      "mean": 11,
+      "median": 11,
+      "min": 11,
+      "max": 11
+    },
+    "connectors": {
+      "n": 1,
+      "mean": 17,
+      "median": 17,
+      "min": 17,
+      "max": 17
+    },
+    "coverage": {
+      "n": 1,
+      "mean": 100.0,
+      "median": 100.0,
+      "min": 100.0,
+      "max": 100.0
+    },
+    "reference_elements": {
+      "n": 1,
+      "mean": 20,
+      "median": 20,
+      "min": 20,
+      "max": 20
+    },
+    "reference_relations": {
+      "n": 1,
+      "mean": 4,
+      "median": 4,
+      "min": 4,
+      "max": 4
+    },
+    "components_per_reference_element": {
+      "n": 1,
+      "mean": 0.55,
+      "median": 0.55,
+      "min": 0.55,
+      "max": 0.55
+    },
+    "connectors_per_reference_relation": {
+      "n": 1,
+      "mean": 4.25,
+      "median": 4.25,
+      "min": 4.25,
+      "max": 4.25
+    }
+  },
+  "renderer": "no disponible: verificaciones locales sin motor",
+  "projects": [
+    {
+      "paths": {
+        "language": "JAVA",
+        "name": "SmartRecipe",
+        "dataset_dir": "R2ABench/Dataset/E-R2A/JAVA/SmartRecipe",
+        "output_dir": "salidas_evaluacion/JAVA/SmartRecipe"
+      },
+      "status": "F3 aceptado",
+      "issues": [],
+      "input_requirement_count": 21,
+      "model": {
+        "requirement_count": 21,
+        "component_count": 11,
+        "connector_count": 17,
+        "covered_requirement_count": 21
+      },
+      "puml": {
+        "errors": [],
+        "component_count": 11,
+        "connector_count": 17
+      },
+      "render": null,
+      "reference": {
+        "element_counts": {
+          "rectangle": 12,
+          "component": 0,
+          "database": 2,
+          "package": 6,
+          "node": 0,
+          "interface": 0
+        },
+        "relation_counts": {
+          "-->": 4,
+          "..>": 0,
+          "--": 0,
+          "..": 0
+        }
+      },
+      "dimensions": {
+        "prior": {
+          "status": "passed",
+          "phase2": "not_run (sin acreditación de intento)",
+          "phase3": "passed",
+          "reason": "Modelo revalidado con reglas F3 actuales; F2 histórico no acreditado."
+        },
+        "requirements": {
+          "status": "passed"
+        },
+        "grammar": {
+          "status": "passed",
+          "errors": []
+        },
+        "fidelity": {
+          "status": "passed"
+        },
+        "syntax": {
+          "status": "not_run",
+          "reason": "Deshabilitado mediante --sin-render."
+        },
+        "render": {
+          "status": "not_run",
+          "reason": "Deshabilitado mediante --sin-render."
+        },
+        "reference": {
+          "status": "passed",
+          "reason": "Archivo legible; no implica correspondencia."
+        },
+        "l1": {
+          "status": "failed",
+          "reason": "alignment judge request failed: HTTP 503"
+        },
+        "l2": {
+          "status": "failed",
+          "model": "gemini-flash-latest",
+          "source": "judge",
+          "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/fase5/resultados/benchmark/proyectos/JAVA/SmartRecipe/evidencias_benchmark/l2-c6bfba84530c2b3e3093db104448192f7bce556c3ebb9564b100957127917f8f.json",
+          "metrics": {
+            "l2_status": "failed",
+            "l2_completeness_score": null,
+            "l2_completeness_reasoning": null,
+            "l2_faithfulness_score": null,
+            "l2_faithfulness_reasoning": null,
+            "l2_architectural_rationality_score": null,
+            "l2_architectural_rationality_reasoning": null,
+            "l2_traceability_score": null,
+            "l2_traceability_reasoning": null,
+            "l2_readability_score": null,
+            "l2_readability_reasoning": null,
+            "l2_asr_coverage": null,
+            "l2_unsupported_inference_rate": null,
+            "l2_raw_json": null,
+            "l2_raw_response": null,
+            "l2_normalized_json": null,
+            "l2_format_repaired": false,
+            "l2_error": "judge request failed: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+            "l2_requirement_coverage": null,
+            "l2_requirement_coverage_percent": null,
+            "l2_requirement_coverage_status": "failed_judge",
+            "l2_requirement_coverage_error": "judge request failed: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+            "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+            "l2_requirement_count": 21,
+            "l2_covered_requirement_count": null,
+            "l2_requirement_assessments_json": null,
+            "l2_requirement_coverage_raw_response": null,
+            "l2_input_signature": "40bb5145cf019b68521e909415f02169f520597b4ac6a24206d4f8d51a8e8371"
+          }
+        }
+      },
+      "fidelity": {
+        "missing_components": [],
+        "unexpected_components": [],
+        "component_name_mismatches": [],
+        "alias_mismatches": [],
+        "alias_collisions": [],
+        "missing_connectors": [],
+        "unexpected_connectors": [],
+        "model_duplicate_connectors": [],
+        "parse_errors": [],
+        "expected_aliases": {
+          "CMP_AI_RECOGNITION_SERVICE": "CMPAIRECOGNITIONSERVICE",
+          "CMP_API_GATEWAY": "CMPAPIGATEWAY",
+          "CMP_AUTH_SERVICE": "CMPAUTHSERVICE",
+          "CMP_CACHE_MANAGER": "CMPCACHEMANAGER",
+          "CMP_COMMUNITY_MERCHANT_SERVICE": "CMPCOMMUNITYMERCHANTSERVICE",
+          "CMP_MOBILE_APP": "CMPMOBILEAPP",
+          "CMP_NUTRITION_DIET_SERVICE": "CMPNUTRITIONDIETSERVICE",
+          "CMP_OBJECT_STORAGE": "CMPOBJECTSTORAGE",
+          "CMP_PRIMARY_DATABASE": "CMPPRIMARYDATABASE",
+          "CMP_RECIPE_SERVICE": "CMPRECIPESERVICE",
+          "CMP_RECOMMENDATION_SERVICE": "CMPRECOMMENDATIONSERVICE"
+        },
+        "status": "passed"
+      },
+      "requirements": {
+        "status": "passed",
+        "missing_requirements": [],
+        "unexpected_requirements": [],
+        "modified_requirements": [],
+        "input_count": 21,
+        "candidate_count": 21,
+        "declared_coverage": {
+          "universe": "R_A = IDs del candidato (contrato actual F3)",
+          "numerator": 21,
+          "denominator": 21,
+          "percent": 100.0,
+          "zero_policy": "undefined (null)"
+        }
+      },
+      "hashes": {
+        "R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/req_final.jsonl": "2331c1a50df7fcff5bb0ce5ef91a90176e94cc194efd72e65b81df45e2e917a7",
+        "R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/AD/ad.puml": "3737f70c5575977b2b5f16fd78d123b66ab2ad4cce932edffd9a140f90a0519d",
+        "salidas_evaluacion/JAVA/SmartRecipe/3_modelo_validado.json": "80ea79e32e1cb867884057eecb6c0081f09e285ffa15cae2508381b47f009fa4",
+        "salidas_evaluacion/JAVA/SmartRecipe/4_codigo_final.puml": "482d3c2f212a05a1ec80e52feb6aa9b7ddb2cc637795bdd647ce583ff311efc2",
+        "R2ABench/Dataset/E-R2A/JAVA/SmartRecipe/checked_srs.md": "08865ef07fc09fdcd93691d95b0bb8c9f413377d6175b2808cf28eb59b8df9ed"
+      },
+      "provenance": "unverified: sin manifiesto de intento",
+      "execution_id": null,
+      "puml_content": "@startuml\ncomponent \"Food Image Recognition Service\" as CMPAIRECOGNITIONSERVICE\ncomponent \"API Gateway & Security Filter\" as CMPAPIGATEWAY\ncomponent \"User and Authentication Service\" as CMPAUTHSERVICE\ncomponent \"Distributed Cache Manager\" as CMPCACHEMANAGER\ncomponent \"Community and Merchant Service\" as CMPCOMMUNITYMERCHANTSERVICE\ncomponent \"Mobile Client Application\" as CMPMOBILEAPP\ncomponent \"Nutrition and Diet Management Service\" as CMPNUTRITIONDIETSERVICE\ncomponent \"Secure Media Storage\" as CMPOBJECTSTORAGE\ncomponent \"Relational/Persistent Database\" as CMPPRIMARYDATABASE\ncomponent \"Recipe Management & Search Service\" as CMPRECIPESERVICE\ncomponent \"Personalized Recommendation Service\" as CMPRECOMMENDATIONSERVICE\nCMPAPIGATEWAY --> CMPAUTHSERVICE : rpc/http\nCMPAPIGATEWAY --> CMPCOMMUNITYMERCHANTSERVICE : rpc/http\nCMPAPIGATEWAY --> CMPNUTRITIONDIETSERVICE : rpc/http\nCMPAPIGATEWAY --> CMPRECIPESERVICE : rpc/http\nCMPAPIGATEWAY --> CMPRECOMMENDATIONSERVICE : rpc/http\nCMPAUTHSERVICE --> CMPCACHEMANAGER : cache-access\nCMPAUTHSERVICE --> CMPPRIMARYDATABASE : database-access\nCMPCOMMUNITYMERCHANTSERVICE --> CMPPRIMARYDATABASE : database-access\nCMPMOBILEAPP --> CMPAPIGATEWAY : https/rest\nCMPNUTRITIONDIETSERVICE --> CMPPRIMARYDATABASE : database-access\nCMPRECIPESERVICE --> CMPAIRECOGNITIONSERVICE : internal-call\nCMPRECIPESERVICE --> CMPCACHEMANAGER : cache-access\nCMPRECIPESERVICE --> CMPNUTRITIONDIETSERVICE : internal-call\nCMPRECIPESERVICE --> CMPOBJECTSTORAGE : file-storage\nCMPRECIPESERVICE --> CMPPRIMARYDATABASE : database-access\nCMPRECOMMENDATIONSERVICE --> CMPPRIMARYDATABASE : database-access\nCMPRECOMMENDATIONSERVICE --> CMPRECIPESERVICE : query\n@enduml\n"
+    }
+  ],
+  "limitations": [
+    "Hashes identifican contenido, no prueban pertenencia al mismo intento.",
+    "L1 mide correspondencia con una referencia. L2 y ReqCov son juicios sobre el PlantUML y el SRS.",
+    "Cobertura declarada no implica satisfacción de requisitos.",
+    "Fidelidad verifica solo alias, nombres y relaciones dirigidas etiquetadas.",
+    "layer, responsibility, tracesTo y requisitos no se representan en PlantUML."
+  ]
+}

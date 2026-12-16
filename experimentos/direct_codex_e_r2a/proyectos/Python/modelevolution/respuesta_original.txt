@@ -1,0 +1,130 @@
+@startuml
+top to bottom direction
+
+package "Presentación" {
+  component "Interfaz web en el navegador" as Web
+  note right of Web
+    Ofrece flujos de cuenta y administración, búsqueda de
+    modelos, vistas de atributos y métricas, y visualización
+    de la topología evolutiva y de los cambios estructurales.
+    Permite cargar ONNX y PyTorch, editar código PyTorch
+    en línea y gestionar perfiles y relaciones.
+    Requisitos: modelevolution-R001, modelevolution-R002,
+    modelevolution-R005, modelevolution-R006,
+    modelevolution-R007, modelevolution-R008.
+  end note
+}
+
+package "Servicios de aplicación (back-end)" {
+  component "Identidad y autorización" as Identidad
+  note right of Identidad
+    Gestiona registro, inicio y cierre de sesión, cambio
+    de contraseña y solicitudes de cambio de permisos.
+    Autentica con dos factores y OAuth 2.0 o equivalente.
+    Verifica la sesión y el rol para autorizar operaciones,
+    y rechaza datos de autenticación falsificados.
+    Requisitos: modelevolution-R002, modelevolution-R003,
+    modelevolution-R004.
+  end note
+
+  component "Administración de usuarios" as Administracion
+  note right of Administracion
+    Permite a los administradores gestionar y eliminar
+    usuarios, revisar solicitudes y ajustar permisos.
+    Requisitos: modelevolution-R002, modelevolution-R008.
+  end note
+
+  component "Catálogo de modelos" as Catalogo
+  note right of Catalogo
+    Busca y recupera modelos, atributos y métricas.
+    Recibe archivos ONNX y código PyTorch, guarda las
+    ediciones del código y actualiza perfiles. Verifica
+    la autorización y rechaza cambios no autorizados.
+    Requisitos: modelevolution-R004, modelevolution-R005,
+    modelevolution-R006, modelevolution-R009.
+  end note
+
+  component "Gestión de evolución" as Evolucion
+  note right of Evolucion
+    Consulta y gestiona altas, bajas y cambios de relaciones
+    evolutivas y de reutilización de capas. Registra conjuntos
+    de datos, información de modelos entrenados y detalles
+    estructurales. Rechaza cambios no autorizados.
+    Requisitos: modelevolution-R004, modelevolution-R005,
+    modelevolution-R007.
+  end note
+
+  component "Protección de datos" as Proteccion
+  note right of Proteccion
+    Protege los datos sensibles en tránsito y en reposo,
+    cifra los modelos almacenados y permite recuperar
+    los datos protegidos.
+    Requisitos: modelevolution-R009, modelevolution-R013.
+  end note
+}
+
+package "Soporte algorítmico" {
+  component "Preparación de vistas topológicas" as Topologia
+  note right of Topologia
+    Prepara la topología de relaciones evolutivas y
+    los detalles de cambios estructurales para su
+    visualización en el navegador.
+    Requisitos: modelevolution-R001, modelevolution-R005,
+    modelevolution-R007.
+  end note
+}
+
+package "Persistencia" {
+  database "MySQL" as MySQL
+  note right of MySQL
+    Conserva cuentas, roles, solicitudes de permisos,
+    artefactos cifrados de modelos, atributos y métricas.
+    Requisitos: modelevolution-R001, modelevolution-R002,
+    modelevolution-R008, modelevolution-R009,
+    modelevolution-R013.
+  end note
+
+  database "Neo4j" as Neo4j
+  note right of Neo4j
+    Conserva las relaciones evolutivas y de reutilización
+    de capas, con los datos asociados y los cambios
+    estructurales que se mostrarán en la topología.
+    Requisitos: modelevolution-R001, modelevolution-R005,
+    modelevolution-R007.
+  end note
+}
+
+Web --> Identidad : cuenta y sesión
+Web --> Administracion : gestión de usuarios y permisos
+Web --> Catalogo : búsqueda, consulta y edición de modelos
+Web --> Evolucion : consulta topológica y edición de relaciones
+
+Administracion --> Identidad : comprueba el rol y aplica cambios de cuenta
+Catalogo --> Identidad : comprueba permisos de modificación
+Evolucion --> Identidad : comprueba permisos de modificación
+
+Evolucion --> Topologia : solicita la preparación de la vista
+Evolucion --> Neo4j : consulta y actualiza relaciones
+Catalogo --> MySQL : persiste y recupera datos de modelos
+Identidad --> MySQL : persiste y consulta cuentas y permisos
+
+Identidad --> Proteccion : protege datos sensibles de cuenta
+Administracion --> Proteccion : protege datos sensibles de usuarios
+Catalogo --> Proteccion : protege transferencias y cifra modelos
+Evolucion --> Proteccion : protege datos sensibles de evolución
+
+legend bottom
+  |= Requisito |= Archivo de origen |= Líneas |= Identificadores de origen |
+  | modelevolution-R001 | checked_srs.md | 54, 55, 175, 180, 251, 256 | AD-003, AD-004, C-001, C-006 |
+  | modelevolution-R002 | checked_srs.md | 103, 104, 105, 106, 107, 158, 159, 194, 195, 196, 197, 198, 239, 240 | DR-001, DR-002, FR-001, FR-002, FR-003, FR-004, FR-005 |
+  | modelevolution-R003 | checked_srs.md | 104, 139, 183, 195, 225, 259 | C-009, FR-002, NFR-010 |
+  | modelevolution-R004 | checked_srs.md | 117, 119, 120, 142, 143, 144, 145, 208, 210, 211, 228, 229, 230, 231 | FR-015, FR-017, FR-018, NFR-013, NFR-014, NFR-015, NFR-016 |
+  | modelevolution-R005 | checked_srs.md | 7, 108, 109, 110, 111, 112, 163, 164, 199, 200, 201, 202, 203, 244, 245 | DR-006, DR-007, FR-006, FR-007, FR-008, FR-009, FR-010 |
+  | modelevolution-R006 | checked_srs.md | 113, 114, 115, 116, 161, 162, 204, 205, 206, 207, 242, 243 | DR-004, DR-005, FR-011, FR-012, FR-013, FR-014 |
+  | modelevolution-R007 | checked_srs.md | 118, 119, 120, 121, 165, 166, 167, 168, 209, 210, 211, 212, 246, 247, 248, 249 | DR-008, DR-009, DR-010, DR-011, FR-016, FR-017, FR-018, FR-019 |
+  | modelevolution-R008 | checked_srs.md | 122, 123, 124, 213, 214, 215 | FR-020, FR-021, FR-022 |
+  | modelevolution-R009 | checked_srs.md | 160, 163, 164, 241, 244, 245 | DR-003, DR-006, DR-007 |
+  | modelevolution-R013 | checked_srs.md | 140, 141, 184, 185, 226, 227, 260, 261 | C-010, C-011, NFR-011, NFR-012 |
+endlegend
+
+@enduml

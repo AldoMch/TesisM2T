@@ -1,0 +1,306 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Client / Platforms::Android OS",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client / Platforms::Desktop PC",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client / Platforms::Mobile Device",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client / Platforms::Smart Watch / Wearables",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client / Platforms::Web Browser",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Client / Platforms::iOS / Apple",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure & Support::Data Exchange",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure & Support::Performance Optimization",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Infrastructure & Support::Stability Construction",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Native Modules::Camera Call",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Captura de vídeo"
+      ]
+    },
+    {
+      "gt_node": "Native Modules::Data Processing",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Evaluación de postura",
+        "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+      ]
+    },
+    {
+      "gt_node": "Native Modules::GPU Computing",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Native Modules::Linear Algebra Library",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Native Modules::Model Loading / TensorFlow",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Native Modules::Permission Requests",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Native Modules::Screen Recording",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Transmisión en red local"
+      ]
+    },
+    {
+      "gt_node": "Native Modules::Socket Communication",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Transmisión en red local"
+      ]
+    },
+    {
+      "gt_node": "Native Modules::Voice Library Call",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Data Caching",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Data Interception",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::End-to-End Communication",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Interface Packaging",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Native Module Bridge",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Redux State Management",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "React Native Framework::Server Access",
+      "covered": false,
+      "covering_predicted_nodes": []
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Acceso a datos::Acceso protegido a datos de usuario",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Dispositivos::Cámara móvil",
+      "grounded": true,
+      "reference_nodes": [
+        "Native Modules::Camera Call"
+      ]
+    },
+    {
+      "predicted_node": "Dispositivos::Receptor Android en la LAN",
+      "grounded": true,
+      "reference_nodes": [
+        "Client / Platforms::Android OS"
+      ]
+    },
+    {
+      "predicted_node": "Entrenamiento e integraciones móviles::Captura de vídeo",
+      "grounded": true,
+      "reference_nodes": [
+        "Native Modules::Camera Call"
+      ]
+    },
+    {
+      "predicted_node": "Entrenamiento e integraciones móviles::Evaluación de postura",
+      "grounded": true,
+      "reference_nodes": [
+        "Native Modules::Data Processing"
+      ]
+    },
+    {
+      "predicted_node": "Entrenamiento e integraciones móviles::Seguimiento de sesión",
+      "grounded": true,
+      "reference_nodes": [
+        "Native Modules::Data Processing"
+      ]
+    },
+    {
+      "predicted_node": "Entrenamiento e integraciones móviles::Transmisión en red local",
+      "grounded": true,
+      "reference_nodes": [
+        "Native Modules::Screen Recording",
+        "Native Modules::Socket Communication"
+      ]
+    },
+    {
+      "predicted_node": "Presentación móvil::Interfaz de la app",
+      "grounded": true,
+      "reference_nodes": [
+        "React Native Framework::Interface Packaging"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Historial y gestión personal",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Identidad y autorización",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Planificación de entrenamiento",
+      "grounded": false,
+      "reference_nodes": []
+    },
+    {
+      "predicted_node": "Servicios de aplicación::Resúmenes e informes (servidor)",
+      "grounded": false,
+      "reference_nodes": []
+    }
+  ],
+  "matched_pairs": [
+    {
+      "predicted_nodes": [
+        "Dispositivos::Receptor Android en la LAN"
+      ],
+      "is_boundary_correct": false,
+      "gt_nodes": [
+        "Client / Platforms::Android OS"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Captura de vídeo"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Native Modules::Camera Call"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Evaluación de postura",
+        "Entrenamiento e integraciones móviles::Seguimiento de sesión"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Native Modules::Data Processing"
+      ],
+      "match_type": "1:N"
+    },
+    {
+      "gt_nodes": [
+        "Native Modules::Screen Recording",
+        "Native Modules::Socket Communication"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Entrenamiento e integraciones móviles::Transmisión en red local"
+      ],
+      "match_type": "N:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Client / Platforms::Desktop PC",
+    "Client / Platforms::Mobile Device",
+    "Client / Platforms::Smart Watch / Wearables",
+    "Client / Platforms::Web Browser",
+    "Client / Platforms::iOS / Apple",
+    "Infrastructure & Support::Data Exchange",
+    "Infrastructure & Support::Performance Optimization",
+    "Infrastructure & Support::Stability Construction",
+    "Native Modules::GPU Computing",
+    "Native Modules::Linear Algebra Library",
+    "Native Modules::Model Loading / TensorFlow",
+    "Native Modules::Permission Requests",
+    "Native Modules::Voice Library Call",
+    "React Native Framework::Data Caching",
+    "React Native Framework::Data Interception",
+    "React Native Framework::End-to-End Communication",
+    "React Native Framework::Interface Packaging",
+    "React Native Framework::Native Module Bridge",
+    "React Native Framework::Redux State Management",
+    "React Native Framework::Server Access"
+  ],
+  "unmatched_predicted_nodes": [
+    "Acceso a datos::Acceso protegido a datos de usuario",
+    "Dispositivos::Cámara móvil",
+    "Presentación móvil::Interfaz de la app",
+    "Servicios de aplicación::Historial y gestión personal",
+    "Servicios de aplicación::Identidad y autorización",
+    "Servicios de aplicación::Planificación de entrenamiento",
+    "Servicios de aplicación::Resúmenes e informes (servidor)"
+  ],
+  "_provenance": {
+    "fingerprint": "2526570a761c9c53b51d1b723c465bf4a85beafab7b55001debcdaf65312629c",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

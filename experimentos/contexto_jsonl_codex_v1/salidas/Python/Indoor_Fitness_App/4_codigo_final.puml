@@ -1,0 +1,100 @@
+@startuml
+' formato: m2t-enriquecido-v1
+package "business" as CAPA_1 {
+component "Gestión de planes de ejercicio" as CMP02
+component "Evaluación de postura" as CMP05
+component "Seguimiento de la sesión" as CMP06
+component "Historial y gestión personal" as CMP08
+}
+package "data" as CAPA_2 {
+component "Catálogo de ejercicios estándar" as CMP03
+component "Acceso seguro a datos de usuario" as CMP10
+}
+package "device" as CAPA_3 {
+component "Captura de video móvil" as CMP04
+}
+package "integration" as CAPA_4 {
+component "Transmisión a dispositivos Android" as CMP11
+}
+package "presentation" as CAPA_5 {
+component "Interfaz móvil" as CMP01
+}
+package "security" as CAPA_6 {
+component "Identidad y autorización" as CMP09
+}
+package "server" as CAPA_7 {
+component "Generación de resultados de entrenamiento" as CMP07
+}
+CMP01 --> CMP02 : consulta y personalización del plan
+CMP01 --> CMP04 : control de captura
+CMP01 --> CMP07 : obtención del póster y del informe
+CMP01 --> CMP08 : consulta del historial y gestión de datos personales
+CMP01 --> CMP09 : verificación de identidad
+CMP01 --> CMP11 : comandos de transmisión y flujo de la interfaz de ejercicio
+CMP02 --> CMP03 : consulta de videos estándar
+CMP04 --> CMP05 : flujo de fotogramas
+CMP05 --> CMP03 : consulta de la referencia de movimiento
+CMP05 --> CMP06 : resultados de evaluación del movimiento
+CMP06 --> CMP01 : actualización de puntuación y estado en tiempo real
+CMP06 --> CMP02 : evaluación y estado en tiempo real para ajustar el plan
+CMP06 --> CMP07 : entrega de materiales de entrenamiento
+CMP06 --> CMP08 : registro de resultados de la sesión
+CMP07 --> CMP09 : verificación de permisos de acceso a los resultados
+CMP08 --> CMP09 : verificación de permisos para operaciones protegidas
+CMP08 --> CMP10 : lectura y escritura autorizadas de datos de usuario
+note right of CMP01
+Responsabilidad declarada: Presentar la vista previa del plan de hoy y el plan completo, permitir la selección de videos estándar, recoger los objetivos, la condición física y las restricciones del usuario, mostrar la evaluación y las recomendaciones en tiempo real, y ofrecer acceso al historial, al resumen mensual, a los datos personales y a los resultados del entrenamiento. Permitir guardar o compartir el póster e iniciar y controlar la transmisión de la interfaz de ejercicio.
+Traza declarada: Indoor_Fitness_App-R001; fuentes del requisito: DR-001, FR-001, FR-002
+Traza declarada: Indoor_Fitness_App-R002; fuentes del requisito: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006, NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+Traza declarada: Indoor_Fitness_App-R003; fuentes del requisito: AD-003, DR-005, FR-007, FR-008, NFR-008
+Traza declarada: Indoor_Fitness_App-R004; fuentes del requisito: AD-003, DR-006, FR-009, FR-010, NFR-009
+Traza declarada: Indoor_Fitness_App-R005; fuentes del requisito: DR-002, DR-007, FR-011, FR-012
+Traza declarada: Indoor_Fitness_App-R008; fuentes del requisito: AD-002, C-002, DR-008, FR-014, FR-015, NFR-010, NFR-011
+end note
+note right of CMP02
+Responsabilidad declarada: Proporcionar el plan vigente y su vista previa para hoy, componer planes personalizados a partir de videos estándar seleccionados y generar el plan inicial según los objetivos, la condición física y las restricciones del usuario. Usar las puntuaciones y el estado de la sesión en tiempo real para recomendar o ajustar el plan de ejercicio, la siguiente serie y el descanso.
+Traza declarada: Indoor_Fitness_App-R001; fuentes del requisito: DR-001, FR-001, FR-002
+Traza declarada: Indoor_Fitness_App-R003; fuentes del requisito: AD-003, DR-005, FR-007, FR-008, NFR-008
+end note
+note right of CMP03
+Responsabilidad declarada: Proporcionar los videos estándar que se pueden seleccionar para los planes y las referencias de movimiento utilizadas para evaluar la postura.
+Traza declarada: Indoor_Fitness_App-R001; fuentes del requisito: DR-001, FR-001, FR-002
+Traza declarada: Indoor_Fitness_App-R002; fuentes del requisito: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006, NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+end note
+note right of CMP04
+Responsabilidad declarada: Capturar el video del ejercicio con la cámara del móvil y entregar los fotogramas al evaluador durante la sesión.
+Traza declarada: Indoor_Fitness_App-R002; fuentes del requisito: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006, NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+end note
+note right of CMP05
+Responsabilidad declarada: Extraer el esqueleto corporal de los fotogramas en tiempo real, comparar el movimiento observado con la referencia estándar del ejercicio y emitir puntuaciones de postura.
+Traza declarada: Indoor_Fitness_App-R002; fuentes del requisito: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006, NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+end note
+note right of CMP06
+Responsabilidad declarada: Determinar el inicio, el fin y el grado de cumplimiento del entrenamiento a partir de la evaluación del movimiento. Publicar las puntuaciones y el estado en tiempo real y reunir los resultados de la sesión para el historial y los entregables del entrenamiento.
+Traza declarada: Indoor_Fitness_App-R002; fuentes del requisito: AD-001, C-001, DR-003, DR-004, FR-003, FR-004, FR-005, FR-006, NFR-002, NFR-003, NFR-004, NFR-005, NFR-006, NFR-007
+Traza declarada: Indoor_Fitness_App-R003; fuentes del requisito: AD-003, DR-005, FR-007, FR-008, NFR-008
+Traza declarada: Indoor_Fitness_App-R004; fuentes del requisito: AD-003, DR-006, FR-009, FR-010, NFR-009
+Traza declarada: Indoor_Fitness_App-R005; fuentes del requisito: DR-002, DR-007, FR-011, FR-012
+end note
+note right of CMP07
+Responsabilidad declarada: Recopilar y procesar en el servidor los materiales de entrenamiento para generar un póster que se pueda guardar o compartir y un informe profesional con gráficos y explicaciones textuales.
+Traza declarada: Indoor_Fitness_App-R004; fuentes del requisito: AD-003, DR-006, FR-009, FR-010, NFR-009
+end note
+note right of CMP08
+Responsabilidad declarada: Registrar los resultados de las sesiones, consultar los registros históricos, calcular el resumen mensual y gestionar la información personal y las preferencias de ejercicio.
+Traza declarada: Indoor_Fitness_App-R005; fuentes del requisito: DR-002, DR-007, FR-011, FR-012
+end note
+note right of CMP09
+Responsabilidad declarada: Verificar la identidad del usuario y decidir el acceso a cada función protegida según los permisos del rol de administrador o de usuario ordinario.
+Traza declarada: Indoor_Fitness_App-R006; fuentes del requisito: FR-013
+end note
+note right of CMP10
+Responsabilidad declarada: Persistir y consultar datos personales, preferencias y registros de entrenamiento con acceso delimitado a los registros autorizados. Proteger los datos de usuario contra divulgación y usar consultas SQL parametrizadas en el límite de acceso a datos.
+Traza declarada: Indoor_Fitness_App-R005; fuentes del requisito: DR-002, DR-007, FR-011, FR-012
+Traza declarada: Indoor_Fitness_App-R007; fuentes del requisito: AD-005, NFR-012, NFR-013
+end note
+note right of CMP11
+Responsabilidad declarada: Descubrir dispositivos Android de transmisión en la misma red local, establecer la conexión con el dispositivo seleccionado y gestionar los comandos y el flujo de la interfaz de ejercicio en tiempo real con la capacidad de respuesta requerida.
+Traza declarada: Indoor_Fitness_App-R008; fuentes del requisito: AD-002, C-002, DR-008, FR-014, FR-015, NFR-010, NFR-011
+end note
+@enduml

@@ -1,0 +1,253 @@
+{
+  "requirements": [
+    {
+      "id": "TextAnnotationSystem-R001-A",
+      "description": "The system shall support account registration, authentication, login, logout, and personal information viewing."
+    },
+    {
+      "id": "TextAnnotationSystem-R001-B",
+      "description": "The system shall support system annotation administrators, data annotators, and researchers, and allow users to switch among authorized role and task contexts without losing the relevant workflow context."
+    },
+    {
+      "id": "TextAnnotationSystem-R002-A",
+      "description": "The system shall allow administrators to define and maintain configurable presets, rules, and templates for paragraph and entity annotation and extraction."
+    },
+    {
+      "id": "TextAnnotationSystem-R002-B",
+      "description": "The system shall allow administrators to create, update, list, and query annotation projects and add, remove, or query annotators assigned to each project."
+    },
+    {
+      "id": "TextAnnotationSystem-R003-A",
+      "description": "The system shall support uploading, deleting, viewing, and querying annotation documents by project, retain document metadata and file references, and allow users to download referenced files."
+    },
+    {
+      "id": "TextAnnotationSystem-R003-B",
+      "description": "The system shall support creating, editing, deleting, and querying annotation tags and querying tags associated with tasks or documents."
+    },
+    {
+      "id": "TextAnnotationSystem-R003-C",
+      "description": "The system shall allow administrators to assign annotation tasks, allow users to view task lists and details including their own tasks, allow annotators to mark assigned tasks as complete, and provide task-level statistics."
+    },
+    {
+      "id": "TextAnnotationSystem-R004",
+      "description": "The system shall allow annotators to create, view, modify, and delete annotation marks, persist results with content, remarks, tags, locations, offsets, creators, and timestamps, and return or export the results for downstream mining workflows."
+    },
+    {
+      "id": "TextAnnotationSystem-R005-A",
+      "description": "The mining subsystem shall accept uploaded documents, convert them automatically into supported representations as needed, retain PDF, HTML, and TXT references where conversion is performed, and process conversion tasks asynchronously."
+    },
+    {
+      "id": "TextAnnotationSystem-R005-B",
+      "description": "The mining subsystem shall allow researchers to select preset models, community-shared models, or third-party model interfaces, invoke the selected model workflow, and return located paragraphs, recognized entities, and other requested key information from documents."
+    },
+    {
+      "id": "TextAnnotationSystem-R006",
+      "description": "The system shall provide web pages for registration/login, profile management, mining, upload, result display, project creation/management, and task execution."
+    },
+    {
+      "id": "TextAnnotationSystem-R007-A",
+      "description": "The system shall persist structured user, project, task, and annotation records and unstructured document contents, and maintain indexes and references linking records to their stored files."
+    },
+    {
+      "id": "TextAnnotationSystem-R007-B",
+      "description": "The web client shall interact asynchronously with backend services, and the system shall cache data to improve access responsiveness."
+    },
+    {
+      "id": "TextAnnotationSystem-R007-C",
+      "description": "The system shall support service extension and deployment scaling and preserve runtime environment consistency and deployment portability."
+    },
+    {
+      "id": "TextAnnotationSystem-R010",
+      "description": "The mining workflow shall support few-shot learning for information extraction when annotated examples are scarce."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_WEB",
+      "name": "Cliente web",
+      "layer": "presentation",
+      "responsibility": "Presentar páginas de registro, inicio de sesión, gestión del perfil, minería, carga de documentos, visualización de resultados, creación y gestión de proyectos y ejecución de tareas. Enviar solicitudes asíncronas a los servicios y restaurar el estado de la interfaz al retomar un contexto autorizado.",
+      "tracesTo": [
+        "TextAnnotationSystem-R001-B",
+        "TextAnnotationSystem-R006",
+        "TextAnnotationSystem-R007-B"
+      ]
+    },
+    {
+      "id": "CMP_IDENTITY",
+      "name": "Servicio de identidad y contexto",
+      "layer": "business",
+      "responsibility": "Registrar cuentas, autenticar usuarios, iniciar y cerrar sesiones y permitir la consulta de información personal. Validar el acceso como administrador de anotación, anotador o investigador, y guardar y recuperar el estado pertinente al cambiar entre contextos autorizados de rol y tarea.",
+      "tracesTo": [
+        "TextAnnotationSystem-R001-A",
+        "TextAnnotationSystem-R001-B",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_PRESETS",
+      "name": "Servicio de configuración de anotación y extracción",
+      "layer": "business",
+      "responsibility": "Permitir que los administradores definan y mantengan preajustes, reglas y plantillas para anotar y extraer párrafos y entidades, y entregar la configuración aplicable a cada flujo.",
+      "tracesTo": ["TextAnnotationSystem-R002-A"]
+    },
+    {
+      "id": "CMP_PROJECTS",
+      "name": "Servicio de proyectos",
+      "layer": "business",
+      "responsibility": "Permitir que los administradores creen, actualicen, listen y consulten proyectos de anotación, y que incorporen, retiren y consulten a los anotadores asignados a cada proyecto.",
+      "tracesTo": [
+        "TextAnnotationSystem-R002-B",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_DOCUMENTS",
+      "name": "Servicio de documentos de anotación",
+      "layer": "business",
+      "responsibility": "Cargar, eliminar, visualizar y consultar documentos de anotación por proyecto, mantener sus metadatos y referencias de archivo y servir la descarga de los archivos referenciados.",
+      "tracesTo": [
+        "TextAnnotationSystem-R003-A",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_TAGS",
+      "name": "Servicio de etiquetas",
+      "layer": "business",
+      "responsibility": "Crear, editar, eliminar y consultar etiquetas de anotación, y resolver las consultas de etiquetas asociadas con tareas o documentos.",
+      "tracesTo": ["TextAnnotationSystem-R003-B"]
+    },
+    {
+      "id": "CMP_TASKS",
+      "name": "Servicio de tareas",
+      "layer": "business",
+      "responsibility": "Permitir que los administradores asignen tareas, mostrar listas y detalles de tareas incluidas las propias, permitir que los anotadores marquen sus tareas asignadas como completadas y proporcionar estadísticas por tarea.",
+      "tracesTo": [
+        "TextAnnotationSystem-R003-C",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_ANNOTATIONS",
+      "name": "Servicio de anotaciones",
+      "layer": "business",
+      "responsibility": "Permitir que los anotadores creen, visualicen, modifiquen y eliminen marcas. Conservar contenido, observaciones, etiquetas, ubicaciones, desplazamientos, autores y marcas temporales, y devolver o exportar los resultados para flujos de minería.",
+      "tracesTo": [
+        "TextAnnotationSystem-R002-A",
+        "TextAnnotationSystem-R004",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_CONVERSION",
+      "name": "Servicio de conversión de documentos",
+      "layer": "processing",
+      "responsibility": "Aceptar documentos cargados para minería, programar y ejecutar de forma asíncrona las conversiones necesarias a representaciones compatibles y conservar las referencias PDF, HTML y TXT cuando se realice la conversión.",
+      "tracesTo": [
+        "TextAnnotationSystem-R005-A",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_MINING",
+      "name": "Servicio de minería de texto",
+      "layer": "business",
+      "responsibility": "Permitir que los investigadores seleccionen modelos preestablecidos, modelos compartidos por la comunidad o interfaces de terceros. Coordinar la preparación del documento, invocar el flujo seleccionado y devolver párrafos localizados, entidades reconocidas y la demás información clave solicitada.",
+      "tracesTo": [
+        "TextAnnotationSystem-R002-A",
+        "TextAnnotationSystem-R004",
+        "TextAnnotationSystem-R005-A",
+        "TextAnnotationSystem-R005-B",
+        "TextAnnotationSystem-R010"
+      ]
+    },
+    {
+      "id": "CMP_MODELS",
+      "name": "Integración y ejecución de modelos",
+      "layer": "processing",
+      "responsibility": "Resolver e invocar modelos preestablecidos, modelos compartidos por la comunidad e interfaces de terceros mediante un contrato extensible. Ejecutar la extracción con aprendizaje de pocos ejemplos cuando escaseen las anotaciones y devolver los resultados al servicio de minería.",
+      "tracesTo": [
+        "TextAnnotationSystem-R005-B",
+        "TextAnnotationSystem-R007-C",
+        "TextAnnotationSystem-R010"
+      ]
+    },
+    {
+      "id": "CMP_RECORDS",
+      "name": "Repositorio de registros e índices",
+      "layer": "data",
+      "responsibility": "Persistir registros estructurados de usuarios, proyectos, tareas y anotaciones, junto con configuraciones, etiquetas, metadatos de documentos y referencias de conversión. Mantener los índices que relacionan los registros con sus archivos.",
+      "tracesTo": [
+        "TextAnnotationSystem-R002-A",
+        "TextAnnotationSystem-R003-A",
+        "TextAnnotationSystem-R003-B",
+        "TextAnnotationSystem-R004",
+        "TextAnnotationSystem-R005-A",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_FILES",
+      "name": "Almacén de archivos",
+      "layer": "data",
+      "responsibility": "Guardar y recuperar el contenido no estructurado de los documentos y sus representaciones convertidas mediante referencias que los vinculen con los registros indexados. Eliminar los archivos de anotación cuando corresponda.",
+      "tracesTo": [
+        "TextAnnotationSystem-R003-A",
+        "TextAnnotationSystem-R005-A",
+        "TextAnnotationSystem-R007-A"
+      ]
+    },
+    {
+      "id": "CMP_CACHE",
+      "name": "Caché de consultas",
+      "layer": "data",
+      "responsibility": "Reutilizar resultados de consultas frecuentes para agilizar el acceso, distinguir los contextos de acceso pertinentes e invalidar las entradas cuando cambien los datos de origen.",
+      "tracesTo": ["TextAnnotationSystem-R007-B"]
+    },
+    {
+      "id": "CMP_DEPLOYMENT",
+      "name": "Configuración de ejecución y despliegue",
+      "layer": "operations",
+      "responsibility": "Definir dependencias, parámetros y condiciones de ejecución reproducibles para los servicios. Mantener configuraciones portables entre entornos y permitir el despliegue y escalado independiente de los servicios de minería y conversión.",
+      "tracesTo": ["TextAnnotationSystem-R007-C"]
+    }
+  ],
+  "connectors": [
+    {"source": "CMP_WEB", "target": "CMP_IDENTITY", "type": "solicitud_asincrona_de_cuenta_y_contexto"},
+    {"source": "CMP_WEB", "target": "CMP_PRESETS", "type": "solicitud_asincrona_de_configuracion"},
+    {"source": "CMP_WEB", "target": "CMP_PROJECTS", "type": "solicitud_asincrona_de_proyectos"},
+    {"source": "CMP_WEB", "target": "CMP_DOCUMENTS", "type": "solicitud_asincrona_de_documentos"},
+    {"source": "CMP_WEB", "target": "CMP_TAGS", "type": "solicitud_asincrona_de_etiquetas"},
+    {"source": "CMP_WEB", "target": "CMP_TASKS", "type": "solicitud_asincrona_de_tareas"},
+    {"source": "CMP_WEB", "target": "CMP_ANNOTATIONS", "type": "solicitud_asincrona_de_anotaciones"},
+    {"source": "CMP_WEB", "target": "CMP_MINING", "type": "solicitud_asincrona_de_carga_extraccion_y_resultados"},
+    {"source": "CMP_PRESETS", "target": "CMP_IDENTITY", "type": "validacion_de_rol_administrador"},
+    {"source": "CMP_PROJECTS", "target": "CMP_IDENTITY", "type": "validacion_de_rol_administrador"},
+    {"source": "CMP_TASKS", "target": "CMP_IDENTITY", "type": "validacion_de_rol_y_contexto_de_tarea"},
+    {"source": "CMP_ANNOTATIONS", "target": "CMP_IDENTITY", "type": "validacion_de_rol_y_contexto_de_tarea"},
+    {"source": "CMP_MINING", "target": "CMP_IDENTITY", "type": "validacion_de_rol_investigador"},
+    {"source": "CMP_IDENTITY", "target": "CMP_RECORDS", "type": "persistencia_de_cuentas_y_contextos"},
+    {"source": "CMP_PRESETS", "target": "CMP_RECORDS", "type": "persistencia_de_configuracion"},
+    {"source": "CMP_PROJECTS", "target": "CMP_RECORDS", "type": "persistencia_de_proyectos_y_asignaciones"},
+    {"source": "CMP_DOCUMENTS", "target": "CMP_PROJECTS", "type": "consulta_de_proyecto"},
+    {"source": "CMP_DOCUMENTS", "target": "CMP_RECORDS", "type": "persistencia_de_metadatos_y_referencias"},
+    {"source": "CMP_DOCUMENTS", "target": "CMP_FILES", "type": "almacenamiento_y_recuperacion_de_documentos"},
+    {"source": "CMP_TAGS", "target": "CMP_RECORDS", "type": "persistencia_de_etiquetas_y_consulta_de_asociaciones"},
+    {"source": "CMP_TASKS", "target": "CMP_PROJECTS", "type": "consulta_de_anotadores_del_proyecto"},
+    {"source": "CMP_TASKS", "target": "CMP_RECORDS", "type": "persistencia_de_tareas_y_consulta_de_estadisticas"},
+    {"source": "CMP_ANNOTATIONS", "target": "CMP_PRESETS", "type": "consulta_de_reglas_y_plantillas_de_anotacion"},
+    {"source": "CMP_ANNOTATIONS", "target": "CMP_TAGS", "type": "consulta_de_etiquetas_aplicables"},
+    {"source": "CMP_ANNOTATIONS", "target": "CMP_RECORDS", "type": "persistencia_de_marcas_y_ubicaciones"},
+    {"source": "CMP_MINING", "target": "CMP_PRESETS", "type": "consulta_de_preajustes_y_reglas_de_extraccion"},
+    {"source": "CMP_MINING", "target": "CMP_ANNOTATIONS", "type": "recuperacion_de_resultados_anotados_y_ejemplos"},
+    {"source": "CMP_MINING", "target": "CMP_CONVERSION", "type": "solicitud_asincrona_de_conversion_y_consulta_de_referencias"},
+    {"source": "CMP_MINING", "target": "CMP_MODELS", "type": "seleccion_e_invocacion_de_modelo"},
+    {"source": "CMP_CONVERSION", "target": "CMP_RECORDS", "type": "persistencia_de_referencias_de_conversion"},
+    {"source": "CMP_CONVERSION", "target": "CMP_FILES", "type": "lectura_de_originales_y_escritura_de_representaciones"},
+    {"source": "CMP_MODELS", "target": "CMP_FILES", "type": "lectura_de_representacion_para_extraccion"},
+    {"source": "CMP_RECORDS", "target": "CMP_CACHE", "type": "lectura_en_cache_e_invalidacion_por_actualizacion"},
+    {"source": "CMP_DEPLOYMENT", "target": "CMP_MINING", "type": "configuracion_de_ejecucion_y_escalado"},
+    {"source": "CMP_DEPLOYMENT", "target": "CMP_CONVERSION", "type": "configuracion_de_ejecucion_y_escalado"}
+  ]
+}

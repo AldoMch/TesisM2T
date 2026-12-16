@@ -1,0 +1,501 @@
+{
+  "reference_node_coverage": [
+    {
+      "gt_node": "Application Layer::Model Initialization",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Configuración e inicialización de modelos"
+      ]
+    },
+    {
+      "gt_node": "Application Layer::Model Management",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Application Layer::Model Training",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Entrenamiento y evaluación"
+      ]
+    },
+    {
+      "gt_node": "Application Layer::Task Inference",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Inferencia"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Data Related::Data Loader",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Carga y preparación de datos"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Data Related::Datasets",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Carga y preparación de datos"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Neural Network::Activation Functions",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Neural Network::Loss Functions",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Neural Network::Neural Network Tools",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Optimization::LR Scheduler",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::High-Level Components::Optimization::Optimizers",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::Low-Level Operations::Gradient Computation",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::Low-Level Operations::Mathematical Interfaces",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "MyTorch Framework Layer::Low-Level Operations::Tensor Operations",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ]
+    },
+    {
+      "gt_node": "Presentation Layer::Configuration Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Presentation Layer::Inference Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Presentation Layer::Main Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Presentation Layer::Training Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Inference::Inference Visualization",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Inference::Model Selection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Inferencia"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Inference::Task Settings",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Inferencia"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Initialization::Backbone Selection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Configuración e inicialización de modelos"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Initialization::Initialization Visualization",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Initialization::Parameter Settings",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Configuración e inicialización de modelos"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Training::Model Selection",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Configuración e inicialización de modelos",
+        "Dominio::Entrenamiento y evaluación"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Training::Training Hyperparams",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Dominio::Entrenamiento y evaluación"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Core Functional Modules::Training::Training Visualization",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Infrastructure & Interfaces::Business System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::Infrastructure & Interfaces::Public Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Servicios de aplicación::API de servicios NNE"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Infrastructure & Interfaces::Service Interface",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Servicios de aplicación::API de servicios NNE"
+      ]
+    },
+    {
+      "gt_node": "Service Layer::Neural Network Model Management",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::Software Construction & Middleware",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::System Management::Logging System",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::System Management::Permission Management",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Service Layer::System Management::Security Audit",
+      "covered": false,
+      "covering_predicted_nodes": []
+    },
+    {
+      "gt_node": "Storage / Data Layer::NN Model Data",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de datos::Persistencia local (SQLite)"
+      ]
+    },
+    {
+      "gt_node": "Storage / Data Layer::Train/Inference History",
+      "covered": true,
+      "covering_predicted_nodes": [
+        "Infraestructura de datos::Persistencia local (SQLite)"
+      ]
+    }
+  ],
+  "predicted_node_grounding": [
+    {
+      "predicted_node": "Dominio::Carga y preparación de datos",
+      "grounded": true,
+      "reference_nodes": [
+        "MyTorch Framework Layer::High-Level Components::Data Related::Data Loader",
+        "MyTorch Framework Layer::High-Level Components::Data Related::Datasets"
+      ]
+    },
+    {
+      "predicted_node": "Dominio::Configuración e inicialización de modelos",
+      "grounded": true,
+      "reference_nodes": [
+        "Application Layer::Model Initialization",
+        "Service Layer::Core Functional Modules::Initialization::Backbone Selection",
+        "Service Layer::Core Functional Modules::Initialization::Parameter Settings",
+        "Service Layer::Core Functional Modules::Training::Model Selection"
+      ]
+    },
+    {
+      "predicted_node": "Dominio::Entrenamiento y evaluación",
+      "grounded": true,
+      "reference_nodes": [
+        "Application Layer::Model Training",
+        "Service Layer::Core Functional Modules::Training::Model Selection",
+        "Service Layer::Core Functional Modules::Training::Training Hyperparams"
+      ]
+    },
+    {
+      "predicted_node": "Dominio::Inferencia",
+      "grounded": true,
+      "reference_nodes": [
+        "Application Layer::Task Inference",
+        "Service Layer::Core Functional Modules::Inference::Model Selection",
+        "Service Layer::Core Functional Modules::Inference::Task Settings"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura de datos::Persistencia local (SQLite)",
+      "grounded": true,
+      "reference_nodes": [
+        "Storage / Data Layer::NN Model Data",
+        "Storage / Data Layer::Train/Inference History"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura de ejecución::Aceleración GPU",
+      "grounded": true,
+      "reference_nodes": [
+        "MyTorch Framework Layer::Low-Level Operations::Tensor Operations"
+      ]
+    },
+    {
+      "predicted_node": "Infraestructura de ejecución::Framework MyTorch",
+      "grounded": true,
+      "reference_nodes": [
+        "MyTorch Framework Layer::High-Level Components::Data Related::Data Loader",
+        "MyTorch Framework Layer::High-Level Components::Data Related::Datasets",
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Activation Functions",
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Loss Functions",
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Neural Network Tools",
+        "MyTorch Framework Layer::High-Level Components::Optimization::LR Scheduler",
+        "MyTorch Framework Layer::High-Level Components::Optimization::Optimizers",
+        "MyTorch Framework Layer::Low-Level Operations::Gradient Computation",
+        "MyTorch Framework Layer::Low-Level Operations::Mathematical Interfaces",
+        "MyTorch Framework Layer::Low-Level Operations::Tensor Operations"
+      ]
+    },
+    {
+      "predicted_node": "Presentación::Interfaz visual",
+      "grounded": true,
+      "reference_nodes": [
+        "Presentation Layer::Configuration Interface",
+        "Presentation Layer::Inference Interface",
+        "Presentation Layer::Main Interface",
+        "Presentation Layer::Training Interface",
+        "Service Layer::Core Functional Modules::Inference::Inference Visualization",
+        "Service Layer::Core Functional Modules::Training::Training Visualization"
+      ]
+    },
+    {
+      "predicted_node": "Servicios de aplicación::API de servicios NNE",
+      "grounded": true,
+      "reference_nodes": [
+        "Service Layer::Infrastructure & Interfaces::Public Interface",
+        "Service Layer::Infrastructure & Interfaces::Service Interface"
+      ]
+    },
+    {
+      "predicted_node": "Servicios transversales::Monitoreo y gestión de fallos",
+      "grounded": true,
+      "reference_nodes": [
+        "Service Layer::System Management::Logging System"
+      ]
+    },
+    {
+      "predicted_node": "Servicios transversales::Protección de datos",
+      "grounded": true,
+      "reference_nodes": [
+        "Service Layer::System Management::Permission Management"
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "gt_nodes": [
+        "MyTorch Framework Layer::High-Level Components::Data Related::Data Loader",
+        "MyTorch Framework Layer::High-Level Components::Data Related::Datasets"
+      ],
+      "is_boundary_correct": false,
+      "predicted_nodes": [
+        "Dominio::Carga y preparación de datos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Application Layer::Model Initialization",
+        "Service Layer::Core Functional Modules::Initialization::Backbone Selection",
+        "Service Layer::Core Functional Modules::Initialization::Parameter Settings"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Dominio::Configuración e inicialización de modelos"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Application Layer::Model Training",
+        "Service Layer::Core Functional Modules::Training::Training Hyperparams"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Dominio::Entrenamiento y evaluación"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Application Layer::Task Inference",
+        "Service Layer::Core Functional Modules::Inference::Model Selection",
+        "Service Layer::Core Functional Modules::Inference::Task Settings"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Dominio::Inferencia"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Storage / Data Layer::NN Model Data",
+        "Storage / Data Layer::Train/Inference History"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Infraestructura de datos::Persistencia local (SQLite)"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Activation Functions",
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Loss Functions",
+        "MyTorch Framework Layer::High-Level Components::Neural Network::Neural Network Tools",
+        "MyTorch Framework Layer::High-Level Components::Optimization::LR Scheduler",
+        "MyTorch Framework Layer::High-Level Components::Optimization::Optimizers",
+        "MyTorch Framework Layer::Low-Level Operations::Gradient Computation",
+        "MyTorch Framework Layer::Low-Level Operations::Mathematical Interfaces",
+        "MyTorch Framework Layer::Low-Level Operations::Tensor Operations"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Infraestructura de ejecución::Framework MyTorch"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Presentation Layer::Configuration Interface",
+        "Presentation Layer::Inference Interface",
+        "Presentation Layer::Main Interface",
+        "Presentation Layer::Training Interface"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Presentación::Interfaz visual"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "gt_nodes": [
+        "Service Layer::Infrastructure & Interfaces::Public Interface",
+        "Service Layer::Infrastructure & Interfaces::Service Interface"
+      ],
+      "is_boundary_correct": true,
+      "predicted_nodes": [
+        "Servicios de aplicación::API de servicios NNE"
+      ],
+      "match_type": "N:1"
+    },
+    {
+      "predicted_nodes": [
+        "Servicios transversales::Monitoreo y gestión de fallos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service Layer::System Management::Logging System"
+      ],
+      "match_type": "1:1"
+    },
+    {
+      "predicted_nodes": [
+        "Servicios transversales::Protección de datos"
+      ],
+      "is_boundary_correct": true,
+      "gt_nodes": [
+        "Service Layer::System Management::Permission Management"
+      ],
+      "match_type": "1:1"
+    }
+  ],
+  "_response_metadata": {
+    "model": "gpt-6.2-sol",
+    "usage": null
+  },
+  "unmatched_gt_nodes": [
+    "Application Layer::Model Management",
+    "Service Layer::Core Functional Modules::Inference::Inference Visualization",
+    "Service Layer::Core Functional Modules::Initialization::Initialization Visualization",
+    "Service Layer::Core Functional Modules::Training::Model Selection",
+    "Service Layer::Core Functional Modules::Training::Training Visualization",
+    "Service Layer::Infrastructure & Interfaces::Business System",
+    "Service Layer::Neural Network Model Management",
+    "Service Layer::Software Construction & Middleware",
+    "Service Layer::System Management::Security Audit"
+  ],
+  "unmatched_predicted_nodes": [
+    "Infraestructura de ejecución::Aceleración GPU"
+  ],
+  "_provenance": {
+    "fingerprint": "893566d604c2629b1e8279a3cb251d8890f871905db98e0ee07965ecd82fd5d2",
+    "model": "gpt-6.2-sol",
+    "metric_version": "l1-correspondence-v2",
+    "validation_attempts": 1,
+    "judge": {
+      "transport": "codex-cli",
+      "auth": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  }
+}

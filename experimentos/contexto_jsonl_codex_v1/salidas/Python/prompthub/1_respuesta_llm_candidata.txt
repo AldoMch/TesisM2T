@@ -1,0 +1,207 @@
+{
+  "requirements": [
+    {
+      "id": "prompthub-R001",
+      "description": "The system shall manage user account registration, login, logout, password change, and password recovery as one account-credential lifecycle with validation and state transitions."
+    },
+    {
+      "id": "prompthub-R002",
+      "description": "The system shall support administrator login and logout and allow authenticated administrators to view user and artwork lists."
+    },
+    {
+      "id": "prompthub-R003",
+      "description": "The system shall support user profile pages, uploaded-work views, browsing history, and follow relationships, together with avatar and username maintenance."
+    },
+    {
+      "id": "prompthub-R004",
+      "description": "The system shall manage user artwork submission, editing, deletion, review-progress tracking, and the administrator approval/rejection workflow for uploaded artworks."
+    },
+    {
+      "id": "prompthub-R005",
+      "description": "The system shall provide artwork browsing, keyword/tag search, sorting/filtering, and detail retrieval for visitors and users."
+    },
+    {
+      "id": "prompthub-R006",
+      "description": "The system shall provide popular recommendation, personalized recommendation, and a user-controlled switch to disable personalized recommendation."
+    },
+    {
+      "id": "prompthub-R007",
+      "description": "The system shall manage favorites and favorite categories, including adding, viewing, querying, canceling favorites, creating public or private categories, deleting, renaming, changing visibility, and viewing another user's visible favorites."
+    },
+    {
+      "id": "prompthub-R008",
+      "description": "The system shall support user comments and replies, administrator viewing and deletion of comments and replies, and event-driven notification creation when comments, replies, or review-progress changes occur."
+    },
+    {
+      "id": "prompthub-R009",
+      "description": "The system shall support reading unread notifications, marking notifications as read, and deleting notifications in the notification interface."
+    },
+    {
+      "id": "prompthub-R010",
+      "description": "The system shall enforce secure web requests, authenticated operations, server-side anti-abuse protections, vulnerability checks for dependencies, and encryption/revalidation of sensitive user data."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP_01",
+      "name": "Control de acceso web",
+      "layer": "security",
+      "responsibility": "Exigir solicitudes web seguras, aplicar controles contra abusos en el servidor y verificar la identidad y el rol exigidos por cada operación protegida.",
+      "tracesTo": ["prompthub-R002", "prompthub-R005", "prompthub-R010"]
+    },
+    {
+      "id": "CMP_02",
+      "name": "Cuentas y sesiones",
+      "layer": "business",
+      "responsibility": "Gestionar el registro, el inicio y cierre de sesión y el cambio y la recuperación de contraseña. Validar las transiciones del ciclo de credenciales, gestionar las sesiones de administradores y proporcionar la lista de cuentas a la administración.",
+      "tracesTo": ["prompthub-R001", "prompthub-R002", "prompthub-R010"]
+    },
+    {
+      "id": "CMP_03",
+      "name": "Administración",
+      "layer": "application",
+      "responsibility": "Presentar las listas de usuarios y obras a administradores autenticados y canalizar sus operaciones de revisión de obras y moderación de comentarios y respuestas.",
+      "tracesTo": ["prompthub-R002", "prompthub-R004", "prompthub-R008"]
+    },
+    {
+      "id": "CMP_04",
+      "name": "Perfiles y actividad",
+      "layer": "business",
+      "responsibility": "Gestionar las páginas de perfil, el avatar, el nombre de usuario, las relaciones de seguimiento y el historial de navegación. Consultar las obras subidas para mostrarlas en el perfil correspondiente.",
+      "tracesTo": ["prompthub-R003"]
+    },
+    {
+      "id": "CMP_05",
+      "name": "Obras y revisión",
+      "layer": "business",
+      "responsibility": "Gestionar el envío, la edición y la eliminación de obras, mantener su estado de revisión, registrar la aprobación o el rechazo por un administrador y emitir eventos de cambio de progreso.",
+      "tracesTo": ["prompthub-R002", "prompthub-R003", "prompthub-R004", "prompthub-R008"]
+    },
+    {
+      "id": "CMP_06",
+      "name": "Catálogo de obras",
+      "layer": "business",
+      "responsibility": "Permitir a visitantes y usuarios explorar las obras disponibles, buscar por palabras clave o etiquetas, ordenar y filtrar los resultados y consultar el detalle de cada obra.",
+      "tracesTo": ["prompthub-R005"]
+    },
+    {
+      "id": "CMP_07",
+      "name": "Recomendaciones",
+      "layer": "business",
+      "responsibility": "Generar recomendaciones populares y personalizadas, gestionar la preferencia de personalización de cada usuario y respetarla al generar recomendaciones.",
+      "tracesTo": ["prompthub-R006"]
+    },
+    {
+      "id": "CMP_08",
+      "name": "Favoritos y categorías",
+      "layer": "business",
+      "responsibility": "Agregar, listar, consultar y quitar favoritos. Crear, eliminar y renombrar categorías, modificar su visibilidad y aplicar esa visibilidad a las consultas de favoritos de otros usuarios.",
+      "tracesTo": ["prompthub-R007"]
+    },
+    {
+      "id": "CMP_09",
+      "name": "Comentarios y respuestas",
+      "layer": "business",
+      "responsibility": "Gestionar comentarios y respuestas de usuarios, permitir que los administradores los consulten y eliminen y emitir eventos cuando se publiquen.",
+      "tracesTo": ["prompthub-R008"]
+    },
+    {
+      "id": "CMP_10",
+      "name": "Notificaciones",
+      "layer": "business",
+      "responsibility": "Crear notificaciones a partir de eventos de comentarios, respuestas y cambios en el progreso de revisión. Proporcionar a la interfaz operaciones para consultar las notificaciones no leídas, marcarlas como leídas y eliminarlas.",
+      "tracesTo": ["prompthub-R008", "prompthub-R009"]
+    },
+    {
+      "id": "CMP_11",
+      "name": "Protección de datos sensibles",
+      "layer": "security",
+      "responsibility": "Aplicar el cifrado y la revalidación requeridos al gestionar datos sensibles de usuarios.",
+      "tracesTo": ["prompthub-R010"]
+    },
+    {
+      "id": "CMP_12",
+      "name": "Verificación de dependencias",
+      "layer": "security",
+      "responsibility": "Comprobar si las dependencias utilizadas por el sistema presentan vulnerabilidades conocidas.",
+      "tracesTo": ["prompthub-R010"]
+    }
+  ],
+  "connectors": [
+    {
+      "source": "CMP_01",
+      "target": "CMP_02",
+      "type": "validacion_de_sesion_y_rol"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_03",
+      "type": "acceso_administrativo_autorizado"
+    },
+    {
+      "source": "CMP_01",
+      "target": "CMP_06",
+      "type": "acceso_al_catalogo"
+    },
+    {
+      "source": "CMP_02",
+      "target": "CMP_11",
+      "type": "proteccion_de_datos_sensibles_de_cuenta"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_02",
+      "type": "consulta_administrativa_de_usuarios"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_05",
+      "type": "consulta_y_revision_administrativa_de_obras"
+    },
+    {
+      "source": "CMP_03",
+      "target": "CMP_09",
+      "type": "consulta_y_moderacion_administrativa"
+    },
+    {
+      "source": "CMP_04",
+      "target": "CMP_05",
+      "type": "consulta_de_obras_subidas_por_usuario"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_05",
+      "type": "consulta_de_obras_disponibles"
+    },
+    {
+      "source": "CMP_06",
+      "target": "CMP_04",
+      "type": "registro_de_navegacion_del_usuario"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_06",
+      "type": "consulta_de_obras_recomendables"
+    },
+    {
+      "source": "CMP_07",
+      "target": "CMP_04",
+      "type": "consulta_de_historial_con_personalizacion_habilitada"
+    },
+    {
+      "source": "CMP_08",
+      "target": "CMP_06",
+      "type": "consulta_de_obras_favoritas"
+    },
+    {
+      "source": "CMP_05",
+      "target": "CMP_10",
+      "type": "evento_de_cambio_de_progreso_de_revision"
+    },
+    {
+      "source": "CMP_09",
+      "target": "CMP_10",
+      "type": "evento_de_publicacion_de_comentario_o_respuesta"
+    }
+  ]
+}

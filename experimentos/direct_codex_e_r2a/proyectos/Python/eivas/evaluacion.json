@@ -1,0 +1,590 @@
+{
+  "sintaxis": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-checkonly",
+      "/tmp/tesis_m2t_ybsjt2qr/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 0.4744848850004928
+  },
+  "render": {
+    "command": [
+      "/usr/bin/plantuml",
+      "-charset",
+      "UTF-8",
+      "-tsvg",
+      "/tmp/tesis_m2t_ybsjt2qr/candidate.puml"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout_seconds": 120,
+    "timed_out": false,
+    "environment_overrides": {
+      "DISPLAY": ""
+    },
+    "status": "passed",
+    "cause": null,
+    "duration_seconds": 1.1130158659998415,
+    "artifact_sha256": "d0c4000fec60798fdb44d4d1ad602e7e7320fb527f8730c7eeec3304daca87a8",
+    "artifact": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/eivas/svg/Python_eivas_2026-12-16_02-18-28_359322.svg"
+  },
+  "l1": {
+    "status": "passed",
+    "metric_variant": "l1-hierarchy-offline-v1",
+    "metrics": {
+      "l1_metric_version": "l1-hierarchy-offline-v1",
+      "l1_status": "completed",
+      "l1_reference_node_count": 26,
+      "l1_predicted_node_count": 12,
+      "l1_reference_edge_count": 5,
+      "l1_predicted_edge_count": 16,
+      "l1_node_coverage": 0.884615,
+      "l1_gen_precision": 0.833333,
+      "l1_edge_precision": 0.25,
+      "l1_edge_recall": 0.6,
+      "l1_edge_f1": 0.352941,
+      "l1_boundary_accuracy": 0.666667,
+      "l1_matched_group_count": 9,
+      "l1_structural_similarity": 61.764706,
+      "l1_structural_discrepancy": 26,
+      "l1_structural_denominator": 68,
+      "l1_unmatched_reference_node_count": 6,
+      "l1_unmatched_predicted_node_count": 3,
+      "l1_matched_node_count": 9,
+      "l1_layer_disagreement_count": 3,
+      "l1_unmatched_reference_edge_count": 2,
+      "l1_unmatched_predicted_edge_count": 12,
+      "l1_comparable_reference_edge_count": 5,
+      "l1_comparable_predicted_edge_count": 16,
+      "l1_covered_reference_edge_count": 3,
+      "l1_supported_predicted_edge_count": 4,
+      "l1_excluded_internal_reference_edge_count": 0,
+      "l1_excluded_internal_predicted_edge_count": 0,
+      "l1_reference_grouping_node_count": 12,
+      "l1_reference_container_edge_count": 5,
+      "l1_reference_undirected_edge_count": 0,
+      "l1_reference_duplicate_edge_count": 0,
+      "l1_reference_layout_edge_count": 0,
+      "l1_predicted_grouping_node_count": 4,
+      "l1_predicted_container_edge_count": 0,
+      "l1_predicted_undirected_edge_count": 0,
+      "l1_predicted_duplicate_edge_count": 0,
+      "l1_predicted_layout_edge_count": 0,
+      "l1_alignment_metric_version": "l1-correspondence-v2",
+      "l1_reference_graph_node_count": 38,
+      "l1_reference_unanchored_edge_count": 1,
+      "l1_reference_included_container_edge_count": 5,
+      "l1_predicted_graph_node_count": 16,
+      "l1_predicted_unanchored_edge_count": 9,
+      "l1_predicted_included_container_edge_count": 0,
+      "l1_god_ratio": 0.083333
+    },
+    "edge_audit": {
+      "precision": 0.25,
+      "recall": 0.6,
+      "f1": 0.35294117647058826,
+      "reference_edges": [
+        [
+          "Global::Frontend Layer (React, Antd, AMap)",
+          "Service Layer (Django)::Epidemic Tracing & Analysis"
+        ],
+        [
+          "Service Layer (Django)::Data Collection & Entry",
+          "Storage Layer (Neo4j, MongoDB)::Epidemiological Database"
+        ],
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Service Layer (Django)::Data Collection & Entry"
+        ],
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Storage Layer (Neo4j, MongoDB)::External Data"
+        ],
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Storage Layer (Neo4j, MongoDB)::Graph Database"
+        ]
+      ],
+      "predicted_edges": [
+        [
+          "Aplicación::Análisis de asociaciones",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Análisis de brotes",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Análisis de brotes",
+          "Servicios de apoyo::Algoritmos de flujo y agrupamiento"
+        ],
+        [
+          "Aplicación::Asistencia de itinerarios",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de asociaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Asistencia de itinerarios"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Estadísticas de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Gestión de casos"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Registro de investigaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Servicios de apoyo::Protección de consultas"
+        ],
+        [
+          "Aplicación::Estadísticas de brotes",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Gestión de casos",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Registro de investigaciones",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Aplicación::Entrada de solicitudes"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Presentación::Visualización geográfica"
+        ]
+      ],
+      "covered_reference_edges": [
+        [
+          "Global::Frontend Layer (React, Antd, AMap)",
+          "Service Layer (Django)::Epidemic Tracing & Analysis"
+        ],
+        [
+          "Service Layer (Django)::Data Collection & Entry",
+          "Storage Layer (Neo4j, MongoDB)::Epidemiological Database"
+        ],
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Storage Layer (Neo4j, MongoDB)::Graph Database"
+        ]
+      ],
+      "supported_predicted_edges": [
+        [
+          "Aplicación::Análisis de asociaciones",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Análisis de brotes",
+          "Servicios de apoyo::Algoritmos de flujo y agrupamiento"
+        ],
+        [
+          "Aplicación::Asistencia de itinerarios",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Registro de investigaciones",
+          "Persistencia::Base de datos"
+        ]
+      ],
+      "unmatched_reference_edges": [
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Service Layer (Django)::Data Collection & Entry"
+        ],
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Storage Layer (Neo4j, MongoDB)::External Data"
+        ]
+      ],
+      "unmatched_predicted_edges": [
+        [
+          "Aplicación::Análisis de brotes",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de asociaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Asistencia de itinerarios"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Estadísticas de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Gestión de casos"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Registro de investigaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Servicios de apoyo::Protección de consultas"
+        ],
+        [
+          "Aplicación::Estadísticas de brotes",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Aplicación::Gestión de casos",
+          "Persistencia::Base de datos"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Aplicación::Entrada de solicitudes"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Presentación::Visualización geográfica"
+        ]
+      ],
+      "internal_reference_edges": [],
+      "internal_predicted_edges": [],
+      "reference_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 2,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 1,
+          "counterpart_index": 3,
+          "source_group": 4,
+          "target_group": 8
+        },
+        {
+          "edge_index": 4,
+          "counterpart_index": 0,
+          "source_group": 7,
+          "target_group": 8
+        }
+      ],
+      "predicted_witnesses": [
+        {
+          "edge_index": 0,
+          "counterpart_index": 4,
+          "source_group": 7,
+          "target_group": 8
+        },
+        {
+          "edge_index": 2,
+          "counterpart_index": 0,
+          "source_group": 3,
+          "target_group": 6
+        },
+        {
+          "edge_index": 3,
+          "counterpart_index": 1,
+          "source_group": 4,
+          "target_group": 8
+        },
+        {
+          "edge_index": 13,
+          "counterpart_index": 1,
+          "source_group": 5,
+          "target_group": 8
+        }
+      ],
+      "reference_endpoint_anchors": {
+        "Frontend Layer (React, Antd, AMap)::Case Management": [
+          0
+        ],
+        "Frontend Layer (React, Antd, AMap)::Case Management::Case Inquiry": [
+          0
+        ],
+        "Frontend Layer (React, Antd, AMap)::Case Management::Filtering & Sorting": [
+          0
+        ],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview": [
+          1
+        ],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Natural Characteristics": [
+          1
+        ],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Overview::Population Characteristics": [
+          1
+        ],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting": [
+          2
+        ],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Information Trigger": [],
+        "Frontend Layer (React, Antd, AMap)::Epidemic Reporting::Travel Visualization": [
+          2
+        ],
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis": [],
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Associated Location Inquiry": [],
+        "Frontend Layer (React, Antd, AMap)::Individual Case Analysis::Person Relationship Map": [],
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis": [
+          3
+        ],
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Aggregate Transmission Viz": [
+          3
+        ],
+        "Frontend Layer (React, Antd, AMap)::Overall Analysis::Regional Flow Viz": [
+          3
+        ],
+        "Global::Frontend Layer (React, Antd, AMap)": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Global::Service Layer (Django)": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "Global::Storage Layer (Neo4j, MongoDB)": [
+          8
+        ],
+        "Service Layer (Django)::Data Collection & Entry": [
+          4,
+          5
+        ],
+        "Service Layer (Django)::Data Collection & Entry::Auto-Brief Generation": [],
+        "Service Layer (Django)::Data Collection & Entry::Fast Query Matching": [
+          4
+        ],
+        "Service Layer (Django)::Data Collection & Entry::Map Data Interaction": [
+          4
+        ],
+        "Service Layer (Django)::Data Collection & Entry::Metadata Standardization": [
+          5
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis": [
+          6,
+          7
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Aggregate Block Generation": [
+          6
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Graph Matching & Generation": [
+          7
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Location Co-presence Query": [
+          7
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Similarity Calculation": [],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Transmission Relation Calculation": [
+          7
+        ],
+        "Service Layer (Django)::Epidemic Tracing & Analysis::Travel Risk Calculation": [
+          6
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Basic Info": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Diagnosis Info": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Epidemiological Database::Travel Info": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::External Data": [],
+        "Storage Layer (Neo4j, MongoDB)::Graph Database": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Close Contact Relations": [
+          8
+        ],
+        "Storage Layer (Neo4j, MongoDB)::Graph Database::Location Relations": [
+          8
+        ]
+      },
+      "predicted_endpoint_anchors": {
+        "Aplicación::Análisis de asociaciones": [
+          7
+        ],
+        "Aplicación::Análisis de brotes": [
+          3
+        ],
+        "Aplicación::Asistencia de itinerarios": [
+          4
+        ],
+        "Aplicación::Entrada de solicitudes": [],
+        "Aplicación::Estadísticas de brotes": [
+          1
+        ],
+        "Aplicación::Gestión de casos": [
+          0
+        ],
+        "Aplicación::Registro de investigaciones": [
+          5
+        ],
+        "Global::Aplicación": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "Global::Persistencia": [
+          8
+        ],
+        "Global::Presentación": [
+          2
+        ],
+        "Global::Servicios de apoyo": [
+          6
+        ],
+        "Persistencia::Base de datos": [
+          8
+        ],
+        "Presentación::Aplicación web": [],
+        "Presentación::Visualización geográfica": [
+          2
+        ],
+        "Servicios de apoyo::Algoritmos de flujo y agrupamiento": [
+          6
+        ],
+        "Servicios de apoyo::Protección de consultas": []
+      },
+      "reference_unanchored_edges": [
+        [
+          "Service Layer (Django)::Epidemic Tracing & Analysis",
+          "Storage Layer (Neo4j, MongoDB)::External Data"
+        ]
+      ],
+      "predicted_unanchored_edges": [
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de asociaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Análisis de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Asistencia de itinerarios"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Estadísticas de brotes"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Gestión de casos"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Aplicación::Registro de investigaciones"
+        ],
+        [
+          "Aplicación::Entrada de solicitudes",
+          "Servicios de apoyo::Protección de consultas"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Aplicación::Entrada de solicitudes"
+        ],
+        [
+          "Presentación::Aplicación web",
+          "Presentación::Visualización geográfica"
+        ]
+      ]
+    },
+    "alignment_source": "judge",
+    "alignment_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/eivas/evidencias/l1-8ef39b93b0e9b65defabd2d1d5783c691de97f7f3b9a86674b6b3a7d33dfb4ed.json",
+    "alignment_provenance": {
+      "fingerprint": "57f8b0ba2e25ea9fad258f5b3bfd818dd973a4d94fd5f477cd9c9a063cfd5333",
+      "model": "gpt-6.2-sol",
+      "metric_version": "l1-correspondence-v2",
+      "validation_attempts": 1,
+      "judge": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    },
+    "alignment_data_sha256": "610ee8fe0200b3ca70a7c10633f2a47280ee3c6994d05d3f5219336dd36507cf"
+  },
+  "l2": {
+    "status": "passed",
+    "model": "gpt-6.2-sol",
+    "source": "judge",
+    "evidence_file": "/home/aldo-pop/Documentos/Investigacion/TESIS/codigo/TesisM2T/experimentos/direct_codex_e_r2a/proyectos/Python/eivas/evidencias/l2-6756d5f3b9baa62e27afb3bb8798c7d0cdff14aeb5155773f5ff865821335d9e.json",
+    "metrics": {
+      "l2_status": "completed",
+      "l2_completeness_score": 3,
+      "l2_completeness_reasoning": "Faltan el servidor de respaldo y la conmutación en 20 minutos de NFR-003/C-005, el escenario de 100 envíos simultáneos con respuesta inferior a un segundo de NFR-002 y la compatibilidad entre sistemas operativos y navegadores de NFR-006/C-003. Los avisos de análisis cubren solo una parte de la asistencia operativa de NFR-009/C-007. La protección del dato clínico sensible de DR-002 queda sin representar. La vista sí cubre las principales funciones de FR-001 a FR-018, la persistencia y la comprobación de calidad previa al análisis. La cobertura ASR se calcula sobre 14 unidades: las nueve NFR y cinco grupos funcionales con impacto arquitectónico, correspondientes a registro y gestión, visualización geográfica e itinerarios, asociaciones, análisis global y estadísticas. Se cuentan los cinco grupos y NFR-001, NFR-004 y NFR-005 por sus responsabilidades explícitas de validación, cifrado y control por IP. Este último se representa como limitación de frecuencia y deja implícito el enfriamiento temporal.",
+      "l2_faithfulness_score": 4,
+      "l2_faithfulness_reasoning": "La «Entrada de solicitudes» se presenta como un punto único de encaminamiento, aunque la SRS solo establece la interacción mediante interfaces. La dependencia «Entrada → Protección» fija un lugar para aplicar los controles que NFR-004 y NFR-005 dejan abierto. La relación «Estadísticas → BD» añade «escalas» como dato consultado y deja implícito que el clima proviene de la misma base. DR-007 exige datos de temperatura y humedad y conteos de paradas, pero deja abierta la procedencia del clima. Sobre 28 elementos arquitectónicos explícitos, 12 componentes y 16 relaciones, se cuentan esas tres decisiones sin respaldo concreto. La base de datos, la capacidad geográfica y el módulo algorítmico tienen apoyo directo en AD-001 a AD-003.",
+      "l2_architectural_rationality_score": 3,
+      "l2_architectural_rationality_reasoning": "La dependencia «Entrada → Protección» deja ambiguo dónde empieza el cifrado y qué tramo de la consulta personal queda protegido conforme a NFR-004. El punto común de entrada tampoco muestra cómo evitar que las consultas excesivas afecten al registro y al análisis como pide NFR-005, ni cómo atender el escenario de concurrencia de NFR-002. La vista carece de una relación de conmutación al respaldo para NFR-003/C-005. La separación entre persistencia, presentación y algoritmos es coherente con la perspectiva del producto. La comprobación de datos en «Análisis de brotes» antes de invocar los algoritmos asigna correctamente la responsabilidad exigida por FR-012, FR-013 y DR-008.",
+      "l2_traceability_score": 3,
+      "l2_traceability_reasoning": "Los identificadores `eivas-R001` a `eivas-R009` funcionan como alias locales definidos en la leyenda. Las referencias a `checked_srs.md` y sus números de línea quedan sin verificar con el extracto suministrado. Los IDs de origen sí existen y permiten reconstruir vínculos como «Análisis de asociaciones» con FR-010, FR-011 y DR-006. Algunas agrupaciones son demasiado amplias. Por ejemplo, el vínculo de «Visualización geográfica» con `eivas-R001` mezcla AD-003, que sí respalda la capacidad, con AD-001 y AD-002, que corresponden a otras responsabilidades. Las flechas carecen de trazas propias, en particular «Entrada → Protección» y la consulta de «escalas» de «Estadísticas → BD». Tampoco aparecen vínculos para NFR-002, NFR-003 ni NFR-006.",
+      "l2_readability_score": 4,
+      "l2_readability_reasoning": "La concentración de dependencias en «Entrada de solicitudes», las doce notas y una leyenda con listas extensas de líneas dificultan seguir un flujo y auditar su requisito de origen. «Escalas» es ambiguo frente a los conteos de paradas de DR-007, y «Análisis de brotes» y «Estadísticas de brotes» se distinguen con claridad solo al leer sus notas. Los cuatro paquetes, las flechas con verbos y el uso consistente de componentes y del símbolo de base de datos permiten entender la estructura principal.",
+      "l2_asr_coverage": 0.5714,
+      "l2_unsupported_inference_rate": 0.1071,
+      "l2_raw_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan el servidor de respaldo y la conmutación en 20 minutos de NFR-003/C-005, el escenario de 100 envíos simultáneos con respuesta inferior a un segundo de NFR-002 y la compatibilidad entre sistemas operativos y navegadores de NFR-006/C-003. Los avisos de análisis cubren solo una parte de la asistencia operativa de NFR-009/C-007. La protección del dato clínico sensible de DR-002 queda sin representar. La vista sí cubre las principales funciones de FR-001 a FR-018, la persistencia y la comprobación de calidad previa al análisis. La cobertura ASR se calcula sobre 14 unidades: las nueve NFR y cinco grupos funcionales con impacto arquitectónico, correspondientes a registro y gestión, visualización geográfica e itinerarios, asociaciones, análisis global y estadísticas. Se cuentan los cinco grupos y NFR-001, NFR-004 y NFR-005 por sus responsabilidades explícitas de validación, cifrado y control por IP. Este último se representa como limitación de frecuencia y deja implícito el enfriamiento temporal.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"La «Entrada de solicitudes» se presenta como un punto único de encaminamiento, aunque la SRS solo establece la interacción mediante interfaces. La dependencia «Entrada → Protección» fija un lugar para aplicar los controles que NFR-004 y NFR-005 dejan abierto. La relación «Estadísticas → BD» añade «escalas» como dato consultado y deja implícito que el clima proviene de la misma base. DR-007 exige datos de temperatura y humedad y conteos de paradas, pero deja abierta la procedencia del clima. Sobre 28 elementos arquitectónicos explícitos, 12 componentes y 16 relaciones, se cuentan esas tres decisiones sin respaldo concreto. La base de datos, la capacidad geográfica y el módulo algorítmico tienen apoyo directo en AD-001 a AD-003.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La dependencia «Entrada → Protección» deja ambiguo dónde empieza el cifrado y qué tramo de la consulta personal queda protegido conforme a NFR-004. El punto común de entrada tampoco muestra cómo evitar que las consultas excesivas afecten al registro y al análisis como pide NFR-005, ni cómo atender el escenario de concurrencia de NFR-002. La vista carece de una relación de conmutación al respaldo para NFR-003/C-005. La separación entre persistencia, presentación y algoritmos es coherente con la perspectiva del producto. La comprobación de datos en «Análisis de brotes» antes de invocar los algoritmos asigna correctamente la responsabilidad exigida por FR-012, FR-013 y DR-008.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores `eivas-R001` a `eivas-R009` funcionan como alias locales definidos en la leyenda. Las referencias a `checked_srs.md` y sus números de línea quedan sin verificar con el extracto suministrado. Los IDs de origen sí existen y permiten reconstruir vínculos como «Análisis de asociaciones» con FR-010, FR-011 y DR-006. Algunas agrupaciones son demasiado amplias. Por ejemplo, el vínculo de «Visualización geográfica» con `eivas-R001` mezcla AD-003, que sí respalda la capacidad, con AD-001 y AD-002, que corresponden a otras responsabilidades. Las flechas carecen de trazas propias, en particular «Entrada → Protección» y la consulta de «escalas» de «Estadísticas → BD». Tampoco aparecen vínculos para NFR-002, NFR-003 ni NFR-006.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"La concentración de dependencias en «Entrada de solicitudes», las doce notas y una leyenda con listas extensas de líneas dificultan seguir un flujo y auditar su requisito de origen. «Escalas» es ambiguo frente a los conteos de paradas de DR-007, y «Análisis de brotes» y «Estadísticas de brotes» se distinguen con claridad solo al leer sus notas. Los cuatro paquetes, las flechas con verbos y el uso consistente de componentes y del símbolo de base de datos permiten entender la estructura principal.\"}}, \"metrics\": {\"asr_coverage\": 0.5714, \"unsupported_inference_rate\": 0.1071}}",
+      "l2_raw_response": "{\n  \"scores\": {\n    \"completeness\": {\n      \"score\": 3,\n      \"reasoning\": \"Faltan el servidor de respaldo y la conmutación en 20 minutos de NFR-003/C-005, el escenario de 100 envíos simultáneos con respuesta inferior a un segundo de NFR-002 y la compatibilidad entre sistemas operativos y navegadores de NFR-006/C-003. Los avisos de análisis cubren solo una parte de la asistencia operativa de NFR-009/C-007. La protección del dato clínico sensible de DR-002 queda sin representar. La vista sí cubre las principales funciones de FR-001 a FR-018, la persistencia y la comprobación de calidad previa al análisis. La cobertura ASR se calcula sobre 14 unidades: las nueve NFR y cinco grupos funcionales con impacto arquitectónico, correspondientes a registro y gestión, visualización geográfica e itinerarios, asociaciones, análisis global y estadísticas. Se cuentan los cinco grupos y NFR-001, NFR-004 y NFR-005 por sus responsabilidades explícitas de validación, cifrado y control por IP. Este último se representa como limitación de frecuencia y deja implícito el enfriamiento temporal.\"\n    },\n    \"faithfulness\": {\n      \"score\": 4,\n      \"reasoning\": \"La «Entrada de solicitudes» se presenta como un punto único de encaminamiento, aunque la SRS solo establece la interacción mediante interfaces. La dependencia «Entrada → Protección» fija un lugar para aplicar los controles que NFR-004 y NFR-005 dejan abierto. La relación «Estadísticas → BD» añade «escalas» como dato consultado y deja implícito que el clima proviene de la misma base. DR-007 exige datos de temperatura y humedad y conteos de paradas, pero deja abierta la procedencia del clima. Sobre 28 elementos arquitectónicos explícitos, 12 componentes y 16 relaciones, se cuentan esas tres decisiones sin respaldo concreto. La base de datos, la capacidad geográfica y el módulo algorítmico tienen apoyo directo en AD-001 a AD-003.\"\n    },\n    \"architectural_rationality\": {\n      \"score\": 3,\n      \"reasoning\": \"La dependencia «Entrada → Protección» deja ambiguo dónde empieza el cifrado y qué tramo de la consulta personal queda protegido conforme a NFR-004. El punto común de entrada tampoco muestra cómo evitar que las consultas excesivas afecten al registro y al análisis como pide NFR-005, ni cómo atender el escenario de concurrencia de NFR-002. La vista carece de una relación de conmutación al respaldo para NFR-003/C-005. La separación entre persistencia, presentación y algoritmos es coherente con la perspectiva del producto. La comprobación de datos en «Análisis de brotes» antes de invocar los algoritmos asigna correctamente la responsabilidad exigida por FR-012, FR-013 y DR-008.\"\n    },\n    \"traceability\": {\n      \"score\": 3,\n      \"reasoning\": \"Los identificadores `eivas-R001` a `eivas-R009` funcionan como alias locales definidos en la leyenda. Las referencias a `checked_srs.md` y sus números de línea quedan sin verificar con el extracto suministrado. Los IDs de origen sí existen y permiten reconstruir vínculos como «Análisis de asociaciones» con FR-010, FR-011 y DR-006. Algunas agrupaciones son demasiado amplias. Por ejemplo, el vínculo de «Visualización geográfica» con `eivas-R001` mezcla AD-003, que sí respalda la capacidad, con AD-001 y AD-002, que corresponden a otras responsabilidades. Las flechas carecen de trazas propias, en particular «Entrada → Protección» y la consulta de «escalas» de «Estadísticas → BD». Tampoco aparecen vínculos para NFR-002, NFR-003 ni NFR-006.\"\n    },\n    \"readability\": {\n      \"score\": 4,\n      \"reasoning\": \"La concentración de dependencias en «Entrada de solicitudes», las doce notas y una leyenda con listas extensas de líneas dificultan seguir un flujo y auditar su requisito de origen. «Escalas» es ambiguo frente a los conteos de paradas de DR-007, y «Análisis de brotes» y «Estadísticas de brotes» se distinguen con claridad solo al leer sus notas. Los cuatro paquetes, las flechas con verbos y el uso consistente de componentes y del símbolo de base de datos permiten entender la estructura principal.\"\n    }\n  },\n  \"metrics\": {\n    \"asr_coverage\": 0.5714,\n    \"unsupported_inference_rate\": 0.1071\n  }\n}",
+      "l2_normalized_json": "{\"scores\": {\"completeness\": {\"score\": 3, \"reasoning\": \"Faltan el servidor de respaldo y la conmutación en 20 minutos de NFR-003/C-005, el escenario de 100 envíos simultáneos con respuesta inferior a un segundo de NFR-002 y la compatibilidad entre sistemas operativos y navegadores de NFR-006/C-003. Los avisos de análisis cubren solo una parte de la asistencia operativa de NFR-009/C-007. La protección del dato clínico sensible de DR-002 queda sin representar. La vista sí cubre las principales funciones de FR-001 a FR-018, la persistencia y la comprobación de calidad previa al análisis. La cobertura ASR se calcula sobre 14 unidades: las nueve NFR y cinco grupos funcionales con impacto arquitectónico, correspondientes a registro y gestión, visualización geográfica e itinerarios, asociaciones, análisis global y estadísticas. Se cuentan los cinco grupos y NFR-001, NFR-004 y NFR-005 por sus responsabilidades explícitas de validación, cifrado y control por IP. Este último se representa como limitación de frecuencia y deja implícito el enfriamiento temporal.\"}, \"faithfulness\": {\"score\": 4, \"reasoning\": \"La «Entrada de solicitudes» se presenta como un punto único de encaminamiento, aunque la SRS solo establece la interacción mediante interfaces. La dependencia «Entrada → Protección» fija un lugar para aplicar los controles que NFR-004 y NFR-005 dejan abierto. La relación «Estadísticas → BD» añade «escalas» como dato consultado y deja implícito que el clima proviene de la misma base. DR-007 exige datos de temperatura y humedad y conteos de paradas, pero deja abierta la procedencia del clima. Sobre 28 elementos arquitectónicos explícitos, 12 componentes y 16 relaciones, se cuentan esas tres decisiones sin respaldo concreto. La base de datos, la capacidad geográfica y el módulo algorítmico tienen apoyo directo en AD-001 a AD-003.\"}, \"architectural_rationality\": {\"score\": 3, \"reasoning\": \"La dependencia «Entrada → Protección» deja ambiguo dónde empieza el cifrado y qué tramo de la consulta personal queda protegido conforme a NFR-004. El punto común de entrada tampoco muestra cómo evitar que las consultas excesivas afecten al registro y al análisis como pide NFR-005, ni cómo atender el escenario de concurrencia de NFR-002. La vista carece de una relación de conmutación al respaldo para NFR-003/C-005. La separación entre persistencia, presentación y algoritmos es coherente con la perspectiva del producto. La comprobación de datos en «Análisis de brotes» antes de invocar los algoritmos asigna correctamente la responsabilidad exigida por FR-012, FR-013 y DR-008.\"}, \"traceability\": {\"score\": 3, \"reasoning\": \"Los identificadores `eivas-R001` a `eivas-R009` funcionan como alias locales definidos en la leyenda. Las referencias a `checked_srs.md` y sus números de línea quedan sin verificar con el extracto suministrado. Los IDs de origen sí existen y permiten reconstruir vínculos como «Análisis de asociaciones» con FR-010, FR-011 y DR-006. Algunas agrupaciones son demasiado amplias. Por ejemplo, el vínculo de «Visualización geográfica» con `eivas-R001` mezcla AD-003, que sí respalda la capacidad, con AD-001 y AD-002, que corresponden a otras responsabilidades. Las flechas carecen de trazas propias, en particular «Entrada → Protección» y la consulta de «escalas» de «Estadísticas → BD». Tampoco aparecen vínculos para NFR-002, NFR-003 ni NFR-006.\"}, \"readability\": {\"score\": 4, \"reasoning\": \"La concentración de dependencias en «Entrada de solicitudes», las doce notas y una leyenda con listas extensas de líneas dificultan seguir un flujo y auditar su requisito de origen. «Escalas» es ambiguo frente a los conteos de paradas de DR-007, y «Análisis de brotes» y «Estadísticas de brotes» se distinguen con claridad solo al leer sus notas. Los cuatro paquetes, las flechas con verbos y el uso consistente de componentes y del símbolo de base de datos permiten entender la estructura principal.\"}}, \"metrics\": {\"asr_coverage\": 0.5714, \"unsupported_inference_rate\": 0.1071}}",
+      "l2_format_repaired": false,
+      "l2_error": null,
+      "l2_requirement_coverage": 1.0,
+      "l2_requirement_coverage_percent": 100.0,
+      "l2_requirement_coverage_status": "completed",
+      "l2_requirement_coverage_error": null,
+      "l2_requirement_coverage_version": "reqcov-main-responsibility-v1",
+      "l2_requirement_count": 9,
+      "l2_covered_requirement_count": 9,
+      "l2_requirement_assessments_json": "[{\"req_id\": \"eivas-R001\", \"main_responsibility\": \"Provide a web application with epidemiological data persistence, regional flow and clustering algorithms, and geographic visualization of locations and paths.\", \"covered\": 1, \"evidence\": [\"component \\\"Aplicación web\\\" as Web\", \"Persiste los registros de investigación y los datos\\n  de casos, itinerarios y asociaciones.\", \"component \\\"Algoritmos de flujo y agrupamiento\\\" as Algoritmos\", \"Web --> Geo : presenta ubicaciones y trayectorias\"], \"reason\": \"The view assigns web presentation, persistence of the required data, flow and clustering calculations, and geographic display to identifiable elements.\"}, {\"req_id\": \"eivas-R002\", \"main_responsibility\": \"Capture, format, submit, and store epidemiological investigation reports and make them available for analysis.\", \"covered\": 1, \"evidence\": [\"Captura y envía reportes de investigación.\", \"Entrada --> Registro : remite reportes\", \"Formatea y almacena los reportes recibidos y deja los registros\\n  disponibles para análisis. Incluye datos básicos, información\\n  de la enfermedad, trayectorias y datos opcionales de casos importados.\", \"Registro --> BD : guarda registros de investigación\"], \"reason\": \"The web application captures and submits reports, and the registration component formats and stores the specified data for analysis.\"}, {\"req_id\": \"eivas-R003\", \"main_responsibility\": \"Manage existing case records through display, search, sorting, filtering, completion tracking, and correction.\", \"covered\": 1, \"evidence\": [\"Presenta registros, búsquedas y estados de completitud,\\n  y permite completar o corregir casos.\", \"Recupera registros para su visualización, admite búsqueda,\\n  ordenación y filtrado, y gestiona la completitud y corrección\\n  de casos existentes.\"], \"reason\": \"The web presentation shows case records and completion status, and case management handles record retrieval, organization, completion, and correction.\"}, {\"req_id\": \"eivas-R004\", \"main_responsibility\": \"Assist itinerary investigations with historical location suggestions, map-based address confirmation, and itinerary visualization.\", \"covered\": 1, \"evidence\": [\"Consulta itinerarios históricos, sugiere lugares de actividad\\n  cuando el caso no los recuerda y prepara direcciones ambiguas\\n  y trayectorias para su visualización.\", \"Representa lugares, direcciones ambiguas para confirmación\\n  y trayectorias de casos.\"], \"reason\": \"Itinerary assistance queries historical records and suggests locations, while geographic visualization displays ambiguous addresses for confirmation and renders case paths.\"}, {\"req_id\": \"eivas-R005\", \"main_responsibility\": \"Analyze individual case associations using spatial and temporal thresholds and present a relationship graph centered on the confirmed case.\", \"covered\": 1, \"evidence\": [\"Filtra casos asociados por umbrales espaciales y temporales\\n  y construye un grafo centrado en el caso confirmado.\", \"Presenta sugerencias de lugares, solicitudes de confirmación,\\n  grafos, indicadores y avisos de análisis.\"], \"reason\": \"The association analysis component filters cases by both thresholds and builds the centered graph, and the web application presents graphs.\"}, {\"req_id\": \"eivas-R006\", \"main_responsibility\": \"Check case data sufficiency for outbreak analysis, issue errors and management prompts for problematic data, and generate regional flow maps and case clustering graphs.\", \"covered\": 1, \"evidence\": [\"Comprueba si los datos son suficientes y devuelve errores\\n  y avisos de gestión cuando detecta problemas. Con datos\\n  suficientes, coordina la generación de mapas de flujo regional\\n  y grafos de agrupamiento de casos.\", \"Brotes --> Algoritmos : solicita cálculos con datos suficientes\"], \"reason\": \"Outbreak analysis handles data sufficiency and management feedback, and calls the algorithm module when data is sufficient for flow and clustering outputs.\"}, {\"req_id\": \"eivas-R007\", \"main_responsibility\": \"Present outbreak heat maps, climate trends, demographic distributions, and transportation statistics from case, stopover, and climate data.\", \"covered\": 1, \"evidence\": [\"Prepara mapas de calor, tendencias de temperatura y humedad,\\n  distribuciones por edad y ocupación y estadísticas de transporte\\n  a partir de datos de casos, escalas y clima.\", \"Presenta sugerencias de lugares, solicitudes de confirmación,\\n  grafos, indicadores y avisos de análisis.\", \"Renderiza mapas de flujo regional\\n  y mapas de calor de brotes.\"], \"reason\": \"The statistics component prepares the specified outputs from the relevant data, and the presentation components display indicators and render outbreak heat maps.\"}, {\"req_id\": \"eivas-R008\", \"main_responsibility\": \"Protect personal-information queries with encryption and per-IP rate limiting to prevent resource abuse.\", \"covered\": 1, \"evidence\": [\"Entrada --> Proteccion : aplica controles a las consultas\", \"Protege mediante cifrado las consultas de información personal\\n  y limita su frecuencia por dirección IP para reducir el abuso\\n  de recursos y proteger el registro y el análisis.\"], \"reason\": \"Request intake invokes a query protection component with explicit responsibility for encryption and per-IP rate limiting.\"}, {\"req_id\": \"eivas-R009\", \"main_responsibility\": \"Handle abnormal or out-of-spec input without crashing.\", \"covered\": 1, \"evidence\": [\"component \\\"Entrada de solicitudes\\\" as Entrada\", \"Recibe y encamina las solicitudes web. Valida las entradas\\n  y devuelve respuestas controladas ante datos anómalos\\n  o fuera de especificación.\"], \"reason\": \"The request intake component validates incoming data and returns controlled responses for abnormal or out-of-spec input.\"}]",
+      "l2_requirement_coverage_raw_response": "{\n  \"requirement_assessments\": [\n    {\n      \"req_id\": \"eivas-R001\",\n      \"main_responsibility\": \"Provide a web application with epidemiological data persistence, regional flow and clustering algorithms, and geographic visualization of locations and paths.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Aplicación web\\\" as Web\",\n        \"Persiste los registros de investigación y los datos\\n  de casos, itinerarios y asociaciones.\",\n        \"component \\\"Algoritmos de flujo y agrupamiento\\\" as Algoritmos\",\n        \"Web --> Geo : presenta ubicaciones y trayectorias\"\n      ],\n      \"reason\": \"The view assigns web presentation, persistence of the required data, flow and clustering calculations, and geographic display to identifiable elements.\"\n    },\n    {\n      \"req_id\": \"eivas-R002\",\n      \"main_responsibility\": \"Capture, format, submit, and store epidemiological investigation reports and make them available for analysis.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Captura y envía reportes de investigación.\",\n        \"Entrada --> Registro : remite reportes\",\n        \"Formatea y almacena los reportes recibidos y deja los registros\\n  disponibles para análisis. Incluye datos básicos, información\\n  de la enfermedad, trayectorias y datos opcionales de casos importados.\",\n        \"Registro --> BD : guarda registros de investigación\"\n      ],\n      \"reason\": \"The web application captures and submits reports, and the registration component formats and stores the specified data for analysis.\"\n    },\n    {\n      \"req_id\": \"eivas-R003\",\n      \"main_responsibility\": \"Manage existing case records through display, search, sorting, filtering, completion tracking, and correction.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Presenta registros, búsquedas y estados de completitud,\\n  y permite completar o corregir casos.\",\n        \"Recupera registros para su visualización, admite búsqueda,\\n  ordenación y filtrado, y gestiona la completitud y corrección\\n  de casos existentes.\"\n      ],\n      \"reason\": \"The web presentation shows case records and completion status, and case management handles record retrieval, organization, completion, and correction.\"\n    },\n    {\n      \"req_id\": \"eivas-R004\",\n      \"main_responsibility\": \"Assist itinerary investigations with historical location suggestions, map-based address confirmation, and itinerary visualization.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Consulta itinerarios históricos, sugiere lugares de actividad\\n  cuando el caso no los recuerda y prepara direcciones ambiguas\\n  y trayectorias para su visualización.\",\n        \"Representa lugares, direcciones ambiguas para confirmación\\n  y trayectorias de casos.\"\n      ],\n      \"reason\": \"Itinerary assistance queries historical records and suggests locations, while geographic visualization displays ambiguous addresses for confirmation and renders case paths.\"\n    },\n    {\n      \"req_id\": \"eivas-R005\",\n      \"main_responsibility\": \"Analyze individual case associations using spatial and temporal thresholds and present a relationship graph centered on the confirmed case.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Filtra casos asociados por umbrales espaciales y temporales\\n  y construye un grafo centrado en el caso confirmado.\",\n        \"Presenta sugerencias de lugares, solicitudes de confirmación,\\n  grafos, indicadores y avisos de análisis.\"\n      ],\n      \"reason\": \"The association analysis component filters cases by both thresholds and builds the centered graph, and the web application presents graphs.\"\n    },\n    {\n      \"req_id\": \"eivas-R006\",\n      \"main_responsibility\": \"Check case data sufficiency for outbreak analysis, issue errors and management prompts for problematic data, and generate regional flow maps and case clustering graphs.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Comprueba si los datos son suficientes y devuelve errores\\n  y avisos de gestión cuando detecta problemas. Con datos\\n  suficientes, coordina la generación de mapas de flujo regional\\n  y grafos de agrupamiento de casos.\",\n        \"Brotes --> Algoritmos : solicita cálculos con datos suficientes\"\n      ],\n      \"reason\": \"Outbreak analysis handles data sufficiency and management feedback, and calls the algorithm module when data is sufficient for flow and clustering outputs.\"\n    },\n    {\n      \"req_id\": \"eivas-R007\",\n      \"main_responsibility\": \"Present outbreak heat maps, climate trends, demographic distributions, and transportation statistics from case, stopover, and climate data.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Prepara mapas de calor, tendencias de temperatura y humedad,\\n  distribuciones por edad y ocupación y estadísticas de transporte\\n  a partir de datos de casos, escalas y clima.\",\n        \"Presenta sugerencias de lugares, solicitudes de confirmación,\\n  grafos, indicadores y avisos de análisis.\",\n        \"Renderiza mapas de flujo regional\\n  y mapas de calor de brotes.\"\n      ],\n      \"reason\": \"The statistics component prepares the specified outputs from the relevant data, and the presentation components display indicators and render outbreak heat maps.\"\n    },\n    {\n      \"req_id\": \"eivas-R008\",\n      \"main_responsibility\": \"Protect personal-information queries with encryption and per-IP rate limiting to prevent resource abuse.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"Entrada --> Proteccion : aplica controles a las consultas\",\n        \"Protege mediante cifrado las consultas de información personal\\n  y limita su frecuencia por dirección IP para reducir el abuso\\n  de recursos y proteger el registro y el análisis.\"\n      ],\n      \"reason\": \"Request intake invokes a query protection component with explicit responsibility for encryption and per-IP rate limiting.\"\n    },\n    {\n      \"req_id\": \"eivas-R009\",\n      \"main_responsibility\": \"Handle abnormal or out-of-spec input without crashing.\",\n      \"covered\": 1,\n      \"evidence\": [\n        \"component \\\"Entrada de solicitudes\\\" as Entrada\",\n        \"Recibe y encamina las solicitudes web. Valida las entradas\\n  y devuelve respuestas controladas ante datos anómalos\\n  o fuera de especificación.\"\n      ],\n      \"reason\": \"The request intake component validates incoming data and returns controlled responses for abnormal or out-of-spec input.\"\n    }\n  ]\n}",
+      "l2_input_signature": "aa7e8b00e6548c314ba2bd59d2bfb804145710d41fc5fe283c70319d3ce26c77",
+      "judge_metadata": {
+        "transport": "codex-cli",
+        "auth": "chatgpt",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    }
+  },
+  "estado": "evaluado"
+}
